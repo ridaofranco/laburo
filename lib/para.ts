@@ -160,6 +160,7 @@ export const PARA_POR_NOTA: Record<string, string[]> = {
   "briefing-del-staff-antes-del-evento": ["staff-para-eventos-corporativos", "staff-para-eventos-productoras-y-agencias"],
   "escenario-o-tarima-para-un-evento-que-pedir": ["personal-de-montaje-y-armado-para-eventos", "staff-para-festivales-y-recitales"],
   "trabajar-de-cajero-en-eventos": ["trabajo-en-eventos", "staff-para-festivales-y-recitales"],
+  "trabajar-de-asistente-de-produccion-en-eventos": ["trabajar-en-montaje-tecnica-y-produccion-de-eventos", "trabajo-en-eventos"],
   "menores-de-18-en-el-staff-de-un-evento": ["staff-para-eventos-productoras-y-agencias", "trabajar-de-promotora-o-azafata", "personal-de-control-de-accesos-y-acreditacion"],
   "trabajar-en-eventos-en-diciembre-temporada-alta": ["trabajar-en-gastronomia-de-eventos", "trabajar-de-promotora-o-azafata", "trabajo-en-eventos-buenos-aires"],
   "monotributo-para-trabajar-en-eventos": ["trabajo-en-eventos-buenos-aires", "trabajar-de-promotora-o-azafata"],

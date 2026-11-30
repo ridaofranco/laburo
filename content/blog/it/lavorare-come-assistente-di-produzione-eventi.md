@@ -1,0 +1,81 @@
+---
+title: "Lavorare come assistente di produzione negli eventi: cosa fai e cosa ti chiedono"
+seoTitle: "Assistente di Produzione negli Eventi | LABURO"
+description: "Com'è lavorare come assistente di produzione negli eventi: cosa fai prima, durante e dopo, cosa ti chiedono, come si inizia e il tuo profilo su LABURO."
+slug: "lavorare-come-assistente-di-produzione-eventi"
+traduccionDe: "trabajar-de-asistente-de-produccion-en-eventos"
+kicker: "Guida"
+pubDate: 2026-11-30
+readingTime: "6 min"
+order: 103
+lang: it
+faqs:
+  - q: "Cosa fa un assistente di produzione in un evento?"
+    a: "Risolve quello che serve alla produzione perché l'evento si faccia: accoglie i fornitori, controlla che arrivi quanto ordinato, fa acquisti dell'ultimo minuto, porta cose e persone dove servono e aiuta a rispettare la scaletta. Lavora accanto al produttore o al direttore di produzione sul campo e risponde a quello che gli chiedono. È il ruolo che collega tutti gli altri durante la giornata."
+  - q: "Serve esperienza per lavorare come assistente di produzione?"
+    a: "Non sempre, ma aiuta aver già lavorato negli eventi in qualsiasi ruolo, perché sai già com'è un allestimento, quanto dura una giornata e chi è chi. Molti ci arrivano dopo aver fatto il runner, il controllo accessi o il montaggio. Quello che conta di più è essere risolutivi, ordinati e avvisare prima che qualcosa si complichi."
+  - q: "Che differenza c'è tra runner e assistente di produzione?"
+    a: "Il runner fa commissioni precise: porta, riporta, va a prendere e torna. L'assistente di produzione in più segue una parte dell'evento: ha una lista di fornitori, orari o compiti da gestire e decide come risolverli dentro quello che gli è stato chiesto. Negli eventi piccoli a volte è lo stesso ruolo, e passare da runner ad assistente è il percorso più comune."
+  - q: "Com'è l'orario di un assistente di produzione?"
+    a: "Di solito è tra i primi ad arrivare e gli ultimi ad andarsene, perché il lavoro inizia con l'allestimento e finisce quando l'ultimo fornitore ritira le sue cose. Per questo le giornate sono lunghe e a volte ci sono giorni di montaggio prima dell'evento. Chiedi sempre l'orario di convocazione e quello di fine smontaggio, non solo quello dell'evento."
+  - q: "Come trovo lavoro come assistente di produzione con LABURO?"
+    a: "LABURO opera in Argentina e l'app è solo in spagnolo. Ti iscrivi gratis, carichi il CV e segni assistente di produzione tra i tuoi mestieri, insieme agli altri che fai. Quando un evento chiede quel ruolo nella tua zona, ti arriva una proposta con date, orari e paga, e rispondi dal telefono."
+---
+
+L'assistente di produzione è chi risolve quello che serve alla produzione perché l'evento si faccia: accoglie i fornitori, controlla che arrivi quanto ordinato, va a comprare quello che manca e aiuta a rispettare la scaletta. Non ha una postazione fissa: va dove serve. Questa guida è per chi vuole lavorare come assistente di produzione negli eventi: cosa si fa, cosa ti chiederanno e come si inizia.
+
+## Cosa fa un assistente di produzione
+
+In un evento c'è chi decide (il produttore o la produttrice) e chi sta sul campo a seguire la giornata (il direttore di produzione sul campo, quando c'è). L'assistente lavora accanto a loro e si occupa di una parte precisa: i fornitori, i pasti dello staff, il materiale da distribuire, la logistica degli ospiti o quello che ti assegnano quel giorno.
+
+Quello che distingue questo ruolo è che bisogna pensare un passo avanti. Se l'audio deve arrivare alle dieci e alle dieci e un quarto non si è visto, l'assistente è chi chiama, avvisa e cerca una soluzione prima che il problema arrivi in alto.
+
+## Prima, durante e dopo
+
+**Prima dell'evento.** A seconda della produzione, puoi partecipare ai giorni precedenti: preparare liste di fornitori con orari di arrivo, confermare consegne, preparare pass o materiale, andare a prendere cose. Spesso il lavoro inizia il giorno prima, con l'allestimento.
+
+**Durante il montaggio.** Accogli i fornitori, indichi dove scaricare e dove va ogni cosa, e controlli che arrivi quanto ordinato. È la parte più movimentata della giornata: succedono molte cose insieme e tutti chiedono qualcosa. Per lavorare in questa fase senza farti male, leggi [montaggio e smontaggio degli eventi in sicurezza](/it/blog/montaggio-smontaggio-eventi-sicurezza).
+
+**Durante l'evento.** Segui la scaletta, risolvi quello che capita (qualcosa che manca, un ospite che ha bisogno di qualcosa, un fornitore che chiede una firma) e resti disponibile per quello che chiede la produzione. Spesso con una radio o con il telefono sempre a portata di mano.
+
+**Dopo.** Coordini il ritiro del materiale di ogni fornitore, controlli che non resti niente e aiuti a chiudere. La giornata finisce quando parte l'ultimo camion, non quando se ne va il pubblico.
+
+## Cosa ti chiederanno di più
+
+- **Essere risolutivo.** Nessuno si aspetta che tu sappia tutto, ma che cerchi la risposta invece di restare fermo.
+- **Avvisare in tempo.** Un problema segnalato presto si risolve; segnalato tardi, no.
+- **Ordine.** Liste, orari, numeri dei fornitori. Quello che non è scritto si dimentica dopo tre ore di montaggio.
+- **Buoni rapporti con tutti.** Parli con fornitori, staff, persone del cliente e pubblico. Il tono che usi con ciascuno si nota.
+- **Resistenza.** Giornate lunghe, tanto camminare e poco tempo fermi.
+- **Sapere cosa non spetta a te decidere.** Cambiare qualcosa che ha chiesto il cliente o accettare un costo extra di un fornitore non è una decisione dell'assistente: si chiede.
+
+Se hai la patente e la macchina, aggiungilo al profilo: in alcuni eventi è proprio quello che serve per andare e tornare con acquisti o materiale.
+
+## Come si inizia
+
+Pochi iniziano direttamente come assistenti. Il percorso più comune è aver già lavorato negli eventi in un altro ruolo, come runner, montaggio, controllo accessi o accoglienza, e che qualcuno della produzione ti veda risolvere e ti chiami per qualcosa di più. Cosa fa un runner, e perché è la scuola migliore per questo ruolo, è in [cosa fa un runner negli eventi](/it/blog/cosa-fa-un-runner-negli-eventi).
+
+Da assistente, il passo successivo di solito è direttore di produzione sul campo o coordinamento di un'area. Se ti interessa quel percorso, leggi [da staff a coordinatore negli eventi](/it/blog/da-staff-a-coordinatore-eventi). E se ti attira più il palco che la logistica, c'è [cosa fa uno stage manager](/it/blog/cosa-fa-uno-stage-manager).
+
+## Cosa chiedere prima di accettare
+
+1. **Orario di convocazione e orario di fine smontaggio**, non solo quello dell'evento.
+2. **A chi rispondi** quel giorno e come comunichi (telefono, radio, gruppo).
+3. **Quale parte ti tocca**: fornitori, ospiti, staff, materiale.
+4. **Se c'è una giornata di montaggio** prima dell'evento e se si paga a parte.
+5. **Se gestirai soldi** per acquisti e come si rendicontano.
+
+## Come compilare il profilo su LABURO
+
+1. **Carica il CV.** Buona parte del modulo si compila da sola; poi controlli e correggi.
+2. **Segna assistente di produzione.** Se fai anche runner, montaggio, controllo accessi o altri ruoli, aggiungili: se ne possono segnare diversi.
+3. **Racconta nel testo libero in quali eventi hai lavorato e cosa hai gestito**: accogliere fornitori, tenere liste, coordinare consegne. È il campo che pesa di più quando aprono il tuo profilo.
+4. **Segna la tua zona e con quanto preavviso puoi accettare un lavoro.**
+
+Altre idee in [profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
+
+Quando un evento chiede un assistente di produzione nella tua zona, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
+
+## Vuoi lavorare negli eventi in Argentina?
+
+LABURO è la piattaforma di staff per eventi creata da [SOMOS DER](https://somosder.com/it/) a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20assistente%20di%20produzione%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
