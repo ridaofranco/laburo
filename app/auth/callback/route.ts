@@ -86,22 +86,64 @@ function tipoValido(v: string | null): TipoDeLink {
   return v === "magiclink" || v === "email" || v === "recovery" ? v : "recovery";
 }
 
+/**
+ * ── EL LINK DEL MAIL YA NO SE GASTA AL ABRIRLO (4/12/2026) ──
+ * Hotmail, Outlook y varios antivirus abren los links de cada mail para
+ * revisarlos, y el `token_hash` sirve una sola vez. El GET con `token_hash`
+ * manda a /abrir-link, que muestra un botón; el canje se hace en el POST de ese
+ * botón. El resto (code de OAuth y entrada con contraseña) sigue igual por GET.
+ */
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
   const tokenHash = searchParams.get("token_hash");
-  const code = searchParams.get("code");
-  const como = comoValido(searchParams.get("como"));
+  if (tokenHash) {
+    const destino = new URL(`${origin}/abrir-link`);
+    destino.searchParams.set("token_hash", tokenHash);
+    const type = searchParams.get("type");
+    if (type) destino.searchParams.set("type", tipoValido(type));
+    const como = comoValido(searchParams.get("como"));
+    if (como) destino.searchParams.set("como", como);
+    return NextResponse.redirect(destino);
+  }
+  return resolver(origin, { tokenHash: null, type: null, code: searchParams.get("code"), como: comoValido(searchParams.get("como")) }, 307);
+}
+
+/** El botón de /abrir-link: acá sí se canjea el link. 303 para que el navegador siga con GET. */
+export async function POST(request: Request) {
+  const { origin } = new URL(request.url);
+  let tokenHash: string | null = null;
+  let type: string | null = null;
+  let como: string | null = null;
+  try {
+    const form = await request.formData();
+    tokenHash = String(form.get("token_hash") ?? "") || null;
+    type = String(form.get("type") ?? "") || null;
+    como = String(form.get("como") ?? "") || null;
+  } catch {
+    tokenHash = null;
+  }
+  if (!tokenHash) return NextResponse.redirect(`${origin}/entrar?motivo=link_vencido`, 303);
+  return resolver(origin, { tokenHash, type, code: null, como: comoValido(como) }, 303);
+}
+
+async function resolver(
+  origin: string,
+  p: { tokenHash: string | null; type: string | null; code: string | null; como: Como | null },
+  status: 303 | 307,
+) {
+  const { tokenHash, code, como } = p;
+  const ir = (ruta: string) => NextResponse.redirect(`${origin}${ruta}`, status);
 
   const supabase = await createClient();
 
   if (tokenHash) {
     const { error } = await supabase.auth.verifyOtp({
       token_hash: tokenHash,
-      type: tipoValido(searchParams.get("type")),
+      type: tipoValido(p.type),
     });
     // Mismo destino que el `code`: el canje falla casi siempre por lo mismo (el
     // link ya se usó o venció) y esa pantalla ya sabe explicarlo.
-    if (error) return NextResponse.redirect(`${origin}/entrar?motivo=link_vencido`);
+    if (error) return ir("/entrar?motivo=link_vencido");
     // ⚠️ Y NO se redirige a ningún panel acá. Sigue de largo al ruteo por
     // identidad de abajo, que es la regla dura del encabezado: saltearlo es el
     // bug que ya rompió LABURO tres veces.
@@ -110,7 +152,7 @@ export async function GET(request: Request) {
     // 1/8: antes rebotaba a /login MUDO. El canje falla casi siempre por lo
     // mismo (el link ya se usó o venció) y no decírselo a la persona es lo que
     // convierte un caso normal en "no me deja entrar".
-    if (error) return NextResponse.redirect(`${origin}/entrar?motivo=link_vencido`);
+    if (error) return ir("/entrar?motivo=link_vencido");
   } else {
     // Sin `code` pero con sesión: es alguien que acaba de entrar con MAIL Y
     // CONTRASEÑA (26/7). Ahí la sesión ya la creó signInWithPassword y no hay
@@ -118,7 +160,7 @@ export async function GET(request: Request) {
     // falta, porque es el que sabe a dónde mandarlo. Sin esta rama, entrar con
     // contraseña terminaba SIEMPRE en /login.
     const { data: { user } } = await supabase.auth.getUser();
-    if (!user) return NextResponse.redirect(`${origin}/entrar?motivo=sin_sesion`);
+    if (!user) return ir("/entrar?motivo=sin_sesion");
   }
 
   // Si alguna lectura falla (la base caída o lenta), la persona NO es "sin
@@ -157,27 +199,27 @@ export async function GET(request: Request) {
 
   // 1. Lo que la persona eligió en la puerta, si existe de verdad.
   if (como === "productora" && (await esProductora())) {
-    return NextResponse.redirect(`${origin}/dashboard`);
+    return ir("/dashboard");
   }
   if (como === "staff" && (await esStaff())) {
-    return NextResponse.redirect(`${origin}/panel-staff`);
+    return ir("/panel-staff");
   }
   if ((como === "proveedor" || como === "salon") && (await esProveedor())) {
-    return NextResponse.redirect(`${origin}/mi-proveedor`);
+    return ir("/mi-proveedor");
   }
 
   // 2. Orden natural. Es exactamente el que corría antes del hint, con el
   // proveedor sumado al final.
-  if (await esProductora()) return NextResponse.redirect(`${origin}/dashboard`);
-  if (await esStaff()) return NextResponse.redirect(`${origin}/panel-staff`);
-  if (await esProveedor()) return NextResponse.redirect(`${origin}/mi-proveedor`);
+  if (await esProductora()) return ir("/dashboard");
+  if (await esStaff()) return ir("/panel-staff");
+  if (await esProveedor()) return ir("/mi-proveedor");
 
   // 3. Algo no se pudo leer: no sabemos quién es, así que no se lo manda a
   // registrarse. La sesión queda abierta y "Probá de nuevo" entra directo.
-  if (fallo) return NextResponse.redirect(`${origin}/entrar?motivo=falla`);
+  if (fallo) return ir("/entrar?motivo=falla");
 
   // 4. La sesión es válida pero este mail no está en ninguna de las tres bases.
   // No es un error de contraseña, y decirle "no tenés acceso" no le sirve de
   // nada: lo que necesita es registrarse, así que se lo manda a elegir dónde.
-  return NextResponse.redirect(`${origin}/entrar?motivo=sin_perfil`);
+  return ir("/entrar?motivo=sin_perfil");
 }
