@@ -28,6 +28,7 @@
  */
 
 import { createClient } from "@/lib/supabase/server";
+import { nombrePublico } from "@/lib/nombre-publico";
 
 /** Lo que trae la búsqueda. No incluye datos de contacto, a propósito. */
 export interface SalonPublico {
@@ -88,7 +89,10 @@ export async function buscarSalones(filtros: {
     console.error("[salones] búsqueda pública falló:", error.message);
     return [];
   }
-  return (data as SalonPublico[] | null) ?? [];
+  return ((data as SalonPublico[] | null) ?? []).map((x) => ({
+    ...x,
+    display_name: nombrePublico(x.slug, x.display_name),
+  }));
 }
 
 /**
@@ -127,6 +131,7 @@ export async function getFichaSalon(slug: string): Promise<FichaSalon | null> {
 
   return {
     ...r,
+    display_name: nombrePublico(r.slug, r.display_name),
     campos: form?.ok ? (form.campos ?? []) : [],
     intro: form?.ok ? (form.intro ?? null) : null,
   };

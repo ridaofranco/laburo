@@ -25,6 +25,7 @@
  */
 
 import { createElement } from "react";
+import { nombrePublico } from "@/lib/nombre-publico";
 import { render } from "@react-email/components";
 import { createClient } from "@/lib/supabase/server";
 import { createServiceRoleClient } from "@/lib/supabase/admin";
@@ -82,7 +83,10 @@ export async function buscarPublico(filtros: {
     console.error("[servicios] búsqueda pública falló:", error.message);
     return [];
   }
-  return (data as ProveedorPublico[] | null) ?? [];
+  return ((data as ProveedorPublico[] | null) ?? []).map((p) => ({
+    ...p,
+    display_name: nombrePublico(p.slug, p.display_name),
+  }));
 }
 
 /**
@@ -114,7 +118,7 @@ export async function getFichaProveedor(slug: string): Promise<FichaProveedor | 
   }
   const r = data as (FichaProveedor & { ok?: boolean }) | null;
   if (!r?.ok) return null;
-  return r;
+  return { ...r, display_name: nombrePublico(r.slug, r.display_name) };
 }
 
 /**
