@@ -165,6 +165,9 @@ export async function updateSession(request: NextRequest) {
     // Dejarlo pasar es seguro: el gate real es el code de Supabase, que se canjea
     // en el route handler, y la acción de guardar exige sesión.
     "/definir-contrasena",
+    // Paso intermedio de los links de un solo uso (4/12): muestra el botón que
+    // canjea el link. La persona llega sin sesión, igual que arriba.
+    "/abrir-link",
     // Pantallas del lado staff (standalone, chrome propio). El middleware las deja
     // pasar y el gate real lo hace cada página con requireStaff() (fork "staff con
     // cuenta"): sin sesión o sin perfil de staff → redirige a /acceso-staff.
