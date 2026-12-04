@@ -168,6 +168,10 @@ export async function updateSession(request: NextRequest) {
     // Paso intermedio de los links de un solo uso (4/12): muestra el botón que
     // canjea el link. La persona llega sin sesión, igual que arriba.
     "/abrir-link",
+    // La consulta de la portada cuando el JavaScript no cargó (4/12): el
+    // formulario le pega a /api/consulta y termina en /consulta-recibida.
+    "/api/consulta",
+    "/consulta-recibida",
     // Pantallas del lado staff (standalone, chrome propio). El middleware las deja
     // pasar y el gate real lo hace cada página con requireStaff() (fork "staff con
     // cuenta"): sin sesión o sin perfil de staff → redirige a /acceso-staff.
