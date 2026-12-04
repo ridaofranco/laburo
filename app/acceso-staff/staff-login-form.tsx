@@ -44,9 +44,9 @@ const MOTIVOS: Record<string, string> = {
   nostaff:
     "Entraste bien, pero ese email todavía no está en el pool de staff. Registrate acá abajo con ese mismo mail y ya vas a poder ver tu perfil.",
   link_vencido:
-    "Ese link ya se usó o venció. Pedí uno nuevo con el botón de abajo que dice que es tu primera vez.",
+    "Ese link ya se usó o venció. Para pedir uno nuevo, escribí tu mail acá abajo, tocá Entrar y después «No tengo contraseña, o me la olvidé».",
   link_invalido:
-    "Ese link llegó incompleto. Copialo entero desde el mail, o pedí uno nuevo con el botón de abajo.",
+    "Ese link llegó incompleto. Copialo entero desde el mail o pedí uno nuevo: escribí tu mail acá abajo, tocá Entrar y después «No tengo contraseña, o me la olvidé».",
 };
 
 /**
