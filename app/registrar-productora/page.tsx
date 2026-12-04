@@ -11,7 +11,7 @@ import { RegistroProductoraClient } from "./registro-client";
 export const metadata: Metadata = {
   title: "LABURO. | Creá tu cuenta y armá tu evento",
   description:
-    "Productora, agencia, marca, empresa o vos solo: creá tu cuenta gratis, contá qué staff te falta y LABURO te arma el equipo con gente del pool de tu zona.",
+    "Productora, agencia, marca, empresa o vos solo: creá tu cuenta gratis, publicá qué staff te falta y recibí las postulaciones de la gente del pool.",
   alternates: { canonical: "/registrar-productora" },
   // Sin openGraph propio, el link compartido por WhatsApp salía sin imagen.
   openGraph: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: "LABURO",
     locale: "es_AR",
     title: "LABURO. | Creá tu cuenta y armá tu evento",
-    description: "Productora, agencia, marca, empresa o vos solo: creá tu cuenta gratis, contá qué staff te falta y LABURO te arma el equipo con gente del pool de tu zona.",
+    description: "Productora, agencia, marca, empresa o vos solo: creá tu cuenta gratis, publicá qué staff te falta y recibí las postulaciones de la gente del pool.",
     images: [{ url: "/brand/laburo-og.png", width: 1200, height: 630, alt: "LABURO" }],
   },
 };
