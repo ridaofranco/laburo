@@ -33,6 +33,9 @@ import { TarjetaProveedor } from "./tarjeta";
 import { FamiliaDer } from "@/components/familia-der";
 import { Faq } from "../blog/faq";
 
+/** Tope de la función pública de búsqueda (migración 0114). */
+const TOPE_DE_LA_BUSQUEDA = 200;
+
 // 16/11: decía «Proveedores para tu evento». La gente busca «proveedores para eventos».
 const TITULO = "Proveedores para eventos: catering, sonido y más | LABURO";
 // 27/11: la búsqueda principal («proveedores para eventos») va en la descripción,
@@ -244,8 +247,16 @@ export default async function ServiciosPage({ searchParams }: Props) {
               <p className="label-tech text-[11px] tracking-[0.25em] text-[#8a8a8a] pb-6 border-b border-[#1a1a1a]">
                 {proveedores.length === 1
                   ? "1 proveedor"
-                  : `${proveedores.length} proveedores`}
+                  : proveedores.length >= TOPE_DE_LA_BUSQUEDA
+                    ? `Primeros ${TOPE_DE_LA_BUSQUEDA} proveedores`
+                    : `${proveedores.length} proveedores`}
               </p>
+              {proveedores.length >= TOPE_DE_LA_BUSQUEDA ? (
+                <p className="text-[14px] leading-[1.6] text-[#8a8a8a] pt-5">
+                  Hay más proveedores cargados de los que entran en esta lista. Elegí un rubro,
+                  una provincia o un país, o escribí lo que buscás, para ver los que te sirven.
+                </p>
+              ) : null}
               <div>
                 {proveedores.map((p) => (
                   <TarjetaProveedor key={p.profile_id} p={p} />
