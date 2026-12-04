@@ -1,0 +1,657 @@
+{
+ "8va-street-food-la-octava": {
+  "nombre": "8VA Street Food",
+  "slug": "8va-street-food",
+  "tipo": "proveedor"
+ },
+ "aaacesa-almacenes-asesoria-y-aduanas-comercio-exterior": {
+  "nombre": "AAACESA",
+  "slug": "aaacesa",
+  "tipo": "proveedor"
+ },
+ "agenciasurf-edwin-acevedo": {
+  "nombre": "AgenciaSurf",
+  "slug": "agenciasurf",
+  "tipo": "proveedor"
+ },
+ "all-tasks-thiana-donato-directora": {
+  "nombre": "All Tasks",
+  "slug": "all-tasks",
+  "tipo": "proveedor"
+ },
+ "alliance-fabio-julia": {
+  "nombre": "Alliance",
+  "slug": "alliance",
+  "tipo": "proveedor"
+ },
+ "apex-dr-german-brana-11-2308-3829": {
+  "nombre": "APEX",
+  "slug": "apex",
+  "tipo": "proveedor"
+ },
+ "asagen-ivan-gonzalez-cc-alfredo-jimenez": {
+  "nombre": "ASAGEN",
+  "slug": "asagen",
+  "tipo": "proveedor"
+ },
+ "atrio-santa-fe-penelope-saavedra": {
+  "nombre": "Atrio Santa Fe",
+  "slug": "atrio-santa-fe",
+  "tipo": "salon"
+ },
+ "audiovision-lucila-lascano-guayaquil-0999615145": {
+  "nombre": "Audiovisión",
+  "slug": "audiovision",
+  "tipo": "proveedor"
+ },
+ "av-cr-l-jimenez": {
+  "nombre": "AV.CR",
+  "slug": "av-cr",
+  "tipo": "proveedor"
+ },
+ "avis-budget-ecuador-andres-pasquel": {
+  "nombre": "Avis Budget Ecuador",
+  "slug": "avis-budget-ecuador",
+  "tipo": "proveedor"
+ },
+ "bar-catering-andrea-fabry": {
+  "nombre": "Bar Catering",
+  "slug": "bar-catering",
+  "tipo": "proveedor"
+ },
+ "black-cars-carsblack": {
+  "nombre": "Black Cars",
+  "slug": "black-cars",
+  "tipo": "proveedor"
+ },
+ "blink-claudio-cuenca": {
+  "nombre": "Blink",
+  "slug": "blink",
+  "tipo": "proveedor"
+ },
+ "brillosol-vera": {
+  "nombre": "Brillosol",
+  "slug": "brillosol",
+  "tipo": "proveedor"
+ },
+ "brindes-especiais-rita-de-almeida-wa-11-98631-7749": {
+  "nombre": "Brindes Especiais 98631-7749)",
+  "slug": "brindes-especiais-98631-7749",
+  "tipo": "proveedor"
+ },
+ "byz-traducciones-felipe": {
+  "nombre": "BYZ Traducciones",
+  "slug": "byz-traducciones",
+  "tipo": "proveedor"
+ },
+ "capturahd-javier-cedeno": {
+  "nombre": "CapturaHD",
+  "slug": "capturahd",
+  "tipo": "proveedor"
+ },
+ "caribe-tours-transporte-empresarial": {
+  "nombre": "Caribe Tours",
+  "slug": "caribe-tours",
+  "tipo": "proveedor"
+ },
+ "carpas-domus-silvia-maldonado-56-9-631-54-272": {
+  "nombre": "Carpas Domus",
+  "slug": "carpas-domus",
+  "tipo": "proveedor"
+ },
+ "carpas-e-ingenieria-sas-tania-martin-coord-administrativa-wa": {
+  "nombre": "Carpas e Ingeniería SAS",
+  "slug": "carpas-e-ingenieria-sas",
+  "tipo": "proveedor"
+ },
+ "casa-de-espana-gerencia-de-eventos-nicole-alcantara": {
+  "nombre": "Casa de España",
+  "slug": "casa-de-espana",
+  "tipo": "salon"
+ },
+ "casa-evento-casaevento-ok": {
+  "nombre": "Casa Evento",
+  "slug": "casa-evento",
+  "tipo": "proveedor"
+ },
+ "centro-de-convenciones-las-cumbres-adrian-mayen": {
+  "nombre": "Centro de Convenciones Las Cumbres",
+  "slug": "centro-de-convenciones-las-cumbres",
+  "tipo": "salon"
+ },
+ "centro-de-convenciones-metropolitano-de-quito-pamela-espinoz": {
+  "nombre": "Centro de Convenciones Metropolitano de Quito",
+  "slug": "centro-de-convenciones-metropolitano-de-quito",
+  "tipo": "salon"
+ },
+ "chroma-creative-group-diego-huertas-r-301-787-1047": {
+  "nombre": "CHroma Creative Group",
+  "slug": "chroma-creative-group",
+  "tipo": "proveedor"
+ },
+ "cia-do-tio-joao-aline-prudencio-financeiro-whatsapp-51-99299": {
+  "nombre": "Cia do Tio João",
+  "slug": "cia-do-tio-joao",
+  "tipo": "proveedor"
+ },
+ "conboy-creativo-s-a-s-jason-diaz-director-general-321-246-85": {
+  "nombre": "Conboy Creativo S.A.S.",
+  "slug": "conboy-creativo-s-a-s",
+  "tipo": "proveedor"
+ },
+ "conecta-br-nelson-gomes": {
+  "nombre": "Conecta.br",
+  "slug": "conecta-br",
+  "tipo": "proveedor"
+ },
+ "control-de-grupos-electrogenos-sac-cogelsac-norma-bermudez-r": {
+  "nombre": "Control de Grupos Electrógenos SAC - COGELSAC",
+  "slug": "control-de-grupos-electrogenos-sac-cogelsac",
+  "tipo": "proveedor"
+ },
+ "costa-rica-shuttle-natival-tours-richard-smith-reservations-": {
+  "nombre": "Costa Rica Shuttle / Natival Tours",
+  "slug": "costa-rica-shuttle-natival-tours",
+  "tipo": "proveedor"
+ },
+ "country-club-lima-hotel-karin-elizalde": {
+  "nombre": "Country Club Lima Hotel",
+  "slug": "country-club-lima-hotel-2",
+  "tipo": "salon"
+ },
+ "create-magic-juan-camilo-caballero-dir-transmedia-y-desarrol": {
+  "nombre": "Create Magic",
+  "slug": "create-magic",
+  "tipo": "proveedor"
+ },
+ "creativos-publicidad-lady-johanna-pachon": {
+  "nombre": "Creativos Publicidad",
+  "slug": "creativos-publicidad",
+  "tipo": "proveedor"
+ },
+ "delta-toronto-kayla-hunter-shawna-scott-long": {
+  "nombre": "Delta Toronto",
+  "slug": "delta-toronto",
+  "tipo": "salon"
+ },
+ "delta-toronto-kayla-hunter-shawna-scott-long-2": {
+  "nombre": "Delta Toronto",
+  "slug": "delta-toronto-2",
+  "tipo": "salon"
+ },
+ "digiprint-carin-cvelasquez": {
+  "nombre": "Digiprint",
+  "slug": "digiprint",
+  "tipo": "proveedor"
+ },
+ "driem-traducciones-certificadas-claudio-g-coo": {
+  "nombre": "DRIEM Traducciones Certificadas",
+  "slug": "driem-traducciones-certificadas",
+  "tipo": "proveedor"
+ },
+ "edecanes-cr-paulo-gonzalez-d-gerente-general-506-6056-3636": {
+  "nombre": "Edecanes CR",
+  "slug": "edecanes-cr",
+  "tipo": "proveedor"
+ },
+ "element-event-solutions-heather-vanderploeg-sr-business-deve": {
+  "nombre": "Element Event Solutions",
+  "slug": "element-event-solutions",
+  "tipo": "proveedor"
+ },
+ "endirecto-cl-leonardo-garrido": {
+  "nombre": "EnDirecto.cl",
+  "slug": "endirecto-cl",
+  "tipo": "proveedor"
+ },
+ "escenarios-y-tarimas-roxana-rodriguez-leyton-m-56-9-9633-935": {
+  "nombre": "Escenarios y Tarimas",
+  "slug": "escenarios-y-tarimas",
+  "tipo": "proveedor"
+ },
+ "estoria-aura-aldana-head-of-business": {
+  "nombre": "Estoria",
+  "slug": "estoria",
+  "tipo": "proveedor"
+ },
+ "eurogrades-nathany-sena": {
+  "nombre": "Eurogrades",
+  "slug": "eurogrades",
+  "tipo": "proveedor"
+ },
+ "expo-center-norte-juliana-fernandes-martins-comercial-11-208": {
+  "nombre": "Expo Center Norte",
+  "slug": "expo-center-norte",
+  "tipo": "salon"
+ },
+ "fastsigns-santo-domingo-karla-ferreras-gestion-de-proyectos-": {
+  "nombre": "FASTSIGNS Santo Domingo",
+  "slug": "fastsigns-santo-domingo",
+  "tipo": "proveedor"
+ },
+ "fidelity-translations-roberta-coelho-whatsapp-55-11-97133-02": {
+  "nombre": "Fidelity Translations",
+  "slug": "fidelity-translations",
+  "tipo": "proveedor"
+ },
+ "flower-bar-ec-quedetalle": {
+  "nombre": "Flower Bar EC",
+  "slug": "flower-bar-ec",
+  "tipo": "proveedor"
+ },
+ "generadores-marin-sucursal-santiago-569-7439-4895-569-9099-1": {
+  "nombre": "Generadores Marín · Sucursal Santiago",
+  "slug": "generadores-marin-sucursal-santiago",
+  "tipo": "proveedor"
+ },
+ "gl-events-distrito-anhembi-sao-paulo-expo-santos-convention-": {
+  "nombre": "GL events · Distrito Anhembi / São Paulo Expo / Santos Convention Center",
+  "slug": "gl-events-distrito-anhembi-sao-paulo-expo-santos-convention",
+  "tipo": "salon"
+ },
+ "gourmet-catering-seleccion-gourmet-gama": {
+  "nombre": "Gourmet Catering",
+  "slug": "gourmet-catering",
+  "tipo": "proveedor"
+ },
+ "grupo-eufonia-eav-ricardo-castillo-ricardo-eav-com-pa-507-67": {
+  "nombre": "Grupo Eufonía / EAV",
+  "slug": "grupo-eufonia-eav",
+  "tipo": "proveedor"
+ },
+ "gsm-geradores-renan": {
+  "nombre": "GSM Geradores",
+  "slug": "gsm-geradores",
+  "tipo": "proveedor"
+ },
+ "gv-generacion-victor-schenfeld-cel-2325-45-7556-s-a-de-areco": {
+  "nombre": "GV Generación",
+  "slug": "gv-generacion",
+  "tipo": "proveedor"
+ },
+ "highlight-studio-andrei-david-nagy-productor-c-507-6021-1206": {
+  "nombre": "Highlight Studio",
+  "slug": "highlight-studio",
+  "tipo": "proveedor"
+ },
+ "hostpro-panama-olimer-blasco": {
+  "nombre": "HostPro Panamá",
+  "slug": "hostpro-panama",
+  "tipo": "proveedor"
+ },
+ "hotel-bougainvillea-keisy-gutierrez-ventas-2244-1414": {
+  "nombre": "Hotel Bougainvillea",
+  "slug": "hotel-bougainvillea",
+  "tipo": "salon"
+ },
+ "imprenta-omega-lucia-comercial-whatsapp-097-160-444": {
+  "nombre": "Imprenta Omega",
+  "slug": "imprenta-omega",
+  "tipo": "proveedor"
+ },
+ "imruso-leonardo-puga": {
+  "nombre": "Imruso",
+  "slug": "imruso",
+  "tipo": "proveedor"
+ },
+ "integrals-facundo-rodriguez-098135671": {
+  "nombre": "Integrals",
+  "slug": "integrals",
+  "tipo": "proveedor"
+ },
+ "intercontinental-toronto-centre-brianne-burrows-sales-manage": {
+  "nombre": "InterContinental Toronto Centre",
+  "slug": "intercontinental-toronto-centre",
+  "tipo": "salon"
+ },
+ "interp-sandra-arteaga": {
+  "nombre": "inTERP",
+  "slug": "interp",
+  "tipo": "proveedor"
+ },
+ "interpretando-sannybell-sachak-595-994-486-868": {
+  "nombre": "Interpretando",
+  "slug": "interpretando",
+  "tipo": "proveedor"
+ },
+ "jam-tek-solutions-jose-alexis-mock-gerente-6225-5600": {
+  "nombre": "Jam Tek Solutions",
+  "slug": "jam-tek-solutions",
+  "tipo": "proveedor"
+ },
+ "jam-tek-solutions-mab-investments-s-a-jose-alexis-mock-wa-50": {
+  "nombre": "Jam Tek Solutions / Mab Investments S.A.",
+  "slug": "jam-tek-solutions-mab-investments-s-a",
+  "tipo": "proveedor"
+ },
+ "jm-peru-publicidad-mary-huamani-ejecutiva-comercial-cel-9700": {
+  "nombre": "JM Perú Publicidad",
+  "slug": "jm-peru-publicidad",
+  "tipo": "proveedor"
+ },
+ "joaco-joaquin-baliarda-filmmaker": {
+  "nombre": "Joaco",
+  "slug": "joaco",
+  "tipo": "proveedor"
+ },
+ "jra-protect-renan-rios-comercial-wa-11-98703-3188": {
+  "nombre": "JRA Protect",
+  "slug": "jra-protect",
+  "tipo": "proveedor"
+ },
+ "jwf-group-cesar-cabrera-edison-prieto-strategic-accounts-595": {
+  "nombre": "JWF Group 298 301)",
+  "slug": "jwf-group-298-301",
+  "tipo": "proveedor"
+ },
+ "keeper-seguridad-pablo-santos-gg-gustavo": {
+  "nombre": "Keeper Seguridad",
+  "slug": "keeper-seguridad",
+  "tipo": "proveedor"
+ },
+ "kreativa-victor-argueta-director-503-7015-1025": {
+  "nombre": "Kreativa",
+  "slug": "kreativa",
+  "tipo": "proveedor"
+ },
+ "kva-rental-srl-gerardo-gonzalez-11-4046-7283": {
+  "nombre": "KVA Rental SRL",
+  "slug": "kva-rental-srl",
+  "tipo": "proveedor"
+ },
+ "lady-models-edecanes-expo": {
+  "nombre": "Lady Models",
+  "slug": "lady-models",
+  "tipo": "proveedor"
+ },
+ "lang-somos-lang-betiana-barreto": {
+  "nombre": "Lang",
+  "slug": "lang",
+  "tipo": "proveedor"
+ },
+ "latu-lic-raquel-medero-tel-598-2601-3724-int-1325": {
+  "nombre": "LATU",
+  "slug": "latu",
+  "tipo": "salon"
+ },
+ "los-tajibos-hotel-convention-center-tribute-portfolio-marrio": {
+  "nombre": "Los Tajibos Hotel & Convention Center",
+  "slug": "los-tajibos-hotel-convention-center",
+  "tipo": "salon"
+ },
+ "lupa-btl-agencia-lupa": {
+  "nombre": "Lupa BTL",
+  "slug": "lupa-btl",
+  "tipo": "proveedor"
+ },
+ "manjares-pablo-nunez-095002352": {
+  "nombre": "Manjares",
+  "slug": "manjares",
+  "tipo": "proveedor"
+ },
+ "masari-seguridad-alejandro-masari-991677809": {
+  "nombre": "Masari Seguridad",
+  "slug": "masari-seguridad",
+  "tipo": "proveedor"
+ },
+ "matiz-producciones-bryan-flores-51-922-321-410": {
+  "nombre": "Matiz Producciones",
+  "slug": "matiz-producciones",
+  "tipo": "proveedor"
+ },
+ "mediarent-lorenzo-gomez": {
+  "nombre": "Mediarent",
+  "slug": "mediarent",
+  "tipo": "proveedor"
+ },
+ "medicomovil-dr-santiago-toapanta-0999582062-0980065573": {
+  "nombre": "MEDICOMOVIL",
+  "slug": "medicomovil",
+  "tipo": "proveedor"
+ },
+ "metro-toronto-convention-centre-daniella-galante": {
+  "nombre": "Metro Toronto Convention Centre",
+  "slug": "metro-toronto-convention-centre",
+  "tipo": "salon"
+ },
+ "mi-internet-camila-gonzalez": {
+  "nombre": "Mi Internet",
+  "slug": "mi-internet",
+  "tipo": "proveedor"
+ },
+ "mkvideo-ceo": {
+  "nombre": "MKVIDEO",
+  "slug": "mkvideo",
+  "tipo": "proveedor"
+ },
+ "multicover-alexandra-vera-cel-0984905284-quito": {
+  "nombre": "Multicover",
+  "slug": "multicover",
+  "tipo": "proveedor"
+ },
+ "mundos-que-aparecen-yanel-quaglia": {
+  "nombre": "Mundos que aparecen",
+  "slug": "mundos-que-aparecen",
+  "tipo": "proveedor"
+ },
+ "nexchile-mauricio-trigo-56-9-7938-4324": {
+  "nombre": "Nexchile",
+  "slug": "nexchile",
+  "tipo": "proveedor"
+ },
+ "oliver-bonacini-canoe-luma-jump-entre-otros": {
+  "nombre": "Oliver & Bonacini",
+  "slug": "oliver-bonacini",
+  "tipo": "salon"
+ },
+ "palabra-mayor-diego-zarate": {
+  "nombre": "Palabra Mayor",
+  "slug": "palabra-mayor",
+  "tipo": "proveedor"
+ },
+ "palace-eventos-raul": {
+  "nombre": "Palace Eventos",
+  "slug": "palace-eventos",
+  "tipo": "proveedor"
+ },
+ "planas-tv-eleazar-planas-dir-general-507-6166-1389": {
+  "nombre": "Planas TV",
+  "slug": "planas-tv",
+  "tipo": "proveedor"
+ },
+ "planta-de-luz-cdmx-simon-alberto": {
+  "nombre": "Planta de Luz CDMX",
+  "slug": "planta-de-luz-cdmx",
+  "tipo": "proveedor"
+ },
+ "printshop-maricela-drake-ventas": {
+  "nombre": "PrintShop",
+  "slug": "printshop",
+  "tipo": "proveedor"
+ },
+ "pro-gift-carmen-praderio-ventas-569-73792161": {
+  "nombre": "Pro-Gift",
+  "slug": "pro-gift",
+  "tipo": "proveedor"
+ },
+ "promotionalproducts-com-patrick": {
+  "nombre": "PromotionalProducts.com",
+  "slug": "promotionalproducts-com",
+  "tipo": "proveedor"
+ },
+ "promusic-nadia-josseth-sandoval-jefe-de-eventos-0999-824-789": {
+  "nombre": "Promusic",
+  "slug": "promusic",
+  "tipo": "proveedor"
+ },
+ "publiobjetos-paula-de-leon-dpto-comercial-tel-2209-2209": {
+  "nombre": "Publiobjetos",
+  "slug": "publiobjetos",
+  "tipo": "proveedor"
+ },
+ "quinta-ykua-sati-micaela-guillen-595-21-601-230": {
+  "nombre": "Quinta Ykuá Satí",
+  "slug": "quinta-ykua-sati",
+  "tipo": "salon"
+ },
+ "racsa-lic-gerardo-chacon-c-asesor-soluciones-especializadas-": {
+  "nombre": "RACSA",
+  "slug": "racsa",
+  "tipo": "proveedor"
+ },
+ "regalos-promos-yomara-ayala": {
+  "nombre": "Regalos&Promos",
+  "slug": "regalos-promos",
+  "tipo": "proveedor"
+ },
+ "renata-maranghello-gastronomia-bruno-ritter-wa-51-99107-8991": {
+  "nombre": "Renata Maranghello Gastronomia",
+  "slug": "renata-maranghello-gastronomia",
+  "tipo": "proveedor"
+ },
+ "restaurante-piso-40-fiama-vega-cc-blanca-gonzalez": {
+  "nombre": "Restaurante Piso 40",
+  "slug": "restaurante-piso-40",
+  "tipo": "salon"
+ },
+ "roestra-marjorie-estrada-tel-385-4136-wa-6443-1020": {
+  "nombre": "Roestra",
+  "slug": "roestra",
+  "tipo": "proveedor"
+ },
+ "rosa-dos-eventos-ivanise-tadewald-51-98522-7147": {
+  "nombre": "Rosa dos Eventos",
+  "slug": "rosa-dos-eventos",
+  "tipo": "proveedor"
+ },
+ "rsav-samantha-gonzalez-tel-55-7110-9181-cdmx": {
+  "nombre": "RSAV",
+  "slug": "rsav",
+  "tipo": "proveedor"
+ },
+ "saniport-sas-fabio-solano-director-comercial-313-850-3035": {
+  "nombre": "Saniport SAS",
+  "slug": "saniport-sas",
+  "tipo": "proveedor"
+ },
+ "sara-castro-create-magic-richard": {
+  "nombre": "Sara Castro / Create Magic",
+  "slug": "sara-castro-create-magic",
+  "tipo": "proveedor"
+ },
+ "sec-seu-evento-conectado-luiz-carlos-11-98158-6630": {
+  "nombre": "SEC Seu Evento Conectado",
+  "slug": "sec-seu-evento-conectado",
+  "tipo": "proveedor"
+ },
+ "seguridad-de-occidente-whatsapp-502-4128-0271": {
+  "nombre": "Seguridad de Occidente",
+  "slug": "seguridad-de-occidente",
+  "tipo": "proveedor"
+ },
+ "showtech-kimberly-farewell-client-services-905-283-0592": {
+  "nombre": "ShowTech",
+  "slug": "showtech",
+  "tipo": "proveedor"
+ },
+ "sit-quesada-alexandra-quesada-tpa": {
+  "nombre": "SIT Quesada",
+  "slug": "sit-quesada",
+  "tipo": "proveedor"
+ },
+ "sitio-da-figueira-poa-wa-adm-51-98425-6907-cliente-real-port": {
+  "nombre": "Sítio da Figueira",
+  "slug": "sitio-da-figueira",
+  "tipo": "salon"
+ },
+ "sonidoled-belfor-morales-56-9-9913-4730": {
+  "nombre": "SonidoLed",
+  "slug": "sonidoled",
+  "tipo": "proveedor"
+ },
+ "stagecore-spa-gerson": {
+  "nombre": "STAGECORE SPA",
+  "slug": "stagecore-spa",
+  "tipo": "proveedor"
+ },
+ "talma-ecuador-talma-servicios-aeroportuarios": {
+  "nombre": "Talma Ecuador",
+  "slug": "talma-ecuador",
+  "tipo": "proveedor"
+ },
+ "taxi-fly-saul": {
+  "nombre": "Taxi Fly",
+  "slug": "taxi-fly",
+  "tipo": "proveedor"
+ },
+ "the-westin-camino-real-corporacion-camino-real": {
+  "nombre": "The Westin Camino Real",
+  "slug": "the-westin-camino-real",
+  "tipo": "salon"
+ },
+ "tio-tom-tommy-bistro-punta-ballena-uruguay": {
+  "nombre": "Tío Tom / Tommy Bistró",
+  "slug": "tio-tom-tommy-bistro",
+  "tipo": "proveedor"
+ },
+ "todofiestas-luis-silva-whatsapp-56-9-98273451": {
+  "nombre": "Todofiestas",
+  "slug": "todofiestas",
+  "tipo": "proveedor"
+ },
+ "toldos-nacionales-rorie-alvarado-ejecutiva-de-ventas-8568-25": {
+  "nombre": "Toldos Nacionales",
+  "slug": "toldos-nacionales",
+  "tipo": "proveedor"
+ },
+ "tone-gar-group-mike-lyons-assistant-gm-mobile-519-807-7878": {
+  "nombre": "Tone-Gar Group",
+  "slug": "tone-gar-group",
+  "tipo": "proveedor"
+ },
+ "toronto-bus-co-tbcl-thulasi-haran-office-416-945-3414": {
+  "nombre": "Toronto Bus Co. / TBCL",
+  "slug": "toronto-bus-co-tbcl",
+  "tipo": "proveedor"
+ },
+ "traducciones-peru-lucero-contreras-traductora-publica-jurame": {
+  "nombre": "Traducciones Perú",
+  "slug": "traducciones-peru",
+  "tipo": "proveedor"
+ },
+ "urbvan-oscar-hernandez": {
+  "nombre": "Urbvan",
+  "slug": "urbvan-2",
+  "tipo": "proveedor"
+ },
+ "verbateam-mgtr-ana-franco-hume-595-981-685-515-info-595-974-": {
+  "nombre": "VerbaTeam",
+  "slug": "verbateam",
+  "tipo": "proveedor"
+ },
+ "verdi-equipos-luis": {
+  "nombre": "Verdi Equipos",
+  "slug": "verdi-equipos",
+  "tipo": "proveedor"
+ },
+ "vibrant-occasions-peter-416-255-3456": {
+  "nombre": "Vibrant Occasions",
+  "slug": "vibrant-occasions",
+  "tipo": "proveedor"
+ },
+ "videodesign-whatsapp-55-7109-0227": {
+  "nombre": "VideoDesign",
+  "slug": "videodesign",
+  "tipo": "proveedor"
+ },
+ "virttua-sac-leandro-choque-tel-999-132-134-991-632-617": {
+  "nombre": "Virttua SAC",
+  "slug": "virttua-sac",
+  "tipo": "proveedor"
+ },
+ "we-locacoes-wagner-eventos-wagner-dos-santos-de-araujo-55-11": {
+  "nombre": "WE Locações / Wagner Eventos",
+  "slug": "we-locacoes-wagner-eventos",
+  "tipo": "proveedor"
+ }
+}
