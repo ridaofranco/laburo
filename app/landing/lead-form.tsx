@@ -133,7 +133,14 @@ export function LeadForm() {
     // persona. Comprobado el 7/9/2026 en una prueba automatizada: la consulta se
     // perdía sin decir nada Y Vercel Analytics registraba la URL completa, con
     // los datos personales adentro, como si fuera el nombre de una página.
-    <form ref={formRef} onSubmit={onSubmit} method="post" data-origen="no" className="flex flex-col gap-8">
+    <form
+      ref={formRef}
+      onSubmit={onSubmit}
+      method="post"
+      // Sin JavaScript el navegador manda la consulta a esta ruta, que la guarda
+      // igual (4/12). Con JavaScript la intercepta onSubmit y no se cambia de página.
+      action="/api/consulta"
+      data-origen="no" className="flex flex-col gap-8">
       {/* Honeypot anti-bots: invisible para humanos, tentador para scripts. */}
       <input
         type="text"
