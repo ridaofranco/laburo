@@ -20,6 +20,14 @@ import { createClient } from "@/lib/supabase/server";
  * de verdad frecuente: el link ya se usó, o venció. Mandar a una pantalla muda
  * deja a la persona sin saber qué hacer.
  */
+/**
+ * ── EL LINK YA NO SE GASTA AL ABRIRLO (4/12/2026) ──
+ * Hotmail, Outlook y varios antivirus abren los links de cada mail para
+ * revisarlos, y como el `token_hash` sirve una sola vez, quedaba gastado antes
+ * de que la persona lo tocara. Por eso el GET con `token_hash` ya no canjea
+ * nada: manda a /abrir-link, que muestra un botón. El canje se hace recién en
+ * el POST que dispara ese botón. Los revisores de mail no envían formularios.
+ */
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
 
@@ -29,27 +37,19 @@ export async function GET(request: Request) {
     return NextResponse.redirect(`${origin}/acceso-staff?motivo=link_vencido`);
   }
 
-  const supabase = await createClient();
-
   // ── DOS FORMATOS DE LINK, PORQUE HAY DOS CAMINOS PARA LLEGAR ACÁ ──
   //
-  // `code`       → lo pone resetPasswordForEmail, o sea el botón "es mi primera
-  //                vez / no me acuerdo la contraseña" de /acceso-staff.
-  // `token_hash` → lo genera admin.generateLink en el registro, que es el link
-  //                que ahora viaja DENTRO de nuestro mail de bienvenida.
+  // `code`       → lo pone resetPasswordForEmail (mails viejos de Supabase).
+  // `token_hash` → lo genera admin.generateLink y viaja DENTRO de nuestro mail.
   //
-  // Se aceptan los dos a propósito y no se migra uno al otro: los mails ya
-  // enviados siguen circulando en casillas reales y tienen que seguir andando.
+  // Se aceptan los dos a propósito: los mails ya enviados siguen circulando en
+  // casillas reales y tienen que seguir andando.
   const tokenHash = searchParams.get("token_hash");
   if (tokenHash) {
-    const { error } = await supabase.auth.verifyOtp({
-      token_hash: tokenHash,
-      type: "recovery",
-    });
-    if (error) {
-      return NextResponse.redirect(`${origin}/acceso-staff?motivo=link_vencido`);
-    }
-    return NextResponse.redirect(`${origin}/definir-contrasena`);
+    const destino = new URL(`${origin}/abrir-link`);
+    destino.searchParams.set("para", "contrasena");
+    destino.searchParams.set("token_hash", tokenHash);
+    return NextResponse.redirect(destino);
   }
 
   const code = searchParams.get("code");
@@ -57,10 +57,33 @@ export async function GET(request: Request) {
     return NextResponse.redirect(`${origin}/acceso-staff?motivo=link_invalido`);
   }
 
+  const supabase = await createClient();
   const { error } = await supabase.auth.exchangeCodeForSession(code);
   if (error) {
     return NextResponse.redirect(`${origin}/acceso-staff?motivo=link_vencido`);
   }
 
   return NextResponse.redirect(`${origin}/definir-contrasena`);
+}
+
+/** El botón de /abrir-link. Acá sí se canjea el link. 303 para que el navegador siga con GET. */
+export async function POST(request: Request) {
+  const { origin } = new URL(request.url);
+  let tokenHash = "";
+  try {
+    const form = await request.formData();
+    tokenHash = String(form.get("token_hash") ?? "");
+  } catch {
+    tokenHash = "";
+  }
+  if (!tokenHash) {
+    return NextResponse.redirect(`${origin}/acceso-staff?motivo=link_invalido`, 303);
+  }
+
+  const supabase = await createClient();
+  const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: "recovery" });
+  if (error) {
+    return NextResponse.redirect(`${origin}/acceso-staff?motivo=link_vencido`, 303);
+  }
+  return NextResponse.redirect(`${origin}/definir-contrasena`, 303);
 }
