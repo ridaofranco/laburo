@@ -23,7 +23,8 @@ export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { jsonLdSeguro, schemaSalon } from "@/lib/schema-vidriera";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { slugNuevo } from "@/lib/nombre-publico";
 import { BadgeCheck, MapPin, Users, Maximize2, ArrowLeft } from "lucide-react";
 import { LaburoWordmark } from "@/components/laburo-wordmark";
 import { ConsultaPublicaForm } from "@/components/vidriera/consulta-publica-form";
@@ -82,7 +83,12 @@ function Dato({ label, valor }: { label: string; valor: string }) {
 export default async function FichaSalonPage({ params }: Props) {
   const { slug } = await params;
   const s = await getFichaSalon(slug);
-  if (!s) notFound();
+  if (!s) {
+    // Dirección vieja de una ficha a la que se le limpió el nombre: va a la nueva.
+    const nuevo = slugNuevo(slug, "salon");
+    if (nuevo) permanentRedirect(`/salones/${nuevo}`);
+    notFound();
+  }
 
   const ubicacion = [s.ciudad, s.provincia, s.pais && s.pais !== "Argentina" ? s.pais : null].filter(Boolean).join(", ");
   const capacidad = textoCapacidad(s.capacidad_min, s.capacidad_max);

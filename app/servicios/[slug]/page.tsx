@@ -21,7 +21,8 @@ export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { jsonLdSeguro, schemaProveedor } from "@/lib/schema-vidriera";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { slugNuevo } from "@/lib/nombre-publico";
 import { BadgeCheck, MapPin, ArrowLeft } from "lucide-react";
 import { LaburoWordmark } from "@/components/laburo-wordmark";
 import { money, normalizarWebsite } from "@/lib/format";
@@ -68,7 +69,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FichaProveedorPage({ params }: Props) {
   const { slug } = await params;
   const p = await getFichaProveedor(slug);
-  if (!p) notFound();
+  if (!p) {
+    // Dirección vieja de una ficha a la que se le limpió el nombre: va a la nueva.
+    const nuevo = slugNuevo(slug, "proveedor");
+    if (nuevo) permanentRedirect(`/servicios/${nuevo}`);
+    notFound();
+  }
 
   // Las fichas de SOMOS DER y sus productos enlazan a su sitio sin nofollow (16/11).
   const deLaCasa = esFichaDeLaCasa(p.slug);
