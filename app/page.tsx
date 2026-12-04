@@ -637,8 +637,9 @@ export default async function LandingPage() {
                 <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#8a8a8a]">
                   Productora, agencia, marca o empresa: da igual. Creá tu cuenta
                   y entrá a probarlo. Cargás tu evento con los roles que te
-                  faltan y el equipo de LABURO te arma el staff con gente del
-                  pool. Cada persona acepta la oferta desde el teléfono.
+                  faltan y publicás la búsqueda. La gente del pool que hace ese
+                  trabajo se postula, vos elegís a quién llamar y cada persona
+                  acepta la oferta desde el teléfono.
                 </p>
                 {/* PRIMERO ENTRAR, DESPUES LA CONSULTA (decision de Franco,
                  * 6/8): "una productora tiene que poder entrar gratis para
@@ -979,7 +980,7 @@ const HOME_SCHEMA = [
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     description:
-      "Staff, proveedores y salones para eventos en un solo lugar. LABURO te arma el equipo con gente de su pool, cada persona recibe la oferta con pago y horarios y la acepta con un click.",
+      "Staff, proveedores y salones para eventos en un solo lugar. Publicás la búsqueda de tu evento, se postula la gente del pool y cada persona recibe la oferta con pago y horarios y la acepta desde el teléfono.",
     offers: { "@type": "Offer", price: "0", priceCurrency: "ARS" },
     publisher: { "@id": "https://laburo.somosder.ar/#organization" },
   },
