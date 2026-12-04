@@ -34,6 +34,25 @@ async function rpcConTope(fn: string, args: Record<string, unknown>): Promise<Re
   return Promise.race([pedido, tope]);
 }
 
+/** Todas las direcciones de fichas públicas. Si falla o tarda, el mapa sale sin fichas. */
+async function slugsDeFichas(): Promise<{ proveedores: string[]; salones: string[] }> {
+  const vacio = { proveedores: [], salones: [] };
+  const soloTextos = (v: unknown) =>
+    Array.isArray(v) ? v.filter((x): x is string => typeof x === "string" && x.length > 0) : [];
+  const pedido = supabasePublico()
+    .rpc("staff_app_vidriera_slugs")
+    .then(({ data, error }) => {
+      if (error) {
+        console.error("sitemap: staff_app_vidriera_slugs", error.message);
+        return vacio;
+      }
+      const d = (data ?? {}) as { proveedores?: unknown; salones?: unknown };
+      return { proveedores: soloTextos(d.proveedores), salones: soloTextos(d.salones) };
+    }, () => vacio);
+  const tope = new Promise<typeof vacio>((r) => setTimeout(() => r(vacio), 8000));
+  return Promise.race([pedido, tope]);
+}
+
 const slugs = (filas: Record<string, unknown>[]) =>
   filas.map((f) => (typeof f.slug === "string" ? f.slug : null)).filter((x): x is string => !!x);
 
@@ -69,11 +88,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Las dos vidrieras van juntas: son independientes y encadenarlas sería un
   // viaje de más para nada. Cada una cae sola con su propio catch, así que si
   // una falla el sitemap igual sale con la otra.
-  const [proveedores, salones, licitaciones] = await Promise.all([
-    rpcConTope("staff_app_vidriera_buscar", { p_texto: null, p_categoria: null, p_provincia: null }).then(slugs),
-    rpcConTope("staff_app_vidriera_salones", { p_texto: null, p_provincia: null, p_personas: null }).then(slugs),
+  //
+  // 4/12: las fichas salen de `staff_app_vidriera_slugs` (0114), que devuelve
+  // TODAS las direcciones públicas. Antes se usaban las funciones de búsqueda,
+  // que cortan en un tope pensado para la pantalla, y el mapa quedaba con 100 de
+  // 621 proveedores y 7 de 93 salones.
+  const [fichas, licitaciones] = await Promise.all([
+    slugsDeFichas(),
     rpcConTope("staff_app_licitaciones_abiertas", { p_limit: 40 }).then(slugs),
   ]);
+  const { proveedores, salones } = fichas;
   // La bolsa de trabajo pública (0111): cada búsqueda abierta es una página.
   const empleos = (await rpcConTope("staff_app_empleos_publicos", {}))
     .map((e) => (typeof e.id === "string" ? e.id : null))
