@@ -19,7 +19,7 @@ faqs:
   - q: "Les interprètes d'un congrès se recrutent-ils comme du personnel ?"
     a: "Les interprètes sont un profil professionnel à part, et la cabine de simultanée est en général un prestataire distinct, avec son équipe technique. Ce qui se coordonne avec le reste du personnel, c'est la remise des récepteurs au public, la signalétique et les temps de chaque session. Sur LABURO, le poste de traducteur ou interprète existe pour chercher ce profil."
   - q: "Comment constituer le personnel d'un congrès sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et déclarez l'effectif par poste : hôte d'accréditation, réceptionniste, agent d'orientation, runner, traducteur ou interprète, technique et restauration figurent au catalogue. L'équipe de LABURO constitue l'équipe avec des gens du vivier, chaque personne reçoit l'offre avec la rémunération et l'horaire, et le tableau de bord montre combien de places sont couvertes."
+    a: "Vous créez gratuitement un compte producteur et déclarez l'effectif par poste : hôte d'accréditation, réceptionniste, agent d'orientation, runner, traducteur ou interprète, technique et restauration figurent au catalogue. La recherche est publiée, les personnes du vivier postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et l'horaire, et le tableau de bord montre combien de places sont couvertes."
 ---
 
 Un congrès ou une convention n'est pas un grand événement : ce sont plusieurs petits événements simultanés, dans des salles différentes, avec un même public qui circule entre eux toutes les quarante minutes. C'est pourquoi le personnel ne se constitue pas comme celui d'une soirée. Ce guide passe en revue les postes nécessaires, leur répartition par moment et par salle, et les erreurs qui reviennent.
@@ -95,7 +95,7 @@ Ce mouvement doit être écrit dans le planning et expliqué au briefing. Sinon,
 
 ## Comment on procède sur LABURO
 
-Sur LABURO, vous déclarez l'effectif par poste du congrès, et l'équipe de LABURO le couvre avec des gens d'un vivier de plus de 1 200 fiches. Hôte d'accréditation, réceptionniste, hôte, agent d'orientation, runner, régisseur plateau, traducteur ou interprète, technique et restauration figurent au catalogue. Chaque personne reçoit l'offre avec le poste, la rémunération et l'horaire, l'accepte depuis son téléphone, et le tableau de bord montre combien de places sont couvertes et combien restent ouvertes.
+Sur LABURO, vous déclarez l'effectif par poste du congrès et vous publiez la recherche, à laquelle postulent les personnes d'un vivier de plus de 1 200 fiches. Hôte d'accréditation, réceptionniste, hôte, agent d'orientation, runner, régisseur plateau, traducteur ou interprète, technique et restauration figurent au catalogue. Chaque personne reçoit l'offre avec le poste, la rémunération et l'horaire, l'accepte depuis son téléphone, et le tableau de bord montre combien de places sont couvertes et combien restent ouvertes.
 
 ## Vous organisez un congrès en Argentine ?
 

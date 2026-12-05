@@ -13,7 +13,7 @@ faqs:
   - q: "Vaut-il mieux recruter du personnel local ou emmener mon équipe dans une autre province ?"
     a: "Cela dépend du poste. Les postes qui définissent l'événement et qui doivent connaître votre façon de travailler (coordination, référents de secteur) voyagent en général, et les postes d'accueil, de bar, de montage ou d'accès peuvent être couverts par des gens de la ville. L'équipe locale évite le voyage et connaît le lieu ; votre équipe arrive avec la méthode."
   - q: "Comment trouver du personnel dans une autre province ?"
-    a: "Sur LABURO, vous enregistrez l'événement avec les postes et l'équipe de LABURO constitue l'équipe avec des gens du vivier qui vivent dans cette province et cette ville ; chaque personne reçoit l'offre et l'accepte depuis son téléphone. Mieux vaut commencer tôt, car dans les petites villes le vivier est plus réduit que dans une capitale, et préparer une liste de remplaçants."
+    a: "Sur LABURO, vous enregistrez l'événement avec les postes et vous publiez la recherche : les personnes du vivier qui vivent dans cette province et cette ville postulent et vous choisissez qui engager ; chaque personne retenue reçoit l'offre et l'accepte depuis son téléphone. Mieux vaut commencer tôt, car dans les petites villes le vivier est plus réduit que dans une capitale, et préparer une liste de remplaçants."
   - q: "Que faut-il préciser sur les frais et le logement ?"
     a: "Tout, et avant que la personne accepte : qui paie le trajet, qui réserve le logement, si les repas sont couverts ou payés à part et si le voyage compte comme temps de travail. Ce qui n'est pas écrit dans l'offre se discute sur la route, et personne ne travaille bien ainsi."
   - q: "Comment coordonner à distance une équipe que je ne connais pas ?"
@@ -83,7 +83,7 @@ C'est le jour qui compte le plus quand l'événement est loin :
 
 ## Comment on le couvre sur LABURO
 
-1. **Vous enregistrez l'événement avec les postes** et demandez l'équipe à LABURO, qui cherche dans un vivier de plus de 1 200 fiches les gens de cette province et de cette ville.
+1. **Vous enregistrez l'événement avec les postes** et publiez la recherche : dans le vivier de plus de 1 200 fiches, les gens de cette province et de cette ville postulent.
 2. **Chaque personne reçoit l'offre avec la rémunération, l'horaire et ce que vous prenez en charge** en transport et logement.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée.
 

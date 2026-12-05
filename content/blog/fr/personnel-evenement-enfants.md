@@ -19,7 +19,7 @@ faqs:
   - q: "Les adultes restent-ils ou partent-ils lors d'un événement pour enfants ?"
     a: "C'est l'organisateur qui le décide, et cela change toute l'organisation. Si les adultes restent, le personnel accompagne et la responsabilité est partagée. S'ils déposent les enfants et partent, le personnel est responsable des enfants pendant tout l'événement, et l'accueil et le contrôle de la sortie deviennent l'essentiel."
   - q: "Comment recruter du personnel pour un événement pour enfants sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec les postes (animateur, réceptionniste, hôte, agent de nettoyage). L'équipe de LABURO coordonne le personnel inscrit et constitue l'équipe avec des gens de votre zone. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec les postes (animateur, réceptionniste, hôte, agent de nettoyage). Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Un grand événement pour enfants (un anniversaire avec beaucoup de monde, une journée de marque pour les familles, une fête de fin d'année d'école ou de club) a une règle qui organise tout le reste : **chaque enfant qui entre doit repartir avec la bonne personne.** L'animation, le repas et la décoration comptent, mais le personnel se constitue autour de cette règle. Ce guide passe en revue les postes, ce qu'il faut décider avant et comment choisir les personnes.
@@ -99,7 +99,7 @@ Pour le calcul par poste et par cadence, la logique complète est dans [combien 
 
 ## Comment on le couvre sur LABURO
 
-1. **Vous enregistrez l'événement avec les postes** (animateur, réceptionniste, hôte, agent de nettoyage) et l'équipe de LABURO constitue l'équipe à partir du vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec les postes** (animateur, réceptionniste, hôte, agent de nettoyage), et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération, les horaires et les règles du poste,** y compris celle de la sortie.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée. Le jour de l'événement, elle pointe son arrivée et son départ depuis son téléphone.
 

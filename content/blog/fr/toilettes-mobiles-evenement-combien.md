@@ -19,7 +19,7 @@ faqs:
   - q: "Quand les toilettes chimiques doivent-elles arriver et repartir ?"
     a: "Avant l'arrivée du public et après le départ de tout le monde. Certaines municipalités fixent un délai : l'ordonnance de Malargüe demande de les installer douze heures avant et de les retirer dans les douze heures qui suivent. Fixez l'horaire de livraison et d'enlèvement par écrit et vérifiez que le camion peut accéder à l'emplacement prévu."
   - q: "Comment trouver le personnel de nettoyage et sanitaire sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur ou entreprise et vous enregistrez l'événement avec les postes nécessaires (par exemple nettoyage ou électricien) ; l'équipe de LABURO constitue le personnel à partir de son vivier de plus de 1 200 candidats, et chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone. Les prestataires (toilettes chimiques, groupes électrogènes) se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire."
+    a: "Vous créez gratuitement un compte producteur ou entreprise et vous enregistrez l'événement avec les postes nécessaires (par exemple nettoyage ou électricien) ; la recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone. Les prestataires (toilettes chimiques, groupes électrogènes) se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire."
 ---
 
 Sur un événement en plein air, les toilettes sont parmi les premières choses que le public juge et les dernières qu'on planifie. Une file de vingt minutes, une cabine sans papier à onze heures du soir ou des toilettes fermées parce que le camion n'a pas pu entrer pour les vider gâchent une bonne production. Ce guide s'adresse aux producteurs, aux entreprises et aux organisateurs qui vont louer des toilettes chimiques : comment calculer la quantité, où les placer, comment les entretenir pendant l'événement et quoi demander au loueur avant de signer.
@@ -100,7 +100,7 @@ Demandez tout par écrit et comparez les devis sur la même base : même nombre 
 
 ## Constituez l'équipe
 
-Sur LABURO, un producteur, une entreprise ou un organisateur crée un compte gratuit, enregistre son événement avec les postes nécessaires (par exemple nettoyage ou électricien), et l'équipe de LABURO constitue le personnel à partir de son vivier de plus de 1 200 candidats. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone. Les loueurs de toilettes chimiques se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire.
+Sur LABURO, un producteur, une entreprise ou un organisateur crée un compte gratuit, enregistre son événement avec les postes nécessaires (par exemple nettoyage ou électricien), et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone. Les loueurs de toilettes chimiques se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire.
 
 ## Sources
 

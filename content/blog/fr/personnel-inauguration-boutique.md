@@ -19,7 +19,7 @@ faqs:
   - q: "Qui s'occupe de la presse lors d'une inauguration ?"
     a: "Il vaut mieux une personne désignée, avec la liste des médias et créateurs invités, qui les reçoit à part et les accompagne vers celui qui parle au nom de la marque. Le reste du personnel ne fait pas de déclarations : si quelqu'un de la presse lui pose une question, il l'oriente vers cette personne."
   - q: "Comment recruter du personnel pour une inauguration sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez l'inauguration avec les postes manquants (réceptionniste, animateur commercial, barman, hôte). Le personnel inscrit est coordonné par l'équipe de LABURO, qui constitue l'équipe avec des gens du vivier de votre zone. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte producteur et enregistrez l'inauguration avec les postes manquants (réceptionniste, animateur commercial, barman, hôte). Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 L'inauguration d'une boutique ou d'un showroom est un événement court : deux, trois, quatre heures. Cela semble tout simplifier, mais c'est l'inverse. **Il n'y a pas le temps de corriger en cours de route** : si la file sur le trottoir se forme dans la première demi-heure, c'est déjà la photo de l'événement. Ce guide passe en revue les postes, la façon de penser le pic et ce qu'il faut convenir avec la marque et avec le lieu.
@@ -99,7 +99,7 @@ Sur un événement de trois heures, il n'y a presque pas de relèves : toute l'�
 
 ## Comment on le couvre sur LABURO
 
-1. **Vous enregistrez l'événement avec les postes** (réceptionniste, animateur commercial, hôte, barman, serveur) et le transmettez à l'équipe de LABURO, qui constitue l'équipe à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec les postes** (réceptionniste, animateur commercial, hôte, barman, serveur) et publiez la recherche : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et vous choisissez qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** y compris l'heure de convocation anticipée.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée. Le jour de l'événement, elle pointe son arrivée et son départ depuis son téléphone.
 

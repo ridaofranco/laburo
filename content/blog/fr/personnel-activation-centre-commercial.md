@@ -19,7 +19,7 @@ faqs:
   - q: "Comment organiser les vacations si le centre ouvre de longues heures ?"
     a: "Découpez la journée en vacations et ne demandez pas à la même personne de couvrir de l'ouverture à la fermeture. Faites chevaucher les relèves de quelques minutes pour que celui qui arrive reçoive le stand, le matériel et les nouvelles de celui qui part, et écrivez les pauses pour que l'espace ne reste jamais vide."
   - q: "Comment convoquer du personnel pour une activation en centre commercial sur LABURO ?"
-    a: "Vous créez gratuitement un compte et enregistrez l'activation avec les postes (animateur commercial, sampling et dégustation, montage et démontage). Le personnel inscrit est coordonné par l'équipe de LABURO, qui constitue l'équipe avec des gens de votre ville ; chaque personne reçoit l'offre avec la rémunération et l'horaire de sa vacation, l'accepte en un clic depuis son téléphone et est confirmée."
+    a: "Vous créez gratuitement un compte et enregistrez l'activation avec les postes (animateur commercial, sampling et dégustation, montage et démontage). Vous publiez la recherche, les personnes du vivier de votre ville postulent et vous choisissez qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et l'horaire de sa vacation, l'accepte en un clic depuis son téléphone et est confirmée."
 ---
 
 Une activation en centre commercial semble facile à produire : le public est déjà là, il y a de la lumière, un toit et de la sécurité. Mais le centre a ses propres horaires et ses propres règles, et l'équipe travaille de longues journées debout dans une allée. Ce guide passe en revue le personnel nécessaire, le montage du stand et l'organisation des vacations pour que le dernier jour ressemble au premier.
@@ -84,7 +84,7 @@ La marche à suivre du planning est dans [le planning des équipes sur un évén
 
 Sur LABURO, animateur commercial, sampling et dégustation, et montage et démontage sont des postes du catalogue.
 
-1. **Vous enregistrez l'activation avec les postes** et demandez l'équipe à LABURO, qui la constitue à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'activation avec les postes** et publiez la recherche : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et vous choisissez qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération et l'horaire de sa vacation,** y compris le montage hors horaires.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée.
 4. **Vous gardez dans vos favoris** ceux qui ont bien fonctionné, pour la prochaine activation.

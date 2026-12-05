@@ -19,7 +19,7 @@ faqs:
   - q: "Comment se fait un montage de nuit à l'hôtel ?"
     a: "On convient avec le service événements de l'horaire d'entrée, de l'accès de service, du monte-charge et du niveau de bruit permis, car des clients dorment. Il faut transmettre à l'équipe par écrit par où elle entre, à quelle heure et à qui elle se présente, et organiser la vacation avec le repos qui convient."
   - q: "Comment convoquer du personnel pour un événement à l'hôtel avec LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec les postes. Le personnel inscrit est coordonné par l'équipe de LABURO, qui constitue l'équipe avec des gens de votre zone ; chaque personne reçoit une offre avec la rémunération et les horaires, y compris l'entrée par l'accès de service, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec les postes. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne retenue reçoit une offre avec la rémunération et les horaires, y compris l'entrée par l'accès de service, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Un événement à l'hôtel a un avantage et un piège. L'avantage : il y a une cuisine, des salles, des toilettes, du personnel et quelqu'un qui connaît le bâtiment. Le piège : l'hôtel est une maison avec ses règles et ses clients, et si l'on ne sait pas clairement qui fait quoi, le jour de l'événement apparaissent des trous (personne à l'accréditation) ou des collisions (vos serveurs et ceux de l'hôtel dans la même salle). Ce guide organise ce que fournit généralement l'hôtel, ce qu'apporte généralement l'agence et comment se coordonner pour éviter les surprises.
@@ -87,7 +87,7 @@ Chaque hôtel a les siennes, et mieux vaut les demander par écrit pour les tran
 
 ## Comment on procède sur LABURO
 
-1. **Vous enregistrez l'événement avec les postes** (hôte d'accréditation, hôte, réceptionniste, runner, technique, entre autres postes du catalogue) et LABURO constitue l'équipe à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec les postes** (hôte d'accréditation, hôte, réceptionniste, runner, technique, entre autres postes du catalogue), et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** y compris l'entrée par l'accès de service et, s'il y a un montage de nuit, l'horaire de cette journée.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée pour cet événement.
 

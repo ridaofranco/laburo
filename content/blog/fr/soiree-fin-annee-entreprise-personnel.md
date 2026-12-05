@@ -102,7 +102,7 @@ La marche à suivre quand le désistement est déjà arrivé est dans [que faire
 
 ## Comment on procède sur LABURO
 
-Sur LABURO, vous enregistrez l'événement avec l'effectif par poste (serveurs, barmans, accréditation, vestiaire, sécurité de porte, technique) et l'équipe de LABURO constitue le personnel à partir d'un vivier de plus de 1 200 fiches. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone, et le tableau de bord vous montre combien de places sont couvertes et combien manquent. Les personnes qui ont déjà travaillé avec vous peuvent être marquées comme favorites pour les avoir sous la main en cas de remplacement.
+Sur LABURO, vous enregistrez l'événement avec l'effectif par poste (serveurs, barmans, accréditation, vestiaire, sécurité de porte, technique), et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone, et le tableau de bord vous montre combien de places sont couvertes et combien manquent. Les personnes qui ont déjà travaillé avec vous peuvent être marquées comme favorites pour les avoir sous la main en cas de remplacement.
 
 ## Sources
 

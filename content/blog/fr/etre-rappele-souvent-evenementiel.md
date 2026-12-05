@@ -76,7 +76,7 @@ Mais avant cela, il y a plus simple et plus rapide : **prenez les vacations dont
 
 ## 6. Gardez votre profil à jour
 
-Si vous avez déménagé, ajouté un métier, si vous avez maintenant un véhicule ou pouvez voyager, mettez-le à jour. Les filtres avec lesquels on constitue le personnel de chaque événement sont littéraux : zone, disponibilité le week-end, mobilité, véhicule personnel et délai nécessaire pour accepter une mission.
+Si vous avez déménagé, ajouté un métier, si vous avez maintenant un véhicule ou pouvez voyager, mettez-le à jour. Les données que regarde une entreprise quand vous postulez à sa recherche sont littérales : zone, disponibilité le week-end, mobilité, véhicule personnel et délai nécessaire pour accepter une mission.
 
 Un profil pas à jour ne vous écarte pas à cause de votre travail : il vous écarte avant que quelqu'un le voie. Si vous ne l'avez jamais bien rempli, [voici comment faire](/fr/blog/profil-pour-travailler-evenementiel).
 

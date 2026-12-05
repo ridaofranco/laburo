@@ -19,7 +19,7 @@ faqs:
   - q: "À quoi servent les runners sur un salon gastronomique ?"
     a: "Ils apportent le réassort depuis la réserve ou la zone de chargement jusqu'aux stands, déplacent glace, sacs et produits d'entretien, et préviennent la coordination quand quelque chose manque. Ils évitent que chaque stand doive quitter sa place au moment du pic pour aller chercher quelque chose."
   - q: "Comment recruter du personnel pour un salon sur LABURO ?"
-    a: "Vous créez gratuitement votre compte producteur et enregistrez le salon avec les postes (runner, contrôle d'accès, agent de nettoyage, caissier et autres postes du catalogue). L'équipe de LABURO coordonne le personnel inscrit et constitue l'équipe avec des gens de votre province et de votre ville ; chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement votre compte producteur et enregistrez le salon avec les postes (runner, contrôle d'accès, agent de nettoyage, caissier et autres postes du catalogue). Vous publiez la recherche, les personnes du vivier de votre province et de votre ville postulent et vous choisissez qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Un salon gastronomique a deux équipes qui travaillent en même temps : celle de chaque stand, qui cuisine et vend, et celle de l'organisation, qui fait fonctionner le site. Ce guide porte sur la seconde. Si vous montez un marché avec stands et food trucks, voici les postes presque toujours nécessaires, ce que fait chacun et ce qu'il vaut mieux écrire avant l'ouverture.
@@ -90,10 +90,10 @@ Chaleur, ombre pour les stands fixes, eau pour le personnel et un plan pluie dé
 
 ## Comment on procède sur LABURO
 
-LABURO dispose d'un vivier de plus de 1 200 fiches, et l'équipe de LABURO constitue votre équipe avec ces personnes :
+LABURO dispose d'un vivier de plus de 1 200 fiches, et ce sont ces personnes qui postulent à votre recherche :
 
 1. **Vous enregistrez le salon avec les postes.** Le catalogue comprend, entre autres, hôte d'accréditation, contrôle d'accès, bracelets et badges, runner, agent de nettoyage, caissier et opérateur de food truck.
-2. **LABURO cherche des gens de votre province et de votre ville**, et si le salon a lieu le week-end, ceux qui ont indiqué être disponibles le week-end.
+2. **Des gens de votre province et de votre ville postulent**, et si le salon a lieu le week-end, il vaut mieux regarder qui a indiqué être disponible le week-end.
 3. **Chaque personne reçoit l'offre avec la rémunération et les horaires** de chaque vacation, installation et fermeture comprises.
 4. **La personne l'accepte depuis son téléphone** et est confirmée pour cet événement.
 

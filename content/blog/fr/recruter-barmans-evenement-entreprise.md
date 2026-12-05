@@ -19,7 +19,7 @@ faqs:
   - q: "Que convenir avec les barmans avant l'événement ?"
     a: "Le poste, l'heure de convocation et de départ, la rémunération, la tenue, la carte et qui fournit chaque chose : boissons, glace, verrerie, bar physique, outils et consommables. Aussi, qui prévenir s'il manque quelque chose pendant le service. Tout par écrit avant que la personne accepte."
   - q: "Comment recruter des barmans sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement et déclarez l'effectif par poste, par exemple barmans et commis de bar séparément. Le personnel inscrit est coordonné par l'équipe de LABURO : vous lui dites de quel bar vous avez besoin et elle constitue l'équipe avec des gens de votre zone. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone."
+    a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement et déclarez l'effectif par poste, par exemple barmans et commis de bar séparément. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone."
 ---
 
 Sur un événement d'entreprise, le bar est l'endroit où les invités font la queue sans que personne ne le leur ait demandé. S'il coince, c'est la première chose dont on parle. Ce guide s'adresse à ceux qui recrutent (producteurs, agences, services marketing ou ressources humaines) : quel profil demander, comment calculer le nombre de bars et de barmans, quoi demander avant et ce que chaque partie doit fournir.
@@ -100,7 +100,7 @@ Sur LABURO, barman et commis de bar sont des postes distincts dans la famille ba
 
 1. **Vous créez gratuitement votre compte producteur.**
 2. **Vous enregistrez l'événement et déclarez l'effectif par poste :** combien de barmans et combien de commis de bar. Le tableau de bord montre combien de places sont couvertes et combien manquent.
-3. **Vous demandez le bar à LABURO,** par WhatsApp ou par le formulaire du site, et l'équipe le constitue à partir d'un vivier de plus de 1 200 fiches.
+3. **Vous publiez la recherche pour le bar** et les personnes d'un vivier de plus de 1 200 fiches postulent ; si vous préférez en parler avec nous, écrivez-nous par WhatsApp ou par le formulaire du site.
 4. **Chaque personne reçoit l'offre avec la rémunération, les horaires et ce qu'elle doit apporter.** Elle l'accepte en un clic depuis son téléphone.
 
 ## Sources

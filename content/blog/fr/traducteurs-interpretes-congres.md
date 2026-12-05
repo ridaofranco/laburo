@@ -19,7 +19,7 @@ faqs:
   - q: "La cabine d'interprétation est-elle fournie par l'interprète ?"
     a: "En général non : la cabine, le pupitre, les récepteurs et les casques pour le public sont un équipement technique loué auprès d'un prestataire distinct. Mieux vaut le demander avec la sonorisation de la salle et coordonner les deux pour que le signal arrive propre en cabine."
   - q: "Comment trouver des traducteurs ou interprètes sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez le congrès avec le poste de traducteur ou interprète. L'équipe de LABURO coordonne le personnel inscrit et cherche la personne dans le vivier ; elle reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte producteur et enregistrez le congrès avec le poste de traducteur ou interprète. Vous publiez la recherche, les interprètes du vivier postulent et vous choisissez la personne ; elle reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Un congrès avec des invités étrangers doit régler la question de la langue à plusieurs endroits à la fois : la scène, les supports imprimés, la table d'accréditation et la délégation qui arrive à l'aéroport. Chacun demande un profil différent, et l'erreur la plus fréquente est de recruter « un traducteur » pour tout couvrir. Ce guide s'adresse à l'organisateur : quel profil demander, combien en faut-il et ce que vous devez préparer pour que le travail se passe bien.
@@ -92,7 +92,7 @@ Dans l'annuaire des services de LABURO, vous pouvez chercher des prestataires so
 
 Sur LABURO, traducteur ou interprète est l'un des postes du catalogue, dans la famille autres profils, avec la coordination des bénévoles, le community management en direct et la voix off.
 
-1. **Vous enregistrez l'événement avec le poste** et demandez à LABURO de constituer l'équipe à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec le poste** et publiez la recherche, à laquelle postulent les personnes d'un vivier de plus de 1 200 fiches.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** en précisant dans la description s'il s'agit de simultanée, de consécutive, de traduction écrite ou d'accompagnement, et dans quelles langues.
 3. **La personne l'accepte** depuis son téléphone et est confirmée pour cet événement.
 

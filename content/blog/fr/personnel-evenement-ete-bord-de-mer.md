@@ -19,7 +19,7 @@ faqs:
   - q: "Combien de temps à l'avance réserver le personnel pour un événement d'été ?"
     a: "Le plus tôt possible, car en saison les gens expérimentés s'engagent pour tout l'été et ce qui reste libre se répartit entre beaucoup d'événements. Le plus pratique est de confirmer d'abord les postes clés et ceux qui voyagent, et de laisser pour plus tard les postes qu'on peut couvrir avec des gens du coin."
   - q: "Comment trouver du personnel pour la côte sur LABURO ?"
-    a: "Vous créez gratuitement votre compte producteur et enregistrez l'événement avec les postes. Le personnel inscrit est coordonné par l'équipe de LABURO : elle constitue l'équipe avec des gens déjà sur la côte et, si besoin, ajoute ceux qui ont indiqué pouvoir voyager. Chaque personne reçoit l'offre avec la rémunération, les horaires et ce qui est inclus, et l'accepte depuis son téléphone."
+    a: "Vous créez gratuitement votre compte producteur et enregistrez l'événement avec les postes. Vous publiez la recherche et les personnes déjà sur la côte postulent, ainsi que celles qui ont indiqué pouvoir voyager, et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération, les horaires et ce qui est inclus, et l'accepte depuis son téléphone."
 ---
 
 Un événement d'été sur la côte a tout ce qu'a n'importe quel événement, plus trois complications : la ville est pleine, les gens qui savent travailler ont déjà leur saison engagée et la météo décide plus que dans n'importe quelle salle. Ce guide s'adresse à ceux qui recrutent : comment constituer l'équipe, quoi régler si les gens voyagent et quoi décider à l'avance. (En Argentine, l'été va de décembre à février, et la « côte » désigne surtout les stations balnéaires de l'Atlantique, dans la province de Buenos Aires.) Si vous êtes du côté du personnel et voulez travailler sur la côte, le guide pour vous est [travailler dans l'événementiel l'été au bord de la mer](/fr/blog/travailler-evenementiel-ete-bord-de-mer).
@@ -95,7 +95,7 @@ La même logique de réservation avant que les agendas se remplissent est dans [
 
 ## Comment on procède sur LABURO
 
-LABURO dispose d'un vivier de plus de 1 200 fiches, et l'équipe de LABURO constitue l'équipe de la côte en regardant surtout ces données de chaque personne :
+LABURO dispose d'un vivier de plus de 1 200 fiches, et pour constituer l'équipe de la côte il vaut la peine de regarder surtout ces données de chaque personne qui postule :
 
 1. **Province et ville**, pour trouver les gens déjà dans la zone.
 2. **Prêt à se déplacer**, pour ceux qui ont indiqué pouvoir aller dans une autre ville.

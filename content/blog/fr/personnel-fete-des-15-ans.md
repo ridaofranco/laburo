@@ -19,7 +19,7 @@ faqs:
   - q: "Comment organiser la sortie des mineurs ?"
     a: "On en convient avant avec la famille : qui récupère chaque mineur, par quelle porte et à quelle heure. L'accueil peut utiliser la même liste qu'à l'entrée pour noter qui est parti et avec qui. L'important est qu'aucun mineur ne sorte seul de la salle sans l'autorisation de la famille."
   - q: "Comment recruter du personnel pour une fête des 15 ans sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez la fête avec les postes qui manquent. L'équipe de LABURO constitue l'équipe avec des gens du vivier de votre zone, et chaque personne reçoit une offre avec la rémunération, l'horaire et les conditions. Elle l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone."
+    a: "Vous créez gratuitement un compte producteur et enregistrez la fête avec les postes qui manquent. La recherche est publiée, les personnes du vivier de votre zone postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit une offre avec la rémunération, l'horaire et les conditions. Elle l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone."
 ---
 
 En Argentine, la fête des 15 ans d'une jeune fille est une grande célébration familiale, avec dîner, valse, piste de danse et beaucoup d'invités de son âge. Elle ressemble à un mariage dans son organisation, mais avec une différence qui change presque tout : la plupart des invités sont mineurs. Cela définit le contrôle de la porte, ce que sert le bar et, surtout, la façon dont ils repartent à la fin. Ce guide passe en revue chaque poste et ce qu'il vaut mieux convenir avec la salle et avec la famille avant la date.
@@ -95,7 +95,7 @@ Le calcul par poste est dans [le personnel d'un mariage](/fr/blog/personnel-pour
 
 ## Comment on le couvre sur LABURO
 
-Sur LABURO, vous enregistrez la fête avec les postes (réceptionniste, serveur, barman, vestiaire et coordinateur des invités figurent au catalogue) et l'équipe de LABURO constitue l'équipe à partir de son vivier de plus de 1 200 fiches. Chaque personne reçoit une offre avec la rémunération, l'horaire (y compris celui de fin) et les conditions, où figurent la règle du bar et la procédure de sortie. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone.
+Sur LABURO, vous enregistrez la fête avec les postes (réceptionniste, serveur, barman, vestiaire et coordinateur des invités figurent au catalogue), et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit une offre avec la rémunération, l'horaire (y compris celui de fin) et les conditions, où figurent la règle du bar et la procédure de sortie. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone.
 
 ## Sources
 

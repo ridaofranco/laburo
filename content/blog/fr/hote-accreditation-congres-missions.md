@@ -19,7 +19,7 @@ faqs:
   - q: "Comment organiser les postes d'accréditation au pic d'entrée ?"
     a: "En séparant les tâches : des postes de scan pour ceux qui ont leur QR code, un poste à part pour les exceptions et, s'il y a des badges imprimés, quelqu'un dédié à l'impression et à la remise. Les catégories spéciales (intervenants, presse, sponsors) gagnent à être accueillies à un comptoir propre pour ne pas attendre dans la file générale."
   - q: "Comment recruter des hôtes d'accréditation sur LABURO ?"
-    a: "Vous créez gratuitement un compte et enregistrez le congrès avec le nombre d'hôtes d'accréditation nécessaires. L'équipe de LABURO, qui coordonne le personnel inscrit, constitue l'équipe d'accueil avec des gens de votre zone. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte et enregistrez le congrès avec le nombre d'hôtes d'accréditation nécessaires. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Dans un congrès ou un événement d'entreprise, la première impression ne vient pas de la scène : elle vient de la table d'accréditation. Si la file avance, l'événement démarre bien. Si elle coince, la première conférence commence avec la moitié de la salle vide. Ce guide explique ce que fait un hôte ou une hôtesse d'accréditation, quel profil on recherche et comment organiser le travail pour que l'ouverture ne devienne pas un goulot d'étranglement.
@@ -98,7 +98,7 @@ Avant d'ajouter du monde à la porte, regardez le système. [PASE](https://pase.
 
 Sur LABURO, hôte d'accréditation est l'un des postes du catalogue, dans la famille accueil et accréditation, avec le contrôle d'accès, l'opérateur de scan ou de billetterie, les bracelets et badges, la sécurité de porte et le vestiaire.
 
-1. **Vous enregistrez l'événement et demandez l'équipe à LABURO,** qui la constitue à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement et publiez la recherche,** et les personnes d'un vivier de plus de 1 200 fiches postulent.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** y compris l'heure de convocation, qui à l'accréditation précède l'ouverture.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée pour cet événement.
 

@@ -19,7 +19,7 @@ faqs:
   - q: "Dois-je demander moins pour être choisi ?"
     a: "Pas besoin. Baisser votre prix vous met en concurrence avec n'importe qui ; ce qui vous distingue, c'est d'être la personne qui arrive en avance, sait quoi faire et ne crée pas de problèmes. Cela se montre avec un profil clair, des disponibilités honnêtes et en tenant toujours ce que vous avez confirmé."
   - q: "Comment postuler sur LABURO ?"
-    a: "Vous vous inscrivez gratuitement, renseignez vos métiers, vos années d'expérience, une description de ce que vous avez fait et vos disponibilités. L'équipe qui constitue le personnel cherche par poste, zone et expérience, et vous recevez des offres avec le montant et les conditions, que vous acceptez depuis votre téléphone."
+    a: "Vous vous inscrivez gratuitement, renseignez vos métiers, vos années d'expérience, une description de ce que vous avez fait et vos disponibilités. Les entreprises publient des recherches par poste et par zone, vous postulez et celle qui vous retient vous envoie l'offre avec le montant et les conditions, que vous acceptez depuis votre téléphone."
 ---
 
 Une idée reçue veut que l'événementiel soit une affaire de gens de 20 ans capables de veiller tard. Une partie du travail est ainsi. Mais il y a beaucoup de postes où le recruteur préfère quelqu'un qui a déjà travaillé avec le public, qui a eu une équipe à encadrer ou qui sait gérer un problème sans appeler personne. Ce guide est pour vous si vous avez plus de 40 ans et voulez entrer ou revenir dans l'événementiel.

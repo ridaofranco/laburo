@@ -17,7 +17,7 @@ faqs:
   - q: "Que demande-t-on pour travailler comme technicien sur des événements ?"
     a: "La ponctualité, car le montage commence des heures avant l'événement. Savoir demander de l'aide et ne pas toucher ce qu'on ne connaît pas. Et de l'endurance pour de longues journées qui se terminent par le démontage, quand tout le monde est parti."
   - q: "Quels postes techniques existent sur LABURO ?"
-    a: "Dans la famille technique (son, lumière, vidéo) figurent technicien son, technicien lumière, technicien vidéo et LED, opérateur de mélangeur vidéo, machiniste, rigger, électricien et backline. Cochez seulement ceux que vous faites vraiment, car l'équipe qui constitue le personnel cherche par ces postes."
+    a: "Dans la famille technique (son, lumière, vidéo) figurent technicien son, technicien lumière, technicien vidéo et LED, opérateur de mélangeur vidéo, machiniste, rigger, électricien et backline. Cochez seulement ceux que vous faites vraiment, car les entreprises publient leurs recherches par ces postes."
   - q: "Puis-je cocher plusieurs postes techniques dans mon profil ?"
     a: "Oui. Le profil LABURO permet de choisir plusieurs métiers. Si vous faites du son et montez aussi comme machiniste, cochez les deux et expliquez dans votre expérience ce que vous avez fait dans chacun."
 ---
@@ -91,7 +91,7 @@ Ce qu'on apprécie le plus chez un technicien, au-delà du matériel que vous co
 
 ## Comment indiquer vos postes techniques sur LABURO
 
-L'équipe qui constitue le personnel cherche par poste, zone et expérience. Pour qu'on vous trouve :
+Les entreprises publient des recherches par poste et par zone, et regardent votre expérience quand vous postulez. Pour qu'on vous trouve :
 
 1. **Cochez les postes que vous faites vraiment.** Dans votre profil, vous pouvez choisir plusieurs métiers. Si vous opérez le son et montez aussi comme machiniste, cochez les deux. Si quelque chose que vous faites n'est pas dans la liste, utilisez le champ « autre (précisez) ».
 2. **Racontez votre expérience en détail.** Dans le champ expérience, indiquez sur quels types d'événements vous avez travaillé (entreprise, concerts, soirées, salons), ce que vous faisiez sur chacun et quels équipements vous connaissez. « J'ai opéré le son sur des événements d'entreprise jusqu'à 300 personnes » en dit bien plus que « j'ai de l'expérience en son ».

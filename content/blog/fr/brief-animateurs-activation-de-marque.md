@@ -19,7 +19,7 @@ faqs:
   - q: "Quelles sont les erreurs les plus courantes dans un brief d'activation ?"
     a: "Envoyer la présentation de la campagne au lieu d'un brief opérationnel, ne pas fixer d'indicateur, oublier les pauses, ne pas dire qui fournit la tenue, ne pas laisser de contact pour les incidents et ne pas expliquer la clôture de la journée. Autre erreur fréquente : ne pas préciser ce qu'on ne peut pas promettre, car ce que l'animatrice dit au nom de la marque peut finir par l'engager."
   - q: "Comment convoquer des animatrices pour une activation sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement avec l'effectif par poste (par exemple animatrices, sampling ou ambassadeur de marque) et vous transmettez la demande à l'équipe de LABURO, qui coordonne le personnel inscrit et constitue l'équipe avec des gens de votre zone. Chaque personne reçoit l'offre avec le montant, la date, le lieu et les conditions, et l'accepte en un clic depuis son téléphone."
+    a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement avec l'effectif par poste (par exemple animatrices, sampling ou ambassadeur de marque) et vous publiez la recherche : les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec le montant, la date, le lieu et les conditions, et l'accepte en un clic depuis son téléphone."
 ---
 
 Pendant une activation de marque, l'animatrice est la marque. Ce qu'elle dit et la façon dont elle gère un imprévu dépendent de quelque chose qui se prépare avant : le brief. Ce guide s'adresse aux agences, marques et producteurs qui recrutent des animatrices : ce que doit contenir le brief, un modèle à copier et les erreurs les plus fréquentes.
@@ -108,7 +108,7 @@ Pour choisir à qui envoyer le brief, lisez [ce qu'il faut regarder avant de rec
 Sur LABURO, animateur commercial, sampling et dégustation, hôtesse et ambassadeur de marque sont des postes distincts du catalogue, dans la famille accueil et expérience.
 
 1. **Vous enregistrez l'événement** avec la date, le lieu et l'effectif par poste. Le tableau de bord montre combien de places sont couvertes et combien manquent.
-2. **Vous demandez l'équipe à LABURO,** qui la constitue à partir d'un vivier de plus de 1 200 fiches.
+2. **Vous publiez la recherche** et les personnes d'un vivier de plus de 1 200 fiches postulent.
 3. **Chaque personne reçoit l'offre** avec le montant, la date, le lieu et les conditions. Dans le champ des conditions va l'opérationnel du brief : horaires, pauses, tâches et tenue.
 4. **La personne l'accepte en un clic** depuis son téléphone, et reçoit un rappel avant sa vacation.
 5. **Ensuite,** vous marquez comme favorites celles qui ont assuré, avec une note privée, pour la prochaine date.

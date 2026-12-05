@@ -43,7 +43,7 @@ En haute saison, ce n'est pas le matériel qui fait défaut : ce sont les gens. 
 - **Ayez un remplaçant prévu pour chaque poste clé,** pas pour tous : le technicien principal, le chef de cuisine, la personne qui gère la structure.
 - **Vérifiez le matériel** avant la première date : câbles, projecteurs, vaisselle, tentes, batteries et cartes mémoire. Ce qui casse en décembre se répare en janvier.
 
-Si vous devez renforcer votre personnel pour la technique, le montage ou la restauration, LABURO dispose d'un vivier de plus de 1 200 fiches, et l'équipe de LABURO constitue l'équipe pour vous ; la méthode pour réserver du monde à temps est dans [réserver le personnel pour décembre](/fr/blog/reserver-personnel-decembre-haute-saison).
+Si vous devez renforcer votre personnel pour la technique, le montage ou la restauration, LABURO dispose d'un vivier de plus de 1 200 fiches : vous publiez la recherche et les personnes qui font ce travail postulent ; la méthode pour réserver du monde à temps est dans [réserver le personnel pour décembre](/fr/blog/reserver-personnel-decembre-haute-saison).
 
 ## Les conditions, écrites avant de chiffrer
 

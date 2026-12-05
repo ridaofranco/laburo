@@ -19,7 +19,7 @@ faqs:
   - q: "Que demander à la salle et au traiteur avant de recruter du personnel ?"
     a: "Quel personnel ils incluent, à quel horaire, avec quel uniforme et qui le coordonne. Aussi, qui nettoie avant, pendant et après, qui tient le bar et s'il y a un vestiaire. Avec cela par écrit, vous savez quels postes il vous manque et vous n'en doublez aucun."
   - q: "Comment recruter du personnel pour un mariage sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez le mariage avec les postes qui manquent. L'équipe de LABURO, qui coordonne le personnel inscrit, constitue l'équipe avec des gens du vivier de votre zone, et chaque personne reçoit une offre avec la rémunération, l'horaire et les conditions. Elle l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte producteur et enregistrez le mariage avec les postes qui manquent. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne retenue reçoit une offre avec la rémunération, l'horaire et les conditions. Elle l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Un mariage est un événement long, avec des moments très marqués (arrivée, dîner, toast, soirée dansante, départ) et plusieurs prestataires qui viennent déjà avec leur propre personnel. C'est pourquoi l'erreur la plus fréquente n'est pas le manque de personnel, mais qu'il y en ait trop d'un côté et pas assez de l'autre. Ce guide passe en revue les postes, la façon de calculer chacun et ce qu'il faut demander avant pour ne pas payer deux fois la même chose.
@@ -99,7 +99,7 @@ Ce qui n'est pas écrit se discute le jour de l'événement. Et ayez un plan si 
 
 ## Comment on le couvre sur LABURO
 
-Sur LABURO, vous enregistrez le mariage avec les postes et dites à l'équipe de LABURO ce dont vous avez besoin : à partir du vivier de plus de 1 200 fiches, elle constitue une équipe de votre zone. Chaque personne reçoit une offre avec le poste, la date, le lieu, la rémunération et un champ de conditions où figurent l'horaire, les tâches et la tenue. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone : à la fin, vous savez qui était là et à quel horaire. Si vous avez aussi des fêtes des 15 ans, lisez [le personnel d'une fête des 15 ans](/fr/blog/personnel-fete-des-15-ans).
+Sur LABURO, vous enregistrez le mariage avec les postes et publiez la recherche : les personnes du vivier de votre zone postulent et vous choisissez qui engager ; le vivier compte en tout plus de 1 200 fiches. Chaque personne reçoit une offre avec le poste, la date, le lieu, la rémunération et un champ de conditions où figurent l'horaire, les tâches et la tenue. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone : à la fin, vous savez qui était là et à quel horaire. Si vous avez aussi des fêtes des 15 ans, lisez [le personnel d'une fête des 15 ans](/fr/blog/personnel-fete-des-15-ans).
 
 ## Vous organisez un mariage en Argentine ?
 

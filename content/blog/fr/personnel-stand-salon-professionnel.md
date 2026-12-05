@@ -19,7 +19,7 @@ faqs:
   - q: "Que demander à l'organisateur du salon au sujet du personnel ?"
     a: "Comment le personnel de l'exposant est accrédité, jusqu'à quand on enregistre les noms, quelles données on demande pour chaque personne, s'il y a un quota de badges par stand et à quels horaires l'entrée est permise pour le montage et le démontage. Chaque salon a son règlement : demandez-le par écrit avant de confirmer l'équipe."
   - q: "Comment recruter du personnel pour un stand sur LABURO ?"
-    a: "Vous créez gratuitement votre compte producteur ou entreprise et enregistrez le stand avec les postes (par exemple hôtesse, animateur commercial, réceptionniste ou montage et démontage). Le personnel inscrit est coordonné par l'équipe de LABURO, qui constitue l'équipe avec des gens du vivier de votre zone. Chaque personne reçoit une offre avec la rémunération, les horaires et les conditions, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement votre compte producteur ou entreprise et enregistrez le stand avec les postes (par exemple hôtesse, animateur commercial, réceptionniste ou montage et démontage). Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit une offre avec la rémunération, les horaires et les conditions, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Un stand sur un salon est un petit événement à l'intérieur d'un grand. Vous avez peu d'espace, de longues heures d'ouverture, un public qui passe en marchant et quelques secondes pour qu'il s'arrête. L'équipe que vous placez à l'intérieur décide si ces secondes deviennent une conversation, un contact ou rien du tout. Ce guide s'adresse aux marques et agences qui exposent : quels postes prévoir, comment calculer le nombre de personnes et comment tenir l'équipe quand le salon dure plusieurs jours.
@@ -86,7 +86,7 @@ Chaque salon a son règlement pour les exposants, et mieux vaut ne pas supposer 
 
 ## Comment constituer l'équipe sur LABURO
 
-Sur LABURO, vous enregistrez le stand avec les postes et demandez l'équipe à LABURO, qui la constitue à partir d'un vivier de plus de 1 200 fiches et écarte ceux qui sont déjà affectés à un événement qui se chevauche, ce qui est utile quand le salon coïncide avec d'autres dates de saison. Chaque personne reçoit une offre avec la rémunération, les horaires et les conditions (convocation, tenue, tâches) et l'accepte en un clic depuis son téléphone.
+Sur LABURO, vous enregistrez le stand avec les postes et publiez la recherche : les personnes d'un vivier de plus de 1 200 fiches postulent et vous choisissez qui engager, et il vaut mieux vérifier que personne n'est déjà affecté à un événement qui se chevauche, ce qui compte quand le salon coïncide avec d'autres dates de saison. Chaque personne reçoit une offre avec la rémunération, les horaires et les conditions (convocation, tenue, tâches) et l'accepte en un clic depuis son téléphone.
 
 ## Sources
 

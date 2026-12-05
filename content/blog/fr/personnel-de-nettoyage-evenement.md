@@ -19,7 +19,7 @@ faqs:
   - q: "Comment organiser le tri des déchets sur un événement ?"
     a: "Avec des points de collecte signalés et un conteneur par type, placés là où les déchets sont produits (bars, restauration, entrée). Les règles sur ce qui se trie et comment on le remet dépendent de la municipalité et de la salle : mieux vaut les vérifier avant le montage."
   - q: "Comment recruter du personnel de nettoyage sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec le poste d'agent de nettoyage. Vous demandez l'équipe à LABURO, qui coordonne le personnel inscrit et la constitue avec des gens de votre zone. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone. Si vous cherchez une entreprise de nettoyage ou de toilettes chimiques, l'annuaire des services permet de filtrer les prestataires par catégorie et province."
+    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec le poste d'agent de nettoyage. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone. Si vous cherchez une entreprise de nettoyage ou de toilettes chimiques, l'annuaire des services permet de filtrer les prestataires par catégorie et province."
 ---
 
 Le nettoyage est le poste que personne ne regarde quand il fonctionne et que tout le monde remarque quand il échoue : des toilettes sans papier à l'heure du toast, un bar collant, un sac éventré dans le couloir. Ce guide s'adresse à ceux qui recrutent et à ceux qui font ce travail : ce qui se passe avant, pendant et après, quels sont les points critiques et comment calculer l'équipe sans inventer de règle.
@@ -92,7 +92,7 @@ Si c'est votre première date, [votre premier jour sur un événement](/fr/blog/
 
 Sur LABURO, **agent de nettoyage**, **maintenance** et **sanitaires** sont des postes du catalogue, dans la famille nettoyage et maintenance.
 
-1. **Vous enregistrez l'événement avec l'effectif** et demandez l'équipe à LABURO, qui la constitue à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec l'effectif** et publiez la recherche : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et vous choisissez qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** y compris l'heure de fin.
 3. **La personne l'accepte en un clic** depuis son téléphone.
 

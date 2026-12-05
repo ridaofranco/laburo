@@ -19,7 +19,7 @@ faqs:
   - q: "À quoi sert la répétition d'un lancement ?"
     a: "À ce que chaque poste sache où il se trouve, ce qu'il fait à chaque moment du déroulé et à qui il rend compte. On y teste les changements techniques, les entrées des orateurs et la présentation du produit. Ce qui n'est pas répété s'improvise sous les yeux de la presse."
   - q: "Comment recruter du personnel pour un lancement sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez le lancement avec les postes. Le personnel inscrit est coordonné par l'équipe de LABURO, qui constitue l'équipe avec des gens de votre zone ; chaque personne reçoit une offre avec la rémunération, l'horaire et les conditions, y compris l'horaire de la répétition, l'accepte en un clic depuis son téléphone et est confirmée."
+    a: "Vous créez gratuitement un compte producteur et enregistrez le lancement avec les postes. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne retenue reçoit une offre avec la rémunération, l'horaire et les conditions, y compris l'horaire de la répétition, l'accepte en un clic depuis son téléphone et est confirmée."
 ---
 
 Un lancement de produit dure peu et beaucoup de monde regarde : presse, invités de la marque, parfois des créateurs de contenu en direct. Il n'y a pas de deuxième prise. C'est pourquoi le personnel d'un lancement se constitue autrement que celui d'une soirée : moins de monde au service et plus de monde qui doit savoir exactement quoi dire, où se placer et vers qui orienter. Ce guide passe en revue chaque poste, le brief et la répétition.
@@ -105,7 +105,7 @@ Si le lancement a lieu sur un salon, ajoutez ce qui figure dans [le personnel d'
 
 ## Comment on le couvre sur LABURO
 
-Sur LABURO, vous enregistrez le lancement avec les postes (hôte d'accréditation, hôtesse, ambassadeur de marque, animateur commercial, runner et techniciens son, lumière et vidéo figurent au catalogue) et vous demandez l'équipe à LABURO, qui la constitue à partir de son vivier de plus de 1 200 fiches. Chaque personne reçoit une offre avec la rémunération, l'horaire (y compris celui de la répétition) et les conditions, où figure la règle sur la presse. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone, et ceux qui ont bien travaillé peuvent être gardés dans vos favoris pour le prochain lancement.
+Sur LABURO, vous enregistrez le lancement avec les postes (hôte d'accréditation, hôtesse, ambassadeur de marque, animateur commercial, runner et techniciens son, lumière et vidéo figurent au catalogue) et publiez la recherche : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et vous choisissez qui engager. Chaque personne reçoit une offre avec la rémunération, l'horaire (y compris celui de la répétition) et les conditions, où figure la règle sur la presse. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone, et ceux qui ont bien travaillé peuvent être gardés dans vos favoris pour le prochain lancement.
 
 ## Vous organisez un lancement en Argentine ?
 

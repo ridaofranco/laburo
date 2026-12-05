@@ -84,7 +84,7 @@ Si vous organisez l'accueil d'un événement d'entreprise ou d'un congrès :
 - **Définissez un canal pour les changements** et une personne qui décide.
 - **Demandez la langue nécessaire** si vous avez des invités étrangers.
 
-Sur LABURO, hôte, réceptionniste et hôtesse sont des postes du catalogue, dans la famille accueil et expérience. Vous les ajoutez à votre événement et l'équipe de LABURO constitue votre accueil à partir d'un vivier de plus de 1 200 fiches. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone.
+Sur LABURO, hôte, réceptionniste et hôtesse sont des postes du catalogue, dans la famille accueil et expérience. Vous les ajoutez à votre événement, et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 

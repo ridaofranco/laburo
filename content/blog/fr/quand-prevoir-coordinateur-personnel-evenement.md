@@ -19,7 +19,7 @@ faqs:
   - q: "Quelle différence entre coordinateur et référent de secteur ?"
     a: "Le référent est responsable d'un seul secteur (un bar, une porte, un groupe d'animatrices) et travaille à l'intérieur. Le coordinateur est au-dessus des référents, regarde tout l'événement et parle avec la production. Dans les petites équipes, le coordinateur est le seul échelon ; dans les grandes, la chaîne a les deux."
   - q: "Y a-t-il des coordinateurs sur LABURO ?"
-    a: "Oui. Le catalogue de postes comprend coordinateur logistique, coordinateur des invités et coordinateur des bénévoles, ainsi que chargé de production terrain et régisseur plateau. Vous les ajoutez à l'effectif de votre événement et l'équipe de LABURO vous propose des personnes du vivier pour les pourvoir. Chaque personne reçoit l'offre avec la rémunération, l'horaire et les conditions, comme pour n'importe quel autre poste."
+    a: "Oui. Le catalogue de postes comprend coordinateur logistique, coordinateur des invités et coordinateur des bénévoles, ainsi que chargé de production terrain et régisseur plateau. Vous les ajoutez à l'effectif de votre événement et vous publiez la recherche pour que postulent les personnes du vivier qui font ce travail. Chaque personne reçoit l'offre avec la rémunération, l'horaire et les conditions, comme pour n'importe quel autre poste."
 ---
 
 Il arrive un moment où l'événement ne tient plus dans votre tête. Vous êtes avec le client, on vous appelle de la scène, il manque de la glace à un bar et quelqu'un de la porte vous demande s'il peut aller manger. Si tout passe par vous, l'équipe se retrouve sans responsable au moment où elle en a le plus besoin. C'est pour cela qu'existe le coordinateur ou la coordinatrice du personnel. Ce guide explique ce qu'il fait, les signes que votre événement en a besoin et comment organiser la chaîne de commandement pour que ça fonctionne.
@@ -86,7 +86,7 @@ Un coordinateur sans information n'est qu'un membre de l'équipe de plus. Avant 
 
 ## Comment on le couvre sur LABURO
 
-Le catalogue de LABURO comprend trois postes de coordination : **coordinateur logistique**, **coordinateur des invités** et **coordinateur des bénévoles**, et au-dessus, côté production, **chargé de production terrain** et **régisseur plateau**. Vous les demandez en enregistrant votre événement, et l'équipe de LABURO, qui coordonne le personnel inscrit, cherche quelqu'un d'expérimenté dans votre zone. La personne reçoit l'offre avec la rémunération, l'heure de convocation et les conditions, l'accepte depuis son téléphone et est confirmée pour cet événement.
+Le catalogue de LABURO comprend trois postes de coordination : **coordinateur logistique**, **coordinateur des invités** et **coordinateur des bénévoles**, et au-dessus, côté production, **chargé de production terrain** et **régisseur plateau**. Vous les demandez en enregistrant votre événement et en publiant la recherche, et parmi les personnes qui postulent vous choisissez quelqu'un d'expérimenté dans votre zone. La personne reçoit l'offre avec la rémunération, l'heure de convocation et les conditions, l'accepte depuis son téléphone et est confirmée pour cet événement.
 
 Si vous avez bien évalué quelqu'un de votre équipe à plusieurs reprises et l'avez dans vos Favoris, c'est aussi un bon candidat pour commencer comme référent de secteur.
 

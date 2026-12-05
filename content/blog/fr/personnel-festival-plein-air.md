@@ -19,7 +19,7 @@ faqs:
   - q: "Que fait-on du personnel s'il pleut sur un festival en plein air ?"
     a: "On le décide avant, pas sur le moment : quels postes sont renforcés, lesquels sont couverts ou déplacés et où l'équipe s'abrite. Il vaut mieux prévenir dans la convocation que l'événement est en plein air pour que chacun vienne préparé. Et le nettoyage comme les accès ont généralement besoin de plus de bras après une pluie."
   - q: "Comment convoquer du personnel pour un festival sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec l'effectif par poste. L'équipe de LABURO constitue l'équipe à partir de son vivier de plus de 1 200 fiches, chaque personne reçoit l'offre avec rémunération et horaires et l'accepte depuis son téléphone. Le jour de l'événement, le personnel confirmé peut pointer son arrivée et son départ depuis son téléphone."
+    a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec l'effectif par poste. La recherche est publiée, les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit l'offre avec rémunération et horaires et l'accepte depuis son téléphone. Le jour de l'événement, le personnel confirmé peut pointer son arrivée et son départ depuis son téléphone."
 ---
 
 Un festival en plein air a tout ce qui est difficile dans un grand événement, avec la météo en plus : de nombreuses heures, un site étendu, du soleil ou de la pluie et une équipe répartie sur des points qui ne se voient pas entre eux. Ce guide passe en revue les postes qui sont presque toujours nécessaires, la construction des vacations et ce qu'il faut prévoir pour que l'équipe arrive entière à la fin.
@@ -79,7 +79,7 @@ Sur un grand site, les gens se perdent, les téléphones se déchargent et le r�
 ## Comment on procède sur LABURO
 
 1. **Vous créez gratuitement un compte producteur** et enregistrez le festival avec l'effectif par poste : accès, barmans, commis de bar, nettoyage, runners, montage.
-2. **Vous demandez l'équipe à LABURO :** le personnel inscrit est coordonné par l'équipe de LABURO, qui construit le planning avec des gens du vivier de votre zone.
+2. **Vous publiez la recherche** depuis l'événement : les personnes du vivier de votre zone postulent et vous choisissez avec qui construire le planning.
 3. **Chaque personne reçoit l'offre avec rémunération et horaires.** Si c'est en plein air et qu'il faut apporter quelque chose, que ce soit écrit dans l'offre.
 4. **La personne l'accepte depuis son téléphone** et est confirmée.
 5. **Le jour de l'événement, le personnel confirmé pointe son arrivée et son départ** depuis son téléphone, et vous voyez qui est déjà arrivé.

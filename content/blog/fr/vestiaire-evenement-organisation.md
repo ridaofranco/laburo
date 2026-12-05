@@ -19,7 +19,7 @@ faqs:
   - q: "Quels objets ne sont pas acceptés au vestiaire ?"
     a: "L'usage est de refuser les objets de valeur : argent, papiers d'identité, téléphones, ordinateurs, bijoux ou clés en vrac. C'est l'organisateur qui le définit, et cela doit être écrit sur une affiche visible avant que la personne arrive au comptoir, pour que personne ne discute dans la file."
   - q: "Comment recruter du personnel de vestiaire sur LABURO ?"
-    a: "Vous créez gratuitement un compte et enregistrez l'événement avec les postes de vestiaire. Vous demandez l'équipe à LABURO, qui coordonne le personnel inscrit et la constitue avec des gens de votre zone. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte et enregistrez l'événement avec les postes de vestiaire. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
 Le vestiaire semble le poste le plus simple d'un événement, jusqu'au moment où, à la sortie, tout le monde veut son manteau en même temps. Ce guide explique comment l'organiser, comment calculer le nombre de personnes nécessaires et que faire quand quelque chose se perd. À la fin, une section s'adresse à ceux qui font ce travail.
@@ -91,7 +91,7 @@ C'est un poste d'ordre, de mémoire et de contact. Ce qui est le plus apprécié
 
 Sur LABURO, vestiaire est l'un des postes du catalogue, dans la famille accueil et accréditation.
 
-1. **Vous enregistrez l'événement avec l'effectif** et LABURO constitue l'équipe à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec l'effectif**, et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** y compris l'heure de fermeture, l'une des plus tardives au vestiaire.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée pour cet événement.
 

@@ -19,7 +19,7 @@ faqs:
   - q: "Pourquoi le vestiaire d'une course diffère-t-il de celui d'une soirée ?"
     a: "Parce qu'il se remplit dans l'heure qui précède le départ et se vide d'un coup quand les coureurs arrivent, fatigués et frigorifiés. En plus, les gens déposent des sacs à dos et pas seulement des manteaux. On l'organise par numéro de dossard et on le dimensionne sur le pic de restitution, pas sur celui du dépôt."
   - q: "Comment constituer le personnel d'un événement sportif sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur et enregistrez la course ou le tournoi avec les postes. L'équipe de LABURO coordonne le personnel inscrit et constitue l'équipe avec des gens du vivier de votre zone ; chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cette date."
+    a: "Vous créez gratuitement un compte producteur et enregistrez la course ou le tournoi avec les postes. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cette date."
 ---
 
 Un marathon, une course sur route ou un tournoi ont quelque chose qu'une soirée n'a pas : l'événement se déroule à plusieurs endroits en même temps et chaque endroit a son propre moment de pression. La remise des dossards explose la veille, le vestiaire une heure avant le départ, l'arrivée quand le gros des coureurs franchit la ligne. Ce guide organise les postes, leur calcul et ce qu'il faut décider avant de convoquer.
@@ -78,7 +78,7 @@ Si l'événement est en plein air et long, beaucoup de choses ressemblent à cel
 
 ## Comment on procède sur LABURO
 
-1. **Vous enregistrez l'événement avec les postes par station** et LABURO constitue l'équipe à partir d'un vivier de plus de 1 200 fiches.
+1. **Vous enregistrez l'événement avec les postes par station**, et la recherche est publiée : les personnes du vivier, qui compte plus de 1 200 fiches, postulent et l'entreprise qui l'a publiée choisit qui engager.
 2. **Chaque personne reçoit l'offre avec la rémunération et les horaires** de sa station, démontage compris.
 3. **La personne l'accepte depuis son téléphone** et est confirmée pour cette date.
 

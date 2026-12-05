@@ -19,7 +19,7 @@ faqs:
   - q: "Pourquoi faut-il un point de rencontre pour le personnel ?"
     a: "Parce que lors d'un spectacle la radio peut lâcher, il y a du bruit et les gens se dispersent dans la salle. Un point de rencontre fixe, connu de tous avant l'ouverture des portes, sert pour le briefing, les relèves et pour rassembler l'équipe si quelque chose tourne mal. Mieux vaut qu'il soit loin de la circulation du public."
   - q: "Comment convoquer du personnel pour un concert sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur, enregistrez le spectacle avec l'effectif par poste et dites à l'équipe de LABURO ce qui vous manque : elle constitue l'équipe avec des gens du vivier de votre zone. Chaque personne reçoit l'offre avec rémunération et horaires et l'accepte depuis son téléphone. Le jour du spectacle, le personnel confirmé pointe son arrivée et son départ depuis son téléphone."
+    a: "Vous créez gratuitement un compte producteur, enregistrez le spectacle avec l'effectif par poste et publiez la recherche de ce qui vous manque : les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec rémunération et horaires et l'accepte depuis son téléphone. Le jour du spectacle, le personnel confirmé pointe son arrivée et son départ depuis son téléphone."
 ---
 
 Un concert ou un spectacle live concentre beaucoup en peu d'heures : le public arrive presque ensemble, le groupe a un horaire qui ne bouge pas et la technique a besoin de place pour charger et décharger sans que personne ne se croise. Ce guide passe en revue les postes presque toujours nécessaires, leur calcul selon une cadence mesurée et l'organisation de la communication pour que l'équipe ne se perde pas dans la salle. Si votre événement est de jour et en plein air, [le personnel d'un festival en plein air](/fr/blog/personnel-festival-plein-air) vous sera aussi utile.
@@ -72,7 +72,7 @@ La vente et le contrôle des billets peuvent se faire avec [ENTRÁ](https://www.
 ## Comment on procède sur LABURO
 
 1. **Vous créez gratuitement un compte producteur** et enregistrez le spectacle avec l'effectif par poste : contrôle d'accès, salle, barmans, production, runners, chargement et déchargement.
-2. **L'équipe de LABURO constitue l'équipe** à partir d'un vivier de plus de 1 200 fiches.
+2. **Vous publiez la recherche** et les personnes d'un vivier de plus de 1 200 fiches postulent.
 3. **Chaque personne reçoit l'offre avec rémunération et horaires.** Qu'elle indique l'heure d'arrivée, l'heure de fin estimée et le point de rencontre.
 4. **La personne l'accepte depuis son téléphone** et est confirmée.
 5. **Le jour du spectacle, le personnel confirmé pointe son arrivée et son départ** depuis son téléphone, et vous voyez qui est déjà arrivé.

@@ -85,7 +85,7 @@ Pour les documents d'un recrutement à l'événement, il y a [les documents à v
 
 ## Comment on le couvre sur LABURO
 
-Sur LABURO, **montage et démontage** et **chargement et déchargement** sont des postes du catalogue, avec machiniste et rigger. Quand un événement demande ces postes, l'équipe de LABURO constitue le personnel par poste et par zone ; chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone. Ceux qui travaillent peuvent aussi postuler aux missions disponibles.
+Sur LABURO, **montage et démontage** et **chargement et déchargement** sont des postes du catalogue, avec machiniste et rigger. Quand une entreprise publie une recherche pour ces postes, vous postulez depuis votre profil et, si elle vous retient, vous recevez l'offre avec la rémunération et les horaires et vous l'acceptez depuis votre téléphone. Ceux qui travaillent peuvent aussi postuler aux missions disponibles.
 
 ## Sources
 

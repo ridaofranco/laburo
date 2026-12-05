@@ -19,7 +19,7 @@ faqs:
   - q: "De quoi un food truck a-t-il besoin sur le lieu de l'événement ?"
     a: "Un accès par lequel le véhicule peut entrer, un sol ferme et plat, de l'énergie (branchement électrique du lieu ou groupe électrogène propre, et qui le fournit), de l'eau, un endroit où vider les eaux usées et les déchets, et un horaire d'installation avant l'arrivée du public."
   - q: "Comment trouver des food trucks et constituer le personnel de l'événement sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement. Les food trucks et les traiteurs se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire. Le personnel (runners, nettoyage, contrôle d'accès) est constitué par l'équipe de LABURO à partir de son vivier de plus de 1 200 candidats."
+    a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement. Les food trucks et les traiteurs se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire. Pour le personnel (runners, nettoyage, contrôle d'accès), vous publiez la recherche et les personnes du vivier, qui compte plus de 1 200 candidats, postulent."
 ---
 
 Un food truck règle la restauration d'un événement sans installer de cuisine, anime l'espace et plaît en général. Mais il apporte des choses qu'un traiteur n'apporte pas : un véhicule qui doit entrer, de l'énergie, de l'eau, des déchets et une file qui se forme toute seule si le calcul est mauvais. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui pensent en ajouter un ou plusieurs : quand c'est utile, combien en prévoir, quels papiers demander, quoi convenir avec le lieu et comment demander un devis.

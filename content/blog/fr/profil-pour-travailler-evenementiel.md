@@ -26,7 +26,7 @@ Tout ce qui suit sert à ce que vous apparaissiez sur cet écran, et à ce qu'on
 
 ## D'abord : les champs qui sont des filtres
 
-C'est la partie que presque personne ne connaît. **Plusieurs champs de votre profil ne sont pas décoratifs : ce sont les filtres avec lesquels on constitue le personnel de chaque événement.** S'ils sont vides ou mal remplis, vous n'apparaissez pas dans la liste, quelle que soit votre expérience.
+C'est la partie que presque personne ne connaît. **Plusieurs champs de votre profil ne sont pas décoratifs : c'est ce que regarde l'entreprise quand vous postulez à une recherche.** S'ils sont vides ou mal remplis, votre candidature passe après une autre, quelle que soit votre expérience.
 
 **Les postes visés.** Ils se choisissent dans une liste concrète, organisée par familles : bar et restauration, accueil et accréditation, production et logistique, technique son, lumière et vidéo, audiovisuel, accueil et expérience, commercial et vente, nettoyage et maintenance, santé et sécurité, transport, et autres profils. Le producteur cherche par poste : si vous n'avez pas coché le poste, pour cette recherche vous n'existez pas.
 
