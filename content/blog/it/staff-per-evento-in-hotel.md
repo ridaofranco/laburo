@@ -19,7 +19,7 @@ faqs:
   - q: "Come si fa un montaggio notturno in un hotel?"
     a: "Si concordano con l'ufficio eventi l'orario di ingresso, l'accesso di servizio, il montacarichi e il livello di rumore permesso, perché ci sono ospiti che dormono. Alla squadra va detto per iscritto da dove entra, a che ora e da chi si presenta, e il turno va organizzato con il riposo previsto."
   - q: "Come convoco staff per un evento in hotel con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli. Lo staff iscritto lo coordina il team di LABURO, che ti forma la squadra con persone della tua zona; ogni persona riceve un'offerta con compenso e orari, compreso quello di ingresso dal servizio, la accetta con un clic dal telefono e risulta confermata per quell'evento."
+    a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve un'offerta con compenso e orari, compreso quello di ingresso dal servizio, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
 Un evento in hotel ha un vantaggio e una trappola. Il vantaggio: ci sono cucina, sale, bagni, personale proprio e qualcuno che conosce l'edificio. La trappola: l'hotel è una casa con le sue regole e i suoi ospiti, e se non è chiaro chi fa cosa, il giorno dell'evento compaiono buchi (nessuno agli accrediti) o scontri (i tuoi camerieri e quelli dell'hotel nella stessa sala). Questa guida mette in ordine cosa mette di solito l'hotel, cosa porta di solito la produzione e come coordinarsi perché non ci siano sorprese.
@@ -87,7 +87,7 @@ Ogni hotel ha le sue e conviene chiederle per iscritto per passarle alla squadra
 
 ## Come si organizza con LABURO
 
-1. **Carichi l'evento con i ruoli** (Acreditador/a, Host / Anfitrión, Recepcionista, Runner, tecnica, tra gli altri del catalogo) e LABURO ti forma la squadra con persone di un pool di più di 1.200 profili.
+1. **Carichi l'evento con i ruoli** (Acreditador/a, Host / Anfitrión, Recepcionista, Runner, tecnica, tra gli altri del catalogo), e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 profili, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso e orari,** compreso quello di ingresso dal servizio e, se c'è un montaggio notturno, quello di quella giornata.
 3. **La persona la accetta con un clic** dal telefono e risulta confermata per quell'evento.
 

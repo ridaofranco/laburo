@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa devo chiedere all'organizzatore della fiera sullo staff?"
     a: "Come si accredita il personale dell'espositore, entro quando si caricano i nomi, che dati chiedono di ogni persona, se c'è un numero massimo di badge per stand e in che orari è permesso l'ingresso per montaggio e smontaggio. Ogni fiera ha il suo regolamento: chiedilo per iscritto prima di confermare la squadra."
   - q: "Come ingaggio staff per uno stand con LABURO?"
-    a: "Crei gratis il tuo account come società di produzione o azienda e carichi lo stand con i ruoli (per esempio Azafata / Edecán, Promotor/a, Recepcionista o Montaje y desmontaje). Lo staff iscritto lo coordina il team di LABURO, che ti forma la squadra con persone del pool della tua zona. Ogni persona riceve un'offerta con compenso, orari e condizioni, la accetta con un clic dal telefono e risulta confermata per quell'evento."
+    a: "Crei gratis il tuo account come società di produzione o azienda e carichi lo stand con i ruoli (per esempio Azafata / Edecán, Promotor/a, Recepcionista o Montaje y desmontaje). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve un'offerta con compenso, orari e condizioni, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
 Uno stand in fiera è un piccolo evento dentro uno grande. Hai poco spazio, tante ore di porte aperte, un pubblico che passa camminando e pochi secondi per farlo fermare. La squadra che metti dentro è ciò che decide se quei secondi diventano una conversazione, un contatto o niente. Questa guida è per brand e agenzie che espongono: quali ruoli servono, come calcolare quante persone e come reggere la squadra quando la fiera dura più giorni.
@@ -86,7 +86,7 @@ Ogni fiera ha il suo regolamento per gli espositori, e non conviene dare per sco
 
 ## Come si forma la squadra con LABURO
 
-Su LABURO carichi lo stand con i ruoli e chiedi la squadra a LABURO, che la forma con persone di un pool di più di 1.200 profili e lascia fuori chi è già assegnato a un evento sovrapposto, cosa utile quando la fiera coincide con altre date di stagione. Ogni persona riceve un'offerta con compenso, orari e condizioni (convocazione, abbigliamento, mansioni) e la accetta con un clic dal telefono.
+Su LABURO carichi lo stand con i ruoli e pubblichi la ricerca: le persone di un pool di più di 1.200 profili si candidano e scegli tu chi ingaggiare, ed è meglio verificare che nessuno sia già assegnato a un evento sovrapposto, cosa che conta quando la fiera coincide con altre date di stagione. Ogni persona riceve un'offerta con compenso, orari e condizioni (convocazione, abbigliamento, mansioni) e la accetta con un clic dal telefono.
 
 ## Fonti
 

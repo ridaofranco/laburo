@@ -19,7 +19,7 @@ faqs:
   - q: "Quando devono arrivare ed essere ritirati i bagni chimici?"
     a: "Prima che inizi l'allestimento per il pubblico e dopo che se ne sono andati tutti. Alcuni comuni fissano un termine: l'ordinanza di Malargüe chiede di installarli con dodici ore di anticipo e di ritirarli entro le dodici ore successive. Fissa per iscritto l'orario di consegna e di ritiro e verifica che il camion arrivi fino al punto dove vanno messi."
   - q: "Come trovo il personale di pulizia e dei servizi igienici su LABURO?"
-    a: "LABURO opera in Argentina: lì crei l'account gratis come casa di produzione o azienda e carichi l'evento con i ruoli che ti servono (per esempio, pulizie o elettricista); il team di LABURO compone lo staff con persone del suo pool di oltre 1.200 candidati, e ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. I fornitori (bagni chimici, generatori) li trovi nell'elenco dei servizi e chiedi loro un prezzo con un modulo."
+    a: "LABURO opera in Argentina: lì crei l'account gratis come casa di produzione o azienda e carichi l'evento con i ruoli che ti servono (per esempio, pulizie o elettricista); la ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari e la accetta dal telefono. I fornitori (bagni chimici, generatori) li trovi nell'elenco dei servizi e chiedi loro un prezzo con un modulo."
 ---
 
 In un evento all'aperto, i bagni sono tra le prime cose che la gente giudica e tra le ultime che si pianificano. Una coda di venti minuti, un'unità senza carta alle undici di sera o un bagno chiuso perché il camion non è riuscito a entrare a svuotarlo rovinano una buona produzione. Questa guida è per case di produzione, aziende e organizzatori che devono noleggiare bagni chimici: come calcolare la quantità, dove posizionarli, come mantenerli durante l'evento e cosa chiedere al fornitore prima di firmare. Gli esempi normativi sono argentini, perché è lì che opera LABURO.
@@ -100,7 +100,7 @@ Chiedi tutto per iscritto e confronta i preventivi sulla stessa base: stessa qua
 
 ## Componi la squadra
 
-Su LABURO una casa di produzione, un'azienda o un organizzatore crea l'account gratis, carica l'evento con i ruoli che servono (per esempio, pulizie o elettricista) e il team di LABURO compone lo staff con persone del suo pool di oltre 1.200 candidati. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. I fornitori di bagni chimici si trovano nell'elenco dei servizi e si chiede loro un prezzo con un modulo. Tieni presente che LABURO opera in Argentina e l'app è in spagnolo.
+Su LABURO una casa di produzione, un'azienda o un organizzatore crea l'account gratis, carica l'evento con i ruoli che servono (per esempio, pulizie o elettricista), e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. I fornitori di bagni chimici si trovano nell'elenco dei servizi e si chiede loro un prezzo con un modulo. Tieni presente che LABURO opera in Argentina e l'app è in spagnolo.
 
 ## Fonti (in spagnolo)
 

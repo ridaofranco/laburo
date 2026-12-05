@@ -19,7 +19,7 @@ faqs:
   - q: "Gli interpreti di un congresso si ingaggiano come staff?"
     a: "Gli interpreti sono un profilo professionale a sé e la cabina di simultanea di solito è un fornitore separato, con la sua squadra tecnica. Quello che si coordina con il resto dello staff è la consegna dei ricevitori al pubblico, la segnaletica e i tempi di ogni blocco. Su LABURO esiste il ruolo Traductor/a / intérprete per cercare quel profilo."
   - q: "Come formo lo staff di un congresso con LABURO?"
-    a: "Crei gratis l'account da organizzatore e dichiari l'organico per ruolo dell'evento: Acreditador/a, Recepcionista, Orientador/a, Runner, Traductor/a / intérprete, tecnica e ristorazione sono nel catalogo. Il team di LABURO ti forma la squadra con persone del pool, ogni persona riceve l'offerta con compenso e orario, e nella bacheca vedi quanti posti sono coperti."
+    a: "Crei gratis l'account da organizzatore e dichiari l'organico per ruolo dell'evento: Acreditador/a, Recepcionista, Orientador/a, Runner, Traductor/a / intérprete, tecnica e ristorazione sono nel catalogo. La ricerca viene pubblicata, le persone del pool si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orario, e nella bacheca vedi quanti posti sono coperti."
 ---
 
 Un congresso o una convention non è un grande evento: sono tanti piccoli eventi che succedono insieme, in sale diverse, con lo stesso pubblico che si sposta tra l'uno e l'altro ogni quaranta minuti. Per questo lo staff non si organizza come quello di una festa. Questa guida ripassa le postazioni necessarie, come si distribuiscono per momento e per sala, e quali errori si ripetono.
@@ -95,7 +95,7 @@ Questo movimento deve essere scritto nella griglia e spiegato nel briefing. Altr
 
 ## Come si organizza con LABURO
 
-Su LABURO dichiari l'organico per ruolo del congresso, e il team di LABURO lo copre con persone di un pool di più di 1.200 profili. Acreditador/a, Recepcionista, Host / Anfitrión, Orientador/a, Runner, Stage manager, Traductor/a / intérprete, tecnica e ristorazione sono nel catalogo. Ogni persona riceve l'offerta con ruolo, compenso e orario, la accetta dal telefono, e nella bacheca vedi quanti posti sono coperti e quanti restano aperti.
+Su LABURO dichiari l'organico per ruolo del congresso e pubblichi la ricerca, a cui si candidano le persone di un pool di più di 1.200 profili. Acreditador/a, Recepcionista, Host / Anfitrión, Orientador/a, Runner, Stage manager, Traductor/a / intérprete, tecnica e ristorazione sono nel catalogo. Ogni persona riceve l'offerta con ruolo, compenso e orario, la accetta dal telefono, e nella bacheca vedi quanti posti sono coperti e quanti restano aperti.
 
 ## Organizzi un congresso in Argentina?
 

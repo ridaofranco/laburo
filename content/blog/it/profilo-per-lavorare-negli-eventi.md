@@ -26,7 +26,7 @@ Tutto quello che segue serve a farti comparire su quello schermo e, quando compa
 
 ## Primo: i campi che sono filtri
 
-Questa è la parte che quasi nessuno sa. **Diversi campi del tuo profilo non sono decorativi: sono i filtri con cui si forma lo staff di ogni evento.** Se sono vuoti o compilati male, non compari nell'elenco, per quanta esperienza tu abbia.
+Questa è la parte che quasi nessuno sa. **Diversi campi del tuo profilo non sono decorativi: sono ciò che guarda l'azienda quando ti candidi a una ricerca.** Se sono vuoti o compilati male, la tua candidatura passa dopo un'altra, per quanta esperienza tu abbia.
 
 **I ruoli a cui ti candidi.** Si scelgono da un elenco concreto, organizzato per famiglie: bar e ristorazione, ingressi e accrediti, produzione e logistica, tecnica audio, luci e video, audiovisivo, accoglienza ed esperienza, commerciale e vendite, pulizie e manutenzione, salute e sicurezza, trasporti, e altri profili. L'organizzatore cerca per ruolo, quindi se non hai segnato quel ruolo, per quella ricerca non esisti.
 

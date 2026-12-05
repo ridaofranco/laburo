@@ -19,7 +19,7 @@ faqs:
   - q: "Come si organizzano le postazioni di accredito nel picco d'ingresso?"
     a: "Separando i compiti: postazioni di scansione per chi ha il QR code, una postazione a parte per le eccezioni e, se ci sono badge stampati, qualcuno dedicato a stamparli e consegnarli. Le categorie speciali (relatori, stampa, sponsor) conviene gestirle in un bancone proprio perché non aspettino nella fila generale."
   - q: "Come ingaggio addetti agli accrediti su LABURO?"
-    a: "Crei l'account gratuito e inserisci il congresso con quanti addetti agli accrediti ti servono. Il team di LABURO, che coordina lo staff iscritto, ti prepara l'ingresso con persone della tua zona. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e resta confermata per quell'evento. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei l'account gratuito e inserisci il congresso con quanti addetti agli accrediti ti servono. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e resta confermata per quell'evento. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
 In un congresso o in un evento aziendale, la prima impressione non la dà il palco: la dà il banco degli accrediti. Se la fila scorre, l'evento parte bene. Se si blocca, il primo intervento inizia con metà sala vuota. Questa guida spiega cosa fa un addetto o un'addetta agli accrediti, che profilo si cerca e come si organizza il lavoro perché l'apertura non diventi un imbuto.
@@ -98,7 +98,7 @@ Prima di aggiungere persone all'ingresso, guarda il sistema. [PASE](https://pase
 
 Su LABURO, Acreditador/a (addetto agli accrediti) è uno dei ruoli del catalogo, dentro accessi e accrediti, insieme a controllo accessi, operatore scanner o biglietteria, braccialetti e badge, sicurezza all'ingresso e guardaroba.
 
-1. **Inserisci l'evento e chiedi la squadra a LABURO,** che la prepara con persone da un pool di oltre 1.200 schede.
+1. **Inserisci l'evento e pubblichi la ricerca,** e si candidano le persone di un pool di oltre 1.200 schede.
 2. **Ogni persona riceve l'offerta con compenso e orari,** compreso l'orario di convocazione, che per gli accrediti è prima dell'apertura.
 3. **La persona la accetta con un clic** dal telefono e resta confermata per quell'evento.
 

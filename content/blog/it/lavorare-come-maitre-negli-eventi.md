@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa mi chiedono per lavorare come maître a un matrimonio o a una cena di gala?"
     a: "Esperienza dimostrabile nel servizio per eventi, saper leggere una piantina dei tavoli e una scaletta minuto per minuto, e gestire un gruppo di camerieri che spesso non conosci. Ti chiedono anche una presenza curata e di arrivare prima della tua squadra per fare il giro della sala. Se c'è un menù con restrizioni (celiaci, vegetariani), sei tu a controllare che ogni piatto arrivi al tavolo giusto."
   - q: "Come si trova lavoro da maître negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Maître e anche Cameriere se continua a farlo, e completa zona e disponibilità. Entra nel bacino di oltre 1.200 candidati. Quando un evento chiede quel ruolo nella sua zona, il team di LABURO gli manda una proposta con date, orari e paga, e lui la accetta o no dal telefono."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Maître e anche Cameriere se continua a farlo, e completa zona e disponibilità. Entra nel bacino di oltre 1.200 candidati. Quando un'azienda pubblica una ricerca per quel ruolo nella sua zona, lui si candida dal profilo e, se viene scelto, riceve la proposta con date, orari e paga, che accetta o no dal telefono."
 ---
 
 A un matrimonio o a una cena di gala, l'invitato vede camerieri che entrano ed escono in sincronia, piatti che arrivano caldi a tutti i tavoli insieme e un brindisi che parte proprio quando tutti hanno il bicchiere pieno. Dietro c'è una persona che dà il ritmo: il maître o capo sala. Questa guida è per chi lavora negli eventi e vuole arrivare a quel ruolo: cosa coordina, come ci si arriva da cameriere e come segnarlo nel profilo.
@@ -89,7 +89,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 3. **Racconta nel testo libero** che tipo di eventi hai condotto (matrimoni, gala, cene aziendali), per quanti invitati e con quanti camerieri. Se non sei ancora stato maître ma sei già stato riferimento di settore, dillo così.
 4. **Segna la tua zona e la tua disponibilità.**
 
-Quando un evento chiede un maître nella tua zona, il team di LABURO compone lo staff con il bacino e ti arriva una proposta con il ruolo, le date, gli orari e la paga. La accetti o no dal telefono. Ci sono oltre 1.200 candidati, quindi quello che ti distingue è un profilo chiaro su quello che hai già fatto. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per un maître nella tua zona, ti candidi dal profilo e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga. La accetti o no dal telefono. Ci sono oltre 1.200 candidati, quindi quello che ti distingue è un profilo chiaro su quello che hai già fatto. Iscriversi è gratis.
 
 ## Vuoi lavorare come maître negli eventi in Argentina?
 

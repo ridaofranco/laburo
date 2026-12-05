@@ -19,7 +19,7 @@ faqs:
   - q: "Come si organizzano i turni in un evento di più giorni?"
     a: "Gli eventi di gaming hanno di solito giornate lunghe e finali che si allungano. Organizza turni con cambi per le postazioni che non possono restare vuote (ingresso, postazioni di gioco, tecnica) e lascia margine perché l'ultima partita non finisca con la squadra esausta. Conviene che l'orario di fine sia scritto nell'offerta."
   - q: "Come formo lo staff di un evento di gaming con LABURO?"
-    a: "Crei gratis l'account come società di produzione o agenzia e carichi l'evento con i ruoli che ti servono, per esempio Acreditador/a, Control de accesos, Runner e Técnico/a de video / LED. Il team di LABURO forma lo staff con persone del suo pool di più di 1.200 candidati nella tua zona. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono."
+    a: "Crei gratis l'account come società di produzione o agenzia e carichi l'evento con i ruoli che ti servono, per esempio Acreditador/a, Control de accesos, Runner e Técnico/a de video / LED. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono."
 ---
 
 Un evento di gaming o esports somiglia insieme a una fiera, a un concerto e a uno studio televisivo. C'è pubblico che arriva a ondate, postazioni di gioco che non possono fallire, una diretta e, spesso, bambini e adolescenti con le loro famiglie. Questa guida è per società di produzione, agenzie e brand che devono formare quella squadra: quali postazioni coprire, come pensare l'accesso con un pubblico giovane e come reggere giornate lunghe.

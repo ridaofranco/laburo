@@ -19,7 +19,7 @@ faqs:
   - q: "Chi segue la stampa durante un'inaugurazione?"
     a: "Conviene che ci sia una persona definita, con la lista di media e creator invitati, che li riceva a parte e li accompagni da chi parlerà per il brand. Il resto dello staff non rilascia dichiarazioni: se qualcuno della stampa chiede qualcosa, lo indirizza a quella persona."
   - q: "Come ingaggio staff per un'inaugurazione con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi l'apertura con i ruoli che ti mancano (Recepcionista, Promotor/a, Bartender, Host / Anfitrión). Lo staff iscritto lo coordina il team di LABURO, che ti forma la squadra con persone del pool della tua zona. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e risulta confermata per quell'evento."
+    a: "Crei gratis l'account da organizzatore e carichi l'apertura con i ruoli che ti mancano (Recepcionista, Promotor/a, Bartender, Host / Anfitrión). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
 L'inaugurazione di un negozio o di uno showroom è un evento corto: due, tre, quattro ore. Sembra che questo semplifichi tutto, ma fa il contrario. **Non c'è tempo per correggere strada facendo**: se la coda sul marciapiede si forma nella prima mezz'ora, è già la foto dell'evento. Questa guida ripassa i ruoli, come pensare il picco e cosa concordare con il brand e con il locale.
@@ -99,7 +99,7 @@ In un evento di tre ore quasi non ci sono cambi: tutta la squadra lavora tutto i
 
 ## Come si copre con LABURO
 
-1. **Carichi l'evento con i ruoli** (Recepcionista, Promotor/a, Host / Anfitrión, Bartender, Mozo / Camarero, cioè addetto all'accoglienza, promoter, host, barman e cameriere) e lo passi al team di LABURO, che ti forma la squadra con persone del pool di più di 1.200 profili.
+1. **Carichi l'evento con i ruoli** (Recepcionista, Promotor/a, Host / Anfitrión, Bartender, Mozo / Camarero, cioè addetto all'accoglienza, promoter, host, barman e cameriere) e pubblichi la ricerca: le persone del pool, che conta più di 1.200 profili, si candidano e scegli tu chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso e orari,** compresa l'ora di convocazione anticipata.
 3. **La persona la accetta con un clic** dal telefono e risulta confermata. Il giorno dell'evento timbra entrata e uscita dal cellulare.
 

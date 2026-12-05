@@ -17,7 +17,7 @@ faqs:
   - q: "Cosa ti chiedono per lavorare come tecnico negli eventi?"
     a: "Puntualità, perché il montaggio comincia ore prima dell'evento. Saper chiedere aiuto e non toccare quello che non conosci. E resistenza per giornate lunghe che finiscono con lo smontaggio, quando tutti se ne sono già andati."
   - q: "Quali ruoli tecnici ci sono su LABURO?"
-    a: "Nella categoria Tecnica (audio, luci, video) ci sono Tecnico audio, Tecnico luci, Tecnico video e LED, Operatore di regia video, Stagehand, Rigger, Elettricista e Backline. Segna solo quelli che fai davvero, perché il team che compone lo staff cerca per quei ruoli. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Nella categoria Tecnica (audio, luci, video) ci sono Tecnico audio, Tecnico luci, Tecnico video e LED, Operatore di regia video, Stagehand, Rigger, Elettricista e Backline. Segna solo quelli che fai davvero, perché le aziende pubblicano le ricerche per quei ruoli. LABURO opera in Argentina e l'app è in spagnolo."
   - q: "Posso segnare più ruoli tecnici nel profilo?"
     a: "Sì. Il profilo di LABURO permette di scegliere più mestieri. Se fai audio e in più monti come stagehand, segnali entrambi e spiega nella tua esperienza cosa hai fatto in ciascuno."
 ---
@@ -91,7 +91,7 @@ Quello che si apprezza di più in un tecnico, al di là dell'attrezzatura che co
 
 ## Come segnare i ruoli tecnici su LABURO
 
-LABURO opera in Argentina e l'app è in spagnolo. Il team che compone lo staff cerca per ruolo, zona ed esperienza. Perché ti trovino:
+LABURO opera in Argentina e l'app è in spagnolo. Le aziende pubblicano ricerche per ruolo e zona e guardano la tua esperienza quando ti candidi. Perché ti trovino:
 
 1. **Segna i ruoli che fai davvero.** Nel profilo puoi scegliere più mestieri. Se gestisci l'audio e in più monti come stagehand, segnali entrambi. Se qualcosa che fai non è nella lista, usa il campo «Altro».
 2. **Racconta la tua esperienza nel dettaglio.** Nel campo dell'esperienza scrivi in che tipo di eventi hai lavorato (aziendali, concerti, feste, fiere), cosa facevi in ognuno e quali attrezzature conosci. «Ho gestito l'audio in eventi aziendali fino a 300 persone» dice molto più di «ho esperienza nell'audio».

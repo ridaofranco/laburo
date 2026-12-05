@@ -19,7 +19,7 @@ faqs:
   - q: "A cosa serve la prova generale di un lancio?"
     a: "Perché ogni ruolo sappia dove sta, cosa fa in ogni momento del programma e a chi risponde. Nella prova si testano i cambi tecnici, gli ingressi dei relatori e la presentazione del prodotto. Quello che non si prova si improvvisa con la stampa che guarda."
   - q: "Come ingaggio staff per un lancio con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi il lancio con i ruoli. Lo staff iscritto lo coordina il team di LABURO, che ti forma la squadra con persone della tua zona; ogni persona riceve una proposta con compenso, orario e condizioni, compreso l'orario della prova, la accetta con un clic dal telefono e risulta confermata."
+    a: "Crei gratis l'account da organizzatore e carichi il lancio con i ruoli. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve una proposta con compenso, orario e condizioni, compreso l'orario della prova, la accetta con un clic dal telefono e risulta confermata."
 ---
 
 Il lancio di un prodotto dura poco e ha tanta gente che guarda: stampa, ospiti del brand, a volte content creator che trasmettono in diretta. Non c'è una seconda ripresa. Per questo lo staff di un lancio si organizza in modo diverso da quello di una festa: meno persone che servono e più persone che devono sapere esattamente cosa dire, dove posizionarsi e a chi indirizzare. Questa guida ripassa ogni ruolo, il brief e la prova generale.
@@ -105,7 +105,7 @@ Se il lancio è dentro una fiera, aggiungi quello che trovi in [staff per uno st
 
 ## Come si copre con LABURO
 
-Su LABURO carichi il lancio con i ruoli (Acreditador/a, Azafata / Edecán, Brand ambassador, Promotor/a, Runner e i tecnici di audio, luci e video sono nel catalogo) e chiedi la squadra a LABURO, che la forma con persone del suo pool di più di 1.200 profili. Ogni persona riceve una proposta con compenso, orario (compreso quello della prova) e condizioni, dove va la regola sulla stampa. La persona la accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare, e chi ha lavorato bene puoi salvarlo tra i preferiti per il prossimo lancio.
+Su LABURO carichi il lancio con i ruoli (Acreditador/a, Azafata / Edecán, Brand ambassador, Promotor/a, Runner e i tecnici di audio, luci e video sono nel catalogo) e pubblichi la ricerca: le persone del pool, che conta più di 1.200 profili, si candidano e scegli tu chi ingaggiare. Ogni persona riceve una proposta con compenso, orario (compreso quello della prova) e condizioni, dove va la regola sulla stampa. La persona la accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare, e chi ha lavorato bene puoi salvarlo tra i preferiti per il prossimo lancio.
 
 ## Organizzi un lancio in Argentina?
 

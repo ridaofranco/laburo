@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa dice la legge sulle gare a chi beve di più in un evento?"
     a: "In Argentina l'articolo 7 della Legge 24.788 vieta su tutto il territorio nazionale concorsi, tornei o eventi che richiedano di bere bevande alcoliche snaturando la degustazione o l'assaggio. Una degustazione è assaggiare e conoscere un prodotto, non vedere chi beve di più. Se ti chiedono di organizzare qualcosa del genere, avvisa e non farlo."
   - q: "Come si trova lavoro da sommelier negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Sommelier e, se lo fa anche, Cameriere o Bartender, e completa zona e disponibilità. Entra nel bacino di oltre 1.200 candidati. Quando un evento chiede quel ruolo nella sua zona, il team di LABURO gli manda una proposta con date, orari e paga, e lui la accetta o no dal telefono."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Sommelier e, se lo fa anche, Cameriere o Bartender, e completa zona e disponibilità. Entra nel bacino di oltre 1.200 candidati. Quando un'azienda pubblica una ricerca per quel ruolo nella sua zona, lui si candida dal profilo e, se viene scelto, riceve la proposta con date, orari e paga, che accetta o no dal telefono."
 ---
 
 In un evento il vino non si sceglie tavolo per tavolo: l'ha scelto qualcuno prima, arriva in casse e deve uscire ben servito in centinaia di calici nello stesso momento. Lì entra il sommelier. Questa guida è per chi conosce il vino e vuole lavorare negli eventi: quali formati troverai, cosa cambia rispetto a un ristorante, cosa dice la legge argentina e come compilare il profilo perché ti arrivino date.
@@ -89,7 +89,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 3. **Racconta nel testo libero** cosa hai fatto: cene con abbinamento, degustazioni, stand di cantine, per quante persone. Se hai una formazione, nominala esattamente come compare nel tuo certificato.
 4. **Segna la tua zona e la tua disponibilità.**
 
-Quando un evento chiede un sommelier nella tua zona, il team di LABURO compone lo staff con il bacino e ti arriva una proposta con il ruolo, le date, gli orari e la paga. La accetti o no dal telefono. Ci sono oltre 1.200 candidati, e quello che ti distingue è un profilo completo. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per un sommelier nella tua zona, ti candidi dal profilo e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga. La accetti o no dal telefono. Ci sono oltre 1.200 candidati, e quello che ti distingue è un profilo completo. Iscriversi è gratis.
 
 ## Fonti
 

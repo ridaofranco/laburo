@@ -19,7 +19,7 @@ faqs:
   - q: "Perché il deposito borse di una gara è diverso dal guardaroba di una festa?"
     a: "Perché si riempie nell'ora prima della partenza e si svuota di colpo quando arrivano i corridori, stanchi e infreddoliti. Inoltre la gente lascia zaini e non solo giacche. Si organizza per numero di pettorale e si dimensiona sul picco di ritiro, non su quello di consegna."
   - q: "Come formo lo staff di un evento sportivo con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi la gara o il torneo con i ruoli. Il team di LABURO coordina lo staff iscritto e ti forma la squadra con persone del pool della tua zona; ogni persona riceve l'offerta con compenso e orari, la accetta dal telefono e risulta confermata per quella data."
+    a: "Crei gratis l'account da organizzatore e carichi la gara o il torneo con i ruoli. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari, la accetta dal telefono e risulta confermata per quella data."
 ---
 
 Una maratona, una gara su strada o un torneo hanno qualcosa che una festa non ha: l'evento succede in più posti contemporaneamente e ogni posto ha il suo orario di pressione. La consegna dei pacchi gara esplode il giorno prima, il deposito borse un'ora prima della partenza, l'arrivo quando entra il grosso dei corridori. Questa guida mette in ordine le postazioni, come calcolarle e cosa decidere prima di convocare.
@@ -78,7 +78,7 @@ Se l'evento è all'aperto e lungo, molte cose somigliano a quelle dello [staff p
 
 ## Come si organizza con LABURO
 
-1. **Carichi l'evento con i ruoli per stazione** e LABURO ti forma la squadra con persone di un pool di più di 1.200 profili.
+1. **Carichi l'evento con i ruoli per stazione**, e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 profili, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso e orari** della sua stazione, compreso quello dello smontaggio.
 3. **La persona la accetta dal telefono** e risulta confermata per quella data.
 

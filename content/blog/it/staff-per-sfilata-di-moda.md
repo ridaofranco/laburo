@@ -19,7 +19,7 @@ faqs:
   - q: "Che profilo cerco per accrediti e accoglienza di una sfilata?"
     a: "Persone ordinate, veloci con la lista e capaci di dire di no con gentilezza, perché in una sfilata c'è sempre qualcuno che non risulta. Devono conoscere i posti, sapere chi chiamare se c'è un problema con un ospite e non perdere il ritmo quando arrivano tutti insieme. La presenza conta, ma il giudizio conta di più."
   - q: "Come formo lo staff di una sfilata con LABURO?"
-    a: "Crei gratis l'account come società di produzione, agenzia o brand e carichi l'evento con i ruoli che ti servono (per esempio Acreditador/a, Guardarropa, Azafata / Edecán, Runner o Asistente de producción). Il team di LABURO forma lo staff con persone del suo pool di più di 1.200 candidati. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono."
+    a: "Crei gratis l'account come società di produzione, agenzia o brand e carichi l'evento con i ruoli che ti servono (per esempio Acreditador/a, Guardarropa, Azafata / Edecán, Runner o Asistente de producción). La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono."
 ---
 
 Una sfilata dura venti minuti di passerella e dodici ore di lavoro. Quello che vede il pubblico sono i look che escono in tempo, un ingresso senza code e un posto in ordine. Quello che non vede sono le persone che reggono tutto questo dalla mattina: nel backstage, alla porta e tra gli ospiti. Questa guida è per società di produzione, agenzie e brand che devono organizzare lo staff operativo di una sfilata o di un evento di moda.

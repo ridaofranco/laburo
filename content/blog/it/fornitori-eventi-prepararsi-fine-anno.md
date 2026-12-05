@@ -43,7 +43,7 @@ In alta stagione, quello che manca non è l'attrezzatura: sono le persone. Qualc
 - **Abbi un sostituto in mente per ogni ruolo chiave,** non per tutti: il tecnico principale, il capo cucina, la persona che gestisce la struttura.
 - **Controlla l'attrezzatura** prima della prima data: cavi, luci, stoviglie, tensostrutture, batterie e schede di memoria. Quello che si rompe a dicembre si ripara a gennaio.
 
-Se devi aggiungere personale per tecnica, montaggio o ristorazione, LABURO ha un pool di oltre 1.200 schede e il team di LABURO ti prepara la squadra, e il metodo per prenotare le persone per tempo è in [prenotare lo staff per dicembre](/it/blog/prenotare-staff-per-dicembre).
+Se devi aggiungere personale per tecnica, montaggio o ristorazione, LABURO ha un pool di oltre 1.200 schede: pubblichi la ricerca e si candida chi fa quel lavoro. Il metodo per prenotare le persone per tempo è in [prenotare lo staff per dicembre](/it/blog/prenotare-staff-per-dicembre).
 
 ## Le condizioni, scritte prima di quotare
 

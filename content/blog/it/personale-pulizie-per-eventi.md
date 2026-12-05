@@ -19,7 +19,7 @@ faqs:
   - q: "Come si organizza la raccolta differenziata in un evento?"
     a: "Con punti di raccolta segnalati e un contenitore per tipo, collocati dove si producono i rifiuti (bar, cibo, ingresso). Le regole su cosa si separa e come si consegna dipendono dal comune e dalla location, quindi conviene chiederle prima dell'allestimento."
   - q: "Come ingaggio personale delle pulizie su LABURO?"
-    a: "Crei l'account gratuito da agenzia e inserisci l'evento con il ruolo Personal de limpieza. Chiedi la squadra a LABURO, che coordina lo staff iscritto e te la prepara con persone della tua zona. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono. Se cerchi un'impresa di pulizie o bagni chimici, nell'elenco dei servizi filtri i fornitori per categoria e provincia. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei l'account gratuito da agenzia e inserisci l'evento con il ruolo Personal de limpieza. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono. Se cerchi un'impresa di pulizie o bagni chimici, nell'elenco dei servizi filtri i fornitori per categoria e provincia. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
 Le pulizie sono il ruolo che nessuno guarda quando funziona e che tutti notano quando manca: un bagno senza carta all'ora del brindisi, un bancone appiccicoso, un sacco rotto in corridoio. Questa guida è per chi ingaggia e per chi fa questo lavoro: cosa succede prima, durante e dopo, quali sono i punti critici e come calcolare la squadra senza inventarsi una regola.
@@ -92,7 +92,7 @@ Se è la tua prima data, [il primo giorno di lavoro a un evento](/it/blog/primo-
 
 Su LABURO, **Personal de limpieza** (personale delle pulizie), **Mantenimiento** (manutenzione) e **Sanitarios** (servizi igienici) sono ruoli del catalogo, dentro pulizie e manutenzione.
 
-1. **Inserisci l'evento con l'organico** e chiedi la squadra a LABURO, che la prepara con persone da un pool di oltre 1.200 schede.
+1. **Inserisci l'evento con l'organico** e pubblichi la ricerca: le persone del pool, che conta più di 1.200 schede, si candidano e scegli tu chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso e orari,** compreso quello di chiusura.
 3. **La persona la accetta con un clic** dal telefono.
 
@@ -105,4 +105,4 @@ Se ti serve un'impresa, nell'elenco dei servizi di LABURO filtri i fornitori per
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: inserisci l'evento e LABURO ti prepara la squadra con persone del pool della tua zona. Se invece vuoi lavorare nelle pulizie per eventi, il profilo è gratuito. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20personale%20delle%20pulizie%20per%20eventi%20e%20vorrei%20organizzare%20lo%20staff%20per%20un%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: inserisci l'evento e pubblichi la ricerca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Se invece vuoi lavorare nelle pulizie per eventi, il profilo è gratuito. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20personale%20delle%20pulizie%20per%20eventi%20e%20vorrei%20organizzare%20lo%20staff%20per%20un%20evento%20in%20Argentina.).

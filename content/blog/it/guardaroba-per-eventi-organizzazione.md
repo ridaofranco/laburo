@@ -19,7 +19,7 @@ faqs:
   - q: "Quali cose non si accettano in un guardaroba?"
     a: "Di solito non si accettano oggetti di valore: denaro, documenti, cellulari, portatili, gioielli o chiavi sciolte. Lo decide chi organizza l'evento e deve essere scritto su un cartello ben visibile prima che la persona arrivi al bancone, così nessuno discute in fila."
   - q: "Come ingaggio personale per il guardaroba su LABURO?"
-    a: "Crei l'account gratuito e inserisci l'evento con le postazioni del guardaroba. Chiedi la squadra a LABURO, che coordina lo staff iscritto e te la prepara con persone della tua zona. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e resta confermata per quell'evento. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei l'account gratuito e inserisci l'evento con le postazioni del guardaroba. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e resta confermata per quell'evento. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
 Il guardaroba sembra la postazione più semplice di un evento finché, all'uscita, tutti vogliono il proprio cappotto nello stesso momento. Questa guida spiega come si organizza, come calcolare quante persone servono e cosa fare quando qualcosa si perde. In fondo c'è una sezione per chi fa questo lavoro.
@@ -91,7 +91,7 @@ Conviene avere la procedura decisa prima:
 
 Su LABURO, Guardarropa (guardaroba) è uno dei ruoli del catalogo, dentro accessi e accrediti.
 
-1. **Inserisci l'evento con l'organico** e LABURO ti prepara la squadra con persone da un pool di oltre 1.200 schede.
+1. **Inserisci l'evento con l'organico**, e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 schede, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso e orari,** compreso quello di chiusura, che per il guardaroba è tra i più tardi.
 3. **La persona la accetta con un clic** dal telefono e resta confermata per quell'evento.
 
@@ -99,4 +99,4 @@ Se stai organizzando l'ingresso completo, guarda cosa fa [l'addetto agli accredi
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: inserisci l'evento, dici a LABURO cosa ti manca e ti prepara la squadra. Se invece vuoi lavorare al guardaroba, il profilo è gratuito. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20guardaroba%20per%20eventi%20e%20vorrei%20parlare%20dello%20staff%20per%20un%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: inserisci l'evento, pubblichi la ricerca di ciò che ti manca e si candidano le persone del pool. Se invece vuoi lavorare al guardaroba, il profilo è gratuito. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20guardaroba%20per%20eventi%20e%20vorrei%20parlare%20dello%20staff%20per%20un%20evento%20in%20Argentina.).

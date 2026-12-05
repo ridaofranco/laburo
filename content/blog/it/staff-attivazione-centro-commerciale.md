@@ -19,7 +19,7 @@ faqs:
   - q: "Come organizzo i turni se il centro commerciale resta aperto molte ore?"
     a: "Dividi la giornata in turni e non chiedere alla stessa persona di coprire dall'apertura alla chiusura. Sovrapponi i cambi di qualche minuto perché chi entra riceva stand, materiale e novità da chi esce, e lascia scritte le pause perché lo spazio non resti mai vuoto."
   - q: "Come convoco staff per un'attivazione in un centro commerciale con LABURO?"
-    a: "Crei gratis l'account e carichi l'attivazione con i ruoli (Promotor/a, Sampling / degustación, Montaje y desmontaje). Lo staff iscritto lo coordina il team di LABURO, che ti forma la squadra con persone della tua città; ogni persona riceve l'offerta con compenso e orario del suo turno, la accetta con un clic dal telefono e risulta confermata."
+    a: "Crei gratis l'account e carichi l'attivazione con i ruoli (Promotor/a, Sampling / degustación, Montaje y desmontaje). Pubblichi la ricerca, le persone del pool della tua città si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orario del suo turno, la accetta con un clic dal telefono e risulta confermata."
 ---
 
 Un'attivazione in un centro commerciale sembra facile da produrre: il pubblico c'è già, c'è luce, c'è un tetto e c'è la sicurezza. Ma il centro commerciale ha i suoi orari e le sue regole, e la squadra lavora giornate lunghe in piedi in un corridoio. Questa guida ripassa che persone servono, come si monta lo stand e come si organizzano i turni perché l'ultimo giorno sia come il primo.
@@ -84,7 +84,7 @@ Il passo per passo della griglia è in [come organizzare turni e orari dello sta
 
 Su LABURO, Promotor/a, Sampling / degustación e Montaje y desmontaje sono ruoli del catalogo.
 
-1. **Carichi l'attivazione con i ruoli** e chiedi la squadra a LABURO, che la forma con persone di un pool di più di 1.200 profili.
+1. **Carichi l'attivazione con i ruoli** e pubblichi la ricerca: le persone del pool, che conta più di 1.200 profili, si candidano e scegli tu chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso e orario del suo turno,** compreso il montaggio fuori orario.
 3. **La persona la accetta con un clic** dal telefono e risulta confermata.
 4. **Salvi tra i preferiti** chi ha funzionato bene, per la prossima attivazione.

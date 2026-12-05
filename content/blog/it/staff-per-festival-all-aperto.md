@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa si fa con lo staff se piove durante un festival all'aperto?"
     a: "Si decide prima, non sul momento: quali postazioni si rinforzano, quali si coprono o si spostano e dove si ripara la squadra. Conviene avvisare nella convocazione che l'evento è all'aperto perché ognuno venga preparato. E pulizie e accessi di solito hanno bisogno di più mani dopo una pioggia."
   - q: "Come convoco staff per un festival con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi l'evento con l'organico per ruolo. Il team di LABURO ti forma la squadra con persone del suo pool di più di 1.200 profili, ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. Il giorno dell'evento lo staff confermato può timbrare entrata e uscita dal cellulare."
+    a: "Crei gratis l'account da organizzatore e carichi l'evento con l'organico per ruolo. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 profili, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari e la accetta dal telefono. Il giorno dell'evento lo staff confermato può timbrare entrata e uscita dal cellulare."
 ---
 
 Un festival all'aperto ha tutto il difficile di un grande evento e ci aggiunge il clima: molte ore, un'area estesa, sole o pioggia e una squadra distribuita in punti che non si vedono tra loro. Questa guida ripassa le postazioni che servono quasi sempre, come organizzare i turni e cosa prevedere perché la squadra arrivi intera alla fine.
@@ -77,7 +77,7 @@ In un'area grande la gente si perde, i telefoni restano senza batteria e il segn
 ## Come si organizza con LABURO
 
 1. **Crei gratis l'account da organizzatore** e carichi il festival con l'organico per ruolo: accessi, barman, aiuto bar, pulizie, runner, montaggio.
-2. **Chiedi la squadra a LABURO:** lo staff iscritto lo coordina il team di LABURO, che ti prepara la griglia con persone del pool della tua zona.
+2. **Pubblichi la ricerca** dall'evento: le persone del pool della tua zona si candidano e scegli tu con chi preparare la griglia.
 3. **Ogni persona riceve l'offerta con compenso e orari.** Se l'evento è all'aperto e bisogna portare qualcosa, deve essere scritto nell'offerta.
 4. **La persona la accetta dal telefono** e risulta confermata.
 5. **Il giorno dell'evento, lo staff confermato timbra entrata e uscita** dal cellulare, e vedi chi è già arrivato.

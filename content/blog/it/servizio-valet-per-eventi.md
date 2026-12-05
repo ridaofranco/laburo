@@ -19,7 +19,7 @@ faqs:
   - q: "Come si registrano le chiavi in un servizio valet?"
     a: "Ogni auto riceve un numero: una metà del ticket va all'invitato e l'altra alla chiave. In un foglio si annotano numero, targa, ora di entrata, posto in cui è stata parcheggiata e osservazioni sullo stato dell'auto. Le chiavi restano in un pannello o in una cassetta affidati a una sola persona, che è l'unica a consegnarle."
   - q: "Come si forma la squadra di valet su LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione o l'azienda crea un account gratis e carica l'evento con il ruolo Valet parking, la zona e gli orari di arrivo e uscita. Il team di LABURO compone lo staff con persone del suo bacino di oltre 1.200 candidati. Ogni persona riceve l'offerta con paga e orari e la accetta dal telefono."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione o l'azienda crea un account gratis e carica l'evento con il ruolo Valet parking, la zona e gli orari di arrivo e uscita. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con paga e orari e la accetta dal telefono."
 ---
 
 Il valet è la prima cosa che vede un invitato quando arriva e l'ultima quando se ne va. Se funziona, nessuno se ne accorge. Se non funziona, la fila di auto in strada, la chiave che non si trova o l'auto con un graffio sono quello che l'invitato si porta a casa dell'evento. Questa guida è per case di produzione, aziende e organizzatori che aggiungeranno il valet a un matrimonio, una gala, un lancio o un evento aziendale: cosa fa, quante persone mettere, come custodire le chiavi e quali documenti chiedere.

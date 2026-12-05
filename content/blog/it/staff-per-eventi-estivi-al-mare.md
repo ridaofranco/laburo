@@ -19,7 +19,7 @@ faqs:
   - q: "Con quanto anticipo prenotare lo staff per un evento estivo?"
     a: "Il prima possibile, perché in stagione le persone con esperienza prendono impegni per tutta l'estate e chi resta libero si divide tra molti eventi. In pratica conviene confermare prima i ruoli chiave e chi viaggia, e lasciare per dopo le postazioni che si possono coprire con persone del posto."
   - q: "Come cerco staff per la costa con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli. Lo staff iscritto lo coordina il team di LABURO: ti forma la squadra con persone che sono già sulla costa e, se serve, aggiunge chi ha indicato di poter viaggiare. Ogni persona riceve l'offerta con compenso, orari e cosa è incluso, e la accetta dal telefono."
+    a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli. Pubblichi la ricerca e si candidano le persone che sono già sulla costa e anche chi ha indicato di poter viaggiare, e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso, orari e cosa è incluso, e la accetta dal telefono."
 ---
 
 Un evento estivo al mare ha tutto quello che ha qualsiasi evento, più tre complicazioni: la città è piena, le persone che sanno lavorare hanno già impegnato la stagione e il clima decide più che in qualsiasi sala. Questa guida è per chi ingaggia: come formare la squadra, cosa risolvere se le persone viaggiano e cosa lasciare deciso prima. In Argentina l'estate va da dicembre a marzo e la costa atlantica (Mar del Plata e le località della provincia di Buenos Aires) si riempie di eventi. Se fai parte dello staff e vuoi lavorare sulla costa, la guida per te è [lavorare negli eventi d'estate al mare](/it/blog/lavoro-estivo-eventi-al-mare).
@@ -95,7 +95,7 @@ La stessa logica di prenotare prima che l'agenda si riempia è in [prenotare lo 
 
 ## Come si organizza con LABURO
 
-LABURO ha un pool di più di 1.200 profili, e il team di LABURO forma la squadra per la costa guardando soprattutto questi dati di ogni persona:
+LABURO ha un pool di più di 1.200 profili, e per formare la squadra per la costa conviene guardare soprattutto questi dati di ogni persona che si candida:
 
 1. **Provincia e città**, per trovare le persone che sono già in zona.
 2. **Disponibilità a viaggiare**, per chi ha indicato di potersi spostare in un'altra città.

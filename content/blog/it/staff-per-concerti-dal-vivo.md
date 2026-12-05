@@ -19,7 +19,7 @@ faqs:
   - q: "Perché serve un punto di ritrovo per lo staff?"
     a: "Perché in uno spettacolo la radio può non funzionare, c'è rumore e la gente si disperde per la sala. Un punto di ritrovo fisso, che tutti conoscano prima di aprire le porte, serve per il briefing, per i cambi e per riunire la squadra se qualcosa va storto. Conviene che sia lontano dal passaggio del pubblico."
   - q: "Come convoco staff per un concerto con LABURO?"
-    a: "Crei gratis l'account da organizzatore, carichi lo spettacolo con l'organico per ruolo e dici al team di LABURO cosa ti manca: ti forma la squadra con persone del pool della tua zona. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. Il giorno dello spettacolo, lo staff confermato timbra entrata e uscita dal cellulare."
+    a: "Crei gratis l'account da organizzatore, carichi lo spettacolo con l'organico per ruolo e pubblichi la ricerca di ciò che ti manca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. Il giorno dello spettacolo, lo staff confermato timbra entrata e uscita dal cellulare."
 ---
 
 Un concerto o uno spettacolo dal vivo concentra tanto in poche ore: il pubblico arriva quasi tutto insieme, la band ha un orario che non si sposta e la tecnica ha bisogno di spazio per caricare e scaricare senza che nessuno si incroci. Questa guida ripassa le postazioni che servono quasi sempre, come calcolarle sul ritmo misurato e come si organizza la comunicazione perché la squadra non si perda in sala. Se il tuo evento è di giorno e all'aperto, ti serve anche [staff per un festival all'aperto](/it/blog/staff-per-festival-all-aperto).
@@ -72,7 +72,7 @@ La vendita e il controllo dei biglietti si possono gestire con [ENTRÁ](https://
 ## Come si organizza con LABURO
 
 1. **Crei gratis l'account da organizzatore** e carichi lo spettacolo con l'organico per ruolo: controllo accessi, sala, barman, produzione, runner, carico e scarico.
-2. **Il team di LABURO ti forma la squadra** con persone di un pool di più di 1.200 profili.
+2. **Pubblichi la ricerca** e si candidano le persone di un pool di più di 1.200 profili.
 3. **Ogni persona riceve l'offerta con compenso e orari.** Deve indicare l'ora di arrivo, l'ora stimata di fine e il punto di ritrovo.
 4. **La persona la accetta dal telefono** e risulta confermata.
 5. **Il giorno dello spettacolo, lo staff confermato timbra entrata e uscita** dal cellulare, e vedi chi è già arrivato.

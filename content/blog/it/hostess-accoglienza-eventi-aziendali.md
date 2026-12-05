@@ -84,7 +84,7 @@ Se stai organizzando l'accoglienza di un evento aziendale o di un congresso:
 - **Definisci un canale per i cambi** e una persona che decide.
 - **Chiedi la lingua che ti serve** se hai invitati dall'estero.
 
-Su LABURO, Host / Anfitrión, Recepcionista e Azafata / Edecán sono ruoli del catalogo, dentro attenzione ed esperienza. Li inserisci nel tuo evento e il team di LABURO ti prepara l'accoglienza con persone da un pool di oltre 1.200 schede. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono. Per dimensionare la squadra intera, leggi [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
+Su LABURO, Host / Anfitrión, Recepcionista e Azafata / Edecán sono ruoli del catalogo, dentro attenzione ed esperienza. Li inserisci nel tuo evento, e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 schede, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono. Per dimensionare la squadra intera, leggi [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 
 ## Vuoi lavorare negli eventi in Argentina?
 

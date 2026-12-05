@@ -13,7 +13,7 @@ faqs:
   - q: "Conviene ingaggiare staff del posto o portare la mia squadra in un'altra provincia?"
     a: "Dipende dalla postazione. I ruoli che definiscono l'evento e che devono conoscere il tuo modo di lavorare (coordinamento, referenti di area) di solito viaggiano, mentre accoglienza, bar, allestimento o accessi si possono coprire con persone della città. La squadra locale si risparmia il viaggio e conosce il posto, quella tua arriva con il metodo già imparato."
   - q: "Come trovo staff in un'altra provincia?"
-    a: "Su LABURO carichi l'evento con i ruoli e il team di LABURO ti forma la squadra con persone del pool che vivono in quella provincia e città; ogni persona riceve l'offerta e la accetta dal telefono. Conviene partire con anticipo, perché nelle città piccole il pool è più corto che in una capitale, e lasciare pronta una lista di sostituti."
+    a: "Su LABURO carichi l'evento con i ruoli e pubblichi la ricerca: le persone del pool che vivono in quella provincia e città si candidano e scegli tu chi ingaggiare; ogni persona scelta riceve l'offerta e la accetta dal telefono. Conviene partire con anticipo, perché nelle città piccole il pool è più corto che in una capitale, e lasciare pronta una lista di sostituti."
   - q: "Cosa devo chiarire su rimborsi spese e alloggio?"
     a: "Tutto, e prima che la persona accetti: chi paga il viaggio, chi prenota l'alloggio, se i pasti sono coperti o si pagano a parte e se il viaggio conta come ore di lavoro. Quello che non è scritto nell'offerta si discute per strada, e nessuno lavora bene così."
   - q: "Come coordino a distanza una squadra che non conosco?"
@@ -85,7 +85,7 @@ Con una squadra che non conosci di persona, quello che non è scritto non esiste
 
 ## Come si copre con LABURO
 
-1. **Carichi l'evento con i ruoli** e chiedi la squadra a LABURO, che cerca in un pool di più di 1.200 profili le persone di quella provincia e città.
+1. **Carichi l'evento con i ruoli** e pubblichi la ricerca: dal pool di più di 1.200 profili si candidano le persone di quella provincia e città.
 2. **Ogni persona riceve l'offerta con compenso, orario e quello che copri** di viaggio e alloggio.
 3. **La persona la accetta con un clic** dal telefono e risulta confermata.
 

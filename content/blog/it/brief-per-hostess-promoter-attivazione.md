@@ -19,7 +19,7 @@ faqs:
   - q: "Quali sono gli errori più comuni in un brief di attivazione?"
     a: "Mandare la presentazione della campagna invece di un brief operativo, non fissare una metrica, dimenticare le pause, non dire chi fornisce la divisa, non lasciare un contatto per gli imprevisti e non spiegare come si chiude la giornata. Un altro errore frequente è non chiarire cosa non si può promettere: quello che il promoter dice a nome della marca può finire per vincolarla."
   - q: "Come convoco promoter per un'attivazione su LABURO?"
-    a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento con l'organico per ruolo (per esempio, promoter, sampling o brand ambassador) e passi la richiesta al team di LABURO, che coordina lo staff iscritto e ti compone la squadra con persone della tua zona. Ogni persona riceve l'offerta con importo, data, luogo e condizioni, e la accetta con un clic dal telefono."
+    a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento con l'organico per ruolo (per esempio, promoter, sampling o brand ambassador) e pubblichi la ricerca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con importo, data, luogo e condizioni, e la accetta con un clic dal telefono."
 ---
 
 In un'attivazione di marca, per quelle ore la marca è il promoter. Quello che dice e come risolve un imprevisto dipende da qualcosa che si prepara prima: il brief. Questa guida è per agenzie, marche e case di produzione che ingaggiano hostess e promoter: cosa deve contenere il brief, un modello da copiare e gli errori che si ripetono di più. I riferimenti normativi sono argentini, perché è lì che opera LABURO.
@@ -108,7 +108,7 @@ Per scegliere a chi mandare il brief, leggi [cosa guardare prima di ingaggiare p
 Su LABURO Promotor/a, Sampling / degustación, Azafata / Edecán (hostess) e Brand ambassador sono ruoli separati del catalogo, all'interno di Atención y experiencia.
 
 1. **Carichi l'evento** con data, luogo e organico per ruolo. Il pannello mostra quanti posti sono coperti e quanti mancano.
-2. **Chiedi la squadra a LABURO,** che la compone con persone da un pool di oltre 1.200 schede.
+2. **Pubblichi la ricerca** e si candidano le persone di un pool di oltre 1.200 schede.
 3. **Ogni persona riceve l'offerta** con importo, data, luogo e condizioni. Nel campo delle condizioni va la parte operativa del brief: orari, pause, compiti e divisa.
 4. **La persona la accetta con un clic** dal telefono, e prima del turno le arriva un promemoria.
 5. **Dopo,** segni come preferite le persone che hanno reso, con una nota privata, per la data successiva.

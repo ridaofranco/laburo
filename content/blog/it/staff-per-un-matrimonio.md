@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa devo chiedere alla sala e al catering prima di ingaggiare staff?"
     a: "Che personale includono, in che orario, con che divisa e chi lo coordina. Anche chi pulisce prima, durante e dopo, chi gestisce il bar e se c'è il guardaroba. Con questo per iscritto sai quali ruoli ti mancano e non ne duplichi nessuno."
   - q: "Come ingaggio staff per un matrimonio con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi il matrimonio con i ruoli che ti mancano. Il team di LABURO, che coordina lo staff iscritto, ti forma la squadra con persone del pool della tua zona, e ogni persona riceve una proposta con compenso, orario e condizioni. La accetta con un clic dal telefono e risulta confermata per quell'evento."
+    a: "Crei gratis l'account da organizzatore e carichi il matrimonio con i ruoli che ti mancano. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve una proposta con compenso, orario e condizioni. La accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
 Un matrimonio è un evento lungo, con momenti molto marcati (arrivo, cena, brindisi, danze, uscita) e con diversi fornitori che portano già il loro personale. Per questo l'errore più comune non è che manchi personale ma che ce ne sia troppo da una parte e manchi dall'altra. Questa guida ripassa i ruoli, come calcolare ciascuno e cosa chiedere prima per non pagare due volte la stessa cosa.
@@ -99,7 +99,7 @@ Quello che non è scritto si discute il giorno dell'evento. E abbi un piano se q
 
 ## Come si copre con LABURO
 
-Su LABURO carichi il matrimonio con i ruoli e racconti al team di LABURO cosa ti serve: con il pool di più di 1.200 profili ti forma la squadra della tua zona. Ogni persona riceve una proposta con ruolo, data, luogo, compenso e un campo di condizioni dove vanno orario, mansioni e abbigliamento. La persona la accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare, così alla fine sai chi c'era e in che orario. Lo stesso metodo funziona per feste dei 15 anni, anniversari e compleanni grandi.
+Su LABURO carichi il matrimonio con i ruoli e pubblichi la ricerca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare; in tutto il pool conta più di 1.200 profili. Ogni persona riceve una proposta con ruolo, data, luogo, compenso e un campo di condizioni dove vanno orario, mansioni e abbigliamento. La persona la accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare, così alla fine sai chi c'era e in che orario. Lo stesso metodo funziona per feste dei 15 anni, anniversari e compleanni grandi.
 
 ## Organizzi un matrimonio in Argentina?
 

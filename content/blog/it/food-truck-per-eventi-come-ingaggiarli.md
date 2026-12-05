@@ -19,7 +19,7 @@ faqs:
   - q: "Di cosa ha bisogno un food truck dal luogo dell'evento?"
     a: "Un accesso da cui far entrare il veicolo, un fondo solido e in piano, energia (allaccio elettrico del luogo o generatore proprio, e chi lo fornisce), acqua, dove si scaricano liquidi e rifiuti, e un orario di allestimento prima che arrivi la gente."
   - q: "Come trovo food truck e organizzo lo staff dell'evento su LABURO?"
-    a: "Crei l'account gratuito come agenzia o azienda e inserisci l'evento. Food truck e catering li trovi nell'elenco dei servizi e chiedi loro un preventivo tramite modulo. Lo staff (runner, pulizie, controllo accessi) lo prepara il team di LABURO con persone del suo pool di oltre 1.200 candidati. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei l'account gratuito come agenzia o azienda e inserisci l'evento. Food truck e catering li trovi nell'elenco dei servizi e chiedi loro un preventivo tramite modulo. Per lo staff (runner, pulizie, controllo accessi) pubblichi la ricerca e si candidano le persone del pool, che conta più di 1.200 candidati. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
 Un food truck risolve il cibo di un evento senza montare una cucina, dà movimento allo spazio e di solito piace. Ma porta con sé cose che un catering non porta: un veicolo che deve entrare, energia, acqua, rifiuti e una fila che si forma da sola se hai sbagliato i conti. Questa guida è per agenzie, aziende e organizzatori che pensano di aggiungerne uno o più: quando conviene, quanti metterne, che documenti chiedere, cosa concordare con il luogo e come chiedere il preventivo.
@@ -121,4 +121,4 @@ Come preparare quella richiesta perché ti rispondano in fretta e con offerte co
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Food truck e catering si trovano nell'elenco dei servizi, e lo staff che ti serve intorno (runner, pulizie, controllo accessi) lo prepara il team di LABURO con persone del suo pool. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20food%20truck%20per%20eventi%20e%20vorrei%20organizzare%20il%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Food truck e catering si trovano nell'elenco dei servizi, e per lo staff che ti serve intorno (runner, pulizie, controllo accessi) pubblichi la ricerca e si candidano le persone del pool. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20food%20truck%20per%20eventi%20e%20vorrei%20organizzare%20il%20mio%20evento%20in%20Argentina.).

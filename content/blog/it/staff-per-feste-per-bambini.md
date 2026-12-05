@@ -19,7 +19,7 @@ faqs:
   - q: "Gli adulti restano o se ne vanno in un evento per bambini?"
     a: "Lo decide chi organizza e cambia tutta l'organizzazione. Se gli adulti restano, lo staff accompagna e la responsabilità è condivisa. Se li lasciano e se ne vanno, lo staff resta responsabile dei bambini per tutto l'evento, e l'accoglienza e il controllo del ritiro diventano la cosa più importante."
   - q: "Come ingaggio staff per un evento per bambini con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli (Animador/a, Recepcionista, Host / Anfitrión, Personal de limpieza). Il team di LABURO coordina lo staff iscritto e ti forma la squadra con persone della tua zona. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e risulta confermata per quell'evento."
+    a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli (Animador/a, Recepcionista, Host / Anfitrión, Personal de limpieza). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
 Un evento per bambini grande (un compleanno con molto pubblico, una giornata di un brand per famiglie, una festa di fine anno di una scuola o di un club) ha una regola che mette in ordine tutto il resto: **ogni bambino che entra deve uscire con la persona giusta.** Animazione, cibo e decorazioni contano, ma lo staff si organizza intorno a questa regola. Questa guida ripassa i ruoli, cosa conviene decidere prima e come scegliere le persone.
@@ -99,7 +99,7 @@ Per il conto per ruolo e sul ritmo, la logica completa è in [quanto staff serve
 
 ## Come si copre con LABURO
 
-1. **Carichi l'evento con i ruoli** (Animador/a, Recepcionista, Host / Anfitrión, Personal de limpieza) e il team di LABURO ti forma la squadra con il pool di più di 1.200 profili.
+1. **Carichi l'evento con i ruoli** (Animador/a, Recepcionista, Host / Anfitrión, Personal de limpieza), e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 profili, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare.
 2. **Ogni persona riceve l'offerta con compenso, orari e regole della postazione,** compresa quella del ritiro.
 3. **La persona la accetta con un clic** dal telefono e risulta confermata. Il giorno dell'evento timbra entrata e uscita dal cellulare.
 

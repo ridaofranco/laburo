@@ -104,7 +104,7 @@ Il passo per passo per quando la defezione è già successa è in [cosa fare se 
 
 ## Come si organizza su LABURO
 
-Su LABURO inserisci l'evento con l'organico per ruolo (camerieri, barman, accrediti, guardaroba, sicurezza all'ingresso, tecnica) e il team di LABURO ti prepara lo staff con persone da un pool di oltre 1.200 schede. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e il pannello ti mostra quanti posti sono coperti e quanti mancano. Le persone che hanno già lavorato con te puoi segnarle come preferite, per averle a portata di mano quando ti serve un sostituto.
+Su LABURO inserisci l'evento con l'organico per ruolo (camerieri, barman, accrediti, guardaroba, sicurezza all'ingresso, tecnica), e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 schede, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e il pannello ti mostra quanti posti sono coperti e quanti mancano. Le persone che hanno già lavorato con te puoi segnarle come preferite, per averle a portata di mano quando ti serve un sostituto.
 
 ## Fonti
 

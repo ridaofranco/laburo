@@ -76,7 +76,7 @@ Ma prima di questo c'è qualcosa di più economico e più veloce: **prendi i tur
 
 ## 6. Tieni vivo il tuo profilo
 
-Se ti sei trasferito, se hai aggiunto un mestiere, se adesso hai un mezzo tuo o puoi viaggiare, aggiornalo. I filtri con cui si compone lo staff di ogni evento sono letterali: zona, disponibilità nel fine settimana, disponibilità a viaggiare, mezzo proprio e con quanto anticipo puoi accettare un lavoro.
+Se ti sei trasferito, se hai aggiunto un mestiere, se adesso hai un mezzo tuo o puoi viaggiare, aggiornalo. I dati che guarda un'azienda quando ti candidi alla sua ricerca sono letterali: zona, disponibilità nel fine settimana, disponibilità a viaggiare, mezzo proprio e con quanto anticipo puoi accettare un lavoro.
 
 Un profilo non aggiornato non ti esclude per il tuo lavoro: ti esclude prima che qualcuno lo veda. Se non l'hai mai costruito bene, [ecco come](/it/blog/profilo-per-lavorare-negli-eventi).
 

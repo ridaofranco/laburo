@@ -87,7 +87,7 @@ Per i documenti di un ingaggio per evento c'è [i documenti per ingaggiare perso
 
 ## Come si copre su LABURO
 
-Su LABURO, **Montaje y desmontaje** (montaggio e smontaggio) e **Carga y descarga** (carico e scarico) sono ruoli del catalogo, insieme a Stagehand e Rigger. Quando un evento chiede quei ruoli, il team di LABURO prepara lo staff per ruolo e zona, ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. Chi lavora può anche candidarsi ai lavori disponibili.
+Su LABURO, **Montaje y desmontaje** (montaggio e smontaggio) e **Carga y descarga** (carico e scarico) sono ruoli del catalogo, insieme a Stagehand e Rigger. Quando un'azienda pubblica una ricerca per quei ruoli, ti candidi dal profilo e, se ti sceglie, ricevi l'offerta con compenso e orari e la accetti dal telefono. Chi lavora può anche candidarsi ai lavori disponibili.
 
 ## Fonti
 

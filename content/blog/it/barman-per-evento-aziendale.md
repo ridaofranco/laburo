@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa devo concordare con i barman prima dell'evento?"
     a: "Ruolo, orario di convocazione e di uscita, compenso, abbigliamento, carta e chi mette ogni cosa: bevande, ghiaccio, bicchieri, bancone, attrezzi e materiale monouso. Anche chi avvisare se manca qualcosa durante il servizio. Tutto per iscritto prima che la persona accetti."
   - q: "Come ingaggio barman su LABURO?"
-    a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento e dichiari l'organico per ruolo, per esempio barman e aiuto barman separati. Lo staff iscritto lo coordina il team di LABURO: gli racconti che bar ti serve e ti compone la squadra con persone della tua zona. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono."
+    a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento e dichiari l'organico per ruolo, per esempio barman e aiuto barman separati. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono."
 ---
 
 In un evento aziendale il bar è il posto dove gli invitati fanno la coda senza che nessuno glielo abbia chiesto. Se si inceppa, è la prima cosa di cui si parla. Questa guida è per chi ingaggia (case di produzione, agenzie, uffici marketing o risorse umane): che profilo chiedere, come calcolare quanti bar e quanti barman, cosa chiedere prima e cosa deve mettere ogni parte. Gli esempi normativi sono argentini, perché è lì che opera LABURO.
@@ -100,7 +100,7 @@ Su LABURO Bartender e Ayudante de barra (aiuto barman) sono ruoli distinti all'i
 
 1. **Crei l'account da casa di produzione**, gratis.
 2. **Carichi l'evento e dichiari l'organico per ruolo:** quanti barman e quanti aiuto barman. Il pannello mostra quanti posti sono coperti e quanti mancano.
-3. **Chiedi il bar a LABURO**, per WhatsApp o dalla richiesta sul sito, e il team lo compone con persone da un pool di oltre 1.200 schede.
+3. **Pubblichi la ricerca per il bar** e si candidano le persone di un pool di oltre 1.200 schede; se preferisci parlarne con noi, scrivici su WhatsApp o dalla richiesta sul sito.
 4. **Ogni persona riceve l'offerta con compenso, orari e cosa deve portare.** La persona la accetta con un clic dal telefono.
 
 Se il bar fa parte di una squadra più grande, il quadro generale è in [i ruoli dello staff per eventi](/it/blog/ruoli-dello-staff-per-eventi).

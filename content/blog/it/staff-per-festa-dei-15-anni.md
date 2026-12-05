@@ -19,7 +19,7 @@ faqs:
   - q: "Come si organizza l'uscita dei minori?"
     a: "Si concorda prima con la famiglia: chi viene a prendere ogni minore, da quale porta e a che ora. L'accoglienza può usare la stessa lista dell'ingresso per segnare chi è uscito e con chi. L'importante è che nessun minore lasci la sala da solo se la famiglia non l'ha autorizzato."
   - q: "Come si ingaggia staff per una festa dei 15 anni su LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione crea un account gratis e carica la festa con i ruoli che le mancano. Il team di LABURO compone la squadra con persone del bacino della zona, e ognuna riceve una proposta con paga, orario e condizioni. La accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione crea un account gratis e carica la festa con i ruoli che le mancano. Si pubblica la ricerca, le persone del bacino della zona si candidano e la casa di produzione sceglie chi ingaggiare. Ognuna delle persone scelte riceve una proposta con paga, orario e condizioni. La accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare."
 ---
 
 Una festa dei 15 anni (in Argentina la «fiesta de 15» è la grande festa con cui si celebrano i quindici anni di una ragazza, con vestito, valzer e sala affittata) si organizza come un matrimonio, ma ha una differenza che cambia quasi tutto: la maggior parte degli invitati è minorenne. Questo definisce come si controlla la porta, cosa serve il bar e, soprattutto, come se ne vanno alla fine. Questa guida ripassa ogni ruolo e quello che conviene lasciare concordato con la sala e con la famiglia prima della data.
@@ -97,7 +97,7 @@ Il calcolo per ruolo è in [staff per un matrimonio](/it/blog/staff-per-un-matri
 
 ## Come si copre su LABURO
 
-Su LABURO la casa di produzione carica la festa con i ruoli (receptionist, cameriere, barman, guardaroba e coordinatore degli invitati sono nel catalogo) e il team di LABURO compone la squadra con il suo bacino di oltre 1.200 profili. Ogni persona riceve una proposta con la paga, l'orario (compreso quello di chiusura) e le condizioni, dove vanno la regola del bar e la procedura di uscita. La persona la accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare. LABURO opera in Argentina e l'app è in spagnolo.
+Su LABURO la casa di produzione carica la festa con i ruoli (receptionist, cameriere, barman, guardaroba e coordinatore degli invitati sono nel catalogo), e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 profili, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve una proposta con la paga, l'orario (compreso quello di chiusura) e le condizioni, dove vanno la regola del bar e la procedura di uscita. La persona la accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare. LABURO opera in Argentina e l'app è in spagnolo.
 
 ## Fonti
 

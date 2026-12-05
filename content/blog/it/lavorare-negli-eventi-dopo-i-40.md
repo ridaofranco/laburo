@@ -19,7 +19,7 @@ faqs:
   - q: "Devo chiedere meno perché mi scelgano?"
     a: "Non serve. Abbassare il prezzo ti mette in competizione con chiunque; quello che ti distingue è essere la persona che arriva prima, sa cosa fare e non crea problemi. Questo si mostra con un profilo chiaro, una disponibilità onesta e mantenendo sempre quello che hai confermato."
   - q: "Come ci si candida su LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, inserisce i suoi mestieri, gli anni di esperienza, una descrizione di quello che ha fatto e la sua disponibilità. Il team che compone lo staff cerca per ruolo, zona ed esperienza e manda offerte con importo e condizioni, che si accettano dal telefono."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, inserisce i suoi mestieri, gli anni di esperienza, una descrizione di quello che ha fatto e la sua disponibilità. Le aziende pubblicano ricerche per ruolo e zona, ci si candida e quella che sceglie manda l'offerta con importo e condizioni, che si accetta dal telefono."
 ---
 
 C'è un'idea diffusa secondo cui gli eventi sono roba da ventenni che reggono le notti in bianco. Una parte del lavoro è davvero così. Ma ci sono molti ruoli in cui chi ingaggia preferisce qualcuno che ha già lavorato con il pubblico, che ha avuto persone da coordinare o che sa gestire un problema senza chiamare nessuno. Questa guida è per te se hai più di 40 anni e vuoi entrare o tornare a lavorare negli eventi.

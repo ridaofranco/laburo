@@ -19,7 +19,7 @@ faqs:
   - q: "A cosa servono i runner in una fiera gastronomica?"
     a: "Portano il rifornimento dal magazzino o dalla zona di carico agli stand, spostano ghiaccio, sacchi e materiale per le pulizie, e avvisano il coordinamento quando manca qualcosa. Evitano che ogni stand debba lasciare il suo posto nel momento di punta per andare a prendere le cose."
   - q: "Come ingaggio staff per una fiera con LABURO?"
-    a: "Crei gratis l'account da organizzatore e carichi la fiera con i ruoli (Runner, Control de accesos, Personal de limpieza, Cajero/a e altri del catalogo). Il team di LABURO coordina lo staff iscritto e ti forma la squadra con persone della tua provincia e della tua città; ogni persona riceve l'offerta con compenso e orari, la accetta dal telefono e risulta confermata per quell'evento."
+    a: "Crei gratis l'account da organizzatore e carichi la fiera con i ruoli (Runner, Control de accesos, Personal de limpieza, Cajero/a e altri del catalogo). Pubblichi la ricerca, le persone del pool della tua provincia e della tua città si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari, la accetta dal telefono e risulta confermata per quell'evento."
 ---
 
 Una fiera gastronomica ha due squadre che lavorano insieme: quella di ogni stand, che cucina e vende, e quella dell'organizzazione, che fa funzionare l'area. Questa guida parla della seconda. Se organizzi un mercato con stand e food truck, qui trovi i ruoli che servono quasi sempre, cosa fa ciascuno e cosa conviene mettere per iscritto prima di aprire.
@@ -90,10 +90,10 @@ Caldo, ombra per gli stand fissi, acqua per lo staff e un piano pioggia deciso p
 
 ## Come si organizza con LABURO
 
-LABURO ha un pool di più di 1.200 profili, e il team di LABURO ti forma la squadra con quelle persone:
+LABURO ha un pool di più di 1.200 profili, e sono quelle le persone che si candidano alla tua ricerca:
 
 1. **Carichi la fiera con i ruoli.** Il catalogo ha, tra gli altri, Acreditador/a, Control de accesos, Pulseras y credenciales, Runner, Personal de limpieza, Cajero/a e Operador de food truck.
-2. **LABURO cerca persone della tua provincia e della tua città**, e se la fiera è nel weekend, chi ha indicato di essere disponibile nel fine settimana.
+2. **Si candidano persone della tua provincia e della tua città**, e se la fiera è nel weekend conviene guardare chi ha indicato di essere disponibile nel fine settimana.
 3. **Ogni persona riceve l'offerta con compenso e orari** di ogni turno, compresi quelli di allestimento e di chiusura.
 4. **La persona la accetta dal telefono** e risulta confermata per quell'evento.
 

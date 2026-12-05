@@ -19,7 +19,7 @@ faqs:
   - q: "Quali compiti nuovi compaiono per lo staff quando piove?"
     a: "Coprire o spostare attrezzature, casse e materiale per gli accrediti, asciugare e segnalare i pavimenti scivolosi, riorganizzare le file al coperto e rinforzare le pulizie, perché fango e acqua le moltiplicano. Compare anche il guardaroba per ombrelli e impermeabili se c'è una zona coperta. Conviene aver assegnato in anticipo chi fa ogni cosa."
   - q: "Come organizzo lo staff di un evento all'aperto con LABURO?"
-    a: "Crei l'account gratuito come agenzia e inserisci l'evento con ruoli, zona e orari, specificando che è all'aperto e cosa succede se piove. Il team di LABURO prepara lo staff con persone del suo pool di oltre 1.200 candidati. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei l'account gratuito come agenzia e inserisci l'evento con ruoli, zona e orari, specificando che è all'aperto e cosa succede se piove. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
 In un evento all'aperto la pioggia non è una sorpresa: è una delle due cose che possono succedere. Quello che la trasforma in un problema è che la squadra scopra sul momento cosa deve fare, cosa le viene pagato e dove ripararsi. Questa guida è per chi ingaggia: cosa cambia per lo staff se piove e cosa lasciare deciso prima perché la giornata non crolli.
@@ -96,4 +96,4 @@ Tutto quello che serve per il resto dell'evento (caldo, postazioni, idratazione)
 
 ## Organizzi un evento all'aperto in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Inserisci l'evento con ruoli, zona e orari, specificando che è all'aperto e come si gestisce la pioggia, e il team di LABURO prepara lo staff con persone del suo pool. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20piano%20pioggia%20per%20lo%20staff%20e%20vorrei%20organizzare%20lo%20staff%20per%20un%20evento%20all'aperto%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Inserisci l'evento con ruoli, zona e orari, specificando che è all'aperto e come si gestisce la pioggia, e la ricerca viene pubblicata: le persone del pool si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20piano%20pioggia%20per%20lo%20staff%20e%20vorrei%20organizzare%20lo%20staff%20per%20un%20evento%20all'aperto%20in%20Argentina.).

@@ -19,7 +19,7 @@ faqs:
   - q: "La cabina di interpretazione la porta l'interprete?"
     a: "In generale no: la cabina, la console, i ricevitori e le cuffie per il pubblico sono attrezzatura tecnica che si ingaggia da un fornitore a parte. Conviene chiederla insieme all'audio della sala e coordinare tra i due che il segnale arrivi pulito in cabina."
   - q: "Come si trovano traduttori o interpreti su LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione crea un account gratis e carica il congresso con il ruolo Traduttore e interprete. Il team di LABURO coordina lo staff iscritto e cerca la persona nel bacino; questa riceve l'offerta con paga e orari, la accetta dal telefono e risulta confermata per quell'evento."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione crea un account gratis e carica il congresso con il ruolo Traduttore e interprete. Pubblichi la ricerca, gli interpreti del bacino si candidano e scegli tu la persona; questa riceve l'offerta con paga e orari, la accetta dal telefono e risulta confermata per quell'evento."
 ---
 
 Un congresso con ospiti dall'estero deve risolvere la questione della lingua in più punti contemporaneamente: il palco, i materiali stampati, il banco accrediti e la delegazione che arriva all'aeroporto. Ognuno chiede un profilo diverso, e l'errore più comune è ingaggiare «un traduttore» per coprire tutto. Questa guida è per chi organizza: che profilo chiedere, quanti ne servono e cosa devi preparare tu perché il lavoro venga bene.
@@ -92,7 +92,7 @@ Su LABURO puoi cercare anche fornitori di audio e tecnica e chiedere loro un pre
 
 Su LABURO, Traduttore e interprete è uno dei ruoli del catalogo, tra gli altri profili, insieme al coordinamento dei volontari, al community manager dal vivo e alla voce fuori campo. LABURO opera in Argentina e l'app è in spagnolo.
 
-1. **La casa di produzione carica l'evento con il ruolo** e chiede a LABURO di comporre la squadra con persone di un bacino di oltre 1.200 profili.
+1. **La casa di produzione carica l'evento con il ruolo** e pubblica la ricerca, a cui si candidano le persone di un bacino di oltre 1.200 profili.
 2. **Ogni persona riceve l'offerta con la paga e gli orari,** specificando nella descrizione se è simultanea, consecutiva, traduzione scritta o accompagnamento, e in quali lingue.
 3. **La persona la accetta** dal telefono e risulta confermata per quell'evento.
 

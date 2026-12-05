@@ -19,7 +19,7 @@ faqs:
   - q: "Qual è la differenza tra coordinatore e referente di settore?"
     a: "Il referente è responsabile di un solo settore (un bar, una porta, un gruppo di promoter) e lavora al suo interno. Il coordinatore sta sopra i referenti, guarda tutto l'evento e parla con la produzione. Nelle squadre piccole il coordinatore è l'unico gradino; in quelle grandi la catena ha entrambi."
   - q: "Ci sono coordinatori su LABURO?"
-    a: "Sì. Nel catalogo dei ruoli di LABURO, che opera in Argentina, ci sono Coordinador/a de logística, Coordinador/a de invitados e Coordinador/a de voluntarios, oltre a Productor/a de campo e Stage manager. Li inserisci nell'organico del tuo evento e il team di LABURO ti propone persone del pool per coprirli. Ogni persona riceve l'offerta con compenso, orario e condizioni, come per qualsiasi altro ruolo."
+    a: "Sì. Nel catalogo dei ruoli di LABURO, che opera in Argentina, ci sono Coordinador/a de logística, Coordinador/a de invitados e Coordinador/a de voluntarios, oltre a Productor/a de campo e Stage manager. Li inserisci nell'organico del tuo evento e pubblichi la ricerca perché si candidino le persone del pool che fanno quel lavoro. Ogni persona riceve l'offerta con compenso, orario e condizioni, come per qualsiasi altro ruolo."
 ---
 
 C'è un momento in cui l'evento non ti sta più in testa. Sei con il cliente, ti chiamano dal palco, manca il ghiaccio a un bar e qualcuno alla porta ti chiede se può uscire a mangiare. Se tutto passa da te, la squadra resta senza nessuno al comando proprio quando ne ha più bisogno. Per questo esiste il coordinatore o la coordinatrice dello staff. Questa guida spiega cosa fa, i segnali che il tuo evento ne ha bisogno e come costruire la catena di comando perché funzioni.
@@ -86,10 +86,10 @@ Un coordinatore senza informazioni è uno staff in più. Prima dell'evento, pass
 
 ## Come si copre su LABURO
 
-Nel catalogo di LABURO ci sono tre ruoli di coordinamento: **Coordinador/a de logística** (logistica), **Coordinador/a de invitados** (invitati) e **Coordinador/a de voluntarios** (volontari), e sopra, nella produzione, **Productor/a de campo** e **Stage manager**. Li chiedi quando carichi il tuo evento, e il team di LABURO, che coordina lo staff iscritto, cerca chi ha esperienza nella tua zona. La persona riceve l'offerta con compenso, orario di convocazione e condizioni, la accetta dal telefono e resta confermata per quell'evento.
+Nel catalogo di LABURO ci sono tre ruoli di coordinamento: **Coordinador/a de logística** (logistica), **Coordinador/a de invitados** (invitati) e **Coordinador/a de voluntarios** (volontari), e sopra, nella produzione, **Productor/a de campo** e **Stage manager**. Li chiedi quando carichi il tuo evento e pubblichi la ricerca, e tra chi si candida scegli chi ha esperienza nella tua zona. La persona riceve l'offerta con compenso, orario di convocazione e condizioni, la accetta dal telefono e resta confermata per quell'evento.
 
 Se qualcuno della tua squadra l'hai valutato bene più volte e ce l'hai tra i Favoritos, è anche un buon candidato per iniziare come referente di settore.
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi il tuo evento con i ruoli che ti mancano e LABURO ti compone la squadra con persone da un pool di oltre 1.200 schede. Raccontaci data, luogo e ruoli: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20quando%20serve%20un%20coordinatore%20dello%20staff%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi il tuo evento con i ruoli che ti mancano, e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 schede, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Raccontaci data, luogo e ruoli: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20quando%20serve%20un%20coordinatore%20dello%20staff%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).
