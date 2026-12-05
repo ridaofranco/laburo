@@ -19,7 +19,7 @@ faqs:
   - q: "Para que servem os runners numa feira gastronômica?"
     a: "Levam reposição do depósito ou da área de carga até as barracas, movimentam gelo, sacos e material de limpeza e avisam a coordenação quando algo falta. Evitam que cada barraca tenha que sair do lugar no pico para ir buscar coisas."
   - q: "Como contrato equipe para uma feira no LABURO?"
-    a: "Você cria sua conta de produtora grátis e cadastra a feira com as funções (Runner, Controle de acesso, Equipe de limpeza, Caixa e outras do catálogo). A equipe do LABURO coordena as pessoas cadastradas e monta o time com gente da sua província e da sua cidade; cada pessoa recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
+    a: "Você cria sua conta de produtora grátis e cadastra a feira com as funções (Runner, Controle de acesso, Equipe de limpeza, Caixa e outras do catálogo). Você publica a busca, as pessoas da base da sua província e da sua cidade se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
 ---
 
 Uma feira gastronômica tem duas equipes trabalhando ao mesmo tempo: a de cada barraca, que cozinha e vende, e a da organização, que faz o espaço funcionar. Este guia é sobre a segunda. Se você está montando um mercado com barracas e food trucks, aqui estão as funções que quase sempre fazem falta, o que cada uma faz e o que vale deixar escrito antes de abrir.
@@ -90,7 +90,7 @@ Calor, sombra para as barracas fixas, água para a equipe e um plano de chuva de
 
 ## Como se monta no LABURO
 
-O LABURO tem uma base de mais de 1.200 perfis, e a equipe do LABURO monta o time com essa gente:
+O LABURO tem uma base de mais de 1.200 perfis, e são essas as pessoas que se candidatam à sua busca:
 
 1. **Você cadastra a feira com as funções.** O catálogo tem, entre outras, Credenciador, Controle de acesso, Pulseiras e credenciais, Runner, Equipe de limpeza, Caixa e Operador de food truck.
 2. **O LABURO busca gente da sua província e cidade**, e, se a feira é de fim de semana, quem marcou que está disponível no fim de semana.

@@ -19,7 +19,7 @@ faqs:
   - q: "Com quanta antecedência reservar a equipe para um evento de verão?"
     a: "O quanto antes, porque na temporada a gente com experiência assume compromissos para o verão inteiro e o que sobra se divide entre muitos eventos. O prático é confirmar primeiro as funções-chave e quem viaja, e deixar para depois os postos que podem ser cobertos com gente local."
   - q: "Como busco equipe para o litoral no LABURO?"
-    a: "Você cria sua conta de produtora grátis e cadastra o evento com as funções. A equipe cadastrada é coordenada pelo time do LABURO: ele monta a equipe com gente que já está no litoral e, se for preciso, soma quem marcou que pode viajar. Cada pessoa recebe a oferta com o pagamento, os horários e o que inclui, e aceita pelo telefone."
+    a: "Você cria sua conta de produtora grátis e cadastra o evento com as funções. Você publica a busca e se candidata quem já está no litoral e também quem marcou que pode viajar, e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento, os horários e o que inclui, e aceita pelo telefone."
 ---
 
 Um evento de verão no litoral tem tudo o que qualquer evento tem, mais três complicações: a cidade está cheia, a gente que sabe trabalhar já tem a temporada comprometida e o clima decide mais do que em qualquer salão. Este texto é para quem contrata, a partir da experiência do LABURO no litoral argentino: como montar a equipe, o que resolver se as pessoas viajam e o que deixar decidido antes. Se você é da equipe e quer trabalhar no litoral, o texto para você é [trabalhar em eventos no verão no litoral](/pt/blog/trabalhar-em-eventos-no-verao-no-litoral).
@@ -95,14 +95,14 @@ A mesma lógica de reservar antes que a agenda lote está em [reservar a equipe 
 
 ## Como se monta no LABURO
 
-O LABURO tem uma base de mais de 1.200 fichas, e o time do LABURO monta a equipe do litoral olhando, sobretudo, estes dados de cada pessoa:
+O LABURO tem uma base de mais de 1.200 fichas, e para montar a equipe do litoral vale olhar, sobretudo, estes dados de cada pessoa que se candidata:
 
 1. **Província e cidade**, para encontrar quem já está na região.
 2. **Disposto a viajar**, para quem indicou que pode se deslocar para outra cidade.
 3. **Disponível no fim de semana** e **transporte próprio**, se o evento é de fim de semana ou o local fica longe.
 4. **Função**, com o catálogo de ofícios.
 
-Você cadastra o evento com as funções e passa o pedido ao time do LABURO. Cada pessoa recebe a oferta com o pagamento, os horários e o que inclui, e aceita pelo telefone.
+Você cadastra o evento com as funções e publica a busca. Cada pessoa recebe a oferta com o pagamento, os horários e o que inclui, e aceita pelo telefone.
 
 ## Fontes
 

@@ -105,7 +105,7 @@ Si el lanzamiento es dentro de una feria, sumale lo de [staff para stand en feri
 
 ## Cómo se cubre en LABURO
 
-En LABURO cargás el lanzamiento con los roles (Acreditador/a, Azafata / Edecán, Brand ambassador, Promotor/a, Runner y los técnicos de sonido, luces y video están en el catálogo) y le pedís el equipo a LABURO por el WhatsApp de soporte o la [consulta de la home](/#productores): lo arma con gente de su pool de más de 1.200 fichas. Cada persona recibe una propuesta con el pago, el horario (incluido el del ensayo) y las condiciones, donde va la regla de prensa. La persona la acepta con un click desde el teléfono y queda confirmada. El día del evento el staff ficha entrada y salida desde el celular, y a quienes trabajaron bien los podés guardar en favoritos para el próximo lanzamiento. Para el equipo de presentación, mirá [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones).
+En LABURO cargás el lanzamiento con los roles (Acreditador/a, Azafata / Edecán, Brand ambassador, Promotor/a, Runner y los técnicos de sonido, luces y video están en el catálogo) y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe una propuesta con el pago, el horario (incluido el del ensayo) y las condiciones, donde va la regla de prensa. La persona la acepta con un click desde el teléfono y queda confirmada. El día del evento el staff ficha entrada y salida desde el celular, y a quienes trabajaron bien los podés guardar en favoritos para el próximo lanzamiento. Para el equipo de presentación, mirá [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones).
 
 ## Empezá a armar tu equipo
 

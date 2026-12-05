@@ -86,7 +86,7 @@ Cada feria tiene su reglamento para expositores, y no conviene suponer que es ig
 
 ## Cómo se arma el equipo en LABURO
 
-En LABURO cargás el stand con los roles y le pedís el equipo a LABURO, que lo arma con gente de un pool de más de 1.200 fichas y deja afuera a quien ya está asignado a un evento que se pisa, algo útil cuando la feria coincide con otras fechas de temporada. Cada persona recibe una oferta con el pago, los horarios y las condiciones (convocatoria, vestimenta, tareas), y la acepta con un click desde el teléfono. Si el stand es parte de una participación más grande de tu empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
+En LABURO cargás el stand con los roles y publicás la búsqueda: se postula la gente de un pool de más de 1.200 fichas y vos elegís a quién contratar, y conviene confirmar que nadie esté asignado a otro evento que se pise, algo importante cuando la feria coincide con otras fechas de temporada. Cada persona recibe una oferta con el pago, los horarios y las condiciones (convocatoria, vestimenta, tareas), y la acepta con un click desde el teléfono. Si el stand es parte de una participación más grande de tu empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
 
 ## Registrá tu productora
 

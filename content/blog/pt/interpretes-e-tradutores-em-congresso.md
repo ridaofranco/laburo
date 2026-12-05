@@ -19,7 +19,7 @@ faqs:
   - q: "A cabine de interpretação é trazida pelo intérprete?"
     a: "Em geral, não: a cabine, o console, os receptores e os fones para o público são equipamento técnico contratado de um fornecedor à parte. Vale pedir junto com o som do salão e coordenar entre os dois para que o sinal chegue limpo à cabine."
   - q: "Como encontro tradutores ou intérpretes no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra o congresso com a função Tradutor e intérprete. A equipe do LABURO coordena as pessoas cadastradas e busca na base quem você precisa; a pessoa recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
+    a: "Você cria a conta de produtora grátis e cadastra o congresso com a função Tradutor e intérprete. Você publica a busca, os intérpretes da base se candidatam e você escolhe; a pessoa recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
 ---
 
 Um congresso com convidados de fora precisa resolver o idioma em vários lugares ao mesmo tempo: o palco, os materiais impressos, a mesa de credenciamento e a delegação que chega ao aeroporto. Cada um pede um perfil diferente, e o erro mais comum é contratar «um tradutor» para cobrir tudo. Este guia é para quem organiza: que perfil pedir, quantos são necessários e o que você precisa preparar para que o trabalho saia bem.
@@ -90,7 +90,7 @@ Algumas coisas para coordenar:
 
 No LABURO, Tradutor e intérprete é uma das funções do catálogo, dentro de outros perfis, junto com coordenação de voluntários, community manager ao vivo e locução.
 
-1. **Você cadastra o evento com a função** e pede ao LABURO que monte a equipe com gente de uma base de mais de 1.200 perfis.
+1. **Você cadastra o evento com a função** e publica a busca, e se candidatam as pessoas de uma base de mais de 1.200 perfis.
 2. **Cada pessoa recebe a proposta com o pagamento e os horários,** esclarecendo na descrição se é simultânea, consecutiva, tradução escrita ou acompanhamento, e em que idiomas.
 3. **A pessoa aceita** pelo celular e fica confirmada para esse evento.
 

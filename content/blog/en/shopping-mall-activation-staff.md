@@ -84,7 +84,7 @@ The step by step for the schedule is in [shift planning for long events](/en/blo
 
 On LABURO, Promo staff, Sampling and Setup and teardown are roles in the catalogue.
 
-1. **You enter the activation with its roles** and ask LABURO for the team, which builds it from a pool of more than 1,200 profiles.
+1. **You enter the activation with its roles** and post the search: people from the pool, which has more than 1,200 profiles, apply and you choose who to hire.
 2. **Each person receives the offer with the pay and the hours of their shift**, including the out-of-hours setup.
 3. **The person accepts it with one click** on their phone and is confirmed.
 4. **You save to your favourites** the people who worked well, for the next activation.

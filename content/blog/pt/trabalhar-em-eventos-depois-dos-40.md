@@ -19,7 +19,7 @@ faqs:
   - q: "Preciso cobrar menos para ser escolhido?"
     a: "Não precisa. Baixar o preço coloca você para competir com qualquer um; o que diferencia você é ser a pessoa que chega antes, sabe o que fazer e não gera problemas. Isso se mostra com um perfil claro, disponibilidade honesta e cumprindo sempre o que você confirmou."
   - q: "Como me candidato no LABURO?"
-    a: "Você se cadastra grátis, coloca seus ofícios, seus anos de experiência, uma descrição do que fez e sua disponibilidade. A equipe que monta os times busca por função, região e experiência e manda propostas com o valor e as condições, que você aceita pelo celular."
+    a: "Você se cadastra grátis, coloca seus ofícios, seus anos de experiência, uma descrição do que fez e sua disponibilidade. As produtoras publicam buscas por função e região, você se candidata e a que escolher você manda a proposta com o valor e as condições, que você aceita pelo celular."
 ---
 
 Existe uma ideia de que eventos são coisa de gente de 20 anos que aguenta virar a noite. Uma parte do trabalho é assim, sim. Mas há muitas funções em que quem contrata prefere alguém que já trabalhou com público, que já teve gente sob sua responsabilidade ou que sabe lidar com um problema sem ligar para ninguém. Este guia é para você se tem mais de 40 e quer entrar ou voltar a trabalhar em eventos.

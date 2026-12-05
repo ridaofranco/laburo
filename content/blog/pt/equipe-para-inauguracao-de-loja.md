@@ -19,7 +19,7 @@ faqs:
   - q: "Quem atende a imprensa numa inauguração?"
     a: "Vale haver uma pessoa definida, com a lista de veículos e criadores convidados, que os receba à parte e os acompanhe até quem vai falar pela marca. O resto da equipe não dá declarações: se alguém da imprensa pergunta algo, encaminha a essa pessoa."
   - q: "Como contrato equipe para uma inauguração no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra a inauguração com as funções que faltam (Recepcionista, Promotor(a), Bartender, Host / Anfitrião). A equipe cadastrada é coordenada pelo time do LABURO, que monta a equipe com gente da base da sua região. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo telefone e fica confirmada para aquele evento."
+    a: "Você cria a conta de produtora grátis e cadastra a inauguração com as funções que faltam (Recepcionista, Promotor(a), Bartender, Host / Anfitrião). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
 A inauguração de uma loja ou de um showroom é um evento curto: duas, três, quatro horas. Isso parece simplificar tudo, mas faz o contrário. **Não há tempo para corrigir no meio do caminho**: se a fila da calçada se forma na primeira meia hora, essa já é a foto do evento. Este texto repassa as funções, como pensar o pico e o que deixar combinado com a marca e com o local.
@@ -99,7 +99,7 @@ Num evento de três horas quase não há rendições: a equipe inteira trabalha 
 
 ## Como se resolve no LABURO
 
-1. **Você cadastra o evento com as funções** (Recepcionista, Promotor(a), Host / Anfitrião, Bartender, Garçom) e passa para o time do LABURO, que monta a equipe com gente da base.
+1. **Você cadastra o evento com as funções** (Recepcionista, Promotor(a), Host / Anfitrião, Bartender, Garçom) e publica a busca: as pessoas da base se candidatam e você escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento e os horários,** incluindo o horário de convocação prévia.
 3. **A pessoa aceita com um clique** pelo telefone e fica confirmada. No dia do evento marca entrada e saída pelo celular.
 

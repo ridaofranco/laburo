@@ -100,7 +100,7 @@ En LABURO, Bartender y Ayudante de barra son roles distintos dentro de Bar y gas
 
 1. **Creás la cuenta de productora** gratis en [registrar productora](/registrar-productora).
 2. **Cargás el evento y declarás la dotación por rol:** cuántos bartenders y cuántos ayudantes de barra. El tablero muestra cuántos lugares están cubiertos y cuántos faltan.
-3. **Le pedís la barra a LABURO,** por WhatsApp o desde la consulta de la [home](/#productores), y el equipo la arma con gente de un pool de más de 1.200 fichas.
+3. **Publicás la búsqueda de la barra** y se postula la gente de un pool de más de 1.200 fichas; si preferís que lo veamos juntos, escribinos por WhatsApp o desde la consulta de la [home](/#productores).
 4. **Cada persona recibe la oferta con pago, horarios y lo que tiene que traer.** La persona la acepta con un click desde el teléfono.
 
 Si la barra es parte de un equipo más grande, tenés todo el panorama en [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos) y en [staff para eventos corporativos](/para/staff-para-eventos-corporativos).

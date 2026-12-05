@@ -108,7 +108,7 @@ Para elegir a quién mandarle el brief, mirá [promotoras y azafatas para activa
 En LABURO, Promotor/a, Sampling / degustación, Azafata / Edecán y Brand ambassador son roles separados del catálogo, dentro de Atención y experiencia.
 
 1. **Cargás el evento** con fecha, lugar y la dotación por rol. El tablero muestra cuántos lugares están cubiertos y cuántos faltan.
-2. **Le pedís el equipo a LABURO,** que lo arma con gente de un pool de más de 1.200 fichas.
+2. **Publicás la búsqueda** y se postula la gente de un pool de más de 1.200 fichas.
 3. **Cada persona recibe la oferta** con el monto, la fecha, el lugar y las condiciones. En el campo de condiciones va lo operativo del brief: horarios, descansos, tareas y vestuario.
 4. **La persona la acepta con un click** desde el teléfono, y antes del turno le llega un recordatorio.
 5. **Después,** marcás como favoritas a las que rindieron, con una nota privada, para la próxima fecha.

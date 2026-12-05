@@ -19,7 +19,7 @@ faqs:
   - q: "Os adultos ficam ou vão embora num evento infantil?"
     a: "Quem organiza define, e isso muda toda a montagem. Se os adultos ficam, a equipe acompanha e a responsabilidade é compartilhada. Se deixam as crianças e vão embora, a equipe fica responsável por elas durante todo o evento, e a recepção e o controle de retirada passam a ser o mais importante."
   - q: "Como contrato equipe para um evento infantil no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra o evento com as funções (Animador(a), Recepcionista, Host / Anfitrião, Equipe de limpeza). O time do LABURO coordena a equipe cadastrada e monta a equipe com gente da sua região. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo telefone e fica confirmada para aquele evento."
+    a: "Você cria a conta de produtora grátis e cadastra o evento com as funções (Animador(a), Recepcionista, Host / Anfitrião, Equipe de limpeza). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
 Um evento infantil grande (um aniversário com muito público, uma jornada de marca para famílias, uma festa de fim de ano de escola ou de clube) tem uma regra que organiza todo o resto: **cada criança que entra precisa sair com a pessoa certa.** A animação, a comida e a decoração importam, mas a equipe se monta em torno dessa regra. Este texto repassa as funções, o que vale decidir antes e como escolher as pessoas.
@@ -99,7 +99,7 @@ Para a conta por função e por ritmo, a lógica completa está em [quantas pess
 
 ## Como se resolve no LABURO
 
-1. **Você cadastra o evento com as funções** (Animador(a), Recepcionista, Host / Anfitrião, Equipe de limpeza) e o time do LABURO monta a equipe com a base de mais de 1.200 fichas.
+1. **Você cadastra o evento com as funções** (Animador(a), Recepcionista, Host / Anfitrião, Equipe de limpeza), e a busca é publicada: as pessoas da base, que tem mais de 1.200 fichas, se candidatam e a produtora que publicou escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento, os horários e as regras do posto,** incluindo a da retirada.
 3. **A pessoa aceita com um clique** pelo telefone e fica confirmada. No dia do evento marca entrada e saída pelo celular.
 

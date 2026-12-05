@@ -13,7 +13,7 @@ faqs:
   - q: "Vale contratar equipe local ou levar a minha equipe para outra província?"
     a: "Depende da função. As funções que definem o evento e que precisam conhecer o seu jeito de trabalhar (coordenação, responsáveis de área) costumam viajar, e os postos de atendimento, bar, montagem ou acesso podem ser cobertos com gente da cidade. A equipe local poupa a viagem e conhece o lugar, e a equipe própria chega com o método aprendido."
   - q: "Como encontro equipe em outra província?"
-    a: "No LABURO você cadastra o evento com as funções e o time do LABURO monta a equipe com gente da base que mora naquela província e cidade; cada pessoa recebe a oferta e aceita pelo telefone. Vale começar com tempo, porque em cidades pequenas a base é menor do que numa capital, e deixar pronta uma lista de suplentes."
+    a: "No LABURO você cadastra o evento com as funções, e a busca é publicada: as pessoas da base se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta e aceita pelo telefone. Vale começar com tempo, porque em cidades pequenas a base é menor do que numa capital, e deixar pronta uma lista de suplentes."
   - q: "O que preciso esclarecer sobre diárias e hospedagem?"
     a: "Tudo, e antes que a pessoa aceite: quem paga o transporte, quem reserva a hospedagem, se as refeições estão cobertas ou são pagas à parte e se a viagem conta como horas de trabalho. O que não está escrito na oferta se discute na estrada, e ninguém trabalha bem assim."
   - q: "Como coordeno a distância uma equipe que não conheço?"
@@ -37,7 +37,7 @@ Se é a primeira vez na cidade, que pelo menos uma pessoa da sua equipe chegue a
 
 ## Como buscar equipe por província e cidade
 
-No LABURO o time monta a equipe filtrando a base por função, província e cidade, e cada perfil mostra onde a pessoa mora e sua experiência. Algumas recomendações:
+No LABURO você publica a busca com a função, a província e a cidade, e o perfil de cada pessoa que se candidata mostra onde ela mora e a sua experiência. Algumas recomendações:
 
 1. **Comece antes do que na sua cidade.** Numa capital provincial há mais gente do que numa cidade pequena, e você não sabe de antemão quantos perfis vai encontrar para cada função.
 2. **Olhe as cidades próximas.** Se o evento é numa cidade pequena, pode haver gente a pouca distância. Pergunte na oferta como a pessoa chegaria.
@@ -85,7 +85,7 @@ Com uma equipe que você não conhece pessoalmente, o que não está escrito nã
 
 ## Como se resolve no LABURO
 
-1. **Você cadastra o evento com as funções** e pede a equipe ao LABURO, que busca numa base de mais de 1.200 fichas a gente daquela província e cidade.
+1. **Você cadastra o evento com as funções** e publica a busca: da base de mais de 1.200 fichas se candidata a gente daquela província e cidade.
 2. **Cada pessoa recebe a oferta com o pagamento, o horário e o que você cobre** de transporte e hospedagem.
 3. **A pessoa aceita com um clique** pelo telefone e fica confirmada.
 

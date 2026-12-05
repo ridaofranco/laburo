@@ -19,7 +19,7 @@ faqs:
   - q: "Como se faz uma montagem à noite num hotel?"
     a: "Coordena-se com a área de eventos o horário de entrada, o acesso de serviço, o elevador de carga e o nível de barulho permitido, porque há hóspedes dormindo. À equipe é preciso passar por escrito por onde entra, a que horas e com quem se apresenta, e montar o turno com o descanso correspondente."
   - q: "Como convoco equipe para um evento em hotel com o LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra o evento com as funções. A equipe cadastrada é coordenada pelo time do LABURO, que monta a equipe com gente da sua região; cada pessoa recebe uma oferta com o pagamento e os horários, incluindo o de entrada pelo serviço, aceita com um clique pelo telefone e fica confirmada para aquele evento."
+    a: "Você cria a conta de produtora grátis e cadastra o evento com as funções. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe uma oferta com o pagamento e os horários, incluindo o de entrada pelo serviço, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
 Um evento em hotel tem uma vantagem e uma armadilha. A vantagem: há cozinha, salões, banheiros, pessoal próprio e alguém que conhece o prédio. A armadilha: o hotel é uma casa com suas regras e seus hóspedes, e se não está claro quem faz o quê, no dia do evento aparecem buracos (ninguém no credenciamento) ou choques (os seus garçons e os do hotel no mesmo salão). Este texto organiza o que o hotel costuma fornecer, o que a produtora costuma trazer e como coordenar para que não haja surpresas.
@@ -87,7 +87,7 @@ Cada hotel tem as suas e vale pedi-las por escrito para repassar à equipe. O qu
 
 ## Como se monta no LABURO
 
-1. **Você cadastra o evento com as funções** (Credenciador(a), Host / Anfitrião, Recepcionista, Runner, Técnica, entre outras do catálogo) e o LABURO monta a equipe com gente de uma base de mais de 1.200 fichas.
+1. **Você cadastra o evento com as funções** (Credenciador(a), Host / Anfitrião, Recepcionista, Runner, Técnica, entre outras do catálogo), e a busca é publicada: as pessoas da base, que tem mais de 1.200 fichas, se candidatam e a produtora que publicou escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento e os horários,** incluindo o de entrada pelo serviço e, se há montagem noturna, o dessa jornada.
 3. **A pessoa aceita com um clique** pelo telefone e fica confirmada para aquele evento.
 

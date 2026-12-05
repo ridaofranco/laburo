@@ -37,7 +37,7 @@ Si c'est votre première fois dans la ville, qu'au moins une personne de votre �
 
 ## Comment chercher du personnel par province et ville
 
-Sur LABURO, l'équipe constitue le personnel en filtrant le vivier par poste, province et ville, et chaque profil indique où vit la personne et son expérience. Quelques recommandations :
+Sur LABURO, vous publiez la recherche avec le poste, la province et la ville, et le profil de chaque personne qui postule indique où elle vit et son expérience. Quelques recommandations :
 
 1. **Commencez plus tôt que dans votre ville.** Dans une capitale provinciale, il y a plus de monde que dans une petite localité, et vous ne savez pas à l'avance combien de profils vous trouverez pour chaque poste.
 2. **Regardez les villes proches.** Si l'événement a lieu dans une petite localité, il peut y avoir des gens à faible distance. Demandez dans l'offre comment ils viendraient.

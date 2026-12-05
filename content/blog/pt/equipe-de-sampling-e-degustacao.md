@@ -19,7 +19,7 @@ faqs:
   - q: "O que muda se a degustação é de bebidas alcoólicas?"
     a: "Na Argentina, a Lei 24.788 proíbe em todo o país a venda de bebidas alcoólicas a menores de 18 anos, proíbe a publicidade dirigida a menores e proíbe os eventos que exijam ingerir álcool desvirtuando os princípios da degustação. Na prática, a equipe precisa pedir a idade com uma regra escrita, servir doses de degustação e saber cortar sem discutir."
   - q: "Como monto a equipe de sampling no LABURO?"
-    a: "Você cria a conta grátis como produtora ou marca e cadastra a ação com a função Sampling / degustação (ou Promotor/a e Brand ambassador, conforme o caso). A equipe cadastrada é coordenada pelo time do LABURO: você conta o que precisa e ele monta a equipe com gente da sua região. Cada pessoa recebe a oferta com o pagamento e os horários, aceita pelo celular e fica confirmada para aquela data."
+    a: "Você cria a conta grátis como produtora ou marca e cadastra a ação com a função Sampling / degustação (ou Promotor/a e Brand ambassador, conforme o caso). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita pelo celular e fica confirmada para aquela data."
 ---
 
 Uma ação de sampling parece simples: alguém com uma bandeja e um sorriso. Na prática é uma operação com estoque, ritmo, mensagem e relatório. Se a equipe está bem montada, a marca sabe no fim do dia quantas unidades saíram, onde e o que as pessoas disseram. Se está mal montada, sobram caixas num ponto, faltam em outro e ninguém sabe o que aconteceu. Este guia é para agências e marcas que precisam montar essa equipe.

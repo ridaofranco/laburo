@@ -85,7 +85,7 @@ Para os documentos de uma contratação por evento há [documentos para contrata
 
 ## Como se cobre no LABURO
 
-No LABURO, **Montagem e desmontagem** e **Carga e descarga** são funções do catálogo, junto com Stagehand e Rigger. Quando um evento pede essas funções, o time do LABURO monta a equipe por função e região, cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo celular. Quem trabalha também pode se candidatar aos trabalhos disponíveis.
+No LABURO, **Montagem e desmontagem** e **Carga e descarga** são funções do catálogo, junto com Stagehand e Rigger. Quando uma produtora publica uma busca dessas funções, você se candidata pelo seu perfil e, se ela escolher você, recebe a oferta com o pagamento e os horários e aceita pelo celular. Quem trabalha também pode se candidatar aos trabalhos disponíveis.
 
 ## Fontes
 

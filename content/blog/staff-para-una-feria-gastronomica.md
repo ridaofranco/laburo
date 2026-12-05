@@ -93,7 +93,7 @@ Calor, sombra para los puestos fijos, agua para el staff y un plan de lluvia dec
 LABURO tiene un pool de más de 1.200 fichas, y a tu búsqueda se postula esa gente:
 
 1. **Cargás la feria con los roles.** El catálogo tiene, entre otros, Acreditador/a, Control de accesos, Pulseras y credenciales, Runner, Personal de limpieza, Cajero/a y Operador de food truck.
-2. **LABURO busca gente de tu provincia y ciudad**, y si la feria es de fin de semana, a quienes marcaron que están disponibles el finde.
+2. **Se postula gente de tu provincia y ciudad**, y si la feria es de fin de semana conviene mirar quiénes marcaron que están disponibles el finde.
 3. **Cada persona recibe la oferta con el pago y los horarios** de cada turno, incluido el de armado y el de cierre.
 4. **La persona la acepta desde el teléfono** y queda confirmada para ese evento.
 

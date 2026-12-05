@@ -19,7 +19,7 @@ faqs:
   - q: "Que tarefas novas aparecem para a equipe quando chove?"
     a: "Cobrir ou mover equipamentos, caixas e material de credenciamento, secar e sinalizar pisos escorregadios, reorganizar filas debaixo de cobertura e reforçar a limpeza, porque a lama e a água a multiplicam. Também aparece a chapelaria de guarda-chuvas e capas se houver setor coberto. Convém ter designado de antemão quem faz cada coisa."
   - q: "Como monto a equipe de um evento ao ar livre com o LABURO?"
-    a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções, a região e os horários, esclarecendo que é a céu aberto e o que acontece se chover. O time do LABURO monta a equipe com gente da sua base de mais de 1.200 candidatos. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo celular."
+    a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções, a região e os horários, esclarecendo que é a céu aberto e o que acontece se chover. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo celular."
 ---
 
 Num evento ao ar livre a chuva não é surpresa: é uma das duas coisas que podem acontecer. O que a transforma em problema é a equipe descobrir na hora o que precisa fazer, o que vai receber e onde se abrigar. Este guia é para quem contrata: o que muda para a equipe se chover e o que deixar decidido antes para que o dia não desabe.

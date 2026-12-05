@@ -19,7 +19,7 @@ faqs:
   - q: "Por que é preciso um ponto de encontro para a equipe?"
     a: "Porque num show o rádio pode falhar, há barulho e as pessoas se dispersam pela casa. Um ponto de encontro fixo, que todos conheçam antes de abrir as portas, serve para o briefing, para as rendições e para reunir a equipe se algo der errado. Vale que fique longe da circulação do público."
   - q: "Como convoco equipe para um show no LABURO?"
-    a: "Você cria a conta de produtora grátis, cadastra o show com a equipe por função e conta ao time do LABURO o que falta: ele monta a equipe com gente da base da sua região. Cada pessoa recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do show, a equipe confirmada marca entrada e saída pelo celular."
+    a: "Você cria a conta de produtora grátis, cadastra o show com a equipe por função e publica a busca do que falta: as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do show, a equipe confirmada marca entrada e saída pelo celular."
 ---
 
 Um show ao vivo concentra muita coisa em poucas horas: o público chega quase junto, a banda tem um horário que não se mexe e a técnica precisa de espaço para carregar e descarregar sem que ninguém se cruze. Este texto repassa as funções que quase sempre são necessárias, como calculá-las pelo ritmo medido e como se organiza a comunicação para que a equipe não se perca na casa. Se o seu evento é de dia e ao ar livre, também serve [equipe para um festival ao ar livre](/pt/blog/equipe-para-festival-ao-ar-livre).
@@ -72,7 +72,7 @@ A venda e o controle de ingressos podem ser resolvidos com o [ENTRÁ](https://ww
 ## Como se monta no LABURO
 
 1. **Você cria a conta de produtora grátis** e cadastra o show com a equipe por função: controle de acesso, plateia, bartenders, produção, runners, carga e descarga.
-2. **O time do LABURO monta a equipe** com gente de uma base de mais de 1.200 fichas.
+2. **Você publica a busca** e se candidatam as pessoas de uma base de mais de 1.200 fichas.
 3. **Cada pessoa recebe a oferta com pagamento e horários.** Que diga o horário de chegada, o horário estimado de fim e o ponto de encontro.
 4. **A pessoa aceita pelo telefone** e fica confirmada.
 5. **No dia do show, a equipe confirmada marca entrada e saída** pelo celular, e você vê quem já chegou.

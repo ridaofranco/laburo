@@ -19,7 +19,7 @@ faqs:
   - q: "Os intérpretes de um congresso são contratados como equipe?"
     a: "Os intérpretes são um perfil profissional próprio e a cabine de simultânea costuma ser um fornecedor à parte, com sua equipe técnica. O que se coordena com o resto da equipe é a entrega de receptores ao público, a sinalização e os tempos de cada bloco. No LABURO existe a função Tradutor(a) / intérprete para buscar esse perfil."
   - q: "Como monto a equipe de um congresso no LABURO?"
-    a: "Você cria a conta de produtora grátis e declara a equipe por função do evento: Credenciador(a), Recepcionista, Orientador(a), Runner, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. O time do LABURO monta a equipe com gente da base, cada pessoa recebe a oferta com o pagamento e o horário, e no painel você vê quantos lugares estão cobertos."
+    a: "Você cria a conta de produtora grátis e declara a equipe por função do evento: Credenciador(a), Recepcionista, Orientador(a), Runner, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. A busca é publicada, as pessoas da base se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e o horário, e no painel você vê quantos lugares estão cobertos."
 ---
 
 Um congresso ou uma convenção não é um evento grande: são vários eventos pequenos acontecendo ao mesmo tempo, em salas diferentes, com o mesmo público se movendo entre eles a cada quarenta minutos. Por isso a equipe não se monta como a de uma festa. Este texto repassa as funções necessárias, como elas se distribuem por momento e por sala, e que erros se repetem.
@@ -95,7 +95,7 @@ Esse movimento precisa estar escrito na escala e explicado no briefing. Se não 
 
 ## Como se monta no LABURO
 
-No LABURO você declara a equipe por função do congresso, e o time do LABURO a cobre com gente da base. Credenciador(a), Recepcionista, Host / Anfitrião, Orientador(a), Runner, Stage manager, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. Cada pessoa recebe a oferta com a função, o pagamento e o horário, aceita pelo telefone, e no painel você vê quantos lugares estão cobertos e quantos seguem abertos.
+No LABURO você declara a equipe por função do congresso e publica a busca, e as pessoas da base se candidatam. Credenciador(a), Recepcionista, Host / Anfitrião, Orientador(a), Runner, Stage manager, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. Cada pessoa recebe a oferta com a função, o pagamento e o horário, aceita pelo telefone, e no painel você vê quantos lugares estão cobertos e quantos seguem abertos.
 
 ## Vai fazer um evento na Argentina?
 

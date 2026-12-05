@@ -19,7 +19,7 @@ faqs:
   - q: "Do que um food truck precisa no local do evento?"
     a: "Um acesso por onde o veículo entre, um piso firme e nivelado, energia (ligação elétrica do local ou gerador próprio, e quem fornece), água, onde descartar os líquidos e os resíduos, e um horário de montagem antes de as pessoas chegarem."
   - q: "Como encontro food trucks e monto a equipe do evento no LABURO?"
-    a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento. Os food trucks e o buffet você encontra no diretório de serviços e pede orçamento por formulário. A equipe (runners, limpeza, controle de acesso) é montada pelo time do LABURO com gente da sua base de mais de 1.200 candidatos."
+    a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento. Os food trucks e o buffet você encontra no diretório de serviços e pede orçamento por formulário. Para a equipe (runners, limpeza, controle de acesso) você publica a busca e se candidatam as pessoas da base, que tem mais de 1.200 candidatos."
 ---
 
 Um food truck resolve a comida de um evento sem montar uma cozinha, dá movimento ao espaço e costuma agradar. Mas traz coisas que um buffet não traz: um veículo que precisa entrar, energia, água, resíduos e uma fila que se forma sozinha se a conta estiver errada. Este guia é para produtoras, empresas e organizadores que estão pensando em ter um ou vários: quando vale a pena, quantos colocar, que documentos pedir, o que combinar com o local e como cotar.

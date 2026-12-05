@@ -19,7 +19,7 @@ faqs:
   - q: "O que se faz com a equipe se chover num festival ao ar livre?"
     a: "Decide-se antes, não na hora: que postos se reforçam, quais se cobrem ou se movem e onde a equipe se abriga. Vale avisar na convocação que o evento é ao ar livre para que cada pessoa venha preparada. E a limpeza e os acessos costumam precisar de mais mãos depois de uma chuva."
   - q: "Como convoco equipe para um festival no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra o evento com a equipe por função. O time do LABURO monta a equipe com gente da sua base de mais de 1.200 fichas, cada pessoa recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do evento, a equipe confirmada pode marcar entrada e saída pelo celular."
+    a: "Você cria a conta de produtora grátis e cadastra o evento com a equipe por função. A busca é publicada, as pessoas da base, que tem mais de 1.200 fichas, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do evento, a equipe confirmada pode marcar entrada e saída pelo celular."
 ---
 
 Um festival ao ar livre tem tudo o que é difícil num evento grande e soma o clima: muitas horas, uma área extensa, sol ou chuva e uma equipe distribuída em pontos que não se veem entre si. Este texto repassa as funções que quase sempre são necessárias, como montar os turnos e o que prever para que a equipe chegue inteira ao final.
@@ -77,7 +77,7 @@ Numa área grande as pessoas se perdem, os celulares ficam sem bateria e o sinal
 ## Como se monta no LABURO
 
 1. **Você cria a conta de produtora grátis** e cadastra o festival com a equipe por função: acessos, bartenders, auxiliares de bar, limpeza, runners, montagem.
-2. **Você pede a equipe ao LABURO:** a equipe cadastrada é coordenada pelo time do LABURO, que monta a escala com gente da base da sua região.
+2. **Você publica a busca** a partir do evento: as pessoas da base da sua região se candidatam e você escolhe com quem montar a escala.
 3. **Cada pessoa recebe a oferta com pagamento e horários.** Se é ao ar livre e é preciso trazer algo, que fique escrito na oferta.
 4. **A pessoa aceita pelo telefone** e fica confirmada.
 5. **No dia do evento, a equipe confirmada marca entrada e saída** pelo celular, e você vê quem já chegou.

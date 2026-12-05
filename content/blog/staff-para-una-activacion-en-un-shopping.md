@@ -84,7 +84,7 @@ El paso a paso de la grilla está en [cómo organizar los turnos y horarios del 
 
 En LABURO, Promotor/a, Sampling / degustación y Montaje y desmontaje son roles del catálogo.
 
-1. **Cargás la activación con los roles** y le pedís el equipo a LABURO por el WhatsApp de soporte o la [consulta de la home](/#productores); lo arma con gente de un pool de más de 1.200 fichas.
+1. **Cargás la activación con los roles** y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar.
 2. **Cada persona recibe la oferta con el pago y el horario de su turno,** incluido el armado fuera de hora.
 3. **La persona la acepta con un click** desde el teléfono y queda confirmada.
 4. **Guardás en favoritos** a quienes funcionaron bien, para la próxima activación.

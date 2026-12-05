@@ -108,7 +108,7 @@ To choose who gets the brief, read [what to check before hiring event staff](/en
 On LABURO, Promoter, Sampling and tasting, Hostess and Brand ambassador are separate roles in the catalogue, within the guest experience family.
 
 1. **You load the event** with date, venue and headcount per role. The board shows how many places are filled and how many are missing.
-2. **You ask LABURO for the team,** which builds it with people from a pool of more than 1,200 profiles.
+2. **You post the search** and people from a pool of more than 1,200 profiles apply.
 3. **Each person gets the offer** with the pay, date, venue and conditions. The conditions field holds the operational part of the brief: hours, breaks, tasks and uniform.
 4. **The person accepts with one click** from their phone, and gets a reminder before the shift.
 5. **Afterwards,** you mark the ones who performed well as favourites, with a private note, for the next date.

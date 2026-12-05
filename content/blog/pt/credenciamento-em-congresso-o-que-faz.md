@@ -19,7 +19,7 @@ faqs:
   - q: "Como se organizam os postos de credenciamento no pico de entrada?"
     a: "Separando tarefas: postos de leitura para quem traz o QR, um posto à parte para exceções e, se há credenciais impressas, alguém dedicado a imprimir e entregar. As categorias especiais (palestrantes, imprensa, patrocinadores) convém atender num balcão próprio para que não esperem na fila geral."
   - q: "Como contrato credenciadores no LABURO?"
-    a: "Você cria a conta grátis e cadastra o congresso com quantos credenciadores precisa. O time do LABURO, que coordena a equipe cadastrada, monta a porta com gente da sua região. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular e fica confirmada para aquele evento."
+    a: "Você cria a conta grátis e cadastra o congresso com quantos credenciadores precisa. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular e fica confirmada para aquele evento."
 ---
 
 Num congresso ou num evento corporativo, a primeira impressão não vem do palco: vem da mesa de credenciamento. Se a fila anda, o evento começa bem. Se trava, a primeira palestra começa com metade da sala vazia. Este guia explica o que faz um credenciador ou credenciadora, que perfil se procura e como o trabalho se organiza para que a abertura não vire um funil.
@@ -98,7 +98,7 @@ Antes de somar gente na porta, olhe o sistema. O [PASE](https://pase.somosder.ar
 
 No LABURO, Credenciador/a é uma das funções do catálogo, dentro de acesso e credenciamento, junto com controle de acesso, operador de leitura de ingressos ou ticketing, pulseiras e crachás, segurança de porta e chapelaria.
 
-1. **Você cadastra o evento e pede a equipe ao LABURO,** que a monta com gente de uma base de mais de 1.200 perfis.
+1. **Você cadastra o evento e publica a busca,** e se candidatam as pessoas de uma base de mais de 1.200 perfis.
 2. **Cada pessoa recebe a oferta com o pagamento e os horários,** incluindo o horário de convocação, que no credenciamento é anterior à abertura.
 3. **A pessoa aceita com um clique** pelo celular e fica confirmada para aquele evento.
 

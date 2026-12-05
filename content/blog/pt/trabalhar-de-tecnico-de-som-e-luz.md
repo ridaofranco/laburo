@@ -17,7 +17,7 @@ faqs:
   - q: "O que pedem para trabalhar de técnico em eventos?"
     a: "Pontualidade, porque a montagem começa horas antes do evento. Saber pedir ajuda e não mexer no que você não conhece. E resistência para jornadas longas que terminam com a desmontagem, quando todo mundo já foi embora."
   - q: "Que funções técnicas existem no LABURO?"
-    a: "Na categoria Técnica (som, luz, vídeo) estão Técnico de som, Técnico de luz, Técnico de vídeo e LED, Operador de switcher, Stagehand, Rigger, Eletricista e Backline. Marque só as que você faz de verdade, porque a equipe que monta o time busca por essas funções."
+    a: "Na categoria Técnica (som, luz, vídeo) estão Técnico de som, Técnico de luz, Técnico de vídeo e LED, Operador de switcher, Stagehand, Rigger, Eletricista e Backline. Marque só as que você faz de verdade, porque as produtoras publicam as buscas por essas funções."
   - q: "Posso marcar várias funções técnicas no meu perfil?"
     a: "Sim. O perfil do LABURO permite escolher vários ofícios. Se você faz som e também monta como stagehand, marque os dois e explique na sua experiência o que fez em cada um."
 ---
@@ -91,7 +91,7 @@ O que mais se valoriza num técnico, além do equipamento que você conhece:
 
 ## Como marcar suas funções técnicas no LABURO
 
-A equipe que monta o time busca por função, região e experiência. Para que encontrem você:
+As produtoras publicam buscas por função e região e olham a sua experiência quando você se candidata. Para que encontrem você:
 
 1. **Marque as funções que você faz de verdade.** No seu perfil você pode escolher vários ofícios. Se opera som e também monta como stagehand, marque os dois. Se algo que você faz não está na lista, use o campo «Outro».
 2. **Conte sua experiência com detalhes.** No campo de experiência, coloque em que tipo de eventos trabalhou (corporativos, shows, festas, feiras), o que fazia em cada um e que equipamentos conhece. «Operei som em eventos corporativos de até 300 pessoas» diz muito mais do que «tenho experiência em som».

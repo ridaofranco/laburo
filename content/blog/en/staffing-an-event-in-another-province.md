@@ -39,7 +39,7 @@ If it's your first time in the city, at least one person from your team should a
 
 ## How to search for staff by province and city
 
-On LABURO the team builds the staff by filtering the pool by role, province and city, and each profile shows where the person lives and their experience. A few recommendations:
+On LABURO you post the search with the role, province and city, and the profile of each person who applies shows where they live and their experience. A few recommendations:
 
 1. **Start earlier than you would in your own city.** A provincial capital has more people than a small town, and you don't know in advance how many profiles you'll find for each role.
 2. **Look at nearby towns.** If the event is in a small town, there may be people a short distance away. Ask in the offer how they'd get there.
@@ -85,7 +85,7 @@ It's the day that matters most when the event is far away:
 
 ## How it's covered on LABURO
 
-1. **You enter the event with its roles** and ask LABURO for the team, which searches a pool of more than 1,200 profiles for people in that province and city.
+1. **You enter the event with its roles** and post the search: from the pool of more than 1,200 profiles, people in that province and city apply.
 2. **Each person receives the offer with the pay, the hours and what you cover** in travel and accommodation.
 3. **The person accepts it with one click** on their phone and is confirmed.
 

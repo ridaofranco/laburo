@@ -37,7 +37,7 @@ Si estás por primera vez en la ciudad, que al menos una persona de tu equipo ll
 
 ## Cómo buscar staff por provincia y ciudad
 
-En LABURO el equipo arma el staff filtrando el pool por rol, provincia y ciudad, y cada perfil muestra dónde vive la persona y su experiencia. Algunas recomendaciones:
+En LABURO publicás la búsqueda con el rol, la provincia y la ciudad, y el perfil de cada persona que se postula muestra dónde vive y su experiencia. Algunas recomendaciones:
 
 1. **Empezá antes que en tu ciudad.** En una capital provincial hay más gente que en una localidad chica, y no sabés de antemano cuántos perfiles vas a encontrar para cada rol.
 2. **Mirá las ciudades cercanas.** Si el evento es en una localidad chica, puede haber gente a poca distancia. Preguntá en la oferta cómo llegaría.
@@ -85,7 +85,7 @@ Es el día que más importa cuando el evento queda lejos:
 
 ## Cómo se cubre en LABURO
 
-1. **Cargás el evento con los roles** y le pedís el equipo a LABURO, que busca en un pool de más de 1.200 fichas a la gente de esa provincia y ciudad.
+1. **Cargás el evento con los roles** y publicás la búsqueda: del pool de más de 1.200 fichas se postula la gente de esa provincia y ciudad.
 2. **Cada persona recibe la oferta con el pago, el horario y lo que cubrís** de traslado y alojamiento.
 3. **La persona la acepta con un click** desde el teléfono y queda confirmada.
 

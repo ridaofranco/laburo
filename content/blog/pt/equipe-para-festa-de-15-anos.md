@@ -19,7 +19,7 @@ faqs:
   - q: "Como se organiza a saída dos menores?"
     a: "Combina-se antes com a família: quem busca cada menor, por qual porta e a que horas. A recepção pode usar a mesma lista da entrada para marcar quem saiu e com quem. O importante é que nenhum menor saia sozinho do salão se a família não autorizou."
   - q: "Como contrato equipe para uma festa de 15 anos no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra a festa com as funções que faltam. A equipe do LABURO monta o time com gente da base da sua região, e cada pessoa recebe uma proposta com o pagamento, o horário e as condições. Ela aceita com um clique pelo celular e fica confirmada. No dia do evento, a equipe registra entrada e saída pelo celular."
+    a: "Você cria a conta de produtora grátis e cadastra a festa com as funções que faltam. A busca é publicada, as pessoas da base da sua região se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe uma proposta com o pagamento, o horário e as condições. Ela aceita com um clique pelo celular e fica confirmada. No dia do evento, a equipe registra entrada e saída pelo celular."
 ---
 
 Uma festa de 15 anos se parece com um casamento na montagem, mas tem uma diferença que muda quase tudo: a maioria dos convidados é menor de idade. Isso define como se controla a porta, o que o bar serve e, sobretudo, como eles vão embora no final. Este guia passa por cada função e pelo que vale deixar combinado com o salão e com a família antes da data.
@@ -97,7 +97,7 @@ A conta por função está em [equipe para um casamento](/pt/blog/equipe-para-ca
 
 ## Como se cobre no LABURO
 
-No LABURO você cadastra a festa com as funções (Recepcionista, Garçom, Bartender, Chapelaria e Coordenador de convidados estão no catálogo) e a equipe do LABURO monta o time com sua base de mais de 1.200 perfis. Cada pessoa recebe uma proposta com o pagamento, o horário (incluindo o de encerramento) e as condições, onde vão a regra do bar e o procedimento de saída. A pessoa aceita com um clique pelo celular e fica confirmada. No dia do evento, a equipe registra entrada e saída pelo celular.
+No LABURO você cadastra a festa com as funções (Recepcionista, Garçom, Bartender, Chapelaria e Coordenador de convidados estão no catálogo), e a busca é publicada: as pessoas da base, que tem mais de 1.200 perfis, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe uma proposta com o pagamento, o horário (incluindo o de encerramento) e as condições, onde vão a regra do bar e o procedimento de saída. A pessoa aceita com um clique pelo celular e fica confirmada. No dia do evento, a equipe registra entrada e saída pelo celular.
 
 ## Fontes
 

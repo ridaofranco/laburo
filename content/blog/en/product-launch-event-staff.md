@@ -105,7 +105,7 @@ If the launch is inside a trade fair, add what's in [trade show booth staff](/en
 
 ## How it's covered on LABURO
 
-On LABURO you enter the launch with its roles (Registration staff, Hostess, Brand ambassador, Promo staff, Runner and sound, lighting and video technicians are in the catalogue) and ask LABURO for the team, which builds it from its pool of more than 1,200 profiles. Each person receives an offer with the pay, hours (including the rehearsal) and conditions, which is where the press rule goes. The person accepts it with one click on their phone and is confirmed. On the day, staff clock in and out from their phone, and you can save the people who did well to your favourites for the next launch.
+On LABURO you enter the launch with its roles (Registration staff, Hostess, Brand ambassador, Promo staff, Runner and sound, lighting and video technicians are in the catalogue) and post the search: people from the pool, which has more than 1,200 profiles, apply and you choose who to hire. Each person receives an offer with the pay, hours (including the rehearsal) and conditions, which is where the press rule goes. The person accepts it with one click on their phone and is confirmed. On the day, staff clock in and out from their phone, and you can save the people who did well to your favourites for the next launch.
 
 ## Planning an event in Argentina?
 

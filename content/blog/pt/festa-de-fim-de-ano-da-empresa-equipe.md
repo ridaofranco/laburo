@@ -102,7 +102,7 @@ O passo a passo para quando a desistência já aconteceu está em [o que fazer s
 
 ## Como se monta no LABURO
 
-No LABURO você cadastra o evento com o dimensionamento por função (garçons, bartenders, credenciamento, chapelaria, segurança de porta, técnica) e o time do LABURO monta a equipe com gente de uma base de mais de 1.200 perfis. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular, e o painel mostra quantos postos estão cobertos e quantos faltam. Quem já trabalhou com você pode ser marcado como favorito para ficar à mão quando precisar de uma substituição.
+No LABURO você cadastra o evento com o dimensionamento por função (garçons, bartenders, credenciamento, chapelaria, segurança de porta, técnica), e a busca é publicada: as pessoas da base, que tem mais de 1.200 perfis, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular, e o painel mostra quantos postos estão cobertos e quantos faltam. Quem já trabalhou com você pode ser marcado como favorito para ficar à mão quando precisar de uma substituição.
 
 ## Fontes
 

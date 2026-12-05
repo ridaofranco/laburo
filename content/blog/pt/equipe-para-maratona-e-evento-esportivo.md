@@ -19,7 +19,7 @@ faqs:
   - q: "Por que o guarda-volumes de uma corrida é diferente do de uma festa?"
     a: "Porque enche na hora antes da largada e esvazia de uma vez quando os corredores chegam, cansados e com frio. Além disso, as pessoas deixam mochilas e não só casacos. Organiza-se pelo número de peito e dimensiona-se pelo pico de retirada, não pelo de entrega."
   - q: "Como monto a equipe de um evento esportivo no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra a corrida ou o torneio com as funções. O time do LABURO coordena a equipe cadastrada e monta a equipe com gente da base da sua região; cada pessoa recebe a oferta com o pagamento e os horários, aceita pelo telefone e fica confirmada para aquela data."
+    a: "Você cria a conta de produtora grátis e cadastra a corrida ou o torneio com as funções. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e os horários, aceita pelo telefone e fica confirmada para aquela data."
 ---
 
 Uma maratona, uma corrida de rua ou um torneio têm algo que uma festa não tem: o evento acontece em vários lugares ao mesmo tempo e cada lugar tem seu próprio horário de pressão. A entrega de kits explode na véspera, o guarda-volumes uma hora antes da largada, a chegada quando entra o grosso dos corredores. Este texto organiza as funções, como calculá-las e o que decidir antes de convocar.
@@ -78,7 +78,7 @@ Se o evento é ao ar livre e longo, muitas coisas se parecem com as de [equipe p
 
 ## Como se monta no LABURO
 
-1. **Você cadastra o evento com as funções por estação** e o LABURO monta a equipe com gente de uma base de mais de 1.200 fichas.
+1. **Você cadastra o evento com as funções por estação**, e a busca é publicada: as pessoas da base, que tem mais de 1.200 fichas, se candidatam e a produtora que publicou escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento e os horários** da sua estação, incluindo o da desmontagem.
 3. **A pessoa aceita pelo telefone** e fica confirmada para aquela data.
 

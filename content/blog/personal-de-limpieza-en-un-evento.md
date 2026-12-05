@@ -92,7 +92,7 @@ Si es tu primera fecha, [tu primer día trabajando en un evento](/blog/primer-di
 
 En LABURO, **Personal de limpieza**, **Mantenimiento** y **Sanitarios** son roles del catálogo, dentro de limpieza y mantenimiento.
 
-1. **Cargás el evento con la dotación** y le pedís el equipo a LABURO, que lo arma con gente de un pool de más de 1.200 fichas.
+1. **Cargás el evento con la dotación** y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar.
 2. **Cada persona recibe la oferta con el pago y los horarios,** incluido el de cierre.
 3. **La persona la acepta con un click** desde el teléfono.
 

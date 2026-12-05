@@ -19,7 +19,7 @@ faqs:
   - q: "O que diz a lei sobre concursos de bebida num evento?"
     a: "Na Argentina, o artigo 7 da Lei 24.788 proíbe em todo o território nacional concursos, torneios ou eventos que exijam ingerir bebidas alcoólicas desvirtuando a degustação. Uma degustação é provar e conhecer um produto, não ver quem bebe mais. Se pedirem que você monte algo assim, avise e não faça."
   - q: "Como consigo trabalho de sommelier em eventos com o LABURO?"
-    a: "Você se cadastra grátis subindo seu currículo, marca Sommelier e, se também faz, Garçom ou Bartender, e preenche sua região e disponibilidade. Você entra na base de mais de 1.200 candidatos. Quando um evento pede essa função na sua região, a equipe do LABURO manda uma proposta com datas, horários e pagamento, e você aceita ou não pelo celular."
+    a: "Você se cadastra grátis subindo seu currículo, marca Sommelier e, se também faz, Garçom ou Bartender, e preenche sua região e disponibilidade. Você entra na base de mais de 1.200 candidatos. Quando uma produtora publica uma busca dessa função na sua região, você se candidata pelo seu perfil e, se ela escolher você, chega a proposta com datas, horários e pagamento, que você aceita ou não pelo celular."
 ---
 
 Num evento o vinho não é escolhido mesa por mesa: alguém escolheu antes, ele vem em caixas e precisa sair bem servido em centenas de taças no mesmo momento. Aí entra o sommelier. Este guia é para quem entende de vinhos e quer trabalhar em eventos: que formatos você vai encontrar, o que muda em relação a um restaurante, o que diz a lei e como montar o perfil para receber datas.
@@ -87,7 +87,7 @@ A mesma lei proíbe beber álcool dentro dos estádios durante atividades de mas
 3. **Conte no texto livre** o que você fez: jantares com harmonização, degustações, estandes de vinícola, para quanta gente. Se tem formação, cite exatamente como consta no seu certificado.
 4. **Marque sua região e sua disponibilidade.**
 
-Quando um evento pede um sommelier na sua região, a equipe do LABURO monta o time com a base e chega a você uma proposta com a função, as datas, os horários e o pagamento. Você aceita ou não pelo celular. Há mais de 1.200 candidatos, e o que diferencia você é um perfil completo.
+Quando uma produtora publica uma busca de um sommelier na sua região, você se candidata pelo seu perfil e, se ela escolher você, chega a você uma proposta com a função, as datas, os horários e o pagamento. Você aceita ou não pelo celular. Há mais de 1.200 candidatos, e o que diferencia você é um perfil completo.
 
 ## Fontes
 

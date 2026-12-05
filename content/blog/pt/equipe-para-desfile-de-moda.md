@@ -19,7 +19,7 @@ faqs:
   - q: "Que perfil procuro para o credenciamento e a recepção de um desfile?"
     a: "Gente caprichosa, rápida com a lista e capaz de dizer não com gentileza, porque num desfile sempre aparece alguém que não está na lista. Precisam conhecer os lugares, saber a quem chamar se houver um problema com um convidado e não perder o ritmo quando todo mundo chega junto. A presença importa, mas o critério importa mais."
   - q: "Como monto a equipe de um desfile com o LABURO?"
-    a: "Você cria a conta grátis como produtora, agência ou marca e cadastra o evento com as funções de que precisa (por exemplo Credenciador(a), Chapelaria, Recepcionista de eventos, Runner ou Assistente de produção). O time do LABURO monta a equipe com gente da sua base de mais de 1.200 candidatos. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo telefone."
+    a: "Você cria a conta grátis como produtora, agência ou marca e cadastra o evento com as funções de que precisa (por exemplo Credenciador(a), Chapelaria, Recepcionista de eventos, Runner ou Assistente de produção). A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo telefone."
 ---
 
 Um desfile dura vinte minutos de passarela e doze horas de trabalho. O que o público vê é a saída dos looks na hora, uma entrada sem filas e um lugar organizado. O que não vê é a gente que sustenta isso desde a manhã: no backstage, na porta e entre os convidados. Este texto é para produtoras, agências e marcas que precisam montar a equipe operacional de um desfile ou de um evento de moda.

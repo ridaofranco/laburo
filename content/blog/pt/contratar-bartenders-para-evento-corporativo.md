@@ -19,7 +19,7 @@ faqs:
   - q: "O que preciso combinar com os bartenders antes do evento?"
     a: "Função, horário de chegada e de saída, pagamento, roupa, carta e quem fornece cada coisa: bebidas, gelo, copos, balcão, ferramentas e descartáveis. Também a quem se avisa se faltar algo durante o serviço. Tudo por escrito antes de a pessoa aceitar."
   - q: "Como contrato bartenders no LABURO?"
-    a: "Você cria a conta de produtora de graça, cadastra o evento e declara a quantidade de pessoas por função, por exemplo bartenders e auxiliares de bar separados. A equipe cadastrada é coordenada pelo time do LABURO: você conta que bar precisa e eles montam o time com gente da sua região. Cada pessoa recebe a proposta com pagamento e horários e aceita com um clique pelo celular."
+    a: "Você cria a conta de produtora de graça, cadastra o evento e declara a quantidade de pessoas por função, por exemplo bartenders e auxiliares de bar separados. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a proposta com pagamento e horários e aceita com um clique pelo celular."
 ---
 
 Num evento de empresa, o bar é o lugar onde os convidados fazem fila sem que ninguém tenha pedido. Se trava, é a primeira coisa que se comenta. Este guia é para quem contrata (produtoras, agências, áreas de marketing ou de recursos humanos): que perfil pedir, como calcular quantos bares e bartenders, o que perguntar antes e o que cada parte precisa fornecer.
@@ -100,7 +100,7 @@ No LABURO, Bartender e Auxiliar de bar são funções diferentes dentro de Bar e
 
 1. **Você cria a conta de produtora** de graça.
 2. **Cadastra o evento e declara a quantidade por função:** quantos bartenders e quantos auxiliares de bar. O painel mostra quantas vagas estão preenchidas e quantas faltam.
-3. **Pede o bar ao LABURO,** e o time monta a equipe com gente de uma base de mais de 1.200 perfis.
+3. **Publica a busca do bar** e se candidatam as pessoas de uma base de mais de 1.200 perfis.
 4. **Cada pessoa recebe a proposta com pagamento, horários e o que precisa levar.** A pessoa aceita com um clique pelo celular.
 
 Se o bar faz parte de uma equipe maior, o panorama completo está em [as funções da equipe de um evento](/pt/blog/funcoes-da-equipe-de-um-evento).

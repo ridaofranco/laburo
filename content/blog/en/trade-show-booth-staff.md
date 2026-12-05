@@ -86,7 +86,7 @@ Every trade show has its own exhibitor rules, and it's not safe to assume they'r
 
 ## How the team is built on LABURO
 
-On LABURO you enter the booth with its roles and ask LABURO for the team, which builds it from a pool of more than 1,200 profiles and leaves out anyone already assigned to a clashing event, which is useful when the show coincides with other dates in the season. Each person receives an offer with the pay, hours and conditions (call time, dress code, tasks), and accepts it with one click on their phone.
+On LABURO you enter the booth with its roles and post the search: people from a pool of more than 1,200 profiles apply and you choose who to hire, and it is worth confirming that nobody is assigned to a clashing event, which matters when the show coincides with other dates in the season. Each person receives an offer with the pay, hours and conditions (call time, dress code, tasks), and accepts it with one click on their phone.
 
 ## Sources
 

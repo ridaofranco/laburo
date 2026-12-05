@@ -19,7 +19,7 @@ faqs:
   - q: "Quais são os erros mais comuns num briefing de ativação?"
     a: "Mandar a apresentação da campanha em vez de um briefing operacional, não definir uma métrica, esquecer as pausas, não dizer quem fornece o uniforme, não deixar um contato para incidentes e não explicar como o dia é fechado. Outro erro frequente é não esclarecer o que não se pode prometer: o que a promotora diz em nome da marca pode acabar obrigando a marca."
   - q: "Como convoco promotoras para uma ativação no LABURO?"
-    a: "Você cria a conta de produtora de graça, cadastra o evento com a quantidade de pessoas por função (por exemplo, promotoras, sampling ou brand ambassador) e passa o pedido para a equipe do LABURO, que coordena a equipe cadastrada e monta o time com gente da sua região. Cada pessoa recebe a proposta com o valor, a data, o local e as condições, e aceita com um clique pelo celular."
+    a: "Você cria a conta de produtora de graça, cadastra o evento com a quantidade de pessoas por função (por exemplo, promotoras, sampling ou brand ambassador) e publica a busca: as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a proposta com o valor, a data, o local e as condições, e aceita com um clique pelo celular."
 ---
 
 Numa ativação de marca, durante aquelas horas, a marca é a promotora. O que ela diz e como resolve um imprevisto depende de algo que se monta antes: o briefing. Este guia é para agências, marcas e produtoras que contratam promotoras: o que o briefing precisa ter, um modelo para copiar e os erros que mais se repetem.
@@ -108,7 +108,7 @@ Para escolher para quem mandar o briefing, veja [o que olhar antes de contratar 
 No LABURO, Promotor/a, Sampling / degustação, Azafata / Edecán (recepcionista de eventos) e Brand ambassador são funções separadas do catálogo, dentro de Atendimento e experiência.
 
 1. **Você cadastra o evento** com data, local e a quantidade de pessoas por função. O painel mostra quantas vagas estão preenchidas e quantas faltam.
-2. **Você pede a equipe ao LABURO,** que monta o time com gente de uma base de mais de 1.200 perfis.
+2. **Você publica a busca** e se candidatam as pessoas de uma base de mais de 1.200 perfis.
 3. **Cada pessoa recebe a proposta** com o valor, a data, o local e as condições. No campo de condições vai o operacional do briefing: horários, pausas, tarefas e uniforme.
 4. **A pessoa aceita com um clique** pelo celular, e antes do turno recebe um lembrete.
 5. **Depois,** você marca como favoritas as que renderam bem, com uma nota privada, para a próxima data.

@@ -19,7 +19,7 @@ faqs:
   - q: "Como se organiza a separação de resíduos num evento?"
     a: "Com pontos de resíduos sinalizados e um recipiente por tipo, colocados onde o lixo é gerado (bares, comida, entrada). As regras sobre o que se separa e como se entrega dependem do município e do salão, então convém consultá-las antes da montagem."
   - q: "Como contrato equipe de limpeza no LABURO?"
-    a: "Você cria a conta grátis de produtora e cadastra o evento com a função Equipe de limpeza. Pede a equipe ao LABURO, que coordena a equipe cadastrada e a monta com gente da sua região. Cada pessoa recebe a oferta com o pagamento e os horários e aceita com um clique pelo celular. Se você procura uma empresa de limpeza ou banheiros químicos, no diretório de serviços filtra fornecedores por categoria e província."
+    a: "Você cria a conta grátis de produtora e cadastra o evento com a função Equipe de limpeza. Publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita com um clique pelo celular. Se você procura uma empresa de limpeza ou banheiros químicos, no diretório de serviços filtra fornecedores por categoria e província."
 ---
 
 A limpeza é o posto que ninguém olha quando funciona e todo mundo nota quando falha: um banheiro sem papel na hora do brinde, um bar grudento, um saco estourado no corredor. Este guia é para quem contrata e para quem trabalha nisso: o que acontece antes, durante e depois, quais são os pontos críticos e como calcular a equipe sem inventar uma regra.
@@ -92,7 +92,7 @@ Se é a sua primeira data, [primeiro dia trabalhando em um evento](/pt/blog/prim
 
 No LABURO, **Equipe de limpeza**, **Manutenção** e **Sanitários** são funções do catálogo, dentro de limpeza e manutenção.
 
-1. **Você cadastra o evento com o dimensionamento** e pede a equipe ao LABURO, que a monta com gente de uma base de mais de 1.200 perfis.
+1. **Você cadastra o evento com o dimensionamento** e publica a busca: as pessoas da base, que tem mais de 1.200 perfis, se candidatam e você escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento e os horários,** incluindo o de fechamento.
 3. **A pessoa aceita com um clique** pelo celular.
 

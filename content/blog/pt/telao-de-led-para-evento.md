@@ -19,7 +19,7 @@ faqs:
   - q: "Preciso de um operador para o telão de LED?"
     a: "Sim, se o conteúdo muda durante o evento. Alguém precisa estar no controle de vídeo para soltar os vídeos, as vinhetas, a câmera ao vivo ou a apresentação do palestrante no momento certo. Em eventos pequenos com um loop fixo pode bastar o técnico do fornecedor; em shows, congressos com vários palestrantes ou transmissões, é preciso um operador de vídeo ou switcher."
   - q: "Como monto a equipe técnica de vídeo no LABURO?"
-    a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Técnico de vídeo/LED, a região e os horários. O time do LABURO monta a equipe com gente da sua base de mais de 1.200 candidatos e cada pessoa aceita a oferta pelo celular. Os fornecedores de telões você encontra no diretório de serviços e pede orçamento por formulário."
+    a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Técnico de vídeo/LED, a região e os horários. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida aceita a oferta pelo celular. Os fornecedores de telões você encontra no diretório de serviços e pede orçamento por formulário."
 ---
 
 O telão é o que todo o público olha ao mesmo tempo. Se a imagem fica lavada pelo sol, se o vídeo chega cortado ou se a apresentação do palestrante não aparece quando ele sobe ao palco, todo mundo vê o erro. Este guia é para produtoras, empresas e organizadores que vão colocar telões num show, num congresso, num lançamento ou num festival: quando vale o LED, que dados passar ao fornecedor, como se monta, de onde sai a energia e quem opera.

@@ -84,7 +84,7 @@ Se você está montando a recepção de um evento corporativo ou de um congresso
 - **Defina um canal para as mudanças** e uma pessoa que decida.
 - **Peça o idioma de que precisa** se tiver convidados de fora.
 
-No LABURO, Host / Anfitrião, Recepcionista e Recepcionista de eventos são funções do catálogo, dentro de atendimento e experiência. Você as cadastra no seu evento e o time do LABURO monta a recepção com gente de uma base de mais de 1.200 perfis. Cada pessoa recebe a oferta com o pagamento e os horários e aceita com um clique pelo celular.
+No LABURO, Host / Anfitrião, Recepcionista e Recepcionista de eventos são funções do catálogo, dentro de atendimento e experiência. Você as cadastra no seu evento, e a busca é publicada: as pessoas da base, que tem mais de 1.200 perfis, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita com um clique pelo celular.
 
 ## Procura trabalho em eventos na Argentina?
 

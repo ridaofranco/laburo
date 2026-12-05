@@ -19,7 +19,7 @@ faqs:
   - q: "O que pedem para trabalhar de maître num casamento ou num jantar de gala?"
     a: "Experiência comprovada em serviço de eventos, saber ler um mapa de mesas e um roteiro minuto a minuto, e conduzir um grupo de garçons que muitas vezes você não conhece. Também pedem apresentação cuidada e que você chegue antes da sua equipe para percorrer o salão. Se há cardápio com restrições (celíacos, vegetarianos), é você quem controla que cada prato chegue à mesa certa."
   - q: "Como consigo trabalho de maître em eventos com o LABURO?"
-    a: "Você se cadastra grátis subindo seu currículo, marca Maître e também Garçom se continua fazendo, e preenche sua região e disponibilidade. Você entra na base de mais de 1.200 candidatos. Quando um evento pede essa função na sua região, a equipe do LABURO manda uma proposta com datas, horários e pagamento, e você aceita ou não pelo celular."
+    a: "Você se cadastra grátis subindo seu currículo, marca Maître e também Garçom se continua fazendo, e preenche sua região e disponibilidade. Você entra na base de mais de 1.200 candidatos. Quando uma produtora publica uma busca dessa função na sua região, você se candidata pelo seu perfil e, se ela escolher você, chega a proposta com datas, horários e pagamento, que você aceita ou não pelo celular."
 ---
 
 Num casamento ou num jantar de gala, o convidado vê garçons que entram e saem em sincronia, pratos que chegam quentes a todas as mesas ao mesmo tempo e um brinde que começa justo quando todos estão com a taça cheia. Por trás disso há uma pessoa que marca o ritmo: o maître ou chefe de salão. Este guia é para quem trabalha em eventos e quer chegar a essa função: o que coordena, como se chega lá vindo de garçom e como colocá-la no seu perfil.
@@ -87,7 +87,7 @@ Antes de confirmar uma data como maître, pergunte o que não estiver na propost
 3. **Conte no texto livre** que tipo de eventos conduziu (casamentos, galas, jantares de empresa), para quantos convidados e com quantos garçons sob sua responsabilidade. Se você ainda não foi maître mas já foi referência de setor, diga isso.
 4. **Marque sua região e sua disponibilidade.**
 
-Quando um evento pede um maître na sua região, a equipe do LABURO monta o time com a base e chega a você uma proposta com a função, as datas, os horários e o pagamento. Você aceita ou não pelo celular. Há mais de 1.200 candidatos, então o que diferencia você é um perfil claro sobre o que você já fez.
+Quando uma produtora publica uma busca de um maître na sua região, você se candidata pelo seu perfil e, se ela escolher você, chega a você uma proposta com a função, as datas, os horários e o pagamento. Você aceita ou não pelo celular. Há mais de 1.200 candidatos, então o que diferencia você é um perfil claro sobre o que você já fez.
 
 ## Procura trabalho em eventos na Argentina?
 

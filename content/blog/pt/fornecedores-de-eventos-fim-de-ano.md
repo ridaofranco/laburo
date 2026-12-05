@@ -43,7 +43,7 @@ Na alta temporada, quem falha não é o equipamento técnico: são as pessoas. A
 - **Tenha um substituto pensado para cada posto-chave,** não para todos: o técnico principal, o chefe de cozinha, a pessoa que comanda a estrutura.
 - **Revise o equipamento físico** antes da primeira data: cabos, luzes, louça, tendas, baterias e cartões de memória. O que quebra em dezembro se conserta em janeiro.
 
-Se você precisa somar pessoal para técnica, montagem ou buffet, no LABURO há uma base de mais de 1.200 perfis, e o time do LABURO monta a equipe; o método para reservar gente com tempo está em [reservar equipe para dezembro](/pt/blog/reservar-equipe-para-dezembro).
+Se você precisa somar pessoal para técnica, montagem ou buffet, no LABURO há uma base de mais de 1.200 perfis: você publica a busca e se candidata quem faz esse trabalho; o método para reservar gente com tempo está em [reservar equipe para dezembro](/pt/blog/reservar-equipe-para-dezembro).
 
 ## As condições, escritas antes de cotar
 

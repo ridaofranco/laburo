@@ -92,7 +92,7 @@ En [servicios de LABURO](/servicios) podés buscar proveedores de sonido y técn
 
 En LABURO, Traductor/a / intérprete es uno de los roles del catálogo, dentro de otros perfiles, junto con coordinación de voluntarios, community manager en vivo y locución.
 
-1. **Cargás el evento con el rol** y le pedís a LABURO que te arme el equipo con gente de un pool de más de 1.200 fichas.
+1. **Cargás el evento con el rol** y publicás la búsqueda, a la que se postula la gente de un pool de más de 1.200 fichas.
 2. **Cada persona recibe la oferta con el pago y los horarios,** aclarando en la descripción si es simultánea, consecutiva, traducción escrita o acompañamiento, y en qué idiomas.
 3. **La persona la acepta** desde el teléfono y queda confirmada para ese evento.
 

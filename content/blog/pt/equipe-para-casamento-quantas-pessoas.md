@@ -19,7 +19,7 @@ faqs:
   - q: "O que preciso perguntar ao salão e ao buffet antes de contratar equipe?"
     a: "Que pessoal incluem, em que horário, com que uniforme e quem coordena. Também quem limpa antes, durante e depois, quem atende o bar e se há chapelaria. Com isso por escrito você sabe que funções faltam e não duplica nenhuma."
   - q: "Como contrato equipe para um casamento no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra o casamento com as funções que faltam. O time do LABURO, que coordena a equipe cadastrada, monta a equipe com gente da base da sua região, e cada pessoa recebe uma proposta com o pagamento, o horário e as condições. Ela aceita com um clique pelo telefone e fica confirmada para aquele evento."
+    a: "Você cria a conta de produtora grátis e cadastra o casamento com as funções que faltam. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe uma proposta com o pagamento, o horário e as condições. Ela aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
 Um casamento é um evento longo, com momentos muito marcados (chegada, jantar, brinde, pista, saída) e com vários fornecedores que já trazem gente própria. Por isso o erro mais comum não é faltar pessoal, mas sobrar de um lado e faltar do outro. Este texto repassa as funções, como calcular cada uma e o que perguntar antes para não pagar duas vezes a mesma coisa.
@@ -99,7 +99,7 @@ O que não está escrito se discute no dia do evento. E tenha um plano se algué
 
 ## Como se resolve no LABURO
 
-No LABURO você cadastra o casamento com as funções e conta ao time do LABURO do que precisa: com a base, ele monta a equipe da sua região. Cada pessoa recebe uma proposta com a função, a data, o local, o pagamento e um campo de condições onde vão o horário, as tarefas e a roupa. A pessoa aceita com um clique pelo telefone e fica confirmada. No dia do evento a equipe marca entrada e saída pelo celular, assim no final você sabe quem esteve e em que horário.
+No LABURO você cadastra o casamento com as funções e publica a busca: as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe uma proposta com a função, a data, o local, o pagamento e um campo de condições onde vão o horário, as tarefas e a roupa. A pessoa aceita com um clique pelo telefone e fica confirmada. No dia do evento a equipe marca entrada e saída pelo celular, assim no final você sabe quem esteve e em que horário.
 
 ## Vai fazer um evento na Argentina?
 

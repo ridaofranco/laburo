@@ -37,7 +37,7 @@ Se sei per la prima volta in quella città, che almeno una persona della tua squ
 
 ## Come cercare staff per provincia e città
 
-Su LABURO il team forma lo staff filtrando il pool per ruolo, provincia e città, e ogni profilo mostra dove vive la persona e la sua esperienza. Alcuni consigli:
+Su LABURO pubblichi la ricerca con il ruolo, la provincia e la città, e il profilo di ogni persona che si candida mostra dove vive e la sua esperienza. Alcuni consigli:
 
 1. **Parti prima che nella tua città.** In un capoluogo di provincia c'è più gente che in una piccola località, e non sai in anticipo quanti profili troverai per ogni ruolo.
 2. **Guarda le città vicine.** Se l'evento è in una località piccola, potrebbe esserci gente a poca distanza. Chiedi nell'offerta come arriverebbe.

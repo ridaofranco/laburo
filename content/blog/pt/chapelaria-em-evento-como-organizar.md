@@ -19,7 +19,7 @@ faqs:
   - q: "Que coisas não se recebem numa chapelaria?"
     a: "O habitual é não receber objetos de valor: dinheiro, documentos, celulares, notebooks, joias ou chaves soltas. Quem define é quem organiza o evento, e isso precisa estar escrito num cartaz visível antes de a pessoa chegar ao balcão, para que ninguém discuta na fila."
   - q: "Como contrato pessoal de chapelaria no LABURO?"
-    a: "Você cria a conta grátis e cadastra o evento com os postos de chapelaria. Pede a equipe ao LABURO, que coordena a equipe cadastrada e a monta com gente da sua região. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular e fica confirmada para aquele evento."
+    a: "Você cria a conta grátis e cadastra o evento com os postos de chapelaria. Publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular e fica confirmada para aquele evento."
 ---
 
 A chapelaria parece o posto mais simples de um evento até que, na saída, todo mundo quer o casaco ao mesmo tempo. Este guia explica como ela se organiza, como calcular quanta gente é preciso e o que fazer quando algo se perde. No final há uma seção para quem trabalha nisso.
@@ -91,7 +91,7 @@ Convém ter o procedimento decidido antes:
 
 No LABURO, Chapelaria é uma das funções do catálogo, dentro de acesso e credenciamento.
 
-1. **Você cadastra o evento com o dimensionamento** e o LABURO monta a equipe com gente de uma base de mais de 1.200 perfis.
+1. **Você cadastra o evento com o dimensionamento**, e a busca é publicada: as pessoas da base, que tem mais de 1.200 perfis, se candidatam e a produtora que publicou escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento e os horários,** incluindo o de fechamento, que na chapelaria é dos mais tardios.
 3. **A pessoa aceita com um clique** pelo celular e fica confirmada para aquele evento.
 

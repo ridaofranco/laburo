@@ -19,7 +19,7 @@ faqs:
   - q: "O que acontece se quebrarem taças ou pratos durante o evento?"
     a: "Num evento sempre quebra alguma coisa, então o importante é saber antes como isso é cobrado. Pergunte ao fornecedor quanto custa a reposição de cada peça, se há sinal ou caução e como as quebras são contadas na retirada. Se a contagem for feita com alguém da sua equipe presente, depois não há discussão."
   - q: "Onde encontro fornecedores de louças e toalhas no LABURO?"
-    a: "No diretório de fornecedores do LABURO você filtra pela categoria de louças e toalhas, vê a ficha de cada fornecedor e pede orçamento pelo formulário da página dele. Se também precisar de garçons ou ajudantes de cozinha para um evento na Argentina, a equipe do LABURO monta o time."
+    a: "No diretório de fornecedores do LABURO você filtra pela categoria de louças e toalhas, vê a ficha de cada fornecedor e pede orçamento pelo formulário da página dele. Se também precisar de garçons ou ajudantes de cozinha para um evento na Argentina, você publica a busca no LABURO e as pessoas da base se candidatam."
 ---
 
 Louças e toalhas passam despercebidas quando estão certas e chamam muita atenção quando falham. Se no meio do coquetel acabam as taças limpas, se as toalhas não chegam ao chão em mesas que são vistas de todos os lados ou se a sobremesa sai sem colherzinha, o convidado percebe mesmo sem saber por quê. Este guia é para produtoras, empresas e organizadores que precisam alugar louças, taças e toalhas para um evento: que dados passar, o que perguntar e no que reparar ao comparar orçamentos.
@@ -73,4 +73,4 @@ Se algo do pedido é importante para você, como toalhas de uma cor específica 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de louças e toalhas e pede orçamento a cada um, e a equipe do LABURO monta o time do evento, com garçons e ajudantes de cozinha, com gente da sua base de mais de 1.100 candidatos. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20lou%C3%A7as%20e%20toalhas%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de louças e toalhas e pede orçamento a cada um. Para o time do evento, com garçons e ajudantes de cozinha, você publica a busca e se candidatam as pessoas da base, que tem mais de 1.100 candidatos. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20lou%C3%A7as%20e%20toalhas%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).

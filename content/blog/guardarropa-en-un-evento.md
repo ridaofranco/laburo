@@ -101,4 +101,4 @@ Si estás armando la puerta completa, mirá [personal de control de accesos y ac
 
 ## Empezá a armar tu equipo
 
-Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento, le contás a LABURO qué te falta y te arma el equipo.
+Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento, publicás la búsqueda de lo que te falta y se postula la gente del pool.

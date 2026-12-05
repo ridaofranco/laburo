@@ -19,7 +19,7 @@ faqs:
   - q: "Como organizo os turnos se o shopping abre muitas horas?"
     a: "Divida o dia em turnos e não peça à mesma pessoa que cubra da abertura ao fechamento. Sobreponha as rendições alguns minutos para que quem entra receba o estande, o material e as novidades de quem sai, e deixe as pausas escritas para que o espaço nunca fique vazio."
   - q: "Como convoco equipe para uma ativação em shopping no LABURO?"
-    a: "Você cria a conta grátis e cadastra a ativação com as funções (Promotor(a), Sampling / degustação, Montagem e desmontagem). A equipe cadastrada é coordenada pelo time do LABURO, que monta a equipe com gente da sua cidade; cada pessoa recebe a oferta com o pagamento e o horário do seu turno, aceita com um clique pelo telefone e fica confirmada."
+    a: "Você cria a conta grátis e cadastra a ativação com as funções (Promotor(a), Sampling / degustação, Montagem e desmontagem). Você publica a busca, as pessoas da base da sua cidade se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e o horário do seu turno, aceita com um clique pelo telefone e fica confirmada."
 ---
 
 Uma ativação num shopping parece fácil de produzir: o público já está ali, há luz, há teto e há segurança. Mas o centro comercial tem seus próprios horários e suas próprias regras, e a equipe trabalha jornadas longas em pé num corredor. Este texto repassa de que gente você precisa, como se monta o estande e como se organizam os turnos para que o último dia pareça igual ao primeiro.
@@ -84,7 +84,7 @@ O passo a passo da escala está em [como organizar os turnos e horários da equi
 
 No LABURO, Promotor(a), Sampling / degustação e Montagem e desmontagem são funções do catálogo.
 
-1. **Você cadastra a ativação com as funções** e pede a equipe ao time do LABURO, que a monta com gente de uma base de mais de 1.200 fichas.
+1. **Você cadastra a ativação com as funções** e publica a busca: as pessoas da base, que tem mais de 1.200 fichas, se candidatam e você escolhe quem contratar.
 2. **Cada pessoa recebe a oferta com o pagamento e o horário do seu turno,** incluindo a montagem fora do horário.
 3. **A pessoa aceita com um clique** pelo telefone e fica confirmada.
 4. **Você salva nos favoritos** quem funcionou bem, para a próxima ativação.

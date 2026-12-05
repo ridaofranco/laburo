@@ -19,7 +19,7 @@ faqs:
   - q: "Qual é a diferença entre coordenador e responsável de setor?"
     a: "O responsável cuida de um setor só (um bar, uma porta, um grupo de promotoras) e trabalha dentro dele. O coordenador fica acima dos responsáveis, olha o evento inteiro e fala com a produção. Em equipes pequenas o coordenador é o único degrau; em equipes grandes a cadeia tem os dois."
   - q: "Há coordenadores no LABURO?"
-    a: "Sim. No catálogo de funções estão Coordenador/a de logística, Coordenador/a de convidados e Coordenador/a de voluntários, além de Produtor/a de campo e Stage manager. Você inclui essas funções na equipe do seu evento e o time do LABURO propõe gente da base para cobri-las. Cada pessoa recebe a proposta com o pagamento, o horário e as condições, como em qualquer outra função."
+    a: "Sim. No catálogo de funções estão Coordenador/a de logística, Coordenador/a de convidados e Coordenador/a de voluntários, além de Produtor/a de campo e Stage manager. Você inclui essas funções na equipe do seu evento e publica a busca para que se candidatem as pessoas da base que fazem esse trabalho. Cada pessoa recebe a proposta com o pagamento, o horário e as condições, como em qualquer outra função."
 ---
 
 Chega um momento em que o evento não cabe mais na sua cabeça. Você está com o cliente, chamam do palco, falta gelo num bar e alguém da porta pergunta se pode sair para comer. Se tudo isso passa por você, a equipe fica sem ninguém no comando justo quando mais precisa. Para isso existe o coordenador ou coordenadora de equipe. Este guia explica o que essa pessoa faz, os sinais de que o seu evento precisa dela e como montar a cadeia de comando para funcionar.
@@ -86,7 +86,7 @@ Um coordenador sem informação é só mais uma pessoa da equipe. Antes do event
 
 ## Como se cobre no LABURO
 
-No catálogo do LABURO há três funções de coordenação: **Coordenador/a de logística**, **Coordenador/a de convidados** e **Coordenador/a de voluntários** e, acima, na produção, **Produtor/a de campo** e **Stage manager**. Você pede essas funções ao cadastrar o seu evento, e o time do LABURO, que coordena a equipe cadastrada, procura quem tenha experiência na sua região. A pessoa recebe a proposta com o pagamento, o horário de convocação e as condições, aceita pelo celular e fica confirmada para aquele evento.
+No catálogo do LABURO há três funções de coordenação: **Coordenador/a de logística**, **Coordenador/a de convidados** e **Coordenador/a de voluntários** e, acima, na produção, **Produtor/a de campo** e **Stage manager**. Você pede essas funções ao cadastrar o seu evento e publicar a busca, e entre quem se candidata escolhe quem tenha experiência na sua região. A pessoa recebe a proposta com o pagamento, o horário de convocação e as condições, aceita pelo celular e fica confirmada para aquele evento.
 
 Se você avaliou bem alguém da sua equipe várias vezes e tem essa pessoa nos Favoritos, ela também é uma boa candidata para começar como responsável de setor.
 

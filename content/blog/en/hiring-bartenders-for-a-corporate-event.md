@@ -100,7 +100,7 @@ On LABURO, Bartender and Barback are separate roles within the bar and catering 
 
 1. **Production companies create a free account.**
 2. **They load the event and set headcount per role:** how many bartenders and how many barbacks. The board shows how many places are filled and how many are missing.
-3. **They ask LABURO for the bar team,** and the team builds it with people from a pool of more than 1,200 profiles.
+3. **They post the search for the bar team** and people from a pool of more than 1,200 profiles apply.
 4. **Each person gets the offer with pay, hours and what to bring.** They accept it with one click from their phone.
 
 ## Sources

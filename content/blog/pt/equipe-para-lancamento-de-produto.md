@@ -19,7 +19,7 @@ faqs:
   - q: "Para que serve o ensaio prévio de um lançamento?"
     a: "Para que cada função saiba onde fica, o que faz em cada momento do cronograma e a quem responde. No ensaio se testam as mudanças de técnica, as entradas dos palestrantes e a apresentação do produto. O que não se ensaia se improvisa com a imprensa olhando."
   - q: "Como contrato equipe para um lançamento no LABURO?"
-    a: "Você cria a conta de produtora grátis e cadastra o lançamento com as funções. A equipe cadastrada é coordenada pelo time do LABURO, que monta a equipe com gente da sua região; cada pessoa recebe uma proposta com o pagamento, o horário e as condições, incluindo o horário do ensaio, aceita com um clique pelo telefone e fica confirmada."
+    a: "Você cria a conta de produtora grátis e cadastra o lançamento com as funções. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe uma proposta com o pagamento, o horário e as condições, incluindo o horário do ensaio, aceita com um clique pelo telefone e fica confirmada."
 ---
 
 Um lançamento de produto dura pouco e tem muita gente olhando: imprensa, convidados da marca, às vezes criadores de conteúdo transmitindo. Não há segunda tomada. Por isso a equipe de um lançamento se monta de um jeito diferente da de uma festa: menos gente servindo e mais gente que precisa saber exatamente o que dizer, onde ficar e a quem encaminhar. Este texto repassa cada função, o briefing e o ensaio.
@@ -105,7 +105,7 @@ Se o lançamento é dentro de uma feira, some o que está em [equipe para estand
 
 ## Como se resolve no LABURO
 
-No LABURO você cadastra o lançamento com as funções (Credenciador(a), Recepcionista de eventos, Brand ambassador, Promotor(a), Runner e os técnicos de som, luz e vídeo estão no catálogo) e pede a equipe ao time do LABURO, que a monta com gente da sua base de mais de 1.200 fichas. Cada pessoa recebe uma proposta com o pagamento, o horário (incluindo o do ensaio) e as condições, onde vai a regra de imprensa. A pessoa aceita com um clique pelo telefone e fica confirmada. No dia do evento a equipe marca entrada e saída pelo celular, e quem trabalhou bem você pode salvar nos favoritos para o próximo lançamento.
+No LABURO você cadastra o lançamento com as funções (Credenciador(a), Recepcionista de eventos, Brand ambassador, Promotor(a), Runner e os técnicos de som, luz e vídeo estão no catálogo) e publica a busca: as pessoas da base, que tem mais de 1.200 fichas, se candidatam e você escolhe quem contratar. Cada pessoa recebe uma proposta com o pagamento, o horário (incluindo o do ensaio) e as condições, onde vai a regra de imprensa. A pessoa aceita com um clique pelo telefone e fica confirmada. No dia do evento a equipe marca entrada e saída pelo celular, e quem trabalhou bem você pode salvar nos favoritos para o próximo lançamento.
 
 ## Vai fazer um evento na Argentina?
 

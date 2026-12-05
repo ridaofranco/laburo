@@ -67,4 +67,4 @@ Peça a data de nascimento ao convocar, não suponha. Se alguém tem menos de 18
 
 ## Vai montar a equipe de um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela [SOMOS DER](https://somosder.com/pt/) em Buenos Aires: você cadastra o evento com as funções e os horários reais, e a equipe do LABURO monta o time com seu pool. Se quiser saber como funciona para o seu evento, [fale com a gente no WhatsApp](https://wa.me/5491171540675?text=Oi!%20Li%20o%20guia%20sobre%20menores%20de%2018%20na%20equipe%20de%20eventos%20e%20quero%20saber%20como%20funciona%20o%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela [SOMOS DER](https://somosder.com/pt/) em Buenos Aires: você cadastra o evento com as funções e os horários reais, e a busca é publicada: as pessoas da base se candidatam e a produtora que publicou escolhe quem contratar. Se quiser saber como funciona para o seu evento, [fale com a gente no WhatsApp](https://wa.me/5491171540675?text=Oi!%20Li%20o%20guia%20sobre%20menores%20de%2018%20na%20equipe%20de%20eventos%20e%20quero%20saber%20como%20funciona%20o%20LABURO.).

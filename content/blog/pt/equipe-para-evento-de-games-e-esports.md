@@ -19,7 +19,7 @@ faqs:
   - q: "Como se organizam os turnos num evento de vários dias?"
     a: "Os eventos de games costumam ter jornadas longas e finais que se estendem. Monte turnos com rendições para os postos que não podem ficar vazios (porta, estações de jogo, técnica) e deixe margem para que a última partida não termine com a equipe esgotada. Vale que o horário de corte esteja escrito na oferta."
   - q: "Como monto a equipe de um evento de games no LABURO?"
-    a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções de que precisa, por exemplo Credenciador(a), Controle de acesso, Runner e Técnico(a) de vídeo / LED. O time do LABURO monta a equipe com gente da sua base de mais de 1.200 candidatos na sua região. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo telefone."
+    a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções de que precisa, por exemplo Credenciador(a), Controle de acesso, Runner e Técnico(a) de vídeo / LED. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo telefone."
 ---
 
 Um evento de games ou esports se parece com uma feira, um show e um estúdio de televisão ao mesmo tempo. Há público que chega em ondas, estações de jogo que não podem falhar, uma transmissão ao vivo e, muitas vezes, crianças e adolescentes com suas famílias. Este texto é para produtoras, agências e marcas que precisam montar essa equipe: que funções cobrir, como pensar o acesso com público jovem e como sustentar jornadas longas.

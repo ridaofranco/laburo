@@ -98,7 +98,7 @@ Antes de sumar gente en la puerta, mirá el sistema. [PASE](https://pase.somosde
 
 En LABURO, Acreditador/a es uno de los roles del catálogo, dentro de accesos y acreditación, junto con control de accesos, operador de escáner o ticketing, pulseras y credenciales, seguridad de puerta y guardarropa.
 
-1. **Cargás el evento y le pedís el equipo a LABURO,** que lo arma con gente de un pool de más de 1.200 fichas.
+1. **Cargás el evento y publicás la búsqueda,** y se postula la gente de un pool de más de 1.200 fichas.
 2. **Cada persona recibe la oferta con el pago y los horarios,** incluido el horario de convocatoria, que en acreditación es anterior a la apertura.
 3. **La persona la acepta con un click** desde el teléfono y queda confirmada para ese evento.
 

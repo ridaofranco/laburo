@@ -26,7 +26,7 @@ Tudo o que vem a seguir é para que você apareça nessa tela, e para que, quand
 
 ## Primeiro: os campos que são filtros
 
-Esta é a parte que quase ninguém sabe. **Vários campos do seu perfil não são decorativos: são os filtros com que se monta a equipe de cada evento.** Se estão vazios ou mal preenchidos, você não aparece na lista, por mais experiência que tenha.
+Esta é a parte que quase ninguém sabe. **Vários campos do seu perfil não são decorativos: são o que a produtora olha quando você se candidata a uma busca.** Se estão vazios ou mal preenchidos, a sua candidatura perde para outra, por mais experiência que tenha.
 
 **As funções a que você se candidata.** São escolhidas de uma lista concreta, organizada por famílias: bar e gastronomia, acesso e credenciamento, produção e logística, técnica de som, luz e vídeo, audiovisual, atendimento e experiência, comercial e vendas, limpeza e manutenção, saúde e segurança, transporte, e outros perfis. O produtor busca por função, então se você não marcou a função, para essa busca você não existe.
 

@@ -76,7 +76,7 @@ Mas antes disso há algo mais barato e mais rápido: **pegue os turnos que ningu
 
 ## 6. Mantenha seu perfil vivo
 
-Se você se mudou, se somou uma função, se agora tem condução própria ou pode viajar, atualize. Os filtros com que se monta a equipe de cada evento são literais: região, disponibilidade de fim de semana, disposição para viajar, condução própria e com quanta antecedência você pode pegar um trabalho.
+Se você se mudou, se somou uma função, se agora tem condução própria ou pode viajar, atualize. Os dados que a produtora olha quando você se candidata a uma busca são literais: região, disponibilidade de fim de semana, disposição para viajar, condução própria e com quanta antecedência você pode pegar um trabalho.
 
 Um perfil desatualizado não deixa você de fora pelo seu trabalho: deixa você de fora antes que alguém o veja. Se nunca montou direito, [aqui está como](/pt/blog/perfil-para-trabalhar-em-eventos).
 

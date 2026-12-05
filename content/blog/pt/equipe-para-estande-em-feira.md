@@ -19,7 +19,7 @@ faqs:
   - q: "O que preciso perguntar ao organizador da feira sobre a equipe?"
     a: "Como se credencia o pessoal do expositor, até quando se cadastram os nomes, que dados pedem de cada pessoa, se há uma cota de credenciais por estande e em que horários se permite a entrada para montagem e desmontagem. Cada feira tem seu regulamento: peça por escrito antes de confirmar a equipe."
   - q: "Como contrato equipe para um estande no LABURO?"
-    a: "Você cria sua conta grátis como produtora ou empresa e cadastra o estande com as funções (por exemplo Recepcionista de eventos, Promotor(a), Recepcionista ou Montagem e desmontagem). A equipe cadastrada é coordenada pelo time do LABURO, que monta a equipe com gente da base da sua região. Cada pessoa recebe uma oferta com o pagamento, os horários e as condições, aceita com um clique pelo telefone e fica confirmada para aquele evento."
+    a: "Você cria sua conta grátis como produtora ou empresa e cadastra o estande com as funções (por exemplo Recepcionista de eventos, Promotor(a), Recepcionista ou Montagem e desmontagem). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe uma oferta com o pagamento, os horários e as condições, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
 Um estande numa feira é um evento pequeno dentro de um grande. Você tem pouco espaço, muitas horas de portas abertas, um público que passa caminhando e poucos segundos para que ele pare. A equipe que você coloca lá dentro é o que decide se esses segundos viram uma conversa, um contato ou nada. Este texto é para marcas e agências que expõem: que funções são necessárias, como calcular quantas pessoas e como sustentar a equipe quando a feira dura vários dias.
@@ -86,7 +86,7 @@ Cada feira tem seu regulamento para expositores, e não vale supor que é igual 
 
 ## Como se monta a equipe no LABURO
 
-No LABURO você cadastra o estande com as funções e pede a equipe ao LABURO, que a monta com gente da base e deixa de fora quem já está escalado num evento que se sobrepõe, algo útil quando a feira coincide com outras datas da temporada. Cada pessoa recebe uma oferta com o pagamento, os horários e as condições (convocação, roupa, tarefas), e aceita com um clique pelo telefone.
+No LABURO você cadastra o estande com as funções e publica a busca: as pessoas da base se candidatam e você escolhe quem contratar, e convém confirmar que ninguém esteja escalado em outro evento que se sobreponha, algo importante quando a feira coincide com outras datas da temporada. Cada pessoa recebe uma oferta com o pagamento, os horários e as condições (convocação, roupa, tarefas), e aceita com um clique pelo telefone.
 
 ## Fontes
 
