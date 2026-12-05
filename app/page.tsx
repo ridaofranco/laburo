@@ -133,9 +133,9 @@ const FOTOS = [
     pie: "Barra, Feel Gin Festival 2026",
   },
   {
-    src: "/img/eventos/databricks-live-argentina-2026.webp",
-    alt: "Tres recepcionistas detrás del mostrador de acreditación de un evento corporativo",
-    pie: "Recepción, Databricks Live Argentina 2026",
+    src: "/img/eventos/acreditacion-en-la-puerta.webp",
+    alt: "Acreditadora de remera negra revisando en el teléfono la entrada de un asistente en la puerta de un evento",
+    pie: "Acreditación en la puerta de un evento",
   },
   {
     src: "/img/eventos/carmeet-2026-puerto-madero-2.webp",
