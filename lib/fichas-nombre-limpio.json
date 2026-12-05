@@ -34,6 +34,11 @@
   "slug": "asagen",
   "tipo": "proveedor"
  },
+ "atitrans-bus-rental-promotora-turistica-guatemala": {
+  "nombre": "Atitrans Bus Rental",
+  "slug": "atitrans-bus-rental",
+  "tipo": "proveedor"
+ },
  "atrio-santa-fe-penelope-saavedra": {
   "nombre": "Atrio Santa Fe",
   "slug": "atrio-santa-fe",
@@ -167,6 +172,11 @@
  "creativos-publicidad-lady-johanna-pachon": {
   "nombre": "Creativos Publicidad",
   "slug": "creativos-publicidad",
+  "tipo": "proveedor"
+ },
+ "cruz-roja-colombiana-seccional-cundinamarca-y-bogota": {
+  "nombre": "Cruz Roja Cundinamarca y Bogotá",
+  "slug": "cruz-roja-cundinamarca-y-bogota",
   "tipo": "proveedor"
  },
  "delta-toronto-kayla-hunter-shawna-scott-long": {
@@ -617,6 +627,11 @@
  "traducciones-peru-lucero-contreras-traductora-publica-jurame": {
   "nombre": "Traducciones Perú",
   "slug": "traducciones-peru",
+  "tipo": "proveedor"
+ },
+ "tralega-traducciones-legales-e-interpretes-judiciales": {
+  "nombre": "TRALEGA",
+  "slug": "tralega",
   "tipo": "proveedor"
  },
  "urbvan-oscar-hernandez": {
