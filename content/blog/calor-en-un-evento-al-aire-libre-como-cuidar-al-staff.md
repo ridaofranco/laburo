@@ -84,7 +84,7 @@ El staff se prepara mejor si sabe antes de aceptar que el trabajo es al sol. En 
 
 Si estás armando un evento grande al aire libre, mirá también cómo se organiza el [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre) y la página de [staff para festivales y recitales](/para/staff-para-festivales-y-recitales).
 
-Para armar el equipo, creá tu cuenta gratis, cargá el evento con los roles y el equipo de LABURO arma el staff con su pool de más de 1.100 postulantes: [registrá tu productora](/registrar-productora).
+Para armar el equipo, creá tu cuenta gratis, cargá el evento con los roles y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.100 postulantes, y vos elegís a quién contratar: [registrá tu productora](/registrar-productora).
 
 ## Fuentes
 

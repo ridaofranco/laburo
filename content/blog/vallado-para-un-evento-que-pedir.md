@@ -19,7 +19,7 @@ faqs:
   - q: "¿El vallado puede tapar una salida de emergencia?"
     a: "No. El vallado ordena la circulación pero nunca puede bloquear salidas, pasillos de evacuación ni accesos de emergencia. Las exigencias concretas de salidas y evacuación dependen del lugar y de la habilitación del evento: confirmalas con el responsable del lugar, el área de seguridad e higiene y el municipio antes de cerrar el plano."
   - q: "¿Cómo armo el equipo de control de accesos en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa en /registrar-productora y cargás el evento con el rol Control de accesos, la zona y los horarios. El equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes y cada persona acepta la oferta desde el teléfono. Al proveedor de vallado lo encontrás en /servicios y le pedís precio por formulario."
+    a: "Creás la cuenta gratis como productora o empresa en /registrar-productora y cargás el evento con el rol Control de accesos, la zona y los horarios. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís acepta la oferta desde el teléfono. Al proveedor de vallado lo encontrás en /servicios y le pedís precio por formulario."
 ---
 
 Una fila mal armada se nota antes de que empiece el evento: gente amontonada en la vereda, colados, un ingreso que no avanza y nadie que sepa dónde termina la cola. El vallado es lo que le da forma a ese momento. Esta nota es para productoras, empresas y organizadores que van a armar un recital, un festival, una feria o un evento con entrada: qué tipos de vallas hay, cómo planear la fila, cuánto pedir y quién hace qué.
@@ -105,4 +105,4 @@ Las exigencias concretas (cantidad y ancho de salidas, planes de evacuación, ha
 
 ## Armá el equipo
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Control de accesos, la zona y los horarios, y el equipo de LABURO te arma el staff con gente de su pool de más de 1.200 postulantes. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Al proveedor de vallado lo encontrás en [servicios](/servicios) y le pedís precio por formulario.
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Control de accesos, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Al proveedor de vallado lo encontrás en [servicios](/servicios) y le pedís precio por formulario.

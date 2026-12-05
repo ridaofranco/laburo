@@ -19,7 +19,7 @@ faqs:
   - q: "¿Necesito un operador para la pantalla LED?"
     a: "Sí, si el contenido cambia durante el evento. Alguien tiene que estar en el control de video para pasar los videos, las placas, la cámara en vivo o la presentación del orador en el momento justo. En eventos chicos con un loop fijo puede alcanzar con el técnico del proveedor; en shows, congresos con varios oradores o transmisiones, hace falta un operador de video o switcher."
   - q: "¿Cómo armo el equipo técnico de video en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa en /registrar-productora y cargás el evento con el rol Técnico de video/LED, la zona y los horarios. El equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes y cada persona acepta la oferta desde el teléfono. A los proveedores de pantallas los encontrás en /servicios y les pedís precio por formulario."
+    a: "Creás la cuenta gratis como productora o empresa en /registrar-productora y cargás el evento con el rol Técnico de video/LED, la zona y los horarios. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís acepta la oferta desde el teléfono. A los proveedores de pantallas los encontrás en /servicios y les pedís precio por formulario."
 ---
 
 La pantalla es lo que mira todo el público al mismo tiempo. Si se ve lavada por el sol, si el video llega cortado o si la presentación del orador no aparece cuando sube al escenario, el error lo ven todos. Esta nota es para productoras, empresas y organizadores que van a sumar pantallas a un recital, un congreso, un lanzamiento o un festival: cuándo conviene LED, qué datos pasarle al proveedor, cómo se monta, de dónde sale la energía y quién la opera.
@@ -95,4 +95,4 @@ Qué hace ese rol en detalle está en la nota sobre [trabajar de técnico de vid
 
 ## Armá el equipo
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Técnico de video/LED, la zona y los horarios, y el equipo de LABURO te arma el staff con gente de su pool de más de 1.200 postulantes. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. A los proveedores de pantallas los encontrás en [servicios](/servicios) y les pedís precio por formulario.
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Técnico de video/LED, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. A los proveedores de pantallas los encontrás en [servicios](/servicios) y les pedís precio por formulario.

@@ -64,7 +64,7 @@ Vas a tener menos fechas que el resto, porque las de noche, que en este rubro so
 
 Pedí la fecha de nacimiento cuando convocás, no la des por sabida. Si alguien tiene menos de 18, fijate antes si el evento tiene un tramo de día que le sirva. Si no lo tiene, decile que no y explicale por qué. Y si ya hay un adolescente en el equipo, dejá escrito a qué hora sale para que nadie lo retenga al final.
 
-En LABURO, quien se suma carga su fecha de nacimiento en el perfil. Si sos productora, [creá tu cuenta gratis](/registrar-productora), cargá el evento con los roles y los horarios reales, y el equipo de LABURO arma el staff con su pool. Si tenés 16 o 17 y querés ir sumando experiencia de día, [cargá tu perfil](/sumate).
+En LABURO, quien se suma carga su fecha de nacimiento en el perfil. Si sos productora, [creá tu cuenta gratis](/registrar-productora), cargá el evento con los roles y los horarios reales y publicá la búsqueda: se postula la gente del pool y vos elegís a quién contratar. Si tenés 16 o 17 y querés ir sumando experiencia de día, [cargá tu perfil](/sumate).
 
 ## Fuentes
 

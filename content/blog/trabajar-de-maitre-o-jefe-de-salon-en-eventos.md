@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué me piden para trabajar de maître en un casamiento o una cena de gala?"
     a: "Experiencia comprobable en servicio de eventos, saber leer una planilla de mesas y un minuto a minuto, y manejar un grupo de mozos que muchas veces no conocés. También te piden presencia cuidada y que llegues antes que tu equipo para recorrer el salón. Si hay menú con restricciones (celíacos, vegetarianos), vos sos quien controla que cada plato llegue a la mesa correcta."
   - q: "¿Cómo consigo trabajo de maître en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Maître y también Mozo / Camarero si lo seguís haciendo, y completás tu zona y disponibilidad. Quedás en el pool de más de 1.200 postulantes. Cuando un evento pide ese rol en tu zona, el equipo de LABURO te manda una propuesta con fechas, horarios y pago, y la aceptás o no desde el teléfono."
+    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Maître y también Mozo / Camarero si lo seguís haciendo, y completás tu zona y disponibilidad. Quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te podés postular desde tu perfil y, si la productora te elige, te llega la propuesta con fechas, horarios y pago, que aceptás o no desde el teléfono."
 ---
 
 En un casamiento o una cena de gala, el invitado ve mozos que entran y salen en sincronía, platos que llegan calientes a todas las mesas a la vez y un brindis que arranca justo cuando todos tienen la copa llena. Detrás de eso hay una persona que marca el ritmo: el maître o jefe de salón. Esta nota es para quien trabaja en eventos y quiere llegar a ese rol: qué coordina, cómo se llega desde mozo y cómo cargarlo en tu perfil.
@@ -89,4 +89,4 @@ Antes de confirmar una fecha como maître, preguntá lo que no esté en la ofert
 
 Un panorama de todos los puestos del rubro está en [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos).
 
-Cuando un evento pide un maître en tu zona, el equipo de LABURO arma el staff con el pool y te llega una propuesta con el rol, las fechas, los horarios y el pago. La aceptás o no desde el teléfono. Hay más de 1.200 postulantes, así que lo que te diferencia es un perfil claro sobre lo que ya hiciste. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de un maître en tu zona, te postulás desde tu perfil y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago. La aceptás o no desde el teléfono. Hay más de 1.200 postulantes, así que lo que te diferencia es un perfil claro sobre lo que ya hiciste. Es gratis: [sumate a LABURO](/sumate).

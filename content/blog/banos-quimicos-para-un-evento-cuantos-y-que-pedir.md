@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cuándo tienen que llegar y retirarse los baños químicos?"
     a: "Antes de que empiece el armado del público y después de que se haya ido todo el mundo. Algunos municipios ponen plazo: la ordenanza de Malargüe pide colocarlos con doce horas de antelación y retirarlos dentro de las doce horas posteriores. Fijá el horario de entrega y retiro por escrito y confirmá que el camión llega hasta el lugar donde van."
   - q: "¿Cómo consigo el personal de limpieza y sanitarios en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con los roles que necesitás (por ejemplo, limpieza o electricista); el equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes, y cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores (baños químicos, generadores) los encontrás en el directorio /servicios y les pedís precio por formulario."
+    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con los roles que necesitás (por ejemplo, limpieza o electricista); publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores (baños químicos, generadores) los encontrás en el directorio /servicios y les pedís precio por formulario."
 ---
 
 En un evento al aire libre, los baños son de las primeras cosas que la gente juzga y de las últimas que se planifican. Una fila de veinte minutos, una unidad sin papel a las once de la noche o un baño cerrado porque el camión no pudo entrar a vaciarlo arruinan una buena producción. Esta nota es para productoras, empresas y organizadores que van a alquilar baños químicos: cómo calcular la cantidad, dónde ubicarlos, cómo sostenerlos durante el evento y qué preguntarle al proveedor antes de firmar.
@@ -100,7 +100,7 @@ Pedí todo por escrito y compará presupuestos sobre la misma base: misma cantid
 
 ## Armá el equipo
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con los roles que necesitás (por ejemplo, limpieza o electricista) y el equipo de LABURO te arma el staff con gente de su pool de más de 1.200 postulantes. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores de baños químicos los encontrás en el directorio [/servicios](/servicios) y les pedís precio por formulario. Si además necesitás cubrir seguridad y operación, mirá la página de [seguridad, limpieza y servicios de operación para eventos](/para/seguridad-limpieza-y-servicios-de-operacion-para-eventos-publicar).
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con los roles que necesitás (por ejemplo, limpieza o electricista) y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores de baños químicos los encontrás en el directorio [/servicios](/servicios) y les pedís precio por formulario. Si además necesitás cubrir seguridad y operación, mirá la página de [seguridad, limpieza y servicios de operación para eventos](/para/seguridad-limpieza-y-servicios-de-operacion-para-eventos-publicar).
 
 ## Fuentes
 

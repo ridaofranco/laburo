@@ -103,4 +103,4 @@ Si el evento es de una empresa, en [staff para eventos corporativos](/para/staff
 
 ## Pedí tu presupuesto de staff
 
-En LABURO declarás cuántas personas necesitás por rol, el equipo de LABURO te arma el staff con gente de un pool de más de 1.200 fichas, y ves en un tablero cuántos lugares están cubiertos y cuántos faltan. Contanos fecha, lugar y roles en un formulario de dos minutos, sin crear ninguna cuenta: [pedí tu staff](/).
+En LABURO declarás cuántas personas necesitás por rol y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Después ves en un tablero cuántos lugares están cubiertos y cuántos faltan. Contanos fecha, lugar y roles en un formulario de dos minutos, sin crear ninguna cuenta: [pedí tu staff](/).

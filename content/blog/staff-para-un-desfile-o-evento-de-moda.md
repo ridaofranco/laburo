@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué perfil busco para la acreditación y la recepción de un desfile?"
     a: "Gente prolija, rápida con la lista y capaz de decir que no con amabilidad, porque en un desfile siempre aparece alguien que no figura. Tienen que conocer las ubicaciones, saber a quién llamar si hay un problema con un invitado y no perder el ritmo cuando llega todo el mundo junto. La presencia importa, pero el criterio importa más."
   - q: "¿Cómo armo el staff de un desfile con LABURO?"
-    a: "Creás la cuenta gratis como productora, agencia o marca y cargás el evento con los roles que necesitás (por ejemplo Acreditador/a, Guardarropa, Azafata / Edecán, Runner o Asistente de producción). El equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
+    a: "Creás la cuenta gratis como productora, agencia o marca y cargás el evento con los roles que necesitás (por ejemplo Acreditador/a, Guardarropa, Azafata / Edecán, Runner o Asistente de producción). Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
 Un desfile dura veinte minutos de pasarela y doce horas de trabajo. Lo que ve el público es la salida de los looks a tiempo, una entrada sin filas y un lugar ordenado. Lo que no ve es la gente que sostiene eso desde la mañana: en el backstage, en la puerta y entre los invitados. Esta nota es para productoras, agencias y marcas que tienen que armar el staff operativo de un desfile o de un evento de moda.
@@ -94,4 +94,4 @@ Para la recepción, el perfil está desarrollado en [hostess y recepción en eve
 
 ## Armá el equipo
 
-Si sos productora, agencia o marca, [registrate gratis](/registrar-productora) y cargá tu desfile con los roles, la zona y los horarios de cada bloque. El equipo de LABURO te arma el staff con gente de su pool de más de 1.200 postulantes, y cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
+Si sos productora, agencia o marca, [registrate gratis](/registrar-productora) y cargá tu desfile con los roles, la zona y los horarios de cada bloque. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y confirma desde el teléfono.

@@ -87,7 +87,7 @@ Para los papeles de una contratación por evento está [documentación para cont
 
 ## Cómo se cubre en LABURO
 
-En LABURO, **Montaje y desmontaje** y **Carga y descarga** son roles del catálogo, junto con Stagehand y Rigger. Cuando un evento pide esos roles, el equipo de LABURO arma el staff por rol y zona, cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Quien trabaja también puede postularse a los trabajos disponibles.
+En LABURO, **Montaje y desmontaje** y **Carga y descarga** son roles del catálogo, junto con Stagehand y Rigger. Cuando una productora publica una búsqueda de esos roles, te postulás desde tu perfil y, si te elige, recibís la oferta con el pago y los horarios y la aceptás desde el teléfono. Quien trabaja también puede postularse a los trabajos disponibles.
 
 ## Empezá
 

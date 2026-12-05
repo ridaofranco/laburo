@@ -13,7 +13,7 @@ faqs:
   - q: "¿Conviene contratar staff local o llevar mi equipo a otra provincia?"
     a: "Depende del puesto. Los roles que definen el evento y que necesitan conocer tu forma de trabajar (coordinación, referentes de área) suelen viajar, y los puestos de atención, barra, armado o accesos se pueden cubrir con gente de la ciudad. El equipo local se ahorra el viaje y conoce el lugar, y el equipo propio llega con el método aprendido."
   - q: "¿Cómo encuentro staff en otra provincia?"
-    a: "En LABURO cargás el evento con los roles y el equipo de LABURO te arma el equipo con gente del pool que vive en esa provincia y ciudad; cada persona recibe la oferta y la acepta desde el teléfono. Conviene empezar con tiempo, porque en ciudades chicas el pool es más corto que en una capital, y dejar armada una lista de suplentes."
+    a: "En LABURO cargás el evento con los roles y publicás la búsqueda: se postula la gente del pool que vive en esa provincia y ciudad y vos elegís a quién contratar. Cada persona que elegís recibe la oferta y la acepta desde el teléfono. Conviene empezar con tiempo, porque en ciudades chicas el pool es más corto que en una capital, y dejar armada una lista de suplentes."
   - q: "¿Qué tengo que aclarar sobre viáticos y alojamiento?"
     a: "Todo, y antes de que la persona acepte: quién paga el traslado, quién reserva el alojamiento, si las comidas están cubiertas o se pagan aparte y si el viaje cuenta como horas de trabajo. Lo que no está escrito en la oferta se discute en la ruta, y nadie trabaja bien así."
   - q: "¿Cómo coordino a distancia a un equipo que no conozco?"
@@ -93,4 +93,4 @@ Si sos productora o agencia y trabajás en varias provincias, mirá [staff para 
 
 ## Empezá a armar tu equipo
 
-Si vas a producir lejos de tu base, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento con los roles y LABURO te arma el equipo en destino, con el pago y el horario en cada oferta.
+Si vas a producir lejos de tu base, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento con los roles y publicás la búsqueda, se postula la gente del pool que vive en el destino y vos elegís a quién contratar, con el pago y el horario en cada oferta.

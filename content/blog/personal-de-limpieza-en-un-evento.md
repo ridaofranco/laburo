@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo se organiza la separación de residuos en un evento?"
     a: "Con puntos de residuos señalizados y un contenedor por tipo, ubicados donde se genera la basura (barras, comida, ingreso). Las reglas sobre qué se separa y cómo se entrega dependen del municipio y del salón, así que conviene consultarlas antes del armado."
   - q: "¿Cómo contrato personal de limpieza en LABURO?"
-    a: "Creás la cuenta gratis de productora y cargás el evento con el rol Personal de limpieza. Le pedís el equipo a LABURO, que coordina al staff anotado y te lo arma con gente de tu zona. Cada persona recibe la oferta con el pago y los horarios y la acepta con un click desde el teléfono. Si buscás una empresa de limpieza o baños químicos, en Servicios filtrás proveedores por rubro y provincia."
+    a: "Creás la cuenta gratis de productora y cargás el evento con el rol Personal de limpieza. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta con un click desde el teléfono. Si buscás una empresa de limpieza o baños químicos, en Servicios filtrás proveedores por rubro y provincia."
 ---
 
 La limpieza es el puesto que nadie mira cuando funciona y todos notan cuando falla: un baño sin papel a la hora del brindis, una barra pegajosa, una bolsa reventada en el pasillo. Esta nota es para quien contrata y para quien trabaja de esto: qué pasa antes, durante y después, cuáles son los puntos críticos y cómo calcular el equipo sin inventar una regla.
@@ -100,7 +100,7 @@ Si necesitás una empresa, en [Servicios](/servicios) filtrás proveedores por r
 
 ## Empezá a armar tu equipo
 
-Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás tu evento y LABURO te arma el equipo con gente del pool de tu zona.
+Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás tu evento y publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar.
 
 ## Fuentes
 

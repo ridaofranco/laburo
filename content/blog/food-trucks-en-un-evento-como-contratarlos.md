@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué necesita un food truck del lugar del evento?"
     a: "Un acceso por donde entre el vehículo, un piso firme y nivelado, energía (conexión eléctrica del lugar o generador propio, y quién lo pone), agua, dónde se descargan los líquidos y los residuos, y un horario de armado antes de que llegue la gente."
   - q: "¿Cómo encuentro food trucks y armo el staff del evento en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa y cargás el evento. Los food trucks y el catering los encontrás en el directorio de servicios y les pedís precio por formulario. El staff (runners, limpieza, control de accesos) lo arma el equipo de LABURO con gente de su pool de más de 1.200 postulantes."
+    a: "Creás la cuenta gratis como productora o empresa y cargás el evento. Los food trucks y el catering los encontrás en el directorio de servicios y les pedís precio por formulario. Para el staff (runners, limpieza, control de accesos) publicás la búsqueda y se postula la gente del pool, que tiene más de 1.200 postulantes."
 ---
 
 Un food truck resuelve la comida de un evento sin montar una cocina, le da movimiento al espacio y suele gustar. Pero trae cosas que un catering no trae: un vehículo que tiene que entrar, energía, agua, residuos y una fila que se forma sola si calculaste mal. Esta nota es para productoras, empresas y organizadores que están pensando en sumar uno o varios: cuándo conviene, cuántos poner, qué papeles pedir, qué acordar con el lugar y cómo cotizar.
@@ -117,7 +117,7 @@ Cómo armar ese pedido para que te contesten rápido y comparables está en [có
 
 ## Armá tu evento
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora) y cargá tu evento. Los food trucks y el catering los encontrás en el [directorio de servicios](/servicios) y les pedís precio por formulario. El staff que necesites alrededor (runners, limpieza, control de accesos) lo arma el equipo de LABURO con gente de su pool de más de 1.200 postulantes, y cada persona confirma desde el teléfono.
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora) y cargá tu evento. Los food trucks y el catering los encontrás en el [directorio de servicios](/servicios) y les pedís precio por formulario. Para el staff que necesites alrededor (runners, limpieza, control de accesos) publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y cada persona que elegís confirma desde el teléfono.
 
 ## Fuentes
 

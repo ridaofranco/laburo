@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué tengo que acordar con los bartenders antes del evento?"
     a: "Rol, horario de convocatoria y de salida, pago, vestimenta, carta y quién pone cada cosa: bebidas, hielo, cristalería, barra física, herramientas y descartables. También a quién se avisa si falta algo durante el servicio. Todo escrito antes de que la persona acepte."
   - q: "¿Cómo contrato bartenders en LABURO?"
-    a: "Creás la cuenta de productora gratis, cargás el evento y declarás la dotación por rol, por ejemplo bartenders y ayudantes de barra por separado. El staff anotado lo coordina el equipo de LABURO: le contás qué barra necesitás y te arma el equipo con gente de tu zona. Cada persona recibe la oferta con pago y horarios y la acepta con un click desde el teléfono."
+    a: "Creás la cuenta de productora gratis, cargás el evento y declarás la dotación por rol, por ejemplo bartenders y ayudantes de barra por separado. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con pago y horarios y la acepta con un click desde el teléfono."
 ---
 
 En un evento de empresa la barra es el lugar donde los invitados hacen fila sin que nadie se lo haya pedido.. Si se traba, es lo primero que se comenta. Esta nota es para quien contrata (productoras, agencias, áreas de marketing o recursos humanos): qué perfil pedir, cómo calcular cuántas barras y bartenders, qué preguntar antes y qué tiene que poner cada parte.

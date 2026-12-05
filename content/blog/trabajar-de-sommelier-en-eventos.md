@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué dice la ley sobre los concursos de tomar en un evento?"
     a: "El artículo 7 de la Ley 24.788 prohíbe en todo el territorio nacional los concursos, torneos o eventos que requieran ingerir bebidas alcohólicas desnaturalizando la degustación o la catación. Una degustación es probar y conocer un producto, no ver quién toma más. Si te piden armar algo así, avisá y no lo hagas."
   - q: "¿Cómo consigo trabajo de sommelier en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Sommelier y, si también lo hacés, Mozo / Camarero o Bartender, y completás tu zona y disponibilidad. Quedás en el pool de más de 1.200 postulantes. Cuando un evento pide ese rol en tu zona, el equipo de LABURO te manda una propuesta con fechas, horarios y pago, y la aceptás o no desde el teléfono."
+    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Sommelier y, si también lo hacés, Mozo / Camarero o Bartender, y completás tu zona y disponibilidad. Quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te podés postular desde tu perfil y, si la productora te elige, te llega la propuesta con fechas, horarios y pago, que aceptás o no desde el teléfono."
 ---
 
 En un evento el vino no se elige mesa por mesa: lo eligió alguien antes, viene en cajas y tiene que salir bien servido a cientos de copas en el mismo momento. Ahí entra el sommelier. Esta nota es para quien sabe de vinos y quiere trabajar en eventos: qué formatos vas a encontrar, qué cambia respecto de un restaurante, qué dice la ley y cómo cargar el perfil para que te lleguen fechas.
@@ -89,7 +89,7 @@ La misma ley prohíbe tomar alcohol en el interior de los estadios durante activ
 
 Un panorama de todos los puestos del rubro está en [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos).
 
-Cuando un evento pide un sommelier en tu zona, el equipo de LABURO arma el staff con el pool y te llega una propuesta con el rol, las fechas, los horarios y el pago. La aceptás o no desde el teléfono. Hay más de 1.200 postulantes, y lo que te diferencia es un perfil completo. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de un sommelier en tu zona, te postulás desde tu perfil y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago. La aceptás o no desde el teléfono. Hay más de 1.200 postulantes, y lo que te diferencia es un perfil completo. Es gratis: [sumate a LABURO](/sumate).
 
 ## Fuentes
 

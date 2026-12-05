@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué cosas no se reciben en un guardarropa?"
     a: "Lo habitual es no recibir objetos de valor: dinero, documentos, celulares, notebooks, joyas o llaves sueltas. Lo define quien organiza el evento y tiene que estar escrito en un cartel visible antes de que la persona llegue al mostrador, para que nadie discuta en la fila."
   - q: "¿Cómo contrato personal de guardarropa en LABURO?"
-    a: "Creás la cuenta gratis y cargás el evento con los puestos de guardarropa. Le pedís el equipo a LABURO, que coordina al staff anotado y te lo arma con gente de tu zona. Cada persona recibe la oferta con el pago y los horarios, la acepta con un click desde el teléfono y queda confirmada para ese evento."
+    a: "Creás la cuenta gratis y cargás el evento con los puestos de guardarropa. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
 El guardarropa parece el puesto más simple de un evento hasta que, a la salida, todos quieren su abrigo al mismo tiempo. Esta nota explica cómo se organiza, cómo calcular cuánta gente hace falta y qué hacer cuando algo se pierde. Al final hay una sección para quien trabaja de esto.
@@ -93,7 +93,7 @@ Si querés trabajar de esto, cargá tu perfil en [LABURO](/sumate) y elegí el r
 
 En LABURO, Guardarropa es uno de los roles del catálogo, dentro de accesos y acreditación.
 
-1. **Cargás el evento con la dotación** y LABURO te arma el equipo con gente de un pool de más de 1.200 fichas.
+1. **Cargás el evento con la dotación** y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar.
 2. **Cada persona recibe la oferta con el pago y los horarios,** incluido el de cierre, que en guardarropa es de los más tardíos.
 3. **La persona la acepta con un click** desde el teléfono y queda confirmada para ese evento.
 
@@ -101,4 +101,4 @@ Si estás armando la puerta completa, mirá [personal de control de accesos y ac
 
 ## Empezá a armar tu equipo
 
-Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis: cargás el evento, le contás a LABURO qué te falta y te arma el equipo.
+Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento, le contás a LABURO qué te falta y te arma el equipo.

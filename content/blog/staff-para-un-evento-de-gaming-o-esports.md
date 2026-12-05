@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo se organizan los turnos en un evento de varios días?"
     a: "Los eventos de gaming suelen tener jornadas largas y finales que se estiran. Armá turnos con relevos para los puestos que no pueden quedar vacíos (puerta, puestos de juego, técnica) y dejá margen para que la última partida no termine con el equipo agotado. Conviene que el horario de corte esté escrito en la oferta."
   - q: "¿Cómo armo el staff de un evento de gaming en LABURO?"
-    a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles que necesitás, por ejemplo Acreditador/a, Control de accesos, Runner y Técnico/a de video / LED. El equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes en tu zona. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
+    a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles que necesitás, por ejemplo Acreditador/a, Control de accesos, Runner y Técnico/a de video / LED. Publicás la búsqueda, se postula la gente del pool de tu zona, que en total tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
 Un evento de gaming o esports se parece a una feria, a un recital y a un estudio de televisión al mismo tiempo. Hay público que llega en oleadas, puestos de juego que no pueden fallar, una transmisión en vivo y, muchas veces, chicos y adolescentes con sus familias. Esta nota es para productoras, agencias y marcas que tienen que armar ese equipo: qué puestos cubrir, cómo pensar el acceso con público joven y cómo sostener jornadas largas.
@@ -83,7 +83,7 @@ Cómo armar la grilla está en la nota sobre [turnos y horarios del staff en un 
 
 ## Armá el equipo
 
-Si sos productora, agencia o marca, [registrate gratis](/registrar-productora), cargá tu evento con los roles y la zona, y el equipo de LABURO te arma el staff con gente de su pool de más de 1.200 postulantes. Cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
+Si sos productora, agencia o marca, [registrate gratis](/registrar-productora), cargá tu evento con los roles y la zona y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
 
 ## Fuentes
 

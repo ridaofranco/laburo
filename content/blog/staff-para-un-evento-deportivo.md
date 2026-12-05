@@ -19,7 +19,7 @@ faqs:
   - q: "¿Por qué el guardarropa de una carrera es distinto al de una fiesta?"
     a: "Porque se llena en la hora previa a la largada y se vacía de golpe cuando llegan los corredores, cansados y con frío. Además, la gente deja mochilas y no solo abrigos. Se organiza por número de dorsal y se dimensiona por el pico de retiro, no por el de entrega."
   - q: "¿Cómo armo el staff de un evento deportivo en LABURO?"
-    a: "Creás la cuenta de productora gratis y cargás la carrera o el torneo con los roles. El equipo de LABURO coordina al staff anotado y te arma el equipo con gente del pool de tu zona; cada persona recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para esa fecha."
+    a: "Creás la cuenta de productora gratis y cargás la carrera o el torneo con los roles. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para esa fecha."
 ---
 
 Una maratón, una carrera de calle o un torneo tienen algo que no tiene una fiesta: el evento pasa en varios lugares a la vez y cada lugar tiene su propio horario de presión. La entrega de kits explota el día anterior, el guardarropa una hora antes de la largada, la llegada cuando entra el grueso de los corredores. Esta nota ordena los puestos, cómo calcularlos y qué decidir antes de convocar.
@@ -78,7 +78,7 @@ Si el evento es al aire libre y largo, muchas cosas se parecen a las de [staff p
 
 ## Cómo se arma en LABURO
 
-1. **Cargás el evento con los roles por estación** y LABURO te arma el equipo con gente de un pool de más de 1.200 fichas.
+1. **Cargás el evento con los roles por estación** y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar.
 2. **Cada persona recibe la oferta con el pago y los horarios** de su estación, incluido el de desarme.
 3. **La persona la acepta desde el teléfono** y queda confirmada para esa fecha.
 
@@ -88,4 +88,4 @@ Si la entrada y la acreditación son el centro del armado, mirá [personal de co
 
 La guía por tipo de evento, con roles, tiempos y cómo se convoca, está en [staff para eventos deportivos y carreras](/para/staff-para-eventos-deportivos-y-carreras).
 
-Si organizás una carrera, una maratón o un torneo, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y el equipo de LABURO te arma la gente, con el pago y el horario en cada oferta.
+Si organizás una carrera, una maratón o un torneo, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario en cada oferta.

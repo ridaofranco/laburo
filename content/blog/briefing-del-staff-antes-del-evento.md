@@ -81,4 +81,4 @@ Después del evento, lo que viste en el briefing y durante el día te sirve para
 
 ## Armá el equipo con LABURO
 
-Si estás armando el staff para un evento corporativo, una fiesta o una activación, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Para pedir el equipo, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios, y el equipo de LABURO te arma el staff con gente de su pool de más de 1.100 postulantes. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono.
+Si estás armando el staff para un evento corporativo, una fiesta o una activación, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Para pedir el equipo, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.100 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono.

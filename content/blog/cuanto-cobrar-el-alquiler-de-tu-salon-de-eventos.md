@@ -127,7 +127,7 @@ Para saber cuántos eventos por mes necesita tu salón para cubrir los costos fi
 
 ## Publicá tu salón
 
-Publicar tu salón en LABURO es gratis: cargás el máximo de personas, la zona, para qué se alquila y qué tiene, y las consultas te llegan a tu mail. Empezá desde [/registrar-salon](/registrar-salon) y mirá qué conviene cargar en [publicar tu salón para eventos](/para/publicar-salon-para-eventos).
+Publicar tu salón en LABURO es gratis, cargás el máximo de personas, la zona, para qué se alquila y qué tiene, y las consultas te llegan a tu mail. Empezá desde [/registrar-salon](/registrar-salon) y mirá qué conviene cargar en [publicar tu salón para eventos](/para/publicar-salon-para-eventos).
 
 ## Fuentes
 

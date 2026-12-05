@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo organizo los turnos si el shopping abre muchas horas?"
     a: "Partí el día en turnos y no le pidas a la misma persona que cubra de la apertura al cierre. Solapá los relevos unos minutos para que quien entra reciba el stand, el material y las novedades de quien sale, y dejá escritos los descansos para que el espacio nunca quede vacío."
   - q: "¿Cómo convoco staff para una activación en un shopping en LABURO?"
-    a: "Creás la cuenta gratis y cargás la activación con los roles (Promotor/a, Sampling / degustación, Montaje y desmontaje). El staff anotado lo coordina el equipo de LABURO, que te arma el equipo con gente de tu ciudad; cada persona recibe la oferta con el pago y el horario de su turno, la acepta con un click desde el teléfono y queda confirmada."
+    a: "Creás la cuenta gratis y cargás la activación con los roles (Promotor/a, Sampling / degustación, Montaje y desmontaje). Publicás la búsqueda, se postula la gente del pool de tu ciudad y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y el horario de su turno, la acepta con un click desde el teléfono y queda confirmada."
 ---
 
 Una activación en un shopping parece fácil de producir: el público ya está ahí, hay luz, hay techo y hay seguridad. Pero el centro comercial tiene sus propios horarios y sus propias reglas, y el equipo trabaja jornadas largas parado en un pasillo. Esta nota repasa qué gente hace falta, cómo se arma el stand y cómo se organizan los turnos para que el último día se vea igual que el primero.
@@ -93,4 +93,4 @@ Si estás eligiendo el perfil de atención al público, mirá [promotoras y azaf
 
 ## Empezá a armar tu equipo
 
-Si contratás staff para activaciones, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás la activación y LABURO te arma el equipo, con el pago y el horario en cada oferta.
+Si contratás staff para activaciones, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás la activación y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario en cada oferta.

@@ -17,7 +17,7 @@ faqs:
   - q: "¿Cómo consigo referencias si es mi primer trabajo en eventos?"
     a: "Sirven las referencias de trabajos fuera del rubro, si tienen que ver con lo que vas a hacer: un encargado de un bar, un jefe de depósito, un local con atención al público. Pedile permiso a esa persona antes de darla como contacto. Después del primer evento, la referencia más fuerte es tu propio historial: haber llegado a horario y haber cumplido el turno."
   - q: "¿Me garantiza trabajo cargar el perfil en LABURO?"
-    a: "No. Cargar el perfil te deja en el pool con el que se arma el staff de los eventos, por rol, zona y experiencia. Cuando un evento necesita tu rol en tu zona, te puede llegar una propuesta por mail con el rol, la fecha, los horarios y el pago, y vos decidís si la aceptás. No hay una cantidad de eventos asegurada."
+    a: "No. Cargar el perfil te deja en el pool y te permite postularte a las búsquedas que publican las productoras, por rol y zona. Cuando un evento necesita tu rol en tu zona, te puede llegar una propuesta por mail con el rol, la fecha, los horarios y el pago, y vos decidís si la aceptás. No hay una cantidad de eventos asegurada."
   - q: "¿Cuándo se cobra el primer evento?"
     a: "Lo define quien te contrata, y tiene que estar claro antes de aceptar. El monto ya viene escrito en la propuesta; la fecha y la forma de pago preguntalas antes de decir que sí, no después del evento."
 ---

@@ -19,7 +19,7 @@ faqs:
   - q: "¿La cabina de interpretación la trae el intérprete?"
     a: "En general no: la cabina, la consola, los receptores y los auriculares para el público son equipamiento técnico que se contrata a un proveedor aparte. Conviene pedirlo junto con el sonido del salón y coordinar entre ambos que la señal llegue limpia a la cabina."
   - q: "¿Cómo encuentro traductores o intérpretes en LABURO?"
-    a: "Creás la cuenta gratis de productora y cargás el congreso con el rol Traductor/a / intérprete. El equipo de LABURO coordina al staff anotado y te busca a la persona en el pool; recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para ese evento."
+    a: "Creás la cuenta gratis de productora y cargás el congreso con el rol Traductor/a / intérprete. Publicás la búsqueda, se postulan los intérpretes del pool y elegís a la persona; recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para ese evento."
 ---
 
 Un congreso con invitados de afuera necesita resolver el idioma en varios lugares a la vez: el escenario, los materiales impresos, la mesa de acreditación y la delegación que llega al aeropuerto. Cada uno pide un perfil distinto, y el error más común es contratar «un traductor» para cubrir todo. Esta nota es para quien organiza: qué perfil pedir, cuántos hacen falta y qué tenés que preparar vos para que el trabajo salga bien.

@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo se hace un montaje de noche en un hotel?"
     a: "Se coordina con el área de eventos el horario de ingreso, el acceso de servicio, el montacargas y el nivel de ruido permitido, porque hay huéspedes durmiendo. Al equipo hay que pasarle por escrito por dónde entra, a qué hora y con quién se presenta, y armar el turno con el descanso que corresponde."
   - q: "¿Cómo convoco staff para un evento en un hotel con LABURO?"
-    a: "Creás la cuenta de productora gratis y cargás el evento con los roles. El staff anotado lo coordina el equipo de LABURO, que te arma el equipo con gente de tu zona; cada persona recibe una oferta con el pago y los horarios, incluido el de ingreso por servicio, la acepta con un click desde el teléfono y queda confirmada para ese evento."
+    a: "Creás la cuenta de productora gratis y cargás el evento con los roles. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona que elegís recibe una oferta con el pago y los horarios, incluido el de ingreso por servicio, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
 Un evento en un hotel tiene una ventaja y una trampa. La ventaja: hay cocina, salones, baños, personal propio y alguien que conoce el edificio. La trampa: el hotel es una casa con sus reglas y sus huéspedes, y si no está claro quién hace qué, el día del evento aparecen huecos (nadie en la acreditación) o choques (tus mozos y los del hotel en el mismo salón). Esta nota ordena qué suele poner el hotel, qué suele traer la productora y cómo coordinar para que no haya sorpresas.
@@ -87,7 +87,7 @@ Cada hotel tiene las suyas y conviene pedirlas por escrito para pasárselas al e
 
 ## Cómo se arma en LABURO
 
-1. **Cargás el evento con los roles** (Acreditador/a, Host / Anfitrión, Recepcionista, Runner, Técnica, entre otros del catálogo) y LABURO te arma el equipo con gente de un pool de más de 1.200 fichas.
+1. **Cargás el evento con los roles** (Acreditador/a, Host / Anfitrión, Recepcionista, Runner, Técnica, entre otros del catálogo) y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar.
 2. **Cada persona recibe la oferta con el pago y los horarios,** incluido el de ingreso por servicio y, si hay montaje nocturno, el de esa jornada.
 3. **La persona la acepta con un click** desde el teléfono y queda confirmada para ese evento.
 
@@ -95,4 +95,4 @@ Si el evento es de una empresa, mirá [staff para eventos corporativos](/para/st
 
 ## Armá tu equipo para el hotel
 
-Si producís eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y LABURO te arma el equipo, con el pago y el horario en cada oferta.
+Si producís eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario en cada oferta.

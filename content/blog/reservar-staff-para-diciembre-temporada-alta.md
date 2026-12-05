@@ -93,7 +93,7 @@ Si convocás para varias fechas, mirá [staff para eventos: productoras y agenci
 
 ## Llegá a diciembre con el equipo cerrado
 
-[Creá tu cuenta de productora en LABURO](/registrar-productora): es gratis. Cargás cada evento con sus roles, LABURO te arma el equipo con gente de un pool de más de 1.200 fichas, y ves en el tablero cuántos lugares tenés cubiertos en cada evento.
+[Creá tu cuenta de productora en LABURO](/registrar-productora): es gratis. Cargás cada evento con sus roles y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Después ves en el tablero cuántos lugares tenés cubiertos en cada evento.
 
 ## Fuentes
 

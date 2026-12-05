@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué tareas nuevas aparecen para el staff cuando llueve?"
     a: "Tapar o mover equipos, cajas y material de acreditación, secar y señalizar pisos resbalosos, reordenar filas bajo techo y reforzar la limpieza, porque el barro y el agua la multiplican. También aparece el guardarropa de paraguas y pilotos si hay sector cubierto. Conviene tener asignado de antemano quién hace cada cosa."
   - q: "¿Cómo armo el staff de un evento al aire libre con LABURO?"
-    a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles, la zona y los horarios, aclarando que es a la intemperie y qué pasa si llueve. El equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
+    a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles, la zona y los horarios, aclarando que es a la intemperie y qué pasa si llueve. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
 En un evento al aire libre la lluvia no es una sorpresa: es una de las dos cosas que pueden pasar. Lo que la vuelve un problema es que el equipo se entere en el momento de qué tiene que hacer, qué se le paga y dónde refugiarse. Esta nota es para quien contrata: qué cambia para el staff si llueve y qué dejar decidido antes para que el día no se caiga.
@@ -91,7 +91,7 @@ Todo lo que hace falta para el resto del evento (calor, puestos, hidratación) l
 
 ## Armá el equipo
 
-Si sos productora o agencia, [registrate gratis](/registrar-productora) y cargá tu evento con los roles, la zona y los horarios, aclarando que es a la intemperie y cómo se maneja la lluvia. El equipo de LABURO arma el staff con gente de su pool de más de 1.200 postulantes, y cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
+Si sos productora o agencia, [registrate gratis](/registrar-productora) y cargá tu evento con los roles, la zona y los horarios, aclarando que es a la intemperie y cómo se maneja la lluvia. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y confirma desde el teléfono.
 
 ## Fuentes
 
