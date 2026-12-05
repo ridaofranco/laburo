@@ -1,8 +1,8 @@
 /**
  * Una búsqueda de la bolsa de trabajo pública (0111). Es el link que se
  * comparte: tiene que decir todo lo que hace falta para decidir si postularse
- * (rol, fecha, lugar, pago, condiciones, quién publica) y llevar a postularse
- * en un toque. La dirección exacta del evento no se publica.
+ * (rol, fecha, lugar, pago, condiciones, quién publica) y dejar postularse
+ * acá mismo con un toque a quien ya tiene perfil (0116). La dirección exacta del evento no se publica.
  *
  * JSON-LD JobPosting: es lo que lee Google para mostrar la búsqueda en su
  * buscador de empleos.
@@ -18,7 +18,9 @@ import { money } from "@/lib/format";
 import { fmtFecha, fmtHora } from "@/lib/dates";
 import { jsonLdSeguro } from "@/lib/schema-vidriera";
 import { siteUrl } from "@/lib/site";
-import { capitalizar, condiciones, getEmpleoPublico, haySesion, type EmpleoPublico } from "@/lib/empleos";
+import { capitalizar, condiciones, getEmpleoPublico, type EmpleoPublico } from "@/lib/empleos";
+import { getMiPostulacion } from "@/app/trabajos/actions";
+import { EntrarYVolver, PostularUnToque } from "./postular";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -90,7 +92,7 @@ const BTN_BORDE =
 
 export default async function EmpleoPage({ params }: Props) {
   const { id } = await params;
-  const [e, sesion] = await Promise.all([getEmpleoPublico(id), haySesion()]);
+  const [e, mia] = await Promise.all([getEmpleoPublico(id), getMiPostulacion(id)]);
   if (!e) notFound();
 
   const link = siteUrl(`/empleos/${e.id}`);
@@ -175,31 +177,15 @@ export default async function EmpleoPage({ params }: Props) {
           <h2 className="font-[family-name:var(--font-syne)] text-[24px] md:text-[30px] font-bold uppercase tracking-tight leading-[1.05]">
             ¿Te interesa?
           </h2>
-          {sesion ? (
-            <>
-              <p className="text-[16px] leading-[1.7] text-[#8a8a8a]">
-                Postulate desde Trabajos disponibles. La empresa ve tu perfil y te contesta por LABURO.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/trabajos" className={BTN_CLARO}>
-                  Postularme
-                </Link>
-              </div>
-            </>
+          {mia.perfil ? (
+            <PostularUnToque openingId={e.id} postuladoInicial={mia.postulado} avisosInicial={mia.avisos} />
           ) : (
             <>
               <p className="text-[16px] leading-[1.7] text-[#8a8a8a]">
-                Para postularte necesitás tu perfil en LABURO: es gratis y lo armás en unos minutos.
-                Si ya lo tenés, entrá y la encontrás en Trabajos disponibles.
+                Para postularte necesitás tu perfil en LABURO, que es gratis y se arma en unos minutos. Si
+                ya lo tenés, entrá con tu cuenta y volvés a esta búsqueda para postularte con un toque.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/sumate" className={BTN_CLARO}>
-                  Crear mi perfil y postularme
-                </Link>
-                <Link href="/acceso-staff" className={BTN_BORDE}>
-                  Ya tengo perfil
-                </Link>
-              </div>
+              <EntrarYVolver openingId={e.id} />
             </>
           )}
           <a href={whatsapp} target="_blank" rel="noopener noreferrer" data-origen="compartir" className="text-[14px] text-[#7FA2FF] underline w-fit">

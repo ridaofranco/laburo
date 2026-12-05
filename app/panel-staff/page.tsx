@@ -11,6 +11,8 @@
 export const dynamic = "force-dynamic";
 
 import Link from "next/link";
+import { cookies } from "next/headers";
+import { redirect } from "next/navigation";
 import { MapPin, ChevronDown } from "lucide-react";
 import { StaffNav } from "@/components/staff-nav";
 import { requireStaff, getMyStaffOffers, comoLlegarUrl, type StaffOffer } from "@/lib/staff";
@@ -57,6 +59,15 @@ function ts(iso: string | null): number {
 
 export default async function PanelStaffPage() {
   const profile = await requireStaff();
+  // Quien entró desde la página de una búsqueda («Ya tengo perfil», 0116) vuelve
+  // a esa búsqueda para postularse. La cookie dura 30 minutos y la borra la
+  // propia página de la búsqueda al cargar.
+  const volver = (await cookies()).get("laburo_volver")?.value ?? "";
+  if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(volver)) {
+    // Solo si la búsqueda sigue abierta: si cerró, la persona se queda en su panel.
+    const { getEmpleoPublico } = await import("@/lib/empleos");
+    if (await getEmpleoPublico(volver).catch(() => null)) redirect(`/empleos/${volver}`);
+  }
   const offers = await getMyStaffOffers();
 
   const now = Date.now();

@@ -149,6 +149,10 @@ export async function updateSession(request: NextRequest) {
     // valida la propia página/route (lib/baja.ts), no el middleware.
     "/baja",
     "/api/baja",
+    // Apagar los avisos de búsquedas desde el link del mail (0116). Mismo criterio
+    // que /baja: el token lo valida la página. Ninguna otra ruta empieza con "/avisos".
+    "/avisos",
+    "/api/avisos",
     // Los links del mail de invitación a la red de proveedores (0110): «publiquen
     // mis precios» y «no quiero aparecer». Los abre alguien sin cuenta; el gate es
     // el baja_token, que validan las RPC de la 0108. Auditado 14/11: ninguna otra

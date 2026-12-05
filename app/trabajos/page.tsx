@@ -13,7 +13,8 @@ export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import { StaffNav } from "@/components/staff-nav";
 import { requireStaff } from "@/lib/staff";
-import { getTrabajosAbiertos } from "./actions";
+import { getMisAvisos, getTrabajosAbiertos } from "./actions";
+import { AvisosToggle } from "@/components/avisos-toggle";
 import { TrabajosClient } from "./trabajos-client";
 import { AvisoNoIntermediamos, avisoLargo } from "@/components/aviso-no-intermediamos";
 
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
 
 export default async function TrabajosPage() {
   await requireStaff();
-  const trabajos = await getTrabajosAbiertos();
+  const [trabajos, avisos] = await Promise.all([getTrabajosAbiertos(), getMisAvisos()]);
 
   return (
     <div className="min-h-dvh bg-[#131313] text-[#e5e2e1] antialiased flex flex-col md:flex-row">
@@ -49,6 +50,7 @@ export default async function TrabajosPage() {
                 ahí decidís.
               </p>
             ) : null}
+            <AvisosToggle inicial={avisos} className="max-w-[720px] mt-4" />
             <AvisoNoIntermediamos texto={avisoLargo()} className="max-w-[720px] mt-4" />
           </header>
 

@@ -133,3 +133,45 @@ export async function denunciarTrabajo(
   if (!ok) return { ok: false, error: "No se pudo mandar. Escribí a hola@laburo.somosder.ar." };
   return { ok: true };
 }
+
+/**
+ * Avisos por mail de búsquedas nuevas (0116). La persona los prende o los apaga
+ * para SU ficha; nadie queda anotado sin haberlo aceptado.
+ */
+export async function setAvisosBusquedas(on: boolean): Promise<{ ok: boolean; error?: string }> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("staff_app_set_avisos_busquedas", { p_on: on });
+  if (error) {
+    console.error("[trabajos] setAvisosBusquedas falló:", error.message);
+    return { ok: false, error: "No se pudo guardar. Probá de nuevo." };
+  }
+  const r = data as { ok?: boolean; reason?: string } | null;
+  if (!r?.ok) return { ok: false, error: motivo(r?.reason) };
+  return { ok: true };
+}
+
+/** Lo que la página pública de una búsqueda necesita saber de quien mira. */
+export async function getMiPostulacion(
+  openingId: string,
+): Promise<{ perfil: boolean; postulado: boolean; avisos: boolean }> {
+  const vacio = { perfil: false, postulado: false, avisos: false };
+  const supabase = await createClient();
+  const { data: u } = await supabase.auth.getUser();
+  if (!u.user) return vacio;
+  const { data, error } = await supabase.rpc("staff_app_mi_postulacion", { p_opening_id: openingId });
+  if (error) {
+    console.error("[trabajos] getMiPostulacion falló:", error.message);
+    return vacio;
+  }
+  return { ...vacio, ...((data as Partial<typeof vacio> | null) ?? {}) };
+}
+
+/** ¿Tengo los avisos prendidos? Para la pantalla de Trabajos disponibles. */
+export async function getMisAvisos(): Promise<boolean> {
+  const supabase = await createClient();
+  const { data, error } = await supabase.rpc("staff_app_mi_postulacion", {
+    p_opening_id: "00000000-0000-0000-0000-000000000000",
+  });
+  if (error) return false;
+  return Boolean((data as { avisos?: boolean } | null)?.avisos);
+}

@@ -72,6 +72,7 @@ import { GET as visibilidad } from "../visibilidad/route";
 import { GET as recordatorioCotizacion } from "../recordatorio-cotizacion/route";
 import { GET as avisoCierreCotizacion } from "../aviso-cierre-cotizacion/route";
 import { GET as redInvitacion } from "../red-invitacion/route";
+import { GET as avisoBusquedas } from "../aviso-busquedas/route";
 
 // Nunca cachear: cada disparo del cron debe ejecutar de verdad.
 export const dynamic = "force-dynamic";
@@ -116,6 +117,9 @@ const TANDAS: Tanda[] = [
   // Invitación a la red de proveedores y salones armada por DER (0110). Estampa
   // invitado_at AL SELECCIONAR, así que un reintento no manda dos.
   { nombre: "red-invitacion", handler: redInvitacion },
+  // Aviso al pool de cada búsqueda nueva (0116): solo a quien aceptó avisos y
+  // encaja por oficio y zona. Marca al seleccionar; no corre antes del 9/12/2026.
+  { nombre: "aviso-busquedas", handler: avisoBusquedas },
   // ⚠️ VA ÚLTIMA, Y NO ES CAPRICHO. Es la única tanda que le escribe al pool
   // entero por un tema que no es trabajo, así que si el presupuesto de tiempo
   // alcanza para una sola, tiene que ganar la que manda una propuesta o un
