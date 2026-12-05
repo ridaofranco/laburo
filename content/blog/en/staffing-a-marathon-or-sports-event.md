@@ -19,7 +19,7 @@ faqs:
   - q: "Why is a race bag drop different from a party cloakroom?"
     a: "Because it fills up in the hour before the start and empties all at once when runners come back, tired and cold. On top of that, people leave backpacks, not just coats. It's organised by bib number and sized for the collection peak, not the drop-off."
   - q: "How do I staff a sports event through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your race or tournament is in Argentina, write to us on WhatsApp with the roles you need. The LABURO team coordinates the staff in the pool and builds the team with people from your area; each person receives the offer with pay and hours, accepts it from their phone and is confirmed for that date."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your race or tournament is in Argentina, write to us on WhatsApp with the roles you need. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours, accepts it from their phone and is confirmed for that date."
 ---
 
 A marathon, a road race or a tournament has something a party doesn't: the event happens in several places at once and each place has its own pressure point. Kit pickup peaks the day before, bag drop an hour before the start, the finish when the bulk of the runners come in. This guide sorts out the posts, how to calculate them and what to decide before calling people in.
@@ -78,7 +78,7 @@ If the event is outdoors and long, much of it resembles [outdoor festival staffi
 
 ## How it's built on LABURO
 
-1. **You enter the event with roles by station** and LABURO builds the team from a pool of more than 1,200 profiles.
+1. **You enter the event with roles by station**, and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire.
 2. **Each person receives the offer with the pay and hours** for their station, including teardown.
 3. **The person accepts it from their phone** and is confirmed for that date.
 

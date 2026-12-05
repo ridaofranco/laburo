@@ -19,7 +19,7 @@ faqs:
   - q: "Are conference interpreters hired as staff?"
     a: "Interpreters are a professional profile in their own right, and the simultaneous interpreting booth is usually a separate supplier with its own technical team. What does get coordinated with the rest of the staff is handing out receivers to the audience, signage and the timing of each session. LABURO has a Translator or interpreter role to search for that profile."
   - q: "How do I staff a conference through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your conference is in Argentina, write to us on WhatsApp with the headcount by role: Registration staff, Receptionist, Usher, Runner, Translator or interpreter, technical and hospitality roles are all in the catalogue. The LABURO team builds the team from the pool, each person receives the offer with pay and hours, and the board shows how many spots are covered."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your conference is in Argentina, write to us on WhatsApp with the headcount by role: Registration staff, Receptionist, Usher, Runner, Translator or interpreter, technical and hospitality roles are all in the catalogue. The search is posted, people from the pool apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours, and the board shows how many spots are covered."
 ---
 
 A conference or convention isn't one big event: it's several small events happening at once, in different rooms, with the same audience moving between them every forty minutes. That's why the staff isn't put together like a party's. This guide covers the positions you need, how they're deployed by moment and by room, and the mistakes that keep repeating.
@@ -95,7 +95,7 @@ That movement has to be written into the schedule and explained in the briefing.
 
 ## How it's built on LABURO
 
-On LABURO you enter the conference's headcount by role, and the LABURO team covers it with people from a pool of more than 1,200 profiles. Registration staff, Receptionist, Host, Usher, Runner, Stage manager, Translator or interpreter, technical and hospitality roles are in the catalogue. Each person receives the offer with the role, pay and hours, accepts it from their phone, and the board shows how many spots are covered and how many are still open.
+On LABURO you enter the conference's headcount by role, and post the search, and people from a pool of more than 1,200 profiles apply. Registration staff, Receptionist, Host, Usher, Runner, Stage manager, Translator or interpreter, technical and hospitality roles are in the catalogue. Each person receives the offer with the role, pay and hours, accepts it from their phone, and the board shows how many spots are covered and how many are still open.
 
 ## Planning an event in Argentina?
 

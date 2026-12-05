@@ -19,7 +19,7 @@ faqs:
   - q: "What should I ask the trade show organiser about staff?"
     a: "How exhibitor staff get their credentials, the deadline for submitting names, what details they need for each person, whether there's a badge quota per booth and at what times access is allowed for setup and teardown. Every show has its own rules: get them in writing before confirming the team."
   - q: "How do I hire booth staff through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your show is in Argentina, write to us on WhatsApp with the booth and its roles (for example Hostess, Promo staff, Receptionist or Setup and teardown). The LABURO team builds the team with people from the pool in your area; each person receives an offer with pay, hours and conditions, accepts it with one click and is confirmed for that event."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your show is in Argentina, write to us on WhatsApp with the booth and its roles (for example Hostess, Promo staff, Receptionist or Setup and teardown). The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with pay, hours and conditions, accepts it with one click and is confirmed for that event."
 ---
 
 A booth at a trade show is a small event inside a big one. You have little space, many hours of open doors, a crowd walking past and a few seconds to get them to stop. The team you put inside decides whether those seconds turn into a conversation, a lead or nothing. This guide is for brands and agencies that exhibit: which roles you need, how to work out how many people and how to keep the team going when the show runs for several days.

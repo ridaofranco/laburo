@@ -19,7 +19,7 @@ faqs:
   - q: "Why does the staff need a meeting point?"
     a: "Because at a show the radio can fail, there's noise and people scatter around the venue. A fixed meeting point, known to everyone before the doors open, is used for the briefing, for reliefs and to gather the team if something goes wrong. It should be away from where the audience moves around."
   - q: "How do I call in staff for a concert through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your show is in Argentina, write to us on WhatsApp with the headcount by role and what you're missing. The LABURO team builds the team with people from the pool in your area, each person receives the offer with pay and hours and accepts it from their phone, and on the night confirmed staff clock in and out from their phone."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your show is in Argentina, write to us on WhatsApp with the headcount by role and what you're missing. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours and accepts it from their phone, and on the night confirmed staff clock in and out from their phone."
 ---
 
 A concert or live show packs a lot into a few hours: the audience arrives almost all at once, the band has a time slot that doesn't move and the technical crew needs space to load in and out without anyone getting in the way. This guide covers the positions you almost always need, how to calculate them by measured pace and how to organise communication so the team doesn't get lost in the venue. If your event is in the daytime and outdoors, [outdoor festival staffing](/en/blog/outdoor-festival-staffing) will help too.
@@ -72,7 +72,7 @@ Ticket sales and control can be handled with [ENTRÁ](https://www.entratickets.c
 ## How it's built on LABURO
 
 1. **You enter the show with the headcount by role:** access control, floor, bartenders, production, runners, load-in and load-out.
-2. **The LABURO team builds the team** from a pool of more than 1,200 profiles.
+2. **You post the search** and people from a pool of more than 1,200 profiles apply.
 3. **Each person receives the offer with pay and hours.** It should state the arrival time, estimated finishing time and the meeting point.
 4. **The person accepts it from their phone** and is confirmed.
 5. **On the night, confirmed staff clock in and out** from their phone, and you can see who has arrived.

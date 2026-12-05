@@ -19,7 +19,7 @@ faqs:
   - q: "How is the minors' exit organised?"
     a: "It is agreed beforehand with the family: who picks up each minor, through which door and at what time. Reception can use the same list from the entrance to mark who left and with whom. What matters is that no minor leaves the venue alone unless the family has authorised it."
   - q: "How do I hire staff for a quinceañera party through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. The LABURO team builds the crew from people in the pool in your area, and each person receives an offer with the pay, hours and conditions, accepts it with one tap from their phone and is confirmed. On the day, staff clock in and out from their phone; to find out how to get started, write to us on WhatsApp."
+    a: "LABURO operates in Argentina and the app is only in Spanish. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with the pay, hours and conditions, accepts it with one tap from their phone and is confirmed. On the day, staff clock in and out from their phone; to find out how to get started, write to us on WhatsApp."
 ---
 
 A quinceañera party (in Argentina, the "fiesta de 15" that marks a girl's fifteenth birthday) is set up much like a wedding, but it has one difference that changes almost everything: most of the guests are minors. That shapes how the door is controlled, what the bar serves and, above all, how guests leave at the end. This guide goes through each role and what to agree with the venue and the family before the date.
@@ -97,7 +97,7 @@ The numbers per role are in [how many staff for a wedding](/en/blog/how-many-sta
 
 ## How it's covered at LABURO
 
-At LABURO the party is loaded with its roles (receptionist, waiter, bartender, cloakroom attendant and guest coordinator are in the catalogue) and the LABURO team finds the people from its pool of more than 1,200 profiles. Each person receives an offer with the pay, the hours (including closing) and the conditions, which is where the bar rule and the exit procedure go. The person accepts it with one tap from their phone and is confirmed. On the day of the event, staff clock in and out from their phone.
+At LABURO the party is loaded with its roles (receptionist, waiter, bartender, cloakroom attendant and guest coordinator are in the catalogue) and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire. Each person receives an offer with the pay, the hours (including closing) and the conditions, which is where the bar rule and the exit procedure go. The person accepts it with one tap from their phone and is confirmed. On the day of the event, staff clock in and out from their phone.
 
 ## Sources
 

@@ -19,7 +19,7 @@ faqs:
   - q: "Do adults stay or leave at a kids' event?"
     a: "The organiser decides, and it changes the whole set-up. If adults stay, the staff support them and responsibility is shared. If they drop the children off and leave, the staff are in charge of the children for the whole event, and reception and pickup control become the most important things."
   - q: "How do I hire staff for a kids' event through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need (Entertainer, Receptionist, Host, Cleaning staff). The LABURO team coordinates the staff in the pool and builds the team with people from your area; each person receives the offer with pay and hours, accepts it with one click and is confirmed for that event."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need (Entertainer, Receptionist, Host, Cleaning staff). The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours, accepts it with one click and is confirmed for that event."
 ---
 
 A large kids' event (a birthday party with lots of guests, a family day for a brand, a school or club end-of-year party) has one rule that organises everything else: **every child who comes in has to leave with the right person.** Entertainment, food and decoration matter, but the staff are built around that rule. This guide covers the roles, what to decide beforehand and how to choose the people.
@@ -99,7 +99,7 @@ For the maths by role and by pace, the full logic is in [how many staff do you n
 
 ## How it's covered on LABURO
 
-1. **You enter the event with its roles** (Entertainer, Receptionist, Host, Cleaning staff) and the LABURO team builds the team from a pool of more than 1,200 profiles.
+1. **You enter the event with its roles** (Entertainer, Receptionist, Host, Cleaning staff), and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire.
 2. **Each person receives the offer with the pay, the hours and the rules of the post**, including the pickup rule.
 3. **The person accepts it with one click** on their phone and is confirmed. On the day, they clock in and out from their phone.
 

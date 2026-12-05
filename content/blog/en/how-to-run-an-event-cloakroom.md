@@ -19,7 +19,7 @@ faqs:
   - q: "What items are not accepted in a cloakroom?"
     a: "The usual rule is not to accept valuables: cash, documents, phones, laptops, jewellery or loose keys. The event organiser decides, and it has to be written on a visible sign before the guest reaches the counter, so nobody argues in the queue."
   - q: "How do I hire cloakroom staff with LABURO?"
-    a: "LABURO operates in Argentina and the platform is in Spanish. You tell the LABURO team the cloakroom positions your event needs and it puts the team together with people from your area. Each person receives the offer with pay and hours, accepts it with one click from their phone and is confirmed for that event. Write to us on WhatsApp to find out how to get started."
+    a: "LABURO operates in Argentina and the platform is in Spanish. You load the cloakroom positions your event needs and post the search: people from the pool in your area apply and you choose who to hire. Each person receives the offer with pay and hours, accepts it with one click from their phone and is confirmed for that event. Write to us on WhatsApp to find out how to get started."
 ---
 
 The cloakroom looks like the simplest position at an event until, at the end of the night, everyone wants their coat at the same time. This guide explains how to organise it, how to calculate how many people you need and what to do when something goes missing. At the end there's a section for people who do this job.
@@ -91,7 +91,7 @@ It's a job about order, memory and manner. What's valued most:
 
 In LABURO, Cloakroom is one of the roles in the catalogue, within access and check-in.
 
-1. **The event is created with the headcount** and the LABURO team builds the team with people from a pool of more than 1,200 profiles.
+1. **The event is created with the headcount**, and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire.
 2. **Each person receives the offer with pay and hours,** including the closing time, which for the cloakroom is one of the latest.
 3. **The person accepts it with one click** from their phone and is confirmed for that event.
 

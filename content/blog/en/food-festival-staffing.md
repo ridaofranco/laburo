@@ -19,7 +19,7 @@ faqs:
   - q: "What are runners for at a food festival?"
     a: "They carry stock from the storeroom or loading area to the stalls, move ice, bin bags and cleaning supplies, and tell coordination when something runs out. They stop every stall from having to leave its post at the peak to go and fetch things."
   - q: "How do I hire staff for a food festival through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. The LABURO team builds the crew from registered staff in your province and city, using roles such as runner, access control, cleaning staff and cashier; each person gets the offer with pay and hours and accepts it from their phone. To find out how to get started, write to us on WhatsApp."
+    a: "LABURO operates in Argentina and the app is only in Spanish. The search is posted, people from the pool in your province and city apply and the company that posted it chooses who to hire. Each person chosen gets the offer with pay and hours and accepts it from their phone. To find out how to get started, write to us on WhatsApp."
 ---
 
 A food festival has two teams working at the same time: the one at each stall, which cooks and sells, and the organiser's team, which keeps the site running. This guide is about the second one. If you are putting together a market with stalls and food trucks, here are the roles you almost always need, what each one does and what to put in writing before you open.
@@ -90,7 +90,7 @@ Heat, shade for fixed stalls, water for staff and a rain plan decided in advance
 
 ## How it works at LABURO
 
-LABURO has a pool of more than 1,200 profiles, and the LABURO team builds your crew from those people:
+LABURO has a pool of more than 1,200 profiles, and those are the people who apply to your search:
 
 1. **The festival is loaded with its roles.** The catalogue includes, among others, registration staff, access control, wristbands and credentials, runner, cleaning staff, cashier and food truck operator.
 2. **LABURO looks for people in your province and city**, and if the festival runs over a weekend, people who have marked themselves as available at weekends.

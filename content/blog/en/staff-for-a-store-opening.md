@@ -19,7 +19,7 @@ faqs:
   - q: "Who looks after the press at an opening?"
     a: "There should be one designated person, with the list of invited media and creators, who welcomes them separately and takes them to whoever will speak for the brand. The rest of the staff don't give statements: if someone from the press asks them anything, they refer them to that person."
   - q: "How do I hire staff for an opening through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need (Receptionist, Promo staff, Bartender, Host). The LABURO team builds the team with people from the pool in your area; each person receives the offer with the pay and hours, accepts it with one click on their phone and is confirmed for that event."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need (Receptionist, Promo staff, Bartender, Host). The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with the pay and hours, accepts it with one click on their phone and is confirmed for that event."
 ---
 
 Opening a store or a showroom is a short event: two, three, four hours. That seems to make everything simpler, but it does the opposite. **There's no time to fix things as you go**: if the queue on the pavement builds up in the first half hour, that's already the picture of the event. This guide covers the roles, how to think about the peak and what to agree with the brand and the venue.
@@ -99,7 +99,7 @@ At a three-hour event there are almost no reliefs: the whole team works the whol
 
 ## How it's covered on LABURO
 
-1. **You enter the event with its roles** (Receptionist, Promo staff, Host, Bartender, Waiter) and hand it to the LABURO team, who build the team from a pool of more than 1,200 profiles.
+1. **You enter the event with its roles** (Receptionist, Promo staff, Host, Bartender, Waiter) and post the search: people from the pool, which has more than 1,200 profiles, apply and you choose who to hire.
 2. **Each person receives the offer with the pay and hours**, including the earlier call time.
 3. **The person accepts it with one click** on their phone and is confirmed. On the day, they clock in and out from their phone.
 

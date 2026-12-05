@@ -19,7 +19,7 @@ faqs:
   - q: "What new tasks appear for staff when it rains?"
     a: "Covering or moving equipment, boxes and check-in material, drying and signposting slippery floors, reorganising queues under cover and stepping up cleaning, because mud and water multiply it. A cloakroom for umbrellas and raincoats also appears if there's a covered area. It's best to assign in advance who does what."
   - q: "How do I staff an outdoor event with LABURO?"
-    a: "LABURO operates in Argentina and the platform is in Spanish. You tell the LABURO team the roles, area and hours, making clear the event is outdoors and what happens if it rains, and it builds the staff with people from its pool of more than 1,200 applicants. Each person receives the offer with pay and hours and accepts it from their phone. Write to us on WhatsApp to find out how to get started."
+    a: "LABURO operates in Argentina and the platform is in Spanish. You load the roles, area and hours, making clear the event is outdoors and what happens if it rains, and post the search: people from the pool, which has more than 1,200 applicants, apply and you choose who to hire. Each person receives the offer with pay and hours and accepts it from their phone. Write to us on WhatsApp to find out how to get started."
 ---
 
 At an outdoor event rain isn't a surprise: it's one of the two things that can happen. What turns it into a problem is the team finding out on the spot what they have to do, what they'll be paid and where to take shelter. This guide is for people who hire: what changes for staff if it rains and what to decide beforehand so the day doesn't fall apart.

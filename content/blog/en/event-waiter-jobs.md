@@ -19,7 +19,7 @@ faqs:
   - q: "What's expected of an event waiter?"
     a: "What comes up most is punctuality, a well-kept appearance and the uniform set by whoever hires you, often a white or black shirt, black trousers and closed black shoes. Always confirm it before the event. Knowing the steps of service and being able to work as a team with the kitchen and the bar are also valued."
   - q: "How do I find waiter work at events through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. You upload your CV, the app pulls out your details, and you choose the waiter role and fill in your availability; each event's staff is built by role and area, and you get offers with pay and hours that you accept from your phone. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina and the app is only in Spanish. You upload your CV, the app pulls out your details, and you choose the waiter role and fill in your availability; companies post searches by role and area, you apply to the ones that suit you, and the offers with pay and hours are accepted from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
 If you have already worked as a waiter in a restaurant, at an event you'll use almost everything you know. What changes is the pace: instead of tables ordering each in their own time, you have a whole room eating together. This guide covers the service formats you'll come across, what the people hiring expect and how to set up your profile so dates come your way.

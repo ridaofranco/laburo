@@ -19,7 +19,7 @@ faqs:
   - q: "What's expected of a maître d' at a wedding or a gala dinner?"
     a: "Proven experience in event service, being able to read a seating plan and a minute-by-minute schedule, and managing a group of waiters you often don't know. You are also expected to look well presented and to arrive before your team to walk the room. If the menu has restrictions (coeliac, vegetarian), you are the one who checks that each plate reaches the right table."
   - q: "How do I find maître d' work at events through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs that role in your area, the LABURO team sends you an offer with dates, hours and pay, and you accept it or not from your phone. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for that role in your area, you can apply from your profile and, if the company picks you, you get an offer with dates, hours and pay that you accept or not from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
 At a wedding or a gala dinner, guests see waiters coming and going in sync, plates arriving hot at every table at once and a toast that starts just as everyone has a full glass. Behind that there is one person setting the pace: the maître d' or floor manager. This guide is for people who work at events and want to reach that role: what it coordinates, how to get there from waiter and how to add it to your profile.
@@ -87,7 +87,7 @@ Before confirming a date as maître d', ask about anything that isn't in the off
 3. **Use the free text** to say what kind of events you have run (weddings, galas, company dinners), for how many guests and with how many waiters under you. If you haven't been a maître d' yet but have been a section lead, say exactly that.
 4. **Mark your area and your availability.**
 
-When an event needs a maître d' in your area, the LABURO team builds the staff from the pool and you get an offer with the role, dates, hours and pay. You accept it or not from your phone. There are more than 1,200 applicants, so what sets you apart is a clear profile about what you have already done.
+When a company posts a search for a maître d' in your area, you apply from your profile and, if they pick you, you get an offer with the role, dates, hours and pay. You accept it or not from your phone. There are more than 1,200 applicants, so what sets you apart is a clear profile about what you have already done.
 
 ## Looking for event work in Argentina?
 

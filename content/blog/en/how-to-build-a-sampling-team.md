@@ -19,7 +19,7 @@ faqs:
   - q: "What changes if the tasting involves alcoholic drinks?"
     a: "In Argentina, Law 24,788 bans the sale of alcoholic drinks to under-18s nationwide, bans advertising aimed at minors and bans events that require drinking alcohol in a way that distorts the principles of tasting. In practice, the team has to check age following a written rule, serve tasting measures and know how to stop serving without arguing."
   - q: "How do I build a sampling team with LABURO?"
-    a: "LABURO operates in Argentina and the app is in Spanish. The staff in the pool are coordinated by the LABURO team: you tell them what you need and they put the team together with people from your area, using the Sampling / tasting role (or Promoter and Brand ambassador, depending on the case). Write to us on WhatsApp to find out how to get started."
+    a: "LABURO operates in Argentina and the app is in Spanish. You post the search, people from the pool in your area apply and you choose who to hire, using the Sampling / tasting role (or Promoter and Brand ambassador, depending on the case). Write to us on WhatsApp to find out how to get started."
 ---
 
 A sampling activation looks simple: someone with a tray and a smile. In practice it's an operation with stock, pace, message and reporting. If the team is well built, at the end of the day the brand knows how many units went out, where, and what people said. If it isn't, there are boxes left over at one point, shortages at another and nobody knows what happened. This guide is for agencies and brands that need to put that team together.
@@ -103,4 +103,4 @@ How to write the brief that feeds all of this is in the guide on [the brief for 
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the dates, the points and how many people you need, and the LABURO team will put the sampling team together with people from its pool: [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20building%20a%20sampling%20team%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20activation.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Load the dates, the points and how many people you need and post the search so people from the pool can apply; if you would rather go through it with us, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20building%20a%20sampling%20team%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20activation.).

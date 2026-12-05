@@ -19,7 +19,7 @@ faqs:
   - q: "What does the law say about drinking contests at an event?"
     a: "Article 7 of Argentina's Law 24,788 bans, throughout the national territory, contests, tournaments or events that require drinking alcohol in a way that distorts tasting. A tasting is about trying and getting to know a product, not about seeing who drinks the most. If you are asked to set up something like that, speak up and don't do it."
   - q: "How do I find sommelier work at events through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs that role in your area, the LABURO team sends you an offer with dates, hours and pay, and you accept it or not from your phone. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for that role in your area, you can apply from your profile and, if the company picks you, you get an offer with dates, hours and pay that you accept or not from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
 At an event, wine isn't chosen table by table: someone chose it beforehand, it arrives in cases and it has to be poured properly into hundreds of glasses at the same moment. That is where the sommelier comes in. This guide is for anyone who knows wine and wants to work at events: which formats you'll come across, what changes compared with a restaurant, what the law says in Argentina and how to set up your profile so dates come your way.
@@ -87,7 +87,7 @@ The same law bans drinking alcohol inside stadiums during mass events, except in
 3. **Use the free text** to say what you have done: dinners with pairing, tastings, winery booths, for how many people. If you have training, name it exactly as it appears on your certificate.
 4. **Mark your area and your availability.**
 
-When an event needs a sommelier in your area, the LABURO team builds the staff from the pool and you get an offer with the role, dates, hours and pay. You accept it or not from your phone. There are more than 1,200 applicants, and what sets you apart is a complete profile.
+When a company posts a search for a sommelier in your area, you apply from your profile and, if they pick you, you get an offer with the role, dates, hours and pay. You accept it or not from your phone. There are more than 1,200 applicants, and what sets you apart is a complete profile.
 
 ## Sources
 

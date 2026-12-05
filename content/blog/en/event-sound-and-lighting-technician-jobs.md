@@ -17,7 +17,7 @@ faqs:
   - q: "What's expected of an event technician?"
     a: "Punctuality, because setup starts hours before the event. Knowing how to ask for help and not touching what you don't know. And stamina for long days that end with the load-out, when everyone else has gone."
   - q: "Which technical roles are there on LABURO?"
-    a: "In the technical category (sound, lighting, video) there are sound technician, lighting technician, video and LED technician, switcher operator, stagehand, rigger, electrician and backline. Mark only the ones you really do, because the team that builds the staff searches by those roles."
+    a: "In the technical category (sound, lighting, video) there are sound technician, lighting technician, video and LED technician, switcher operator, stagehand, rigger, electrician and backline. Mark only the ones you really do, because companies post their searches by those roles."
   - q: "Can I mark several technical roles on my profile?"
     a: "Yes. The LABURO profile lets you choose several roles. If you do sound and also work as a stagehand, mark both and explain in your experience what you did in each."
 ---
@@ -91,7 +91,7 @@ What's valued most in a technician, beyond the kit you know:
 
 ## How to add your technical roles on LABURO
 
-The team that builds the staff searches by role, area and experience. So that they find you:
+Companies post searches by role and area, and they look at your experience when you apply. So that they find you:
 
 1. **Mark the roles you really do.** On your profile you can choose several roles. If you run sound and also work as a stagehand, mark both. If something you do isn't on the list, use the "Other (specify)" field.
 2. **Describe your experience in detail.** In the free-text experience field, say what kind of events you have worked (corporate, concerts, parties, trade shows), what you did at each and which kit you know. "I ran sound at corporate events of up to 300 people" says much more than "I have sound experience".

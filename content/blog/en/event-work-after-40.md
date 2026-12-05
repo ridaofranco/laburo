@@ -19,7 +19,7 @@ faqs:
   - q: "Do I have to charge less to get chosen?"
     a: "No need. Cutting your rate puts you in competition with anyone; what sets you apart is being the person who arrives early, knows what to do and doesn't cause problems. You show that with a clear profile, honest availability and always delivering what you confirmed."
   - q: "How do I apply on LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining is free: you add your roles, your years of experience, a description of what you have done and your availability. The team that builds the staff searches by role, area and experience, and you get offers with the amount and conditions that you accept from your phone. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining is free: you add your roles, your years of experience, a description of what you have done and your availability. Companies post searches by role and area, you apply, and the one that picks you sends the offer with the amount and conditions, which you accept from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
 There is a widespread idea that events are for twenty-somethings who can handle late nights. Part of the work is like that. But there are many roles where whoever hires prefers someone who has already worked with the public, has managed people or knows how to handle a problem without calling anyone. This guide is for you if you are over 40 and want to get into, or back into, event work.

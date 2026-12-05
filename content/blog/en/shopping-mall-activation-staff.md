@@ -19,7 +19,7 @@ faqs:
   - q: "How do I organise shifts if the mall is open for many hours?"
     a: "Split the day into shifts and don't ask the same person to cover from opening to closing. Overlap the handovers by a few minutes so the incoming person takes over the stand, the materials and any news from the outgoing one, and write the breaks down so the space is never left empty."
   - q: "How do I call in staff for a shopping mall activation through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your activation is in Argentina, write to us on WhatsApp with the roles you need (Promo staff, Sampling, Setup and teardown). The LABURO team builds the team with people from your city; each person receives the offer with the pay and hours of their shift, accepts it with one click and is confirmed."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your activation is in Argentina, write to us on WhatsApp with the roles you need (Promo staff, Sampling, Setup and teardown). The search is posted, people from the pool in your city apply and the company that posted it chooses who to hire. Each person chosen receives the offer with the pay and hours of their shift, accepts it with one click and is confirmed."
 ---
 
 An activation in a shopping mall looks easy to produce: the public is already there, there's light, a roof and security. But the shopping centre has its own hours and its own rules, and the team works long days standing in a corridor. This guide covers who you need, how the stand gets built and how shifts are organised so the last day looks the same as the first.

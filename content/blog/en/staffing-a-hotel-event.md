@@ -19,7 +19,7 @@ faqs:
   - q: "How does an overnight setup at a hotel work?"
     a: "You agree with the events department the arrival time, the service entrance, the goods lift and the noise level allowed, because there are guests asleep. The team needs to be told in writing where to come in, at what time and who to report to, and the shift has to include the proper rest."
   - q: "How do I call in staff for a hotel event with LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need. The LABURO team builds the team with people from your area; each person receives an offer with pay and hours, including the service entrance time, accepts it with one click and is confirmed for that event."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with pay and hours, including the service entrance time, accepts it with one click and is confirmed for that event."
 ---
 
 An event at a hotel has an advantage and a trap. The advantage: there's a kitchen, function rooms, toilets, in-house staff and someone who knows the building. The trap: the hotel is a house with its own rules and guests, and if it isn't clear who does what, on the day you get gaps (nobody at registration) or clashes (your waiters and the hotel's in the same room). This guide sorts out what the hotel usually provides, what the production company usually brings and how to coordinate so there are no surprises.
@@ -87,7 +87,7 @@ Every hotel has its own, and it's worth asking for them in writing to pass on to
 
 ## How it's built on LABURO
 
-1. **You enter the event with its roles** (Registration staff, Host, Receptionist, Runner, Tech, among others in the catalogue) and LABURO builds the team from a pool of more than 1,200 profiles.
+1. **You enter the event with its roles** (Registration staff, Host, Receptionist, Runner, Tech, among others in the catalogue), and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire.
 2. **Each person receives the offer with the pay and hours**, including the service entrance time and, if there's an overnight setup, the hours for that shift.
 3. **The person accepts it with one click** on their phone and is confirmed for that event.
 

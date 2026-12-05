@@ -13,7 +13,7 @@ faqs:
   - q: "Should I hire local staff or take my own team to another province?"
     a: "It depends on the position. The roles that define the event and need to know how you work (coordination, area leads) usually travel, while guest service, bar, setup or access positions can be filled with people from the city. A local team saves the trip and knows the venue, and your own team arrives already knowing the method."
   - q: "How do I find staff in another province?"
-    a: "On LABURO you enter the event with its roles and the LABURO team builds the team with people from the pool who live in that province and city; each person receives the offer and accepts it from their phone. It's worth starting early, because in small cities the pool is shorter than in a capital, and having a list of stand-ins ready."
+    a: "On LABURO you enter the event with its roles and post the search: people from the pool who live in that province and city apply and you choose who to hire; each person you choose receives the offer and accepts it from their phone. It's worth starting early, because in small cities the pool is shorter than in a capital, and having a list of stand-ins ready."
   - q: "What do I need to spell out about expenses and accommodation?"
     a: "Everything, and before the person accepts: who pays for travel, who books the accommodation, whether meals are covered or paid separately and whether travel counts as working hours. Whatever isn't written in the offer gets argued about on the road, and nobody works well like that."
   - q: "How do I coordinate a team I don't know from a distance?"

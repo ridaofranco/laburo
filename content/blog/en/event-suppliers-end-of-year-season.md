@@ -43,7 +43,7 @@ In peak season, what fails isn't the equipment: it's people. Someone gets ill, s
 - **Have a replacement in mind for each key position,** not for all of them: the lead technician, the head chef, the person who handles the structure.
 - **Check the physical equipment** before the first date: cables, lights, tableware, marquees, batteries and memory cards. What breaks in December gets repaired in January.
 
-If you need to add staff for technical work, setup or food service, LABURO has a pool of more than 1,200 profiles and the LABURO team puts the team together for you. The method for booking people in good time is in [booking event staff for December](/en/blog/booking-event-staff-for-december).
+If you need to add staff for technical work, setup or food service, LABURO has a pool of more than 1,200 profiles: you post the search and the people who do that work apply. The method for booking people in good time is in [booking event staff for December](/en/blog/booking-event-staff-for-december).
 
 ## Conditions, written before you quote
 

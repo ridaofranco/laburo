@@ -19,7 +19,7 @@ faqs:
   - q: "How far ahead should you book staff for a summer event?"
     a: "As early as possible, because in high season experienced people commit for the whole summer and whatever is left is shared among many events. The practical approach is to confirm the key roles and the people who travel first, and leave the posts that can be filled with local people for later."
   - q: "How do I find staff for the coast through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the event and its roles. The LABURO team builds the team with people already on the coast and, if needed, adds those who said they can travel. Each person receives the offer with the pay, hours and what's included, and accepts it from their phone."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the event and its roles. You post the search and people already on the coast apply, along with those who said they can travel, and you choose who to hire. Each person receives the offer with the pay, hours and what's included, and accepts it from their phone."
 ---
 
 A summer event on the coast has everything any event has, plus three complications: the town is full, the people who know the job have already committed their season, and the weather decides more than in any indoor venue. This guide is for the people hiring: how to build the team, what to sort out if people are travelling and what to have decided beforehand. If you're staff and want to work on the coast, the guide for you is [summer event jobs on the coast](/en/blog/summer-event-jobs-on-the-coast).
@@ -97,7 +97,7 @@ The same logic of booking before diaries fill up is in [booking event staff for 
 
 ## How it's built on LABURO
 
-LABURO has a pool of more than 1,200 profiles, and the LABURO team builds the coast team looking above all at these details for each person:
+LABURO has a pool of more than 1,200 profiles, and to build the coast team it is worth looking above all at these details for each person who applies:
 
 1. **Province and city**, to find people who are already in the area.
 2. **Willing to travel**, for those who said they can move to another town.

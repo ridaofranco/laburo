@@ -19,7 +19,7 @@ faqs:
   - q: "What happens with the staff if it rains at an outdoor festival?"
     a: "It's decided beforehand, not on the spot: which posts are reinforced, which are covered or moved and where the team shelters. It's worth saying in the call that the event is in the open so each person comes prepared. And cleaning and access usually need more hands after rain."
   - q: "How do I call in staff for a festival through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your festival is in Argentina, write to us on WhatsApp with the headcount by role. The LABURO team builds the team from its pool of more than 1,200 profiles, each person receives the offer with pay and hours and accepts it from their phone, and on the day confirmed staff can clock in and out from their phone."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your festival is in Argentina, write to us on WhatsApp with the headcount by role. The search is posted, people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours and accepts it from their phone, and on the day confirmed staff can clock in and out from their phone."
 ---
 
 An outdoor festival has everything that's hard about a big event, plus the weather: many hours, a large site, sun or rain and a team spread over points that can't see each other. This guide covers the positions you almost always need, how to build shifts and what to plan so the team makes it to the end in one piece.
@@ -77,7 +77,7 @@ On a big site people get lost, phones run out of battery and the signal gets ove
 ## How it's built on LABURO
 
 1. **You enter the festival with the headcount by role:** access, bartenders, barbacks, cleaning, runners, setup.
-2. **You ask LABURO for the team:** the LABURO team coordinates the staff in the pool and builds the schedule with people from your area.
+2. **You post the search** from the event: people from the pool in your area apply and you choose who goes on the schedule.
 3. **Each person receives the offer with pay and hours.** If it's out in the open and people need to bring something, it goes in writing in the offer.
 4. **The person accepts it from their phone** and is confirmed.
 5. **On the day, confirmed staff clock in and out** from their phone, and you can see who has arrived.

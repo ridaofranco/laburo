@@ -85,7 +85,7 @@ For the paperwork of hiring per event there's [paperwork for hiring temporary ev
 
 ## How it's covered in LABURO
 
-In LABURO, **Setup and teardown** and **Loading and unloading** are roles in the catalogue, along with Stagehand and Rigger. When an event needs those roles, the LABURO team builds the staff by role and area, and each person receives the offer with pay and hours and accepts it from their phone. Workers can also apply to available jobs.
+In LABURO, **Setup and teardown** and **Loading and unloading** are roles in the catalogue, along with Stagehand and Rigger. When a company posts a search for those roles, you apply from your profile and, if they pick you, you receive the offer with pay and hours and accept it from your phone. Workers can also apply to available jobs.
 
 ## Sources
 

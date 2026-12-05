@@ -19,7 +19,7 @@ faqs:
   - q: "What's the difference between a coordinator and an area lead?"
     a: "The area lead is in charge of a single area (a bar, a door, a group of promoters) and works inside it. The coordinator sits above the area leads, watches the whole event and talks to production. In small teams the coordinator is the only level; in large teams the chain has both."
   - q: "Are there coordinators on LABURO?"
-    a: "Yes. The role catalogue includes Logistics coordinator, Guest coordinator and Volunteer coordinator, as well as Field producer and Stage manager. You add them to your event's headcount and the LABURO team suggests people from the pool to fill them. Each person gets the offer with the pay, hours and conditions, just like any other position."
+    a: "Yes. The role catalogue includes Logistics coordinator, Guest coordinator and Volunteer coordinator, as well as Field producer and Stage manager. You add them to your event's headcount and post the search so people from the pool who do that work can apply. Each person gets the offer with the pay, hours and conditions, just like any other position."
 ---
 
 There comes a point when the event no longer fits in your head. You're with the client, the stage is calling you, a bar has run out of ice and someone on the door asks if they can go and eat. If all of that goes through you, the team is left with nobody in charge just when it needs someone most. That's what a staff coordinator is for. This guide explains what they do, the signs your event needs one and how to set up the chain of command so it works.
@@ -86,7 +86,7 @@ A coordinator without information is just one more member of staff. Before the e
 
 ## How it's covered on LABURO
 
-LABURO's catalogue has three coordination roles: **Logistics coordinator**, **Guest coordinator** and **Volunteer coordinator**, and above them, in production, **Field producer** and **Stage manager**. You request them when you load your event, and the LABURO team, which coordinates the registered staff, looks for someone with experience in your area. The person gets the offer with the pay, the call time and the conditions, accepts it from their phone and is confirmed for that event. LABURO has a pool of more than 1,200 profiles.
+LABURO's catalogue has three coordination roles: **Logistics coordinator**, **Guest coordinator** and **Volunteer coordinator**, and above them, in production, **Field producer** and **Stage manager**. You request them when you load your event and post the search, and among those who apply you choose someone with experience in your area. The person gets the offer with the pay, the call time and the conditions, accepts it from their phone and is confirmed for that event. LABURO has a pool of more than 1,200 profiles.
 
 If you've rated someone from your team well several times and have them in your Favourites, they're also a good candidate to start as an area lead.
 

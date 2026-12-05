@@ -19,7 +19,7 @@ faqs:
   - q: "Does the interpreter bring the interpreting booth?"
     a: "Generally not: the booth, the console, and the receivers and headsets for the audience are technical equipment hired from a separate supplier. It is best to order it together with the room's sound and to coordinate between both so a clean signal reaches the booth."
   - q: "How do I find translators or interpreters through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the translator and interpreter role, the LABURO team finds the person in the pool of registered staff, and they receive the offer with pay and hours, accept it from their phone and are confirmed. To find out how to get started, write to us on WhatsApp."
+    a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the translator and interpreter role, the search is posted, interpreters from the pool apply and the company chooses the person, and they receive the offer with pay and hours, accept it from their phone and are confirmed. To find out how to get started, write to us on WhatsApp."
 ---
 
 A conference with guests from abroad needs to solve language in several places at once: the stage, the printed materials, the registration desk and the delegation arriving at the airport. Each one calls for a different profile, and the most common mistake is hiring "a translator" to cover everything. This guide is for organisers: which profile to ask for, how many people you need and what you have to prepare so the work goes well.
@@ -92,7 +92,7 @@ To know what to ask the technical suppliers, see [how to request quotes from eve
 
 At LABURO, translator and interpreter is one of the roles in the catalogue, among other profiles such as volunteer coordination, live community manager and voice-over.
 
-1. **The event is loaded with the role** and LABURO builds the team from a pool of more than 1,200 profiles.
+1. **The event is loaded with the role**, and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire.
 2. **Each person receives the offer with the pay and hours,** with the description stating whether it is simultaneous, consecutive, written translation or escort work, and in which languages.
 3. **The person accepts it** from their phone and is confirmed for that event.
 

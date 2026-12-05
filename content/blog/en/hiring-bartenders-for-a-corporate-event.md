@@ -19,7 +19,7 @@ faqs:
   - q: "What should I agree with bartenders before the event?"
     a: "Role, call time and finish time, pay, dress code, drinks menu and who provides each thing: drinks, ice, glassware, the physical bar, tools and disposables. Also who to tell if something runs out during service. All in writing before the person accepts."
   - q: "How do I hire bartenders through LABURO?"
-    a: "LABURO operates in Argentina and its app is only in Spanish. Production companies create a free account, load the event and set headcount per role, for example bartenders and barbacks separately. The LABURO team coordinates the staff: you tell them what bar you need and they build the team with people from your area. Each person gets the offer with pay and hours and accepts it with one click. Write to us on WhatsApp to know how to start."
+    a: "LABURO operates in Argentina and its app is only in Spanish. Production companies create a free account, load the event and set headcount per role, for example bartenders and barbacks separately. You post the search for the bar you need, people from the pool in your area apply and you choose who to hire. Each person gets the offer with pay and hours and accepts it with one click. Write to us on WhatsApp to know how to start."
 ---
 
 At a company event, the bar is the place where guests queue without anyone asking them to. If it gets stuck, it's the first thing people talk about. This guide is for whoever is hiring (production companies, agencies, marketing or HR departments): what profile to ask for, how to work out how many bars and bartenders, what to ask beforehand and what each side has to provide.

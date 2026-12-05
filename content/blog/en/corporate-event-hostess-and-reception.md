@@ -84,7 +84,7 @@ If you're putting together reception for a corporate event or a conference:
 - **Set up a channel for changes** and one person who decides.
 - **Ask for the language you need** if you have international guests.
 
-In LABURO, Host, Receptionist and Hostess are roles in the catalogue, within service and experience. You add them to your event and the LABURO team builds the reception team with people from a pool of more than 1,200 profiles. Each person receives the offer with pay and hours and accepts it with one click from their phone. If it's part of a bigger team, read [conference and convention staff](/en/blog/conference-and-convention-staff).
+In LABURO, Host, Receptionist and Hostess are roles in the catalogue, within service and experience. You add them to your event, and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire. Each person receives the offer with pay and hours and accepts it with one click from their phone. If it's part of a bigger team, read [conference and convention staff](/en/blog/conference-and-convention-staff).
 
 ## Looking for event work in Argentina?
 

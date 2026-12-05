@@ -102,7 +102,7 @@ The step by step for when the dropout has already happened is in [event staff no
 
 ## How it works in LABURO
 
-In LABURO you create the event with the headcount by role (waiters, bartenders, check-in, cloakroom, door security, technical crew) and the LABURO team builds the staff with people from a pool of more than 1,200 profiles. Each person receives the offer with pay and hours, accepts it with one click from their phone, and the board shows you how many spots are covered and how many are missing. You can mark people who have already worked with you as favourites to have them at hand when you need a replacement.
+In LABURO you create the event with the headcount by role (waiters, bartenders, check-in, cloakroom, door security, technical crew), and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire. Each person receives the offer with pay and hours, accepts it with one click from their phone, and the board shows you how many spots are covered and how many are missing. You can mark people who have already worked with you as favourites to have them at hand when you need a replacement.
 
 ## Sources
 

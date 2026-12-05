@@ -19,7 +19,7 @@ faqs:
   - q: "What does a food truck need from the event venue?"
     a: "An access route the vehicle can get through, firm and level ground, power (a connection from the venue or its own generator, and who supplies it), water, somewhere to dispose of waste water and rubbish, and a setup time before guests arrive."
   - q: "How do I find food trucks and staff for my event with LABURO?"
-    a: "LABURO operates in Argentina and the platform is in Spanish. Food trucks and caterers are listed in its services directory and you request a price through a form. The staff around them (runners, cleaning, access control) is put together by the LABURO team with people from its pool of more than 1,200 applicants. Write to us on WhatsApp to find out how to get started."
+    a: "LABURO operates in Argentina and the platform is in Spanish. Food trucks and caterers are listed in its services directory and you request a price through a form. For the staff around them (runners, cleaning, access control) you post the search and people from the pool, which has more than 1,200 applicants, apply. Write to us on WhatsApp to find out how to get started."
 ---
 
 A food truck solves an event's food without setting up a kitchen, brings movement to the space and people usually like it. But it brings things catering doesn't: a vehicle that has to get in, power, water, waste and a queue that forms by itself if you got the numbers wrong. This guide is for production companies, businesses and organisers thinking of adding one or several: when it makes sense, how many to book, what paperwork to ask for, what to agree with the venue and how to get quotes.

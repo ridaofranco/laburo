@@ -19,7 +19,7 @@ faqs:
   - q: "When should portable toilets arrive and be collected?"
     a: "Before the public area is set up and after everyone has left. Some municipalities set deadlines: the Malargüe ordinance asks for them to be placed twelve hours in advance and removed within twelve hours afterwards. Fix the delivery and collection times in writing and confirm the truck can reach the spot where they go."
   - q: "How do I get cleaning and restroom staff through LABURO?"
-    a: "LABURO operates in Argentina and its app is only in Spanish. Companies create a free account, load the event with the roles they need (for example, cleaning or an electrician) and the LABURO team builds the crew from its pool of more than 1,200 applicants; each person gets the offer with pay and hours and accepts it from their phone. Suppliers such as portable toilets or generators are in the LABURO directory. Write to us on WhatsApp to know how to start."
+    a: "LABURO operates in Argentina and its app is only in Spanish. Companies create a free account, load the event with the roles they need (for example, cleaning or an electrician), and the search is posted: people from the pool, which has more than 1,200 applicants, apply and the company that posted it chooses who to hire. Each person chosen gets the offer with pay and hours and accepts it from their phone. Suppliers such as portable toilets or generators are in the LABURO directory. Write to us on WhatsApp to know how to start."
 ---
 
 At an outdoor event, the toilets are among the first things people judge and among the last things that get planned. A twenty-minute queue, a unit with no paper at eleven at night or a toilet closed because the truck couldn't get in to empty it can ruin a good production. This guide is for production companies, businesses and organisers who are going to hire portable toilets: how to work out the number, where to place them, how to keep them going during the event and what to ask the supplier before signing.
@@ -100,7 +100,7 @@ Ask for everything in writing and compare quotes on the same basis: same number 
 
 ## Build the team
 
-On LABURO, production companies, businesses and organisers load their event with the roles they need (for example, cleaning or an electrician) and the LABURO team builds the crew from its pool of more than 1,200 applicants. Each person gets the offer with the pay and hours and accepts it from their phone. Portable toilet suppliers can be found in the LABURO directory, where you request a price through a form.
+On LABURO, production companies, businesses and organisers load their event with the roles they need (for example, cleaning or an electrician), and the search is posted: people from the pool, which has more than 1,200 applicants, apply and the company that posted it chooses who to hire. Each person gets the offer with the pay and hours and accepts it from their phone. Portable toilet suppliers can be found in the LABURO directory, where you request a price through a form.
 
 ## Sources
 

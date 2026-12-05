@@ -19,7 +19,7 @@ faqs:
   - q: "How do you organise waste sorting at an event?"
     a: "With signposted waste points and one container per type, placed where rubbish is generated (bars, food, entrance). The rules on what is sorted and how it's handed over depend on the municipality and the venue, so check them before setup."
   - q: "How do I hire cleaning staff with LABURO?"
-    a: "LABURO operates in Argentina and the platform is in Spanish. You tell the LABURO team your event with the Cleaning staff role, and it puts the team together with people from your area. Each person receives the offer with pay and hours and accepts it with one click from their phone. If you're looking for a cleaning company or portable toilets, the services directory lets you filter suppliers by category and province. Write to us on WhatsApp to find out how to get started."
+    a: "LABURO operates in Argentina and the platform is in Spanish. You load your event with the Cleaning staff role and post the search: people from the pool in your area apply and you choose who to hire. Each person receives the offer with pay and hours and accepts it with one click from their phone. If you're looking for a cleaning company or portable toilets, the services directory lets you filter suppliers by category and province. Write to us on WhatsApp to find out how to get started."
 ---
 
 Cleaning is the position nobody looks at when it works and everybody notices when it fails: a toilet with no paper at toast time, a sticky bar, a split bag in the corridor. This guide is for people who hire and people who do this work: what happens before, during and after, what the critical points are and how to calculate the team without inventing a rule.
@@ -92,7 +92,7 @@ If it's your first event, [first day working at an event](/en/blog/first-day-wor
 
 In LABURO, **Cleaning staff**, **Maintenance** and **Toilet attendants** are roles in the catalogue, within cleaning and maintenance.
 
-1. **The event is created with the headcount** and the LABURO team builds the team with people from a pool of more than 1,200 profiles.
+1. **The event is created with the headcount**, and the search is posted: people from the pool, which has more than 1,200 profiles, apply and the company that posted it chooses who to hire.
 2. **Each person receives the offer with pay and hours,** including the closing time.
 3. **The person accepts it with one click** from their phone.
 

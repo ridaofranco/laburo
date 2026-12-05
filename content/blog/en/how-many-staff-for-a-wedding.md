@@ -19,7 +19,7 @@ faqs:
   - q: "What should I ask the venue and the caterer before hiring staff?"
     a: "What staff they include, during what hours, in what uniform and who coordinates them. Also who cleans before, during and after, who runs the bar and whether there's a cloakroom. With that in writing you know which roles you're missing and don't double up on any."
   - q: "How do I hire wedding staff through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If the wedding is in Argentina, write to us on WhatsApp with the roles you're missing. The LABURO team, which coordinates the staff in the pool, builds the team with people from your area, and each person receives an offer with the pay, hours and conditions, which they accept with one click and are then confirmed for that event."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If the wedding is in Argentina, write to us on WhatsApp with the roles you're missing. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with the pay, hours and conditions, which they accept with one click and are then confirmed for that event."
 ---
 
 A wedding is a long event, with clearly marked moments (arrival, dinner, toast, dancing, departure) and several suppliers who already bring their own people. That's why the most common mistake isn't being short of staff, but having too many in one place and too few in another. This guide covers the roles, how to work out each one and what to ask beforehand so you don't pay twice for the same thing.
@@ -99,7 +99,7 @@ Whatever isn't written down gets argued about on the day. And have a plan if som
 
 ## How it's covered on LABURO
 
-On LABURO you enter the wedding with its roles and tell the LABURO team what you need: with the pool of more than 1,200 profiles they build a team from your area. Each person receives an offer with the role, date, place, pay and a conditions field covering hours, tasks and dress code. The person accepts it with one click on their phone and is confirmed. On the day, staff clock in and out from their phone, so at the end you know who worked and during which hours.
+On LABURO you enter the wedding with its roles and post the search: people from the pool in your area apply and you choose who to hire; the whole pool has more than 1,200 profiles. Each person receives an offer with the role, date, place, pay and a conditions field covering hours, tasks and dress code. The person accepts it with one click on their phone and is confirmed. On the day, staff clock in and out from their phone, so at the end you know who worked and during which hours.
 
 If you also have quinceañera parties, anniversaries or big birthdays, the same logic applies; see [staffing a quinceañera party](/en/blog/staffing-a-quinceanera-party).
 

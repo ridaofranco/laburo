@@ -19,7 +19,7 @@ faqs:
   - q: "How are keys logged in a valet service?"
     a: "Each car gets a number: one half of the ticket goes to the guest and the other to the key. A log sheet records the number, number plate, time of arrival, where the car was parked and notes on its condition. Keys are kept on a board or in a box under the care of a single person, who is the only one who hands them out."
   - q: "How do I build a valet team through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the valet role, the area and the arrival and departure times, and the LABURO team builds the staff from its pool of more than 1,200 applicants; each person receives the offer with pay and hours and accepts it from their phone. To find out how to get started, write to us on WhatsApp."
+    a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the valet role, the area and the arrival and departure times, and the search is posted: people from the pool, which has more than 1,200 applicants, apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours and accepts it from their phone. To find out how to get started, write to us on WhatsApp."
 ---
 
 Valet parking is the first thing a guest sees on arrival and the last thing when they leave. If it works, nobody notices. If it fails, the line of cars in the street, the key that can't be found or the car with a scratch are what the guest takes home from the event. This guide is for production companies, businesses and organisers adding valet parking to a wedding, a gala, a launch or a corporate event: what it does, how many people you need, how to look after the keys and what paperwork to ask for.

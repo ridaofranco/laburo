@@ -19,7 +19,7 @@ faqs:
   - q: "What is the rehearsal before a launch for?"
     a: "So each role knows where they stand, what they do at each moment of the schedule and who they report to. The rehearsal tests the technical changes, speakers' entrances and the product presentation. Whatever isn't rehearsed gets improvised with the press watching."
   - q: "How do I hire launch staff through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. If your launch is in Argentina, write to us on WhatsApp with the roles you need. The LABURO team coordinates the staff in the pool and builds the team with people from your area; each person receives an offer with pay, hours and conditions, including the rehearsal time, accepts it with one click and is confirmed."
+    a: "LABURO operates in Argentina and the app is only in Spanish. If your launch is in Argentina, write to us on WhatsApp with the roles you need. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with pay, hours and conditions, including the rehearsal time, accepts it with one click and is confirmed."
 ---
 
 A product launch is short and has a lot of people watching: press, the brand's guests, sometimes content creators streaming live. There's no second take. That's why launch staff are put together differently from a party's: fewer people serving and more people who need to know exactly what to say, where to stand and who to refer people to. This guide covers each role, the brief and the rehearsal.

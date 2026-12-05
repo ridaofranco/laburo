@@ -19,7 +19,7 @@ faqs:
   - q: "What are the most common mistakes in an activation brief?"
     a: "Sending the campaign deck instead of an operational brief, not setting a metric, forgetting breaks, not saying who provides the uniform, not leaving a contact for incidents and not explaining how the day closes. Another frequent mistake is not making clear what can't be promised: what a promoter says on behalf of the brand can end up binding it."
   - q: "How do I book promo staff for an activation through LABURO?"
-    a: "LABURO operates in Argentina and its app is only in Spanish. Production companies create a free account, load the event with headcount per role (for example, promoters, sampling or brand ambassador) and pass the request to the LABURO team, which builds the crew with people from your area. Each person gets the offer with the pay, date, venue and conditions and accepts it with one click from their phone. Write to us on WhatsApp to know how to start."
+    a: "LABURO operates in Argentina and its app is only in Spanish. Production companies create a free account, load the event with headcount per role (for example, promoters, sampling or brand ambassador) and post the search: people from the pool in your area apply and the company chooses who to hire. Each person gets the offer with the pay, date, venue and conditions and accepts it with one click from their phone. Write to us on WhatsApp to know how to start."
 ---
 
 At a brand activation, for those hours the promoter is the brand. What they say and how they handle the unexpected depends on something put together beforehand: the brief. This guide is for agencies, brands and production companies that hire promo staff: what the brief needs, a template to copy and the mistakes that come up most often.

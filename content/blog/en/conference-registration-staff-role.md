@@ -19,7 +19,7 @@ faqs:
   - q: "How are registration desks organised at the arrival rush?"
     a: "By separating tasks: scanning desks for people with a QR code, a separate desk for exceptions and, if badges are printed, someone dedicated to printing and handing them out. Special categories (speakers, press, sponsors) are best handled at their own desk so they don't wait in the general queue."
   - q: "How do I hire registration staff with LABURO?"
-    a: "LABURO operates in Argentina and the platform is in Spanish. You tell the LABURO team how many registration staff the conference needs, and it puts the door team together with people from your area. Each person receives the offer with pay and hours, accepts it with one click from their phone and is confirmed for that event. Write to us on WhatsApp to find out how to get started."
+    a: "LABURO operates in Argentina and the platform is in Spanish. You load the conference with the number of registration staff it needs and post the search: people from the pool in your area apply and you choose who to hire. Each person receives the offer with pay and hours, accepts it with one click from their phone and is confirmed for that event. Write to us on WhatsApp to find out how to get started."
 ---
 
 At a conference or a corporate event, the first impression doesn't come from the stage: it comes from the registration desk. If the queue moves, the event starts well. If it gets stuck, the first talk starts with half the room empty. This guide explains what registration (check-in) staff do, what profile is wanted and how the work is organised so opening doesn't become a bottleneck.
@@ -98,7 +98,7 @@ Before adding people at the door, look at the system. [PASE](https://pase.somosd
 
 In LABURO, Registration staff is one of the roles in the catalogue, within access and check-in, along with access control, scanner or ticketing operator, wristbands and credentials, door security and cloakroom.
 
-1. **The event is created and the LABURO team builds the team** with people from a pool of more than 1,200 profiles.
+1. **The event is created and the search is posted**, and people from a pool of more than 1,200 profiles apply.
 2. **Each person receives the offer with pay and hours,** including the call time, which for registration is earlier than opening.
 3. **The person accepts it with one click** from their phone and is confirmed for that event.
 

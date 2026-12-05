@@ -19,7 +19,7 @@ faqs:
   - q: "Can barriers block an emergency exit?"
     a: "No. Barriers organise movement but must never block exits, evacuation routes or emergency access. The specific requirements for exits and evacuation depend on the venue and on the event's permit: confirm them with the venue manager, the health and safety officer and the local authority before finalising the plan."
   - q: "How do I build an access control team through LABURO?"
-    a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the access control role, the area and the hours, the LABURO team builds the staff from its pool of more than 1,200 applicants, and each person accepts the offer from their phone; barrier suppliers can also be found on LABURO and asked for a quote. To find out how to get started, write to us on WhatsApp."
+    a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the access control role, the area and the hours, and the search is posted: people from the pool, which has more than 1,200 applicants, apply and the company that posted it chooses who to hire. Each person chosen accepts the offer from their phone; barrier suppliers can also be found on LABURO and asked for a quote. To find out how to get started, write to us on WhatsApp."
 ---
 
 A badly laid-out queue shows before the event even starts: people crowded on the pavement, queue jumpers, an entrance that doesn't move and nobody knowing where the line ends. Barriers are what give that moment its shape. This guide is for production companies, businesses and organisers putting on a concert, a festival, a trade show or any event with an entrance: what types of barrier there are, how to plan the queue, how much to hire and who does what.
