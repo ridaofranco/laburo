@@ -350,8 +350,8 @@
   "tipo": "proveedor"
  },
  "jwf-group-cesar-cabrera-edison-prieto-strategic-accounts-595": {
-  "nombre": "JWF Group 298 301)",
-  "slug": "jwf-group-298-301",
+  "nombre": "JWF Group",
+  "slug": "jwf-group",
   "tipo": "proveedor"
  },
  "keeper-seguridad-pablo-santos-gg-gustavo": {
@@ -667,6 +667,16 @@
  "we-locacoes-wagner-eventos-wagner-dos-santos-de-araujo-55-11": {
   "nombre": "WE Locações / Wagner Eventos",
   "slug": "we-locacoes-wagner-eventos",
+  "tipo": "proveedor"
+ },
+ "jwf-group-298-301": {
+  "nombre": "JWF Group",
+  "slug": "jwf-group",
+  "tipo": "proveedor"
+ },
+ "malulu-marketing-group-pdf-grupo-antelo": {
+  "nombre": "mālūlū Marketing Group",
+  "slug": "malulu-marketing-group",
   "tipo": "proveedor"
  }
 }
