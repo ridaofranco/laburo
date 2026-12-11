@@ -1,7 +1,7 @@
 ---
-title: "Quanto cobrar pelo aluguel do seu salão de festas: um método para montar o preço"
+title: "Quanto cobrar pelo aluguel do seu salão de festas"
 seoTitle: "Quanto Cobrar pelo Aluguel de Salão de Festas | LABURO"
-description: "Como montar o preço do seu salão ou chácara: por evento, por hora ou por pessoa, o que inclui, temporada, dia da semana, horas extras, sinal."
+description: "Como montar o preço do aluguel do seu salão ou chácara a partir dos custos, escolher se cobra por evento, hora ou pessoa e definir sinal e cancelamento."
 slug: "quanto-cobrar-aluguel-de-salao-de-festas"
 traduccionDe: "cuanto-cobrar-el-alquiler-de-tu-salon-de-eventos"
 kicker: "Guia"
@@ -22,9 +22,9 @@ faqs:
     a: "De quanto é o sinal, quando se paga, a partir de quando a data fica confirmada, o que acontece se o cliente cancelar conforme a antecedência, quando se paga o restante e o que se cobra à parte. Na Argentina, se você aluga para pessoas físicas, a Lei 24.240 de Defesa do Consumidor obriga a informar as condições de comercialização de forma certa, clara e detalhada."
 ---
 
-Para definir quanto cobrar pelo aluguel de um salão de festas, some seus custos por evento (limpeza, energia, pessoal, desgaste), olhe a demanda por data e horário e deixe claro o que o preço inclui.
+## Como calcular quanto cobrar pelo aluguel de um salão de festas?
 
-Quando alguém pergunta quanto sai o salão, a resposta não pode ser um número inventado na hora. Se você cobra de menos, o evento custa dinheiro a você; se cobra de mais sem explicar o que inclui, a consulta vai para o próximo salão. Não há preços de mercado aqui: os números você coloca com os seus custos.
+Some os custos de abrir o salão para um evento (limpeza, energia, equipe, insumos) e a parte dos custos fixos do mês que cabe a cada data; esse é o piso, e acima dele vai o seu lucro. Depois ajuste o preço pela demanda de cada data e horário e escreva o que ele inclui, para que quem pergunta consiga comparar. Esta nota não traz preços de mercado: mostra como montar o seu com os seus próprios custos.
 
 ## Comece pelos seus custos
 
@@ -43,7 +43,7 @@ O piso do seu preço é o que custa abrir o salão para um evento. Separe em doi
 - **Seguro** do local.
 - Manutenção, salários fixos, contador.
 
-Para saber quanto cabe a cada data, divida os custos fixos do mês pela quantidade de eventos que você faz de verdade num mês normal, não no melhor. Some isso ao custo de cada evento e você tem o mínimo que precisa cobrar para não perder. Acima vai o seu lucro.
+Para saber quanto cabe a cada data, divida os custos fixos do mês pela quantidade de eventos que você faz num mês comum. Some isso ao custo de cada evento e você tem o mínimo que precisa cobrar para não perder. Acima vai o seu lucro.
 
 ## Escolha como cobrar
 
@@ -55,7 +55,7 @@ Há três formas, e você pode combiná-las:
 
 Escolha uma forma principal e use sempre do mesmo jeito. Dois clientes que comparam seus orçamentos precisam conseguir entendê-los.
 
-## O que inclui e o que não
+## O que o preço inclui
 
 Antes de colocar um número, escreva a lista do que entra nesse preço:
 
@@ -69,22 +69,22 @@ Antes de colocar um número, escreva a lista do que entra nesse preço:
 | Limpeza | Se a final está incluída |
 | Equipe | Responsável, segurança, banheiros |
 
-O que não está na lista se cobra à parte ou fica por conta do cliente. Se alguém pergunta «e isso está incluído?» e a resposta é «depende», falta escrever. Como contar isso no perfil está em [como descrever seu salão de festas](/pt/blog/como-descrever-seu-salao-de-festas).
+O que não está na lista se cobra à parte ou fica por conta do cliente. Se diante de alguma pergunta sobre o que está incluído a sua resposta é «depende», esse item ainda precisa ser escrito. Como contar isso no perfil está em [como descrever seu salão de festas](/pt/blog/como-descrever-seu-salao-de-festas).
 
 ## Faça o preço variar por data
 
 Com o preço base montado, defina de antemão como ele muda:
 
-- **Alta e baixa temporada.** Marque no calendário que meses têm mais demanda na sua região. Se você tem chácara com piscina, o verão manda; se trabalha com empresas, o fim de ano. O que vale preparar para essa temporada está em [salão de festas na temporada de fim de ano](/pt/blog/salao-de-festas-temporada-de-fim-de-ano).
-- **Dia da semana.** O sábado à noite não vale o mesmo que uma terça ao meio-dia. Um preço diferente para os dias de menos demanda ajuda a preenchê-los.
+- **Alta e baixa temporada.** Marque no calendário que meses têm mais demanda na sua região. Se você tem chácara com piscina, a temporada alta costuma ser o verão; se trabalha com empresas, o fim de ano. O que vale preparar para essa temporada está em [salão de festas na temporada de fim de ano](/pt/blog/salao-de-festas-temporada-de-fim-de-ano).
+- **Dia da semana.** O sábado à noite costuma ter muito mais procura que uma terça ao meio-dia, e um preço diferente para os dias de menos demanda ajuda a preenchê-los.
 - **Turno.** Se você aluga meio-dia e noite, cada turno tem seu preço e seu horário de saída.
 - **Horas extras.** Preço por hora ou fração, avisado antes, com um horário limite que não se ultrapassa por causa da vizinhança ou da habilitação. Se o seu salão fica em Buenos Aires (CABA), o que diz a habilitação está em [habilitação de um salão de eventos em Buenos Aires](/pt/blog/habilitacao-de-salao-de-eventos-buenos-aires).
 
-Monte uma tabela com tudo isso e tenha à mão. Assim você orça em cinco minutos e sempre do mesmo jeito.
+Monte uma tabela com tudo isso e tenha à mão, assim você orça rápido e sempre do mesmo jeito.
 
 ## Sinal e cancelamento, por escrito
 
-A forma de reservar faz parte do preço. Deixe por escrito, no mesmo e-mail em que você orça:
+As condições de reserva vão por escrito, no mesmo e-mail em que você orça:
 
 - **De quanto é o sinal**, quando se paga e a partir de quando a data fica confirmada.
 - **O que acontece se o cliente cancelar**, e se isso muda conforme a antecedência.

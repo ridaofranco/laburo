@@ -1,7 +1,7 @@
 ---
 title: "Reservar a equipe para dezembro: como se antecipar à alta temporada"
 seoTitle: "Reservar Equipe para Dezembro: Alta Temporada | LABURO"
-description: "Como se antecipar à temporada de fim de ano se você tem vários eventos: mapa de datas, pessoas-chave primeiro, quando convocar, como confirmar."
+description: "Para quem tem vários eventos no fim de ano: como montar o mapa de datas, garantir primeiro as pessoas-chave, quando convocar e como confirmar."
 slug: "reservar-equipe-para-dezembro"
 traduccionDe: "reservar-staff-para-diciembre-temporada-alta"
 kicker: "Guia"
@@ -11,24 +11,24 @@ order: 50
 lang: pt
 faqs:
   - q: "Quando é preciso começar a convocar a equipe para dezembro?"
-    a: "Assim que você tem a data, o local e o tamanho da equipe de cada evento, não na semana anterior. Na alta temporada muitas produtoras procuram as mesmas pessoas para as mesmas noites, e a pessoa costuma aceitar a primeira oferta clara que chega. Cada dia de espera é um dia em que outra produtora pode confirmá-la antes."
+    a: "Assim que você tem a data, o local e o tamanho da equipe de cada evento. Na alta temporada muitas produtoras procuram as mesmas pessoas para as mesmas noites, e quem espera até a semana anterior encontra boa parte dessas pessoas já confirmadas em outro evento."
   - q: "Que funções vale garantir primeiro na alta temporada?"
     a: "As que mais custam substituir: coordenação, bar com experiência, técnica e qualquer posto que peça um perfil específico, como intérpretes ou credenciadores que dominem o sistema. As funções com mais gente disponível podem ser fechadas depois, desde que o tamanho da equipe esteja escrito."
   - q: "Quando alguém da equipe está confirmado de verdade?"
-    a: "Quando aceitou por escrito uma oferta com a função, a data, o horário, o local e o pagamento. Uma mensagem visualizada ou um «fechado» num grupo não é uma confirmação. No LABURO só contam como cobertos os lugares com a oferta aceita; as enviadas, vistas, recusadas ou vencidas são lugares que você ainda não tem."
+    a: "Quando aceitou por escrito uma oferta com a função, a data, o horário, o local e o pagamento. Uma mensagem visualizada ou um «fechado» num grupo não bastam. No LABURO só contam como cobertos os lugares com a oferta aceita; as enviadas, vistas, recusadas ou vencidas são lugares que você ainda não tem."
   - q: "Que feriados há em dezembro de 2026 na Argentina?"
     a: "Segundo o calendário oficial do argentina.gob.ar, a segunda-feira 7 de dezembro é dia não útil com fins turísticos, a terça-feira 8 é feriado fixo pela Imaculada Conceição de Maria e a sexta-feira 25 é Natal. A sexta-feira 1º de janeiro de 2027 é Ano-Novo. Vale revisar a fonte oficial antes de fechar datas, porque o calendário pode mudar por norma."
   - q: "Como evito oferecer dois eventos na mesma noite à mesma pessoa?"
-    a: "No LABURO cada evento tem seu painel com quem confirmou, e no Calendário você vê todos os seus eventos do mês com quantos confirmados cada um tem."
+    a: "No LABURO cada evento tem seu painel com quem confirmou, e no Calendário você vê todos os seus eventos do mês com quantos confirmados cada um tem. Antes de mandar uma oferta, confira ali se essa pessoa já está confirmada em outro evento seu na mesma noite."
 ---
 
-Para reservar equipe para vários eventos em dezembro, monte um calendário único com todas as datas, reserve primeiro as pessoas-chave e as funções com menos gente (bar, cozinha, técnica), confirme cada uma por escrito e tenha substitutos pensados.
+## Quando começar a convocar a equipe para dezembro?
 
-Se você tem um único evento em dezembro, o desafio é chegar a tempo. Se tem cinco, oito ou doze, o desafio é outro: que eles não se atropelem, que as pessoas-chave não fiquem distribuídas ao acaso e que cada desistência tenha um substituto pensado. Se o seu caso é uma única festa de empresa, o passo a passo está em [festa de fim de ano da empresa: como montar a equipe](/pt/blog/festa-de-fim-de-ano-da-empresa-equipe).
+A equipe para dezembro convém ser convocada assim que cada evento tem data, local e tamanho de equipe, começando pelas funções que mais custa substituir, como coordenação, bar com experiência e técnica. Com vários eventos na temporada, também é preciso evitar que eles se sobreponham, distribuir bem as pessoas-chave e ter pensado um substituto para cada desistência. Esta nota é para produtoras e agências que encaram o fim de ano com várias datas. Se o seu caso é uma única festa de empresa, o passo a passo está em [festa de fim de ano da empresa: como montar a equipe](/pt/blog/festa-de-fim-de-ano-da-empresa-equipe).
 
-## Por que a temporada se planeja inteira, não evento por evento
+## Por que convém planejar a temporada inteira
 
-No resto do ano, cada evento se monta mais ou menos sozinho. Em novembro e dezembro isso deixa de funcionar, por uma razão de calendário: muitos eventos caem em poucas noites, e a base de gente com experiência não se multiplica. Um bom bartender trabalha num bar por noite. Se recebe três ofertas para a mesma sexta-feira, escolhe uma.
+No resto do ano cada evento pode ser montado separadamente, mas em novembro e dezembro não, por uma razão de calendário: muitos eventos caem em poucas noites, e a base de gente com experiência não se multiplica. Um bom bartender trabalha num bar por noite. Se recebe três ofertas para a mesma sexta-feira, escolhe uma.
 
 Quando cada evento é montado separadamente, aparecem os problemas típicos: a mesma pessoa convocada para dois lugares no mesmo horário, o melhor coordenador escalado para o menor evento, e ninguém de reserva para a noite mais cheia.
 
@@ -38,7 +38,7 @@ Antes de mandar uma única oferta, coloque todos os seus eventos num mesmo lugar
 
 - **As noites que se sobrepõem.** É ali que as pessoas vão se cruzar.
 - **As noites consecutivas.** Quem trabalha num fechamento de madrugada não chega descansado a uma montagem cedo no dia seguinte. Conte como dois turnos que não podem ser emendados. A lógica dos descansos está em [turnos e horários da equipe num evento longo](/pt/blog/turnos-da-equipe-em-evento-longo).
-- **O pico da temporada.** A noite ou a semana com mais postos a cobrir. É ela que define quantas pessoas você precisa ter confirmadas, não a média.
+- **O pico da temporada.** A noite ou a semana com mais postos a cobrir. É ela que define quantas pessoas você precisa ter confirmadas.
 
 No LABURO, o **Calendário** mostra seus eventos do mês com quantos confirmados cada um tem, e o painel de **Eventos** mostra, por evento, quantos lugares estão cobertos e quantos seguem abertos segundo o tamanho de equipe que você declarou.
 
@@ -67,23 +67,23 @@ Nem todas as funções são igualmente difíceis de cobrir. Ordene as ofertas pe
 2. **Perfis específicos.** Bar com experiência, técnica, intérpretes, credenciadores que dominem o sistema do evento.
 3. **As funções com mais gente disponível.** Serviço, apoio, montagem. Fecham-se depois, mas com o tamanho da equipe já escrito.
 
-Comece pelos seus **Favoritos**: as pessoas que já trabalharam bem com você são as que vale garantir primeiro, e as que mais chances têm de receber ofertas de outros. Se depois de cada evento você avalia e anota, essa lista se monta sozinha (como fazer isso está em [como avaliar a equipe depois do evento](/pt/blog/avaliar-equipe-depois-do-evento)).
+Comece pelos seus **Favoritos**: as pessoas que já trabalharam bem com você são as que vale garantir primeiro, e as que mais chances têm de receber ofertas de outros. Se depois de cada evento você avalia e anota, essa lista você já tem (como fazer isso está em [como avaliar a equipe depois do evento](/pt/blog/avaliar-equipe-depois-do-evento)).
 
 ## Passo 4: convocar e confirmar
 
-**Quando convocar:** assim que um evento tem data, local e tamanho de equipe. Não existe uma quantidade de semanas que sirva para todos; o que vale sempre é que, na alta temporada, chegar primeiro com uma oferta clara pesa mais do que em qualquer outro momento do ano.
+**Quando convocar:** assim que um evento tem data, local e tamanho de equipe. Não existe uma quantidade de semanas que sirva para todos, mas na alta temporada chegar primeiro com uma oferta clara pesa mais que no resto do ano. Aos seus favoritos você pode mandar a oferta direto, e para o resto publica a busca de cada posto: as pessoas da base se candidatam e você escolhe.
 
-**O que conta como confirmado:** só a oferta aceita. No LABURO cada oferta leva a função, o evento, a data, o pagamento e as condições, e a pessoa aceita ou recusa pelo link. Você vê o estado de cada uma: enviada, vista, aceita, recusada ou vencida. As ofertas vencem, e quem tem uma prestes a vencer recebe um lembrete. Uma oferta vencida não é um sim pendente: é um lugar aberto.
+**O que conta como confirmado:** só a oferta aceita. No LABURO cada oferta leva a função, o evento, a data, o pagamento e as condições, e a pessoa aceita ou recusa pelo link. Você vê o estado de cada uma: enviada, vista, aceita, recusada ou vencida. As ofertas vencem, e quem tem uma prestes a vencer recebe um lembrete. Uma oferta vencida conta como lugar aberto.
 
-**Para não cruzar ninguém:** ao buscar, ative a opção de ocultar quem já está escalado num evento seu. Isso evita mandar uma segunda oferta para alguém que naquela noite já trabalha com você.
+**Para não cruzar ninguém:** antes de mandar uma oferta, veja no Calendário se essa pessoa já está confirmada em outro evento seu naquela noite.
 
 ## Passo 5: os substitutos, antes de precisar deles
 
-Em dezembro uma desistência pesa mais, porque substituir em cima da hora é mais difícil do que em março. Três coisas que se preparam com tempo:
+Em dezembro uma desistência pesa mais, porque substituir em cima da hora é mais difícil do que em março. Convém ter pronto com tempo:
 
 - **Uma lista curta de suplentes por função,** com gente que já trabalhou com você e sabe que pode ser chamada.
 - **Margem nas funções críticas** da noite mais cheia: porta, bar e serviço.
-- **Filtros prontos para buscar rápido:** por função, província e cidade, disponibilidade nos fins de semana, transporte próprio e disposição para viajar.
+- **As buscas prontas para publicar** com função, região e horário, caso seja preciso cobrir um posto rápido.
 
 Se a desistência já aconteceu, o passo a passo está em [se alguém da equipe falta no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento).
 

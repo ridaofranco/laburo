@@ -1,5 +1,5 @@
 ---
-title: "Segurança privada em eventos na Cidade de Buenos Aires: o que você precisa saber"
+title: "Segurança privada em eventos na Cidade de Buenos Aires"
 seoTitle: "Segurança Privada em Eventos em Buenos Aires | LABURO"
 description: "O que a Cidade de Buenos Aires exige para contratar segurança privada num evento: empresa habilitada, vigilantes com credencial e o que pedir por escrito."
 slug: "seguranca-privada-eventos-buenos-aires"
@@ -22,20 +22,20 @@ faqs:
     a: "Sim. Uma disposição de fevereiro de 2024 da Dirección General de Seguridad Privada estabelece que os prestadores que contratem vigilantes sem armas para eventos de massa e casas noturnas precisam fazê-los cursar antes o Curso para Vigilador Privado Especialización Locales Bailables y Eventos Masivos, do Instituto Superior de Seguridad Pública."
 ---
 
-Na Cidade de Buenos Aires, a segurança de um evento só pode ser feita por empresas de segurança privada habilitadas, com pessoal registrado, e quem contrata também tem obrigações.
+## O que é preciso para contratar segurança privada num evento em Buenos Aires?
 
-Se você está montando um evento na Cidade de Buenos Aires (CABA) e vai colocar segurança, não basta pôr alguém na porta. A segurança privada é uma atividade regulada pela Cidade, com empresas habilitadas, pessoal registrado e obrigações também para quem contrata. É um guia de como funciona na Argentina, útil para quem produz eventos lá.
+Na Cidade de Buenos Aires (CABA), a segurança de um evento só pode ser feita por empresas de segurança privada habilitadas pela Cidade, com vigilantes cadastrados no registro, e quem contrata precisa pedir antes o certificado de habilitação e ter o contrato para mostrar se a autoridade pedir. Abaixo está a norma que vale na Cidade, o que ela exige da empresa, do vigilante e de você, e como verificar a habilitação.
 
 **Esclarecimento:** isto é informação geral para orientar você, não assessoria jurídica. Para o seu caso concreto, consulte a autoridade ou um profissional.
 
-## Segurança privada não é o mesmo que controle de admissão
+## Segurança privada e controle de admissão
 
 Na porta de um evento costumam conviver duas coisas que se confundem com frequência:
 
 - **Segurança privada:** vigilância, escolta e proteção de pessoas e bens. Na Cidade é prestada por uma empresa ou pessoa **habilitada** pelo governo portenho, com **vigilantes** cadastrados no seu registro.
 - **Controle de admissão e permanência:** o pessoal que decide quem entra e quem fica num espetáculo, regulado pela Lei nacional argentina 26.370 e seu decreto, com carteira própria. Explicamos isso no [texto sobre a Lei 26.370](/pt/blog/lei-26370-controle-de-acesso-argentina).
 
-E à parte está o **controle de acessos e o credenciamento** (validar ingressos, entregar pulseiras ou credenciais, orientar), que não é nenhuma das duas. O próprio Livro VI diz que, no que não prevê, aplica-se a Lei 26.370: são normas que se tocam, mas não são a mesma.
+E à parte está o **controle de acessos e o credenciamento** (validar ingressos, entregar pulseiras ou credenciais, orientar), que não é nenhuma das duas. O próprio Livro VI diz que, no que não prevê, aplica-se a Lei 26.370; as duas normas se relacionam, mas cada uma cobre uma tarefa diferente.
 
 ## Que norma vale na Cidade
 
@@ -73,7 +73,7 @@ No uniforme também precisa levar visíveis seu nome, sobrenome e número de reg
 
 ### De você, que contrata
 
-Isto é o que mais passa despercebido: a lei também tem obrigações para o **contratante**. Antes de contratar, você precisa pedir à empresa um **certificado que comprove a habilitação**. E precisa poder mostrar o **contrato vigente** se a autoridade pedir numa fiscalização.
+A lei também tem obrigações para o **contratante**. Antes de contratar, você precisa pedir à empresa um **certificado que comprove a habilitação**. E precisa poder mostrar o **contrato vigente** se a autoridade pedir numa fiscalização.
 
 ## Como verificar se a empresa está habilitada
 
@@ -94,14 +94,14 @@ Antes de fechar, peça por e-mail ou no contrato:
 - **O que a equipe faz e o que não faz**: onde fica cada um, horários e a quem responde.
 - **O contrato assinado**, que você vai guardar caso peçam.
 
-Separe no pedido o que é segurança do que é acesso ou credenciamento. Se a mesma pessoa precisa ler ingressos e conter uma situação, vai fazer mal as duas coisas.
+Separe no pedido o que é segurança do que é acesso ou credenciamento. Uma mesma pessoa não consegue ler ingressos e atender um incidente ao mesmo tempo.
 
 ## Como isso se resolve no LABURO
 
-O LABURO não oferece segurança privada como equipe própria: a segurança você contrata de um prestador habilitado. O que você pode fazer no LABURO:
+A segurança privada você contrata de um prestador habilitado. O que você pode fazer no LABURO:
 
 - **Buscar fornecedores de segurança** no diretório de serviços, onde há uma categoria Segurança, e pedir orçamento direto. O que você leu acima é o que precisa pedir a cada um. Para comparar, veja [como pedir orçamento a fornecedores de eventos](/pt/blog/pedir-orcamento-a-fornecedores-de-eventos).
-- **Montar a equipe de credenciamento e controle de acessos** (credenciadores, controle de ingressos, pulseiras e credenciais) com equipe da base.
+- **Montar a equipe de credenciamento e controle de acessos** (credenciadores, controle de ingressos, pulseiras e credenciais): você publica a busca dessas funções, as pessoas da base se candidatam e você escolhe quem contratar.
 
 Se você é uma empresa de segurança habilitada e quer ser encontrada, pode publicar o seu serviço grátis.
 
