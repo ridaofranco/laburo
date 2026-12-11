@@ -20,7 +20,9 @@ import { offerLabel } from "@/lib/offers";
 import { PendingOfferActions } from "./pending-offer-actions";
 import { fmtFecha, fmtHora as fmtHoraTz } from "@/lib/dates";
 import { money } from "@/lib/format";
-import { PAGO_TEXTO } from "@/lib/pago";
+import { PAGO_TEXTO, pagoTexto } from "@/lib/pago";
+import { productorasPorBusquedas } from "@/lib/historial-laburo";
+import { createClient } from "@/lib/supabase/server";
 
 
 
@@ -69,6 +71,12 @@ export default async function PanelStaffPage() {
     if (await getEmpleoPublico(volver).catch(() => null)) redirect(`/empleos/${volver}`);
   }
   const offers = await getMyStaffOffers();
+  // Quién contrata cada evento (11/12): la función de ofertas no lo trae y la
+  // persona veía el evento y el rol sin saber de qué productora era. Por ahora
+  // sale de las búsquedas abiertas (ver lib/historial-laburo.ts).
+  const productoraDe = await productorasPorBusquedas(await createClient());
+  const quien = (o: StaffOffer): string | null =>
+    (o.gig_id && productoraDe.get(o.gig_id)) || null;
 
   const now = Date.now();
   const cutoff = now - 12 * 3600 * 1000; // margen: un evento de hoy sigue siendo "próximo".
@@ -118,6 +126,16 @@ export default async function PanelStaffPage() {
     (o) => o.pago_listo_at == null && Number(o.amount) > 0,
   );
   const totalACobrar = aCobrar.reduce((s, o) => s + (Number(o.amount) || 0), 0);
+  // Quién paga: la productora que contrató (11/12). Antes decía siempre SOMOS
+  // DER, también en eventos de otra productora. Con una sola, su nombre; con
+  // varias, cada una el suyo; sin el dato, el texto de siempre.
+  const pagadoras = [...new Set(aCobrar.map(quien).filter((v): v is string => Boolean(v)))];
+  const textoPagos =
+    pagadoras.length === 1 && aCobrar.every((o) => quien(o))
+      ? pagoTexto(pagadoras[0])
+      : pagadoras.length > 0
+        ? "El pago de cada evento lo coordina la productora que te contrató, dentro de los 10 días hábiles de realizado el trabajo."
+        : PAGO_TEXTO;
 
   const nombre = (profile.nombre ?? "").trim() || "Hola";
   // `eventos_trabajados` es el número cargado a mano (lo de antes de la app);
@@ -155,7 +173,11 @@ export default async function PanelStaffPage() {
                     : "Todavía sin eventos"}
               </h1>
               {next ? (
-                <div className="flex flex-wrap items-center gap-4 mt-4">
+                <div className="flex flex-col gap-2 mt-4">
+                {quien(next) && (
+                  <p className="text-[18px] text-[#e5e2e1]">Te contrata {quien(next)}</p>
+                )}
+                <div className="flex flex-wrap items-center gap-4">
                   {next.gig_venue?.trim() && (
                     <>
                       <span className="text-[18px] text-[#cfc4c5]">{next.gig_venue}</span>
@@ -175,6 +197,7 @@ export default async function PanelStaffPage() {
                       <span className="text-[18px] text-[#cfc4c5]">{next.role}</span>
                     </>
                   )}
+                </div>
                 </div>
               ) : pending.length > 0 ? (
                 <div className="flex flex-col items-start gap-5 mt-4">
@@ -258,6 +281,9 @@ export default async function PanelStaffPage() {
                       <h4 className="text-[18px] font-semibold text-[#e5e2e1]">
                         {o.gig_title?.trim() || "Evento"}
                       </h4>
+                      {quien(o) && (
+                        <span className="text-[15px] text-[#e5e2e1]">Te contrata {quien(o)}</span>
+                      )}
                       <span className="text-[15px] text-[#cfc4c5]">
                         {o.role?.trim() || "Rol a confirmar"}
                         {o.gig_venue?.trim() ? ` • ${o.gig_venue}` : ""}
@@ -298,9 +324,9 @@ export default async function PanelStaffPage() {
                 {money(totalACobrar)} a cobrar
               </p>
               <p className="text-[15px] text-[#cfc4c5] leading-[1.6] max-w-[640px]">
-                {PAGO_TEXTO} Cuando lo coordinemos, te avisamos por mail y acá lo
-                vas a ver como pago coordinado. Si pasó el plazo y seguís viendo
-                esto, escribinos.
+                {textoPagos} Cuando quede coordinado te llega un mail y acá lo vas
+                a ver como pago coordinado. Si pasó el plazo y seguís viendo esto,
+                escribinos.
               </p>
             </section>
           )}
@@ -361,6 +387,9 @@ export default async function PanelStaffPage() {
                       <h4 className="text-[18px] font-semibold text-[#e5e2e1]">
                         {p.gig_title?.trim() || "Evento"}
                       </h4>
+                      {quien(p) && (
+                        <span className="text-[16px] text-[#e5e2e1]">Te la manda {quien(p)}</span>
+                      )}
                       <span className="text-[16px] text-[#cfc4c5]">
                         {p.role?.trim() || "Rol a confirmar"}
                         {p.gig_venue?.trim() ? ` • ${p.gig_venue}` : ""}
@@ -419,6 +448,7 @@ export default async function PanelStaffPage() {
                           </h4>
                           <span className="text-[14px] text-[#cfc4c5]">
                             {o.role?.trim() || "sin rol"}
+                            {quien(o) ? ` • para ${quien(o)}` : ""}
                             {dur ? ` • ${dur} fichadas` : ""}
                           </span>
                         </div>
