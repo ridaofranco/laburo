@@ -15,27 +15,31 @@ faqs:
   - q: "Quante persone servono al guardaroba?"
     a: "Dipende da quanta gente vuole ritirare le proprie cose nel picco di uscita e da quante consegne al minuto fa ogni postazione con la tua organizzazione. Quel ritmo si misura cronometrando consegne reali nella prova o in un evento precedente. Con il ritmo e il picco calcoli quante postazioni devono lavorare insieme perché la fila non superi l'attesa che vuoi."
   - q: "Perché il picco di uscita è più difficile di quello di entrata?"
-    a: "Perché all'ingresso la gente arriva scaglionata e all'uscita se ne va quasi tutta insieme, alla fine dello spettacolo o quando si spegne la musica. Inoltre, cercare un capo tra centinaia richiede più tempo che appenderlo. Se il guardaroba è dimensionato solo per l'ingresso, la fila d'uscita è l'ultima immagine che la gente si porta via dall'evento."
+    a: "Perché all'ingresso la gente arriva scaglionata e all'uscita se ne va quasi tutta insieme, alla fine dello spettacolo o quando si spegne la musica. Inoltre, cercare un capo tra centinaia richiede più tempo che appenderlo. Se il guardaroba è dimensionato solo per l'ingresso, all'uscita si forma una fila lunga proprio alla fine dell'evento."
   - q: "Quali cose non si accettano in un guardaroba?"
     a: "Di solito non si accettano oggetti di valore: denaro, documenti, cellulari, portatili, gioielli o chiavi sciolte. Lo decide chi organizza l'evento e deve essere scritto su un cartello ben visibile prima che la persona arrivi al bancone, così nessuno discute in fila."
   - q: "Come ingaggio personale per il guardaroba su LABURO?"
     a: "Crei l'account gratuito e inserisci l'evento con le postazioni del guardaroba. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e resta confermata per quell'evento. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-Il guardaroba sembra la postazione più semplice di un evento finché, all'uscita, tutti vogliono il proprio cappotto nello stesso momento. Questa guida spiega come si organizza, come calcolare quante persone servono e cosa fare quando qualcosa si perde. In fondo c'è una sezione per chi fa questo lavoro.
+## Come si organizza il guardaroba di un evento e quante persone servono?
+
+Il guardaroba si organizza con scontrini numerati in due parti, appendiabiti e grucce numerati per tratti e un cartello con gli oggetti che non si accettano. Le postazioni si calcolano sul picco di uscita, misurando quante consegne al minuto fa una postazione, perché alla fine dell'evento quasi tutti vogliono il cappotto nello stesso momento.
+
+Questa guida spiega anche cosa fare quando qualcosa si perde, e in fondo c'è una sezione per chi fa questo lavoro.
 
 ## Come funziona un guardaroba
 
-La logica è una sola: **ogni cosa che entra ha un numero, e quel numero ce l'ha in mano la persona.**
+Il principio è che **ogni cosa che entra ha un numero, e quel numero ce l'ha in mano la persona.**
 
 - **Scontrino numerato in due parti.** Una metà va con il capo (agganciata, appesa alla gruccia o attaccata alla busta) e l'altra se la porta via la persona. I numeri devono essere progressivi e non ripetersi in tutto l'evento.
-- **Appendiabiti e grucce numerati.** Se la gruccia ha un numero fisso e l'appendiabiti è ordinato per tratti (da 1 a 100, da 101 a 200), trovare un capo vuol dire andare a un indirizzo, non cercare.
+- **Appendiabiti e grucce numerati.** Se la gruccia ha un numero fisso e l'appendiabiti è ordinato per tratti (da 1 a 100, da 101 a 200), per trovare un capo basta andare al tratto giusto.
 - **Buste per quello che non si appende.** Zaini, ombrelli, borse della spesa, caschi. Una busta con lo stesso numero evita che le cose piccole si mescolino.
 - **Oggetti che non si accettano.** Denaro, documenti, cellulari, computer, gioielli, chiavi sciolte, medicinali. La lista la definisce chi organizza, si scrive su un cartello e il guardaroba la applica senza eccezioni. Se un capo ha qualcosa nelle tasche, si chiede alla persona di toglierlo prima di consegnarlo.
 
 ## Il picco di ingresso e, soprattutto, quello di uscita
 
-All'ingresso la gente arriva scaglionata e appendere è veloce. All'uscita se ne va quasi tutta insieme, quando finisce lo spettacolo o si accendono le luci, e consegnare richiede più tempo che ricevere: leggere il numero, andare al posto, staccare e tornare. Per questo **il guardaroba si dimensiona sull'uscita, non sull'ingresso.**
+All'ingresso la gente arriva scaglionata e appendere è veloce. All'uscita se ne va quasi tutta insieme, quando finisce lo spettacolo o si accendono le luci, e consegnare richiede più tempo che ricevere: leggere il numero, andare al posto, staccare e tornare. Per questo **il guardaroba si dimensiona sull'uscita.**
 
 Due cose abbassano quel picco:
 
@@ -51,7 +55,7 @@ Non esiste un numero di capi a persona che vada bene per tutti gli eventi. Dipen
 3. **Cronometra consegne reali** nella prova o in un evento precedente, da quando la persona dà lo scontrino a quando se ne va con il suo capo. Fai la media.
 4. **Dividi:** persone nel picco ÷ minuti = consegne al minuto che ti servono. Quel numero ÷ il ritmo di una postazione = postazioni che devono lavorare insieme.
 
-**Esempio, con numeri ipotetici solo per vedere il meccanismo:** se 300 persone lasciano il cappotto, vuoi che il picco di uscita si risolva in 30 minuti e misuri che una postazione consegna 2 capi al minuto, ti servono 10 consegne al minuto, cioè 5 postazioni in parallelo. Quei 300, quei 30 minuti e quei 2 al minuto sono inventati per l'esempio: i tuoi li misuri tu.
+**Esempio, con numeri ipotetici solo per vedere il meccanismo:** se 300 persone lasciano il cappotto, vuoi che il picco di uscita si risolva in 30 minuti e misuri che una postazione consegna 2 capi al minuto, ti servono 10 consegne al minuto, cioè 5 postazioni in parallelo. Sono numeri di esempio: i tuoi li misuri sul posto.
 
 A questo aggiungi una persona che tenga in ordine la fila e, negli eventi grandi, un referente che gestisca i reclami senza fermare il bancone. La logica completa, con turni e margine, è in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 
@@ -75,12 +79,12 @@ Conviene avere la procedura decisa prima:
 
 - **Dimensionare sull'ingresso.** La squadra che basta per appendere non basta per restituire.
 - **Scontrino che non resta attaccato al capo o appendiabiti senza tratti numerati.** Ogni consegna diventa una ricerca.
-- **Non avvisare cosa non si accetta.** La discussione al bancone costa più del cartello.
+- **Non avvisare cosa non si accetta.** Senza cartello si discute al bancone e la fila si ferma.
 - **Chiudere il guardaroba con il resto dello staff.** Deve restare aperto finché non se ne va l'ultimo invitato.
 
 ## Se lavori al guardaroba
 
-È una postazione di ordine, memoria e modi gentili. Quello che si apprezza di più:
+È una postazione in cui contano l'ordine e i modi gentili. Quello che si apprezza di più:
 
 - **Precisione con i numeri.** Strappare, agganciare e appendere sempre allo stesso modo, anche quando c'è la fila.
 - **Calma nel picco di uscita.** Saluto breve e consegna rapida.

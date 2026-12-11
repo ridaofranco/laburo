@@ -22,18 +22,22 @@ faqs:
     a: "Sì. Una disposizione del febbraio 2024 della Dirección General de Seguridad Privada stabilisce che i fornitori che ingaggiano vigilanti senza armi per eventi di massa e locali da ballo devono far frequentare loro prima il corso di specializzazione per vigilante privato in locali da ballo ed eventi di massa dell'Instituto Superior de Seguridad Pública."
 ---
 
-Se stai organizzando un evento nella Città di Buenos Aires e prevedi la sicurezza, non basta mettere qualcuno alla porta. La sicurezza privata è un'attività regolata dalla Città, con aziende autorizzate, personale registrato e obblighi anche per chi la ingaggia. Questa guida riassume cosa dice la norma della capitale argentina, sulla base del testo ufficiale, perché tu sappia cosa chiedere. Vale solo per Buenos Aires città (CABA): se organizzi in un altro paese o in un'altra città, le regole sono diverse e conviene chiedere all'autorità locale.
+## Cosa serve per la sicurezza privata di un evento a Buenos Aires?
+
+Nella Città di Buenos Aires la sicurezza privata di un evento la può prestare solo un'azienda autorizzata dalla Dirección General de Seguridad Privada y Custodia de Bienes, con vigilanti iscritti nel registro che portano il tesserino in vista. Chi ingaggia deve chiedere prima il certificato di autorizzazione e conservare il contratto, e per gli eventi di massa i vigilanti devono aver frequentato un corso specifico.
+
+Questa guida riassume cosa dice la norma della capitale argentina, sulla base del testo ufficiale, perché tu sappia cosa chiedere. Vale solo per Buenos Aires città (CABA): se organizzi in un altro paese o in un'altra città, le regole sono diverse e conviene chiedere all'autorità locale.
 
 **Precisazione:** queste sono informazioni generali per orientarti, non consulenza legale. Per il tuo caso concreto, rivolgiti all'autorità o a un professionista.
 
-## Sicurezza privata non è controllo di ammissione
+## Sicurezza privata e controllo di ammissione
 
 Alla porta di un evento convivono spesso due cose che si confondono:
 
 - **Sicurezza privata:** vigilanza, scorta e protezione di persone e beni. Nella Città la presta un'azienda o una persona **autorizzata** dal governo cittadino, con **vigilanti** iscritti nel suo registro.
 - **Controllo di ammissione e permanenza:** il personale che decide chi entra e chi resta in uno spettacolo, regolato dalla Legge nazionale argentina 26.370 e dal suo decreto, con un tesserino proprio. Lo spieghiamo nella [guida sulla Legge 26.370](/it/blog/legge-26370-controllo-accessi-argentina).
 
-E a parte c'è il **controllo accessi e l'accredito** (validare biglietti, consegnare braccialetti o badge, orientare), che non è nessuna delle due. Lo stesso Libro VI dice che, per quanto non prevede, si applica la Legge 26.370: sono norme che si toccano, ma non sono la stessa cosa.
+E a parte c'è il **controllo accessi e l'accredito** (validare biglietti, consegnare braccialetti o badge, orientare), che non è nessuna delle due. Lo stesso Libro VI dice che, per quanto non prevede, si applica la Legge 26.370: le due norme sono collegate ma regolano cose diverse.
 
 ## Quale norma vale nella Città
 
@@ -92,7 +96,7 @@ Prima di chiudere, chiedi via mail o nel contratto:
 - **Cosa fa e cosa non fa** la squadra: dove si posiziona ognuno, orari e a chi risponde.
 - **Il contratto firmato**, da conservare nel caso te lo chiedano.
 
-Nella richiesta separa ciò che è sicurezza da ciò che è accessi o accredito. Se la stessa persona deve scansionare biglietti e contenere una situazione, farà male entrambe le cose.
+Nella richiesta separa ciò che è sicurezza da ciò che è accessi o accredito. Se la stessa persona deve scansionare biglietti e contenere una situazione, difficilmente riesce a fare bene tutte e due le cose.
 
 ## Come si copre con LABURO
 

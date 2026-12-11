@@ -11,7 +11,7 @@ order: 95
 lang: it
 faqs:
   - q: "Cosa fa il valet in un evento?"
-    a: "Riceve l'auto dell'invitato all'ingresso, gli consegna una ricevuta, la parcheggia nel posto concordato e la restituisce all'uscita. Nel frattempo custodisce le chiavi, annota lo stato dell'auto quando la riceve e ordina il traffico alla porta perché non si formi una fila in strada. È il primo e l'ultimo contatto dell'invitato con l'evento."
+    a: "Riceve l'auto dell'invitato all'ingresso, gli consegna una ricevuta, la parcheggia nel posto concordato e la restituisce all'uscita. Nel frattempo custodisce le chiavi, annota lo stato dell'auto quando la riceve e ordina il traffico alla porta perché non si formi una fila in strada."
   - q: "Quanti valet servono per il mio evento?"
     a: "Dipende da quante auto arrivano nella fascia più carica e da quanto ci mette un valet a parcheggiare e tornare a piedi alla porta. Con questi due dati sai quante auto sposta una persona all'ora e quante te ne servono nel picco. Aggiungi una persona fissa alla postazione chiavi, che non guida."
   - q: "Che patente deve avere un valet?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione o l'azienda crea un account gratis e carica l'evento con il ruolo Valet parking, la zona e gli orari di arrivo e uscita. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con paga e orari e la accetta dal telefono."
 ---
 
-Il valet è la prima cosa che vede un invitato quando arriva e l'ultima quando se ne va. Se funziona, nessuno se ne accorge. Se non funziona, la fila di auto in strada, la chiave che non si trova o l'auto con un graffio sono quello che l'invitato si porta a casa dell'evento. Questa guida è per case di produzione, aziende e organizzatori che aggiungeranno il valet a un matrimonio, una gala, un lancio o un evento aziendale: cosa fa, quante persone mettere, come custodire le chiavi e quali documenti chiedere.
+## Come si organizza il servizio valet di un evento?
+
+Il valet riceve l'auto all'ingresso, consegna una ricevuta numerata, la parcheggia nel posto concordato e la restituisce all'uscita, mentre una persona fissa custodisce le chiavi. Il numero di valet si calcola sulle auto che arrivano nella fascia più carica e sul tempo di un giro completo, e in Argentina chi guida deve avere la patente di classe B valida.
+
+Questa guida è per case di produzione, aziende e organizzatori che aggiungeranno il valet a un matrimonio, una gala, un lancio o un evento aziendale: cosa fa, quante persone mettere, come custodire le chiavi e quali documenti chiedere.
 
 ## Cosa fa il valet
 
@@ -39,7 +43,7 @@ Su LABURO il ruolo si chiama **Valet parking**. Se l'evento trasporta invitati (
 
 ## Quante persone mettere
 
-Non basta il numero totale di auto: quello che conta è **quante arrivano insieme**. A un matrimonio o a una gala quasi tutti arrivano nella stessa mezz'ora e se ne vanno nella stessa mezz'ora. Ti servono tre dati:
+Oltre al numero totale di auto conta **quante arrivano insieme**. A un matrimonio o a una gala quasi tutti arrivano nella stessa mezz'ora e se ne vanno nella stessa mezz'ora. Ti servono tre dati:
 
 1. **Quante auto prevedi.** Dipende dalla lista degli invitati e da quanti vengono con l'auto propria (chiedilo nella conferma).
 2. **La fascia di arrivo più carica.** Che parte di quelle auto arriva nella prima ora, e lo stesso per l'uscita.
@@ -51,7 +55,7 @@ Le ore centrali di solito sono tranquille. Lì si organizzano le pause, ma nessu
 
 ## Il registro delle chiavi
 
-È il punto dove si gioca di più la fiducia dell'invitato. Un sistema semplice che funziona:
+È la parte del servizio su cui l'invitato deve potersi fidare di più. Un sistema semplice che funziona:
 
 | Passo | Cosa si fa |
 |---|---|

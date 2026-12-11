@@ -22,17 +22,21 @@ faqs:
     a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione crea un account gratis e carica il congresso con il ruolo Traduttore e interprete. Pubblichi la ricerca, gli interpreti del bacino si candidano e scegli tu la persona; questa riceve l'offerta con paga e orari, la accetta dal telefono e risulta confermata per quell'evento."
 ---
 
-Un congresso con ospiti dall'estero deve risolvere la questione della lingua in più punti contemporaneamente: il palco, i materiali stampati, il banco accrediti e la delegazione che arriva all'aeroporto. Ognuno chiede un profilo diverso, e l'errore più comune è ingaggiare «un traduttore» per coprire tutto. Questa guida è per chi organizza: che profilo chiedere, quanti ne servono e cosa devi preparare tu perché il lavoro venga bene.
+## Che interpreti servono per un congresso e quanti?
+
+Per un congresso con ospiti stranieri bisogna distinguere quattro lavori: la traduzione scritta dei materiali, l'interpretazione simultanea dalla cabina, la consecutiva per interventi brevi e l'accompagnamento bilingue delle delegazioni. Per la simultanea le norme dell'AIIC prevedono come regola almeno due interpreti per lingua e per cabina, che si danno il cambio, e di più se la giornata è lunga o il tema è tecnico.
+
+L'errore più comune è ingaggiare «un traduttore» per coprire tutto. Questa guida è per chi organizza: che profilo chiedere, quanti ne servono e cosa preparare perché il lavoro venga bene.
 
 ## Quattro lavori che si confondono
 
 ### Traduzione scritta
 
-È il lavoro sui testi: il programma, le presentazioni, gli opuscoli, la segnaletica, gli attestati, i contenuti del sito dell'evento. Si fa prima (o dopo, se ci sono atti o materiali finali) e non richiede di essere in sala. Il traduttore ha bisogno di tempo: un programma che arriva la sera prima si traduce di corsa e si vede.
+È il lavoro sui testi: il programma, le presentazioni, gli opuscoli, la segnaletica, gli attestati, i contenuti del sito dell'evento. Si fa prima (o dopo, se ci sono atti o materiali finali) e non richiede di essere in sala. Il traduttore ha bisogno di tempo, e se il programma arriva la sera prima la traduzione si fa di corsa.
 
 ### Interpretazione simultanea
 
-L'interprete lavora da una cabina mentre il relatore parla, e il pubblico ascolta la versione nella sua lingua in cuffia. È la soluzione per sessioni plenarie, panel e qualsiasi intervento in cui non si può rallentare il ritmo. Richiede cabina, impianto di trasmissione e ricevitori per il pubblico: non si improvvisa con un microfono a mano.
+L'interprete lavora da una cabina mentre il relatore parla, e il pubblico ascolta la versione nella sua lingua in cuffia. È la soluzione per sessioni plenarie, panel e qualsiasi intervento in cui non si può rallentare il ritmo. Richiede cabina, impianto di trasmissione e ricevitori per il pubblico.
 
 ### Interpretazione consecutiva
 
@@ -50,7 +54,7 @@ Le stesse norme dicono che il numero deve salire quando la giornata è lunga, qu
 
 Per la tua pianificazione, questo significa:
 
-- **Conta coppie, non persone singole.** Una cabina per ogni lingua di arrivo, con la sua squadra di interpreti.
+- **Conta gli interpreti a coppie.** Una cabina per ogni lingua di arrivo, con la sua squadra di interpreti.
 - **Se ci sono sessioni in parallelo,** ogni sala con simultanea ha bisogno della sua cabina e della sua squadra.
 - **Chiedi all'interprete** quanti colleghi gli servono in base alla durata e al tema. È chi sa dimensionare meglio la propria squadra.
 
@@ -82,7 +86,7 @@ Su LABURO puoi cercare anche fornitori di audio e tecnica e chiedere loro un pre
 ## Errori comuni
 
 - **Ingaggiare un solo interprete per una giornata di simultanea.** Va contro le norme professionali e la qualità cala con il passare delle ore.
-- **Mandare il materiale all'ultimo momento.** L'interprete prepara il vocabolario prima, non in cabina.
+- **Mandare il materiale all'ultimo momento.** L'interprete ha bisogno di preparare il vocabolario prima dell'evento.
 - **Chiedere a un traduttore di testi di interpretare dal vivo,** o viceversa. Sono mestieri diversi.
 - **Usare la consecutiva in una plenaria lunga.** Raddoppia i tempi e scombina il programma.
 - **Dimenticare i ricevitori** nel preventivo o nella logistica di consegna e restituzione.
