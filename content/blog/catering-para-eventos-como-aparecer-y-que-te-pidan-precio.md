@@ -22,11 +22,13 @@ faqs:
     a: "Te registrás gratis como proveedor, cargás un servicio por formato con el rubro Catering y gastronomía (o Barras y bebidas, o Food trucks) y marcás en cada uno las provincias donde trabajás. Podés poner un precio desde con su unidad. Quien busca en el directorio te encuentra y te pide presupuesto desde tu ficha."
 ---
 
-Un catering compite en una pregunta muy concreta: «¿cuánto sale por persona?». El problema es que esa pregunta no se puede contestar sin saber el formato, la cantidad, lo que incluye y el lugar. Esta nota es para que tu ficha y tus respuestas resuelvan eso de entrada, así te piden precio quienes te sirven y cerrás más de los que te escriben. No da precios de mercado: cada uno sabe los suyos.
+## ¿Cómo hace un catering para que le pidan precio?
+
+Separando sus formatos (cóctel, banquete, coffee break) con un menú tipo para cada uno, diciendo qué incluye y qué va aparte, y dejando escritos los mínimos, la anticipación y la seña. La pregunta que llega es «¿cuánto sale por persona?», y para contestarla hace falta saber el formato, la cantidad, lo que incluye y el lugar. Esta nota no da precios de mercado.
 
 ## Tus formatos, uno por uno
 
-Quien organiza un evento piensa primero en el formato y después en el menú. Si tu ficha dice solo «catering para eventos», no sabe si hacés lo que busca. Separalo:
+Quien organiza un evento piensa primero en el formato y después en el menú. Si tu ficha dice solo «catering para eventos», no sabe si hacés lo que busca, así que conviene separarlo:
 
 - **Cóctel.** Bocados que circulan, estaciones, invitados de pie. Decí cuántos pasos o bocados por persona tiene tu propuesta base y cuánto dura el servicio.
 - **Banquete o servicio a la mesa.** Entrada, principal y postre, con invitados sentados. Decí cuántos pasos y si es emplatado o a la francesa.
@@ -37,17 +39,17 @@ En LABURO, cargá **un servicio por formato**. Así, quien busca «coffee break�
 
 ## El menú tipo y las opciones especiales
 
-Un menú tipo por formato es la mejor muestra de tu estilo y tu escala. No tiene que ser el definitivo: aclarás que es una referencia y que se arma a medida.
+Un menú tipo por formato es la mejor muestra de tu estilo y tu escala. Aclarás que es una referencia y que el definitivo se arma a medida.
 
-Lo que no puede faltar:
+Además conviene incluir:
 
-- **Opciones especiales.** Vegetariano, vegano, sin TACC, otras restricciones. Decí cuáles hacés y si se cocinan aparte. Si no podés garantizar algo, decilo: es mejor perder un pedido que tener un problema con un invitado.
+- **Opciones especiales.** Vegetariano, vegano, sin TACC, otras restricciones. Decí cuáles hacés y si se cocinan aparte. Si no podés garantizar algo, decilo, aunque pierdas el pedido.
 - **Para chicos**, si lo ofrecés (cumpleaños de 15, casamientos con familias).
 - **Bebidas:** si están incluidas, si van aparte o si trabajás con una barra.
 
-## Qué incluye (y qué no)
+## Qué incluye y qué va aparte
 
-Esta es la parte que más confunde a quien compara presupuestos. Dos precios por persona pueden estar cotizando cosas distintas. Escribí, para cada formato:
+Esta es la parte que más confunde a quien compara presupuestos, porque dos precios por persona pueden estar cotizando cosas distintas. Escribí, para cada formato:
 
 - **Vajilla y mantelería:** ¿la ponés vos, la pone el salón o se alquila aparte?
 - **Personal:** ¿van mozos, cocineros, bachero, jefe de servicio? ¿Cuántos por cantidad de invitados en tu propuesta base?
@@ -56,7 +58,7 @@ Esta es la parte que más confunde a quien compara presupuestos. Dos precios por
 - **Armado y limpieza** de tu sector.
 - **Traslado** y desde dónde salís.
 
-Si no ponés mozos, decilo claro: el cliente va a tener que conseguirlos aparte, y si lo sabe antes, lo organiza. Si los ponés, contá cómo se suman cuando el evento crece. Quien arma ese equipo puede leer [cómo contratar mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos) y [trabajar de mozo en eventos](/blog/trabajar-de-mozo-en-eventos).
+Si no ponés mozos, decilo claro, así el cliente sabe que los tiene que conseguir aparte. Si los ponés, contá cómo se suman cuando el evento crece. Quien arma ese equipo puede leer [cómo contratar mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos) y [trabajar de mozo en eventos](/blog/trabajar-de-mozo-en-eventos).
 
 ## Cantidades mínimas y anticipación
 
@@ -78,9 +80,9 @@ Si tu equipo lo tiene al día, decilo en tu ficha: es una pregunta que muchas em
 Quien busca entra a [/servicios](/servicios) y filtra por **rubro** (Catering y gastronomía), por **provincia** o por **una palabra**. Para aparecer:
 
 - **Un servicio por formato**, con el rubro correcto.
-- **Las provincias marcadas en cada servicio**, que es lo que mira el filtro (no la provincia de tu empresa).
+- **Las provincias marcadas en cada servicio**, que es lo que mira el filtro en lugar de la provincia de tu empresa.
 - **Las palabras de tu cliente** en el título o el detalle: «coffee break», «cóctel», «finger food», «sin TACC», «asado».
-- **Precio desde, con unidad clara**, por persona en la mayoría de los casos. Es opcional y orientativo, y en la ficha se aclara que el presupuesto real lo pasás vos. Filtra a favor tuyo.
+- **Precio desde, con unidad clara**, por persona en la mayoría de los casos. Es opcional y orientativo, en la ficha se aclara que el presupuesto real lo pasás vos, y sirve para que te escriba quien está en tu rango.
 - **Tu Instagram y tu web**, porque la ficha de proveedor no tiene galería de fotos: tus platos se ven ahí.
 
 El resto está en [la ficha de proveedor para que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio) y en [proveedores para eventos: publicar tu servicio](/para/proveedores-para-eventos-publicar-servicio).
@@ -101,7 +103,7 @@ Si te invita una productora a un pedido de cotización, te llega un link para ca
 
 Para el otro lado del negocio, el precio y los clientes que no llegan por LABURO, hay dos notas de hito.agency: [cómo poner precio a un catering para eventos](https://hito.agency/blog/como-poner-precio-a-un-catering-para-eventos/), desde tus costos (insumos por persona, personal, traslado, merma y margen), y [cómo conseguir clientes para un catering de eventos](https://hito.agency/blog/como-conseguir-clientes-para-un-catering-de-eventos/).
 
-## Publicá tu catering
+## Para empezar
 
 Publicarte en LABURO es gratis. Cargá tus formatos, tu menú tipo, lo que incluye y tus provincias. Empezá en [registrar tu servicio](/registrar-proveedor).
 

@@ -22,20 +22,22 @@ faqs:
     a: "En LABURO hay un rubro Carpas y otro Escenario y estructuras. Si hacés las dos cosas, cargá un servicio en cada rubro, porque quien filtra por uno no ve lo que cargaste en el otro. Publicar es gratis desde /registrar-proveedor."
 ---
 
-Una carpa o un escenario no se eligen por la foto. Quien organiza un evento quiere saber si le entra la gente, si se puede armar en su lugar y qué pasa si llueve. Si tu ficha y tu presupuesto contestan esas tres cosas antes de que las pregunten, te piden precio a vos. Si todavía no te publicaste, el alta paso a paso está en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
+## ¿Cómo logra un proveedor de carpas y estructuras que le pidan precio?
+
+Contestando en la ficha y en el presupuesto lo que quien organiza quiere saber antes de preguntar: si le entra la gente, si se puede armar en su lugar y qué pasa si llueve o hay viento. Para eso sirven las medidas reales, la visita técnica, los tiempos de montaje y desmontaje y las condiciones de clima por escrito. Si todavía no te publicaste, el alta paso a paso está en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
 
 ## Dónde publicarte
 
 En LABURO, **Carpas** y **Escenario y estructuras** son rubros separados (también existen **Vallado**, **Rigging** y **Mobiliario**). Si alquilás carpas y además armás escenarios o tarimas, cargá un servicio en cada rubro: quien filtra por Carpas en [/servicios](/servicios) no ve un servicio cargado como Escenario. En cada servicio, marcá las provincias donde trabajás sin recargo; un servicio sin provincia no aparece en las búsquedas. Si viajás a otras, aclaralo en el detalle. Los campos uno por uno están en [ficha de proveedor: qué cargar para que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio).
 
-## Medidas y capacidades, dichas con honestidad
+## Medidas y capacidades
 
-La tentación es poner el número más grande. No conviene: la medida inflada se descubre en la visita, o peor, el día del armado.
+Conviene poner las medidas reales, porque una medida inflada se descubre en la visita o el día del armado.
 
 - **Medidas en metros, como las armás.** Ancho, largo y altura libre. Si son módulos, cuáles combinaciones tenés disponibles.
 - **Capacidad según el uso.** La misma carpa no aloja la misma cantidad de gente sentada a mesas, en formato auditorio o parada. Si la capacidad depende del armado, decilo así, en lugar de un solo número.
 - **Qué incluye.** Laterales, piso, iluminación, anclajes o lastres. Si alguna de esas cosas se cobra aparte, que se entienda.
-- **Para escenarios y tarimas:** medidas de la superficie, altura, si tiene escalera o rampa, si lleva baranda y si soporta equipos de sonido o pantallas encima. Si no lo sabés con certeza, no lo afirmes: ponelo como algo a confirmar con el técnico.
+- **Para escenarios y tarimas:** medidas de la superficie, altura, si tiene escalera o rampa, si lleva baranda y si soporta equipos de sonido o pantallas encima. Si no lo sabés con certeza, ponelo como algo a confirmar con el técnico.
 
 Tus trabajos se muestran por tu Instagram y tu web, que se cargan en tus datos. Fotos de estructuras armadas en lugares reales, con gente adentro, ayudan a que quien organiza se imagine el tamaño.
 
@@ -52,7 +54,7 @@ Sumá esas preguntas a tu formulario de consulta (el bloque «Cómo quiero que m
 
 ## Montaje y desmontaje
 
-Una carpa grande no se arma en una hora, y es lo que quien organiza menos tiene en cuenta. En el presupuesto, dejá claro:
+Una carpa grande lleva horas de armado, y quien organiza no siempre lo tiene en cuenta. En el presupuesto, dejá claro:
 
 - Con cuánta anticipación necesitás entrar al lugar y cuánto tarda el armado.
 - Cuándo desarmás: esa misma noche, al día siguiente o en otro horario que acuerden.
@@ -63,17 +65,17 @@ El montaje es trabajo físico y con riesgo. Si sumás gente para armar en tempor
 
 ## El viento y la lluvia, como condición escrita
 
-Una estructura al aire libre depende del clima, y eso no se negocia el día del evento: se escribe en el presupuesto.
+Una estructura al aire libre depende del clima, y lo que pasa con viento o lluvia se escribe en el presupuesto, antes del evento.
 
 - **Hasta qué condiciones se usa la estructura**, según lo que indica el fabricante o tu criterio técnico.
-- **Quién decide suspender o desalojar** si el clima empeora. Esa decisión es de quien arma, no de quien organiza la fiesta, y conviene que esté escrita así.
+- **Quién decide suspender o desalojar** si el clima empeora. Esa decisión es de quien arma la estructura, y conviene que esté escrita así.
 - **Qué pasa con el pago** si el evento se suspende o se pasa de fecha por clima.
 - **Qué cubre la carpa y qué no.** Si los laterales son opcionales, si el piso evita que entre agua, si hace falta cubrir equipos de otros proveedores.
 
-En un evento al aire libre, el plan de lluvia es de todos: mirá cómo lo piensa quien organiza en [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre).
+Para ver cómo piensa el plan de lluvia quien organiza, mirá [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre).
 
 Para tener el precio listo cuando te lo piden (paquetes o a la carta, extras, traslados y vigencia) está [cómo armar la lista de precios de un proveedor de eventos](https://hito.agency/blog/lista-de-precios-de-proveedor-de-eventos-como-armarla/), una nota de hito.agency.
 
-## Contestá rápido y publicá
+## Para empezar
 
 Cuando te llega un pedido, contestá con las preguntas que faltan primero y con las condiciones a la vista. El paso a paso está en [cómo responder un pedido de presupuesto](/blog/como-responder-un-pedido-de-presupuesto-de-evento). Publicar es gratis: empezá en [registrar tu servicio](/registrar-proveedor).
