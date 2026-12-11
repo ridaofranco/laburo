@@ -1,5 +1,5 @@
 ---
-title: "Montaje y desmontaje de eventos: qué pide el oficio y cómo cuidar el cuerpo"
+title: "Montaje y desmontaje de eventos: cómo cuidarte"
 description: "Horarios, cargas, altura y trabajo nocturno en el armado y desarme de eventos, con lo que dicen la Ley 19.587 y la Resolución 295/03 sobre levantar peso."
 metaTitle: "Montaje y Desmontaje de Eventos: Cómo Cuidarte | LABURO"
 slug: "montaje-y-desmontaje-de-eventos-como-cuidarte"
@@ -19,16 +19,18 @@ faqs:
   - q: "¿Quién pone los elementos de protección personal en un montaje?"
     a: "Según la Superintendencia de Riesgos del Trabajo, los elementos de protección personal deben ser provistos por la parte empleadora, y el trabajador firma la constancia de entrega. La Ley 19.587 obliga además al trabajador a cumplir las normas de seguridad y a cuidar el equipo que le dan."
   - q: "¿Cómo consigo trabajo de montaje en LABURO?"
-    a: "Creás tu perfil gratis en /sumate y marcás los puestos que sabés hacer, como Montaje y desmontaje, Carga y descarga, Stagehand o Rigger. Indicás tu provincia, si tenés movilidad propia y con cuánta anticipación podés tomar un trabajo. Después te llegan ofertas y también podés postularte a los trabajos disponibles."
+    a: "Creás tu perfil gratis en /sumate y marcás los puestos que sabés hacer, como Montaje y desmontaje, Carga y descarga, Stagehand o Rigger. Indicás tu provincia, si tenés movilidad propia y con cuánta anticipación podés tomar un trabajo. Después te postulás a las búsquedas de montaje que publican las productoras y, si te eligen, te llega la oferta con el pago y los horarios."
 ---
 
-El montaje es la parte del evento que nadie ve: camiones que se descargan de madrugada, tarimas que se arman, kilómetros de cable, y todo eso otra vez al revés cuando se apaga la última luz. Es una de las puertas de entrada más comunes al trabajo en eventos, y también la que más le pide al cuerpo. Esta nota explica qué pide el oficio y cómo cuidarte, con lo que dicen las normas argentinas. Al final hay una parte para quien contrata.
+## ¿Qué hace la gente de montaje y desmontaje en un evento y cómo se cuida?
+
+El montaje es armar antes del evento el escenario, los stands, el mobiliario, las estructuras y el cableado, y el desmontaje es desarmar todo cuando el público se va, muchas veces de madrugada y levantando peso a mano. Para cuidarte conviene conocer lo que dicen la Resolución 295/2003 sobre levantar cargas, la Ley de Contrato de Trabajo sobre el trabajo nocturno y la Ley 19.587 sobre quién pone los elementos de protección. Es uno de los puestos por los que más gente entra al trabajo en eventos, y abajo está cada tema en detalle, con una parte al final para quien contrata.
 
 ## Qué pide el oficio
 
 **Horarios que no son los de los demás.** El armado se hace antes de que llegue el público, y muchas veces el espacio solo está libre la noche anterior o desde la madrugada. El desarme arranca cuando el público se va. Eso quiere decir turnos que empiezan o terminan a horas raras y, en eventos de varios días, jornadas encadenadas.
 
-**Cargas.** Cajas de equipos, tarimas, paneles, mobiliario, rollos de cable. Mucho de lo que se mueve en un montaje se levanta a mano, en el piso de un camión, en una escalera o en un pasillo angosto.
+**Cargas.** Las cajas de equipos, las tarimas, los paneles, el mobiliario y los rollos de cable se levantan muchas veces a mano, en el piso de un camión, en una escalera o en un pasillo angosto.
 
 **Ritmo de entrega.** El evento tiene hora de apertura y no se corre. En el armado el apuro aparece al final; en el desarme, al principio, porque el espacio hay que devolverlo.
 
@@ -46,7 +48,7 @@ La **Resolución 295/2003** del Ministerio de Trabajo, Empleo y Seguridad Social
 - **Para algunas combinaciones no hay límite seguro.** En ciertos casos de levantamientos repetidos, la norma directamente dice que no se conoce un límite seguro.
 - **Si se superan los valores, hay que actuar.** La resolución pide aplicar medidas de control cuando se exceden los límites.
 
-Traducido al día a día: **acercá la carga al cuerpo, no gires con el peso encima, usá carros y zorras cuando los haya, y lo pesado o inestable se levanta entre dos.** Pedir ayuda es lo que la norma considera seguro, y nadie lo toma a mal.
+En el día a día eso quiere decir **acercar la carga al cuerpo, no girar con el peso encima, usar carros y zorras cuando los haya y levantar entre dos lo pesado o inestable.** Pedir ayuda para una carga así es parte del trabajo bien hecho.
 
 ## Trabajo nocturno y descanso
 
@@ -55,7 +57,7 @@ La **Ley de Contrato de Trabajo** tiene dos reglas que conviene conocer si traba
 - **Artículo 200:** la jornada íntegramente nocturna no puede pasar de siete horas, y lo nocturno va de las 21 a las 6.
 - **Artículo 197:** entre el fin de una jornada y el comienzo de la siguiente tiene que haber una pausa de al menos doce horas.
 
-Más allá de la letra, el cansancio acumulado es el que lastima: con sueño se calcula mal un peso, se pisa mal en la rampa del camión y se suelta antes una caja. Si te ofrecen desarme después de haber trabajado el armado y el evento, mirá bien cuántas horas vas a llevar encima. Para ordenar turnos y relevos en eventos largos está [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
+Aparte de lo que dice la ley, el cansancio acumulado es lo que más lesiones trae, porque con sueño se calcula mal un peso, se pisa mal en la rampa del camión y se suelta antes una caja. Si te ofrecen desarme después de haber trabajado el armado y el evento, mirá bien cuántas horas vas a llevar encima. Para ordenar turnos y relevos en eventos largos está [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
 ## Lo que te toca a vos y lo que le toca a quien contrata
 
@@ -72,7 +74,7 @@ Sobre el equipo, la Superintendencia de Riesgos del Trabajo dice que **los eleme
 - **Comé y tomá agua** aunque nadie corte. Llevá algo encima.
 - **Preguntá antes de mover** algo que no conocés: qué pesa, dónde va, si se desarma.
 - **Mirá el piso**: cables, rampas, tarimas a medio armar y poca luz son la combinación de siempre.
-- **Avisá si algo duele** o si te sentís mal. Seguir así es como una molestia se vuelve lesión.
+- **Avisá si algo duele** o si te sentís mal, porque seguir con una molestia es la forma más común de terminar lesionado.
 
 Si es tu primera fecha, en [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento) está qué llevar y cómo presentarte.
 
@@ -87,11 +89,11 @@ Para los papeles de una contratación por evento está [documentación para cont
 
 ## Cómo se cubre en LABURO
 
-En LABURO, **Montaje y desmontaje** y **Carga y descarga** son roles del catálogo, junto con Stagehand y Rigger. Cuando una productora publica una búsqueda de esos roles, te postulás desde tu perfil y, si te elige, recibís la oferta con el pago y los horarios y la aceptás desde el teléfono. Quien trabaja también puede postularse a los trabajos disponibles.
+En LABURO, **Montaje y desmontaje** y **Carga y descarga** son roles del catálogo, junto con Stagehand y Rigger. Cuando una productora publica una búsqueda de esos roles, te postulás desde tu perfil y, si te elige, recibís la oferta con el pago y los horarios y la aceptás desde el teléfono.
 
 ## Empezá
 
-Si trabajás en montaje, [cargá tu perfil gratis en LABURO](/sumate) y marcá los puestos que sabés hacer. Si contratás, [creá tu cuenta de productora](/registrar-productora) y armá el equipo con los horarios de armado y desarme escritos desde el primer mensaje.
+Si trabajás en montaje, [cargá tu perfil gratis en LABURO](/sumate) y marcá los puestos que sabés hacer. Si contratás, [creá tu cuenta de productora](/registrar-productora), publicá la búsqueda con los horarios de armado y desarme escritos y elegí entre la gente que se postula.
 
 ## Fuentes
 

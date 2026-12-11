@@ -1,6 +1,6 @@
 ---
 title: "Cómo pasar de trabajar suelto a que te llamen seguido"
-description: "Qué se mira al decidir a quién volver a convocar, por qué responder rápido pesa tanto y siete cosas que vuelven estable un trabajo suelto en eventos."
+description: "Qué mira una productora al elegir a quién vuelve a convocar, por qué responder rápido pesa tanto y qué hacer para tener trabajo seguido en eventos."
 metaTitle: "Cómo Lograr que te Llamen Seguido para Eventos | LABURO"
 slug: "como-lograr-que-te-llamen-seguido-para-eventos"
 canonical: "https://laburo.somosder.ar/blog/como-lograr-que-te-llamen-seguido-para-eventos"
@@ -11,24 +11,24 @@ order: 12
 lang: es
 faqs:
   - q: "¿Cómo hago para que me llamen seguido para trabajar en eventos?"
-    a: "Siendo la persona que el productor no tiene que pensar dos veces. Eso se construye con cinco conductas concretas: contestar rápido las propuestas (aunque sea para rechazar), llegar al horario de convocatoria y no unos minutos después, fichar entrada y salida, avisar temprano y por WhatsApp si no vas a poder llegar, y hacer bien un trabajo que a otro le costaría. La gente que cumple es a la que se vuelve a llamar; no hay ningún atajo además de ese."
+    a: "Las productoras vuelven a elegir a la gente que ya les cumplió. Lo que más pesa es contestar rápido las propuestas aunque sea para rechazarlas, llegar al horario de convocatoria, fichar la entrada y la salida, avisar temprano por WhatsApp si no vas a poder ir y aprender un puesto que cueste cubrir. También ayuda tener el perfil al día y postularte a las búsquedas de tu zona apenas salen."
   - q: "¿Rechazar una propuesta me penaliza?"
-    a: "No. Rechazar rápido es información útil para el productor: libera el puesto y le da tiempo de buscar a otra persona. Lo que sí juega en contra es no contestar y dejar que la propuesta venza: eso no libera nada a tiempo y deja al productor con un lugar abierto que creía cubierto. Si no podés, rechazá. Es mejor para los dos."
+    a: "No. Si rechazás rápido, el productor sabe que el puesto sigue libre y tiene tiempo de elegir a otra persona. Lo que juega en contra es no contestar y dejar que la propuesta venza, porque el productor se queda con un lugar que creía cubierto. Si no podés ir, conviene rechazarla."
   - q: "¿El productor ve cómo trabajé en eventos anteriores?"
-    a: "Sí. Del lado del productor, cada persona con la que trabajó puede quedar marcada como favorita y llevar una nota privada sobre su desempeño, además de una calificación del 1 al 5 por evento. Esas notas y calificaciones son internas del productor: vos no las ves. También ve tu historial de eventos y tus horas fichadas. Por eso el segundo evento se decide durante el primero."
+    a: "Sí. Del lado del productor, cada persona con la que trabajó puede quedar marcada como favorita y llevar una nota privada sobre su desempeño, además de una calificación del 1 al 5 por evento. Esas notas y calificaciones son internas del productor: vos no las ves. También ve tu historial de eventos y tus horas fichadas, así que lo que hagas en el primer evento con una productora pesa mucho en que te vuelva a elegir."
   - q: "¿Aceptar trabajos en eventos significa entrar a un equipo fijo?"
-    a: "No. Es trabajo eventual: cada convocatoria es por evento, con fechas y horarios definidos, y al aceptar quedás confirmada o confirmado para ese evento. Estar en el pool no garantiza que te convoquen. Lo que sí pasa en la práctica es que la gente que respondió rápido, llegó a horario y cumplió es a la que se vuelve a buscar primero cuando aparece un evento parecido."
+    a: "No. Es trabajo eventual: cada convocatoria es por evento, con fechas y horarios definidos, y al aceptar quedás confirmada o confirmado para ese evento. Estar en el pool no garantiza que te convoquen. En la práctica, cuando aparece un evento parecido, la productora mira primero a la gente que respondió rápido, llegó a horario y cumplió."
 ---
 
-Trabajar suelto es aceptar lo que aparece. Que te llamen seguido es otra cosa: es que cuando un productor tiene que cubrir un puesto, se acuerde de vos antes de abrir la búsqueda.
+## ¿Cómo hago para que me llamen seguido para trabajar en eventos?
 
-Tiene que ver con lo que ve la productora del otro lado de la pantalla y con cinco o seis conductas concretas.
+Las productoras vuelven a elegir a la gente que ya trabajó bien con ellas, así que lo que más pesa es cómo te fue en los eventos anteriores. Contestar rápido las propuestas, llegar al horario de convocatoria, fichar, avisar temprano cuando no podés y tener el perfil al día es lo que hace que, cuando una productora publica una búsqueda, te elija a vos entre los postulantes. Abajo está qué ve la productora y qué conviene hacer en cada caso.
 
-## Lo que pasa del otro lado
+## Qué ve la productora
 
-Cuando un productor abre el pool y busca, por ejemplo, cuatro personas de barra para un sábado, no arranca de cero. Arranca por la gente que ya conoce.
+Cuando una productora publica una búsqueda de, por ejemplo, cuatro personas de barra para un sábado, entre los que se postulan suele mirar primero a la gente que ya conoce.
 
-Del lado del productor existen tres cosas que vos no ves:
+Del lado de la productora hay tres cosas que vos no ves:
 
 - Puede marcarte como **favorito**, y tenés tu propia lista donde te va a encontrar sin buscar.
 - Puede dejar una **nota privada** sobre tu trabajo.
@@ -36,61 +36,57 @@ Del lado del productor existen tres cosas que vos no ves:
 
 Además ve tu historial: en qué eventos estuviste y cuántas horas fichaste en cada uno.
 
-Todo eso es interno del productor. Vos no lo ves ni lo podés discutir. Lo único que podés hacer es lo que lo determina: **el segundo evento se decide durante el primero**.
+Todo eso es interno de la productora y vos no lo ves. Lo que sí podés hacer es trabajar bien desde el primer evento, porque ahí se decide buena parte de si te vuelve a elegir.
 
-## 1. Contestá rápido. Rechazar también es contestar
+## 1. Contestá rápido, aunque sea para rechazar
 
-La propuesta te llega por mail con un link propio, y ese link **vence**. Mientras tanto, del otro lado ese puesto figura como pendiente: ni cubierto ni abierto.
+Si la productora te elige, la propuesta te llega por mail con un link propio, y ese link **vence**. Mientras no contestás, del otro lado ese puesto figura como pendiente.
 
-Si aceptás, el lugar queda cubierto. Si rechazás, vuelve a estar abierto y el productor puede salir a buscar a otra persona con tiempo. Las dos respuestas sirven.
+Si aceptás, el lugar queda cubierto. Si rechazás, el productor sabe que tiene que elegir a otra persona y todavía tiene tiempo para hacerlo. Las dos respuestas le sirven.
 
-La que no sirve es no contestar. Una propuesta vencida deja al productor con un puesto que creía casi cerrado y que se le cayó justo cuando ya no hay margen. **Rechazar no te penaliza. Desaparecer sí.**
+Lo que le complica el evento es que no contestes, porque una propuesta vencida le deja un puesto que creía casi cerrado justo cuando ya queda poco margen. Rechazar no te perjudica, y no contestar sí.
 
-Y si estás por dejar vencer una propuesta sin querer, va a llegarte un recordatorio antes de que se caiga: usalo, aunque sea para decir que no.
+Si estás por dejar vencer una propuesta sin darte cuenta, te llega un recordatorio antes. Contestá aunque sea para decir que no.
 
 ## 2. Llegá al horario de convocatoria
 
 La convocatoria casi nunca es la hora en que abre el evento. Se convoca antes justamente para que todo esté listo cuando llega el público.
 
-Llegar al horario de convocatoria (no cinco minutos después) es la conducta que más pesa en si te vuelven a llamar, y es también la más fácil de cumplir. El día antes de tu turno te va a llegar un recordatorio con el lugar y la hora, así que no hay excusa de "no me acordaba".
+Llegar al horario de convocatoria, y no cinco minutos después, es lo que más pesa en si te vuelven a llamar. El día antes de tu turno te llega un recordatorio con el lugar y la hora.
 
 ## 3. Avisá temprano cuando no podés
 
-Alguna vez te vas a enfermar o se te va a cruzar algo y no vas a poder ir. Lo que cuenta en ese caso son las horas de aviso: **un faltante avisado con tiempo se cubre, y uno que se descubre con la puerta abierta casi nunca.** El recordatorio de turno te pide exactamente eso: avisar enseguida por WhatsApp si no vas a poder llegar.
-
-Nadie recuerda mal a la persona que avisó a tiempo. Todo el mundo recuerda a la que no apareció y no contestó.
+Alguna vez te vas a enfermar o se te va a cruzar algo y no vas a poder ir. En ese caso lo que cuenta es con cuántas horas de aviso lo decís, porque un faltante avisado con tiempo se puede cubrir y uno que se descubre con la puerta abierta casi nunca. El recordatorio de turno te pide justamente eso: que avises enseguida por WhatsApp si no vas a poder llegar. Avisar a tiempo no te deja mal con la productora, y no aparecer sin avisar sí.
 
 ## 4. Fichá entrada y salida
 
-Parece un trámite y es tu respaldo. El fichaje deja registradas tus horas reales del evento, que es lo que después no se discute: ni vos tenés que reclamar de memoria ni el productor tiene que liquidar con capturas.
+El fichaje deja registradas tus horas reales del evento y te sirve de respaldo, porque ni vos tenés que reclamar de memoria ni el productor tiene que liquidar con capturas.
 
-Además te construye un historial. Con el tiempo, tus eventos trabajados y tus horas fichadas son la prueba concreta de que hacés esto en serio.
+Además arma tu historial: con el tiempo, la productora ve en cuántos eventos trabajaste y cuántas horas fichaste.
 
-## 5. Hacé bien un trabajo que a otro le cueste
+## 5. Aprendé un puesto que cueste cubrir
 
-Esta es la que más rinde a mediano plazo. Los puestos que te vuelven difícil de reemplazar son los que suman responsabilidad, certificación, herramienta propia o autonomía.
+A mediano plazo, lo que más te asegura fechas es saber hacer un puesto que suma responsabilidad, una certificación, una herramienta propia o que se pueda hacer sin supervisión.
 
-Pero antes de eso hay algo más barato y más rápido: **tomá los turnos que nadie quiere.** Montaje, desmontaje, madrugada. Hay más lugar, hay menos competencia y es donde te ven trabajar de verdad. La mitad de la gente que después coordina un equipo empezó descargando camiones.
+Mientras tanto, conviene postularte a los turnos que menos gente toma, como el montaje, el desmontaje y los de madrugada. Ahí hay más lugar y menos postulantes, y la productora te ve trabajar. Mucha gente que hoy coordina equipos empezó en carga y descarga.
 
 ## 6. Mantené tu perfil vivo
 
-Si te mudaste, si sumaste un oficio, si ahora tenés movilidad propia o podés viajar, actualizalo. Los datos que mira una productora cuando te postulás a su búsqueda son literales: zona, disponibilidad de fin de semana, disposición a viajar, movilidad propia y con cuánta anticipación podés tomar un trabajo.
+Si te mudaste, si sumaste un oficio, si ahora tenés movilidad propia o podés viajar, actualizalo. Los datos que mira una productora cuando te postulás a su búsqueda son estos: zona, disponibilidad de fin de semana, disposición a viajar, movilidad propia y con cuánta anticipación podés tomar un trabajo.
 
-Un perfil desactualizado no te deja afuera por tu trabajo: te deja afuera antes de que alguien lo vea. Si nunca lo armaste bien, [acá está cómo](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
+Con un perfil desactualizado, la productora te puede descartar antes de mirar tu experiencia. Si nunca lo armaste bien, [acá está cómo](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 
 ## 7. Ampliá de a un puesto, con honestidad
 
-Sumar oficios adyacentes funciona: de ayudante de barra a bartender, de carga y descarga a stagehand, de acreditador a operador de escáner. Sumar veinte oficios que no sabés hacer, no: te llegan propuestas que no podés cumplir, y ahí la nota que queda del otro lado es peor que no haber aparecido.
+Conviene sumar oficios cercanos a lo que ya hacés, como pasar de ayudante de barra a bartender, de carga y descarga a stagehand o de acreditador a operador de escáner. Marcar oficios que no sabés hacer te lleva a postularte a puestos que después no podés cumplir, y eso deja peor nota que no haberte postulado.
 
 Marcá lo que sabés, sumá lo que estás aprendiendo y aclaralo en el detalle de tu experiencia.
 
-## Lo que no te vamos a prometer
+## Lo que no depende de vos
 
-Estar en el pool no garantiza que te convoquen, y aceptar un evento no te hace parte de un equipo permanente: **quedás confirmada o confirmado para ese evento**, con fechas y horarios definidos. El trabajo en eventos es eventual y así funciona.
+Estar en el pool no garantiza que te elijan, y aceptar un evento no te hace parte de un equipo permanente: quedás confirmada o confirmado para ese evento, con fechas y horarios definidos. Lo que sí depende de vos es cumplir, porque el problema que más se repite en los eventos es la gente que no aparece.
 
-Lo que sí es cierto es esto: en un rubro donde el problema número uno es la gente que no aparece, ser previsible es la mejor carta que tenés. Y es gratis.
-
-Vale aclarar de dónde sale este criterio: es el que usa [SOMOS DER](https://somosder.ar) para decidir a quién vuelve a convocar. Es una productora, no una bolsa de trabajo, así que lo que mira es lo mismo que va a mirar cualquiera que te contrate para un evento.
+Este criterio es el que usa [SOMOS DER](https://somosder.ar), una productora de eventos de Buenos Aires, para decidir a quién vuelve a elegir, y se parece mucho a lo que mira cualquier productora.
 
 Si lo tuyo es el armado, la técnica o la producción, tu página es [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos).
 

@@ -1,6 +1,6 @@
 ---
 title: "Cómo es trabajar en eventos y cómo se cobra"
-description: "Cómo es realmente el trabajo eventual en eventos, cómo se entra al pool, cómo llegan las propuestas y cuándo se cobra."
+description: "Cómo es el trabajo eventual en eventos, cómo se entra al pool de LABURO, cómo te postulás a las búsquedas y dónde dice cuándo y cómo se cobra."
 metaTitle: "Cómo es Trabajar en Eventos y Cómo se Cobra | LABURO"
 slug: "como-es-trabajar-en-eventos-y-como-se-cobra"
 canonical: "https://laburo.somosder.ar/blog/como-es-trabajar-en-eventos-y-como-se-cobra"
@@ -13,28 +13,28 @@ faqs:
   - q: "¿Cuándo se cobra un trabajo en un evento?"
     a: "En LABURO, el plazo y la forma de pago van escritos en la propuesta que recibís antes de aceptar, junto con el monto, las fechas y los horarios."
   - q: "¿Cómo consigo trabajo en eventos?"
-    a: "Cargando tu perfil en el pool: completás el formulario público de LABURO con tus datos, subís tu CV, elegís los oficios que sabés hacer e indicás tu disponibilidad y tu zona. A partir de ahí, cuando hay un evento que necesita tu rol en tu zona y tu franja, te llega una propuesta por mail. No hay que pagar nada para estar en el pool."
+    a: "Cargando tu perfil en el pool: completás el formulario público de LABURO con tus datos, subís tu CV, elegís los oficios que sabés hacer e indicás tu disponibilidad y tu zona. Después te postulás a las búsquedas por puesto que publican las productoras y, si te eligen, te llega una propuesta por mail. No hay que pagar nada para estar en el pool."
   - q: "¿Necesito crear una cuenta o una contraseña para aceptar un trabajo?"
     a: "No. La propuesta llega por mail con un link propio: abrís el link, ves el rol, las fechas, los horarios y el pago, y aceptás o rechazás ahí mismo. El link vence, así que conviene responder rápido: una propuesta vencida ya no se puede aceptar."
   - q: "¿Trabajar en eventos es un empleo fijo?"
-    a: "No. Es trabajo eventual: se contrata por evento, con fechas y horarios definidos. Estar en el pool no garantiza que te convoquen, y aceptar un evento no significa formar parte de un equipo permanente: quedás confirmado para ese evento. Lo que sí funciona es que la gente que cumple es a la que se vuelve a llamar."
+    a: "No. Es trabajo eventual: se contrata por evento, con fechas y horarios definidos. Estar en el pool no garantiza que te convoquen, y aceptar un evento no significa formar parte de un equipo permanente: quedás confirmado para ese evento. Las productoras suelen volver a elegir a la gente que ya trabajó bien con ellas."
 ---
 
-Si estás pensando en trabajar en eventos, esto es lo que conviene saber antes: cómo es el trabajo de verdad, cómo se entra, cómo llegan las propuestas y (la pregunta que todo el mundo hace y pocos contestan claro) **cuándo se cobra**.
+## ¿Cómo es trabajar en eventos y cuándo se cobra?
 
-## Cómo es el trabajo, sin adornos
+Es trabajo eventual: te contratan por evento, con fechas y horarios definidos, casi siempre de noche, los fines de semana o los feriados. El monto, el plazo y la forma de pago van escritos en la propuesta que recibís antes de aceptar, así que sabés cuándo cobrás antes de decir que sí. Abajo está cómo es el trabajo, cómo se entra al pool de LABURO y cómo se llega a una propuesta.
 
-El trabajo en eventos es **eventual**. No es un empleo fijo con horario de oficina: se contrata por evento, con fechas y horarios definidos.
+## Cómo es el trabajo
 
-Algunas cosas que conviene tener claras de entrada:
+Algunas cosas conviene tenerlas claras de entrada:
 
 - **Los horarios son los del evento**, no los tuyos. Muchas veces son fines de semana, feriados y noches.
 - **Los turnos pueden ser largos** y en gran parte de los roles se está de pie.
 - **El montaje y el desmontaje existen.** Buena parte del trabajo pasa antes de que llegue el público y después de que se va, a veces de madrugada.
 - **La demanda no es pareja.** Hay semanas con varios eventos y semanas sin ninguno.
-- **La puntualidad es casi todo.** En un evento no hay margen: si la puerta abre a las 20, a las 20 tiene que haber alguien.
+- **La puntualidad pesa mucho**, porque si la puerta abre a las 20 la gente tiene que estar en su puesto antes de esa hora.
 
-Nada de esto es para desanimar. Es para que decidas con la información real: mucha gente hace de esto su ingreso principal y le funciona, pero funciona sabiendo cómo es.
+Mucha gente hace de esto su ingreso principal, y le funciona mejor a quien sabe desde el principio cómo son los horarios y la demanda.
 
 ## Cómo se entra al pool
 
@@ -47,17 +47,17 @@ En LABURO se entra completando el **formulario público**. Toma unos minutos:
 
 **Cargar tu perfil es gratis.** No se paga nada para estar en el pool.
 
-Un consejo práctico: el perfil vago no se elige. "Tengo experiencia en gastronomía" pierde contra "dos temporadas de barra en eventos de 500 a 2.000 personas". No hace falta inventar nada, solo escribir lo que hiciste con precisión.
+Conviene escribir la experiencia con precisión, porque es lo que mira la productora al elegir entre postulantes. Por ejemplo, "dos temporadas de barra en eventos de 500 a 2.000 personas" en lugar de "tengo experiencia en gastronomía".
 
 ## Cómo llega el trabajo
 
-Cuando un evento necesita tu rol, en tu zona y en tu franja de disponibilidad, **te llega una propuesta por mail**.
+Las productoras publican en LABURO búsquedas por puesto, y vos te postulás a las de tus oficios y tu zona. La productora mira los perfiles que se postularon y elige. Si te elige, **te llega una propuesta por mail**.
 
-Esa propuesta trae, antes de que aceptes: **el rol, las fechas, los horarios y cuánto se paga**. No hay que averiguar nada después ni negociar por WhatsApp: está todo escrito ahí.
+Esa propuesta trae, antes de que aceptes, **el rol, las fechas, los horarios y cuánto se paga**, todo por escrito, así que no hace falta averiguarlo después por WhatsApp.
 
 Para responder **no necesitás crear una cuenta ni una contraseña**. El mail trae un link propio: lo abrís, mirás las condiciones y aceptás o rechazás ahí mismo. Si aceptás, quedás confirmado para ese evento y queda registrado.
 
-**El link vence.** Conviene responder rápido: una propuesta vencida ya no se puede aceptar, y ese lugar se le ofrece a otra persona. Rechazar no te penaliza; no contestar es lo que hace que dejen de llegarte propuestas.
+**El link vence.** Conviene responder rápido: una propuesta vencida ya no se puede aceptar, y ese lugar se le ofrece a otra persona. Rechazar no te perjudica. Lo que cae mal es no contestar, porque la productora se queda esperando una respuesta.
 
 ## El día del evento
 
@@ -65,28 +65,20 @@ Llegás al horario de convocatoria. En los eventos donde está habilitado, **fic
 
 ## Cómo se cobra
 
-La pregunta directa, con la respuesta directa:
-
-> **El plazo y la forma de pago van escritos en la propuesta que aceptaste.**
-
-El monto también está en la propuesta, así que no se define después ni se ajusta sobre la marcha.
+El monto, el plazo y la forma de pago van escritos en la propuesta que aceptaste, así que no se definen después ni se ajustan sobre la marcha.
 
 Si algo no coincide (el horario que fichaste, el monto, las fechas), se plantea con la información a la vista, que es justamente para lo que sirve tener todo registrado.
 
-## Lo que no te vamos a prometer
+## Lo que depende de cada mes
 
-Preferimos decirlo antes:
+Estar en el pool no garantiza que te elijan, porque depende de que haya búsquedas de tu rol en tu zona y en tus horarios, y no hay una cantidad de eventos asegurada por mes. Tampoco es un empleo permanente: cuando aceptás una propuesta, quedás confirmado para ese evento.
 
-- **Estar en el pool no garantiza que te convoquen.** Depende de que haya eventos que necesiten tu rol, en tu zona, en tu disponibilidad.
-- **No es un empleo permanente.** Cuando aceptás una propuesta, quedás confirmado **para ese evento**.
-- **No hay una cantidad de eventos asegurada** por mes.
+Lo que sí está en tus manos es llegar a horario, hacer bien el trabajo y avisar cuando no podés. Las productoras vuelven a elegir a la gente que ya les cumplió, porque la mayoría de los problemas de un evento vienen de alguien que no aparece.
 
-Lo que sí es cierto, y es lo único que realmente controlás: **a la gente que llega a horario, hace bien su trabajo y avisa cuando no puede, se la vuelve a llamar.** En un rubro donde la mayoría de los problemas son de gente que no aparece, ser confiable es la mejor carta que tenés.
+Una de las productoras que publica sus búsquedas en LABURO es [SOMOS DER](https://somosder.ar), que produce eventos en Buenos Aires.
 
-Del otro lado de estas contrataciones hay una productora concreta: [SOMOS DER](https://somosder.ar), que produce eventos en Buenos Aires y arma su staff con LABURO. Los plazos y las formas de pago que aparecen en esta nota son los que maneja de verdad, no un promedio del mercado.
-
-Si estás en AMBA y querés ver qué roles se piden y cómo te llegan las ofertas, mirá [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires).
+Si estás en AMBA y querés ver qué roles se piden y cómo postularte, mirá [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires).
 
 ## Sumate al pool
 
-Cargá tu perfil, subí tu CV, elegí tus oficios y tu disponibilidad. Es gratis y toma unos minutos: [sumate a LABURO](/sumate).
+Cargar el perfil es gratis y toma unos minutos: subís tu CV, elegís tus oficios y tu disponibilidad, y después te postulás a las búsquedas que publican las productoras. [Sumate a LABURO](/sumate).
