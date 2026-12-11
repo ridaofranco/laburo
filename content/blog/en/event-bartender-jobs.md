@@ -19,7 +19,7 @@ faqs:
   - q: "Can I serve alcohol to someone under 18 if the event allows it?"
     a: "No. In Argentina, Law 24,788 bans the sale of any alcoholic drink to anyone under eighteen throughout the national territory, and that doesn't depend on what the event says. If you are unsure about someone's age, you don't serve them and you tell your supervisor."
   - q: "How do I find bartender work at events through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs bartenders or barbacks in your area, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for bartenders or barbacks in your area, you apply from your profile and, if they choose you, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
 ---
 
 If you have already worked behind a bar, you have the trade. What changes at an event is everything else: the place, the menu, the pace and who hires you. This guide is for anyone who wants to work as a bartender at events: what's different, what you'll be asked for, which paperwork is worth having and how to set up your profile so people find you.
@@ -79,7 +79,7 @@ If any of that isn't in the offer, ask before accepting.
 
 More detail in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
-When an event needs bartenders in your area, you get an offer with the role, dates, hours and pay before you accept. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
+When a company posts a search for bartenders in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
 
 ## Sources
 

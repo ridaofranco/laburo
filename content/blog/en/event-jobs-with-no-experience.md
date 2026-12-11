@@ -17,7 +17,7 @@ faqs:
   - q: "How do I get references for my first event job?"
     a: "References from jobs outside events count if they relate to what you'll do: a bar manager, a warehouse supervisor, a shop with customer service. Ask that person for permission before giving their contact. After your first event, the strongest reference is your own track record: having arrived on time and finished the shift."
   - q: "Does creating a profile guarantee me work?"
-    a: "No. A profile puts you in the pool that event teams are built from, by role, area and experience. When an event needs your role in your area, you may get an offer with the role, date, hours and pay, and you decide whether to accept. No number of events is guaranteed."
+    a: "No. A profile puts you in the pool that event teams are built from, by role, area and experience. When a company posts a search for your role in your area, you can apply, and if the company chooses you, you get an offer with the role, date, hours and pay, and you decide whether to accept. No number of events is guaranteed."
   - q: "When do I get paid for my first event?"
     a: "Whoever hires you decides, and it has to be clear before you accept. The amount should be written in the offer; ask about the payment date and method before you say yes, not after the event."
 ---

@@ -88,6 +88,6 @@ Staff prepare better when they know before accepting that the job is in the sun.
 
 Sources (Argentina's Ministry of Health, in Spanish): [Heat waves](https://www.argentina.gob.ar/salud/verano/olas-de-calor), [Heat exhaustion and heat stroke](https://www.argentina.gob.ar/salud/glosario/golpedecalor), [Protect yourself from the sun and heat](https://www.argentina.gob.ar/salud/verano/consejosprotegersesol).
 
-## Planning an event in Argentina?
+## Outdoor event staff in Argentina
 
-LABURO is the platform for event staff, suppliers and venues built by [SOMOS DER](https://somosder.com) in Buenos Aires, and it operates in Argentina. Its team puts together event staff from a pool of more than 1,100 applicants. Tell us the date, the venue and the roles you need [on WhatsApp](https://wa.me/5491171540675?text=Hi%21%20I%20read%20your%20guide%20on%20heat%20safety%20for%20outdoor%20event%20staff%20and%20I%27d%20like%20to%20talk%20about%20the%20staff%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).
+LABURO is the platform for event staff, suppliers and venues built by [SOMOS DER](https://somosder.com) in Buenos Aires, and it operates in Argentina. You post one search per role, people from the pool (more than 1,200 applicants) apply, and you choose who to hire. Tell us the date, the venue and the roles you need [on WhatsApp](https://wa.me/5491171540675?text=Hi%21%20I%20read%20your%20guide%20on%20heat%20safety%20for%20outdoor%20event%20staff%20and%20I%27d%20like%20to%20talk%20about%20the%20staff%20for%20my%20event.). How booking works, including from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

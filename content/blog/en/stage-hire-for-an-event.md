@@ -93,6 +93,6 @@ If a screen goes on stage, add what the guide on [LED screen hire for an event](
 - **Not asking about the ground** and finding a slope or soft grass on the day.
 - **Building with no margin** before the sound check.
 
-## Planning an event in Argentina?
+## Stage and crew for an event in Argentina
 
-LABURO is the platform for event staff, suppliers and venues built by SOMOS DER in Buenos Aires. Its directory lets you filter suppliers by the Stage and structures category and request a quote from each one, and its team puts together event staff from a pool of more than 1,100 applicants. Tell us the date, the venue and what you need [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20stage%20hire%20for%20an%20event%20and%20I'd%20like%20to%20talk%20about%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).
+LABURO is the platform for event staff, suppliers and venues built by SOMOS DER in Buenos Aires. Its directory lets you filter suppliers by the Stage and structures category and request a quote from each one, and for the staff you post a search that people from the pool (more than 1,200 applicants) apply to, and you choose who to hire. Tell us the date, the venue and what you need [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20stage%20hire%20for%20an%20event%20and%20I'd%20like%20to%20talk%20about%20my%20event.). How booking works, including from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

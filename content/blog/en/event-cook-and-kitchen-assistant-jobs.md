@@ -19,7 +19,7 @@ faqs:
   - q: "Do I need a food handler certificate to work in an event kitchen?"
     a: "In Argentina, yes. Article 21 of the Argentine Food Code requires the certificate for anyone who is or could be in contact with food where it is prepared or sold, and in a kitchen that is the whole shift. The Argentine certificate lasts three years, is valid nationwide and the only requirement is passing a course of at least 7 hours; elsewhere, the name and requirements depend on your country or city."
   - q: "How do I find kitchen work at events through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs a cook, kitchen assistant or dishwasher in your area, you get an offer with dates, hours and pay, and you decide from your phone whether to accept it. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for a cook, kitchen assistant or dishwasher in your area, you apply from your profile and, if they choose you, you get an offer with dates, hours and pay, and you decide from your phone whether to accept it. To find out how to join, write to us on WhatsApp."
 ---
 
 At an event, what the guest sees is the dining room. What makes the dining room work is behind it: a kitchen that has to send out hundreds of identical plates at the same time, often in a place that isn't an everyday kitchen. This guide is for anyone who wants to work as a cook, kitchen assistant or dishwasher at events: what changes, what each role does, which paperwork you'll be asked for and how to fill in your profile.
@@ -93,7 +93,7 @@ If any of that isn't in the offer, ask before accepting.
 
 More detail in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
-When an event needs those roles in your area, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
+When a company posts a search for those roles in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
 
 ## Sources
 

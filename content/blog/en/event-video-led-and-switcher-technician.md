@@ -19,7 +19,7 @@ faqs:
   - q: "Which video roles are there on LABURO?"
     a: "In the technical category (sound, lighting, video) there are video and LED technician and switcher operator, along with sound, lighting, stagehand, rigger, electrician and backline. In the audiovisual category there are camera operator, editor and streaming. Mark only the ones you really do: you can choose several."
   - q: "How do I find video or switcher technician work through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs that role in your area, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for that role in your area, you apply from your profile and, if they choose you, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
 ---
 
 At many events, what the audience looks at most is not the stage but the screen. That is where the speaker appears in close-up, along with the presentation, the brand video, the countdown. Behind all that are two trades: the person who sets up and looks after the image (video or LED technician) and the person who decides which image goes out at each moment (switcher operator). This guide is for anyone who wants to do that work: what each one does, how to get in and how to set up your profile so the offer reaches you.
@@ -88,7 +88,7 @@ More ideas in [what to include in your event staff profile](/en/blog/event-staff
 
 ## How it works
 
-When an event needs a video, LED or switcher technician in your area, you get an offer with the role, dates, hours and pay before you accept, and you confirm it from your phone. You are in a pool of more than 1,200 applicants, so a complete, clear profile is what sets you apart.
+When a company posts a search for a video, LED or switcher technician in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you confirm it from your phone. You are in a pool of more than 1,200 applicants, so a complete, clear profile is what sets you apart.
 
 ## Looking for event work in Argentina?
 

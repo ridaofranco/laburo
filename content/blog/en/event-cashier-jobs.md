@@ -84,7 +84,7 @@ Many people who work the cash desk also work the bar, merchandise sales or a boo
 
 More detail in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
-When an event needs a cashier in your area, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,100 applicants, so what sets you apart is a complete, clear profile.
+When a company posts a search for a cashier in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
 
 ## Looking for event work in Argentina?
 

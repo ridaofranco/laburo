@@ -19,7 +19,7 @@ faqs:
   - q: "What kinds of events hire baristas?"
     a: "The most common are conferences, conventions and corporate days with coffee breaks, trade show booths that offer coffee to draw visitors in, and brand activations. They also turn up at weddings and parties with a coffee station at the end. Each format has its own pace, so it is worth asking how many people are expected."
   - q: "How do I find barista work at events through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs that role in your area, you get an offer with dates, hours and pay, and you decide from your phone whether to accept it. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for that role in your area, you apply from your profile and, if they choose you, you get an offer with dates, hours and pay, and you decide from your phone whether to accept it. To find out how to join, write to us on WhatsApp."
 ---
 
 If you have already worked as a barista in a café, you know how to grind, extract and steam milk. At an event you'll use all of that, but in different conditions: a station set up that day, guests who arrive in a block and a shift that looks nothing like one in a shop. This guide covers what changes, what's expected and how to fill in your profile so dates come your way.
@@ -87,7 +87,7 @@ If any of that isn't in the offer, ask before you accept. For everything else wo
 
 More detail in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
-When an event needs a barista in your area, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
+When a company posts a search for a barista in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
 
 ## Sources
 

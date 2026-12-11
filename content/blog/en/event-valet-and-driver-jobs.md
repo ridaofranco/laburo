@@ -19,7 +19,7 @@ faqs:
   - q: "Can I have a drink if I'm working as a valet or driver at an event?"
     a: "No. In Argentina, Law 24,449, as amended by Law 27,714, bans driving any vehicle with a blood alcohol level above zero. At an event that means zero alcohol throughout the shift, even if there is an open bar and even if you only move cars within the site."
   - q: "How do I find valet or driver work at events through LABURO?"
-    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs a valet, driver or shuttle driver in your area, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
+    a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for a valet, driver or shuttle driver in your area, you apply from your profile and, if they choose you, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
 ---
 
 ## What does a valet or event driver do, and which licence do you need?
@@ -92,7 +92,7 @@ More ideas in [what to include in your event staff profile](/en/blog/event-staff
 
 ## How it works
 
-When an event needs a valet, driver or shuttle driver in your area, you get an offer with the role, dates, hours and pay before you accept, and you confirm it from your phone. You are in a pool of more than 1,200 applicants, so a complete profile, with your licence clearly shown, is what sets you apart.
+When a company posts a search for a valet, driver or shuttle driver in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you confirm it from your phone. You are in a pool of more than 1,200 applicants, so a complete profile, with your licence clearly shown, is what sets you apart.
 
 ## Sources
 

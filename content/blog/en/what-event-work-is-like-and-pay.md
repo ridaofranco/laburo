@@ -55,7 +55,7 @@ A practical tip: producers pick specific profiles. "Two seasons on the bar at ev
 
 ## How work arrives
 
-When an event needs your role, in your area and in your availability slot, **you get an offer by email**.
+When a company posts a search for your role in your area, you apply from your profile, and if the company chooses you, **you get an offer by email**.
 
 That offer includes, before you accept: **the role, the dates, the hours and how much it pays**. Everything is written there, so there's nothing left to sort out afterwards on WhatsApp.
 

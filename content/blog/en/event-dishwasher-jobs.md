@@ -83,7 +83,7 @@ Many people start at the wash station and then move on to kitchen assistant, bec
 
 More detail in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
-When an event needs a dishwasher in your area, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,100 applicants, so what sets you apart is a complete, clear profile.
+When a company posts a search for a dishwasher in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
 
 ## Looking for event work in Argentina?
 

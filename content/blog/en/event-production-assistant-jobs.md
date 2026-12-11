@@ -19,7 +19,7 @@ faqs:
   - q: "What are a production assistant's hours like?"
     a: "They are usually among the first to arrive and the last to leave, because the work starts with the setup and ends when the last supplier picks up their gear. That is why days are long and there are sometimes setup days before the event. Always ask for the call time and the time teardown ends, not just the event hours."
   - q: "How do I find production assistant work through LABURO?"
-    a: "LABURO operates in Argentina and its app is only in Spanish. You join for free, upload your CV and mark production assistant among your roles, along with any others you do. When an event needs that role in your area, you get an offer with the dates, hours and pay, and you reply from your phone."
+    a: "LABURO operates in Argentina and its app is only in Spanish. You join for free, upload your CV and mark production assistant among your roles, along with any others you do. When a company posts a search for that role in your area, you apply from your profile and, if they choose you, you get an offer with the dates, hours and pay, and you reply from your phone."
 ---
 
 The production assistant is the person who sorts out whatever the production needs for the event to happen: they receive suppliers, check that what was ordered arrives, go out and buy what is missing and help keep the schedule on time. There is no single fixed post: they go wherever they are needed. This guide is for anyone who wants to work as a production assistant at events: what the job involves, what you will be asked for and how people get started.
@@ -74,7 +74,7 @@ From assistant, the next step is usually field producer or coordinating an area.
 
 More ideas in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
-When an event needs a production assistant in your area, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,100 applicants, so what sets you apart is a complete, clear profile.
+When a company posts a search for a production assistant in your area, you apply from your profile and, if they choose you, you get an offer with the role, dates, hours and pay before you accept, and you reply from your phone. You are in a pool of more than 1,200 applicants, so what sets you apart is a complete, clear profile.
 
 ## Looking for event work in Argentina?
 
