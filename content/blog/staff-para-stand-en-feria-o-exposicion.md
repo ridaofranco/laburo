@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué staff necesita un stand en una feria?"
     a: "Depende de lo que el stand tiene que lograr, pero los roles típicos son recepción (azafata, recepcionista o host), demostración de producto, captación de datos, coordinación y el equipo de armado y desarme. En un stand chico una misma persona puede cubrir recepción y captación; en uno grande conviene separarlas para que la fila de la demo no frene a quien solo quiere dejar sus datos."
   - q: "¿Cuántas personas necesito para atender un stand?"
-    a: "Se calcula por puntos de atención y por horario, no por metros cuadrados. Contá cuántos puntos tienen que estar cubiertos al mismo tiempo (mostrador, demo, captación), multiplicá por los turnos que entran en el horario de la feria y sumá los relevos para los descansos. Si la feria abre muchas horas, una sola persona por punto no alcanza para todo el día."
+    a: "Se calcula por puntos de atención y por horario, más que por metros cuadrados. Contá cuántos puntos tienen que estar cubiertos al mismo tiempo (mostrador, demo, captación), multiplicá por los turnos que entran en el horario de la feria y sumá los relevos para los descansos. Si la feria abre muchas horas, una sola persona por punto no alcanza para todo el día."
   - q: "¿Cómo organizo los descansos del staff en una feria de varios días?"
     a: "Con una grilla escrita por posición, donde cada relevo entra unos minutos antes de que salga el que descansa, y con los relevos contados como dotación. En ferias de varios días conviene cortar los turnos antes de que el equipo se agote, porque el último día suele ser el de más público y el de gente más cansada."
   - q: "¿Qué tengo que preguntarle al organizador de la feria sobre el staff?"
@@ -22,7 +22,9 @@ faqs:
     a: "Creás tu cuenta gratis como productora o empresa y cargás el stand con los roles (por ejemplo Azafata / Edecán, Promotor/a, Recepcionista o Montaje y desmontaje). Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe una oferta con el pago, los horarios y las condiciones, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
-Un stand en una feria es un evento chico adentro de uno grande. Tenés poco espacio, muchas horas de puertas abiertas, un público que pasa caminando y unos segundos para que se detenga. El equipo que pongas adentro es lo que decide si esos segundos se convierten en una charla, en un contacto o en nada. Esta nota es para marcas y agencias que exponen: qué roles hacen falta, cómo calcular cuántas personas y cómo sostener el equipo cuando la feria dura varios días.
+## ¿Qué staff necesita un stand en una feria?
+
+Un stand suele necesitar recepción, alguien que haga la demostración del producto, alguien que cargue los datos de los visitantes, una persona de coordinación y el equipo de armado y desarme. Cuántas personas hacen falta se calcula por los puntos de atención que tienen que estar cubiertos a la vez y por las horas que la feria está abierta, con los relevos sumados. Esta nota es para marcas y agencias que exponen, y cuenta también cómo sostener al equipo en ferias de varios días.
 
 ## Los roles de un stand
 
@@ -38,21 +40,21 @@ Si la feria recibe público de afuera, sumá Traductor/a / intérprete o pedí i
 
 ## Cómo calcular la dotación
 
-El error más común es pensar «somos un stand chico, con dos personas alcanza». La cuenta no sale de los metros cuadrados: sale del horario y de los puntos de atención.
+Es común pensar que en un stand chico alcanza con dos personas, pero la cuenta depende del horario y de los puntos de atención más que de los metros cuadrados.
 
 1. **Contá los puntos que tienen que estar cubiertos al mismo tiempo.** Mostrador, demo, captación. Si el stand tiene dos frentes abiertos al pasillo, puede que necesites recepción en los dos.
-2. **Mirá el horario real de la feria.** No el de apertura al público: el horario en que tu equipo tiene que estar adentro, que empieza antes y termina después.
+2. **Mirá el horario real de la feria**, que es el horario en que tu equipo tiene que estar adentro y empieza antes y termina después que la apertura al público.
 3. **Cortá ese horario en turnos** según lo que aguanta cada rol.
-4. **Sumá los relevos.** Cada descanso deja un punto vacío si nadie lo cubre. Los relevos son dotación, no un extra.
+4. **Sumá los relevos.** Cada descanso deja un punto vacío si nadie lo cubre, así que los relevos se cuentan como parte de la dotación.
 5. **Separá montaje y desarme** como bloques propios, con su propia gente y su propio horario.
 
 La cuenta completa, paso por paso, está en [cuánta gente necesito para mi evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 ## Rotación y descansos en ferias de varios días
 
-Una feria de tres o cuatro días no es una jornada larga repetida. El primer día hay nervios y ajustes, los del medio pueden ser más tranquilos y el último suele traer más público con un equipo más cansado.
+En una feria de tres o cuatro días cada jornada es distinta: el primer día hay nervios y ajustes, los del medio pueden ser más tranquilos y el último suele traer más público con un equipo más cansado.
 
-- **Armá la grilla por posición, no por persona.** Primero los puntos y sus franjas, después los nombres.
+- **Armá la grilla por posición**, primero con los puntos y sus horarios y después con los nombres.
 - **Solapá los relevos.** El que entra llega unos minutos antes de que salga el que descansa, para que el stand nunca quede sin nadie justo cuando se acerca un visitante.
 - **Escribí los horarios en la oferta,** con hora de convocatoria y hora estimada de salida, para cada día.
 - **Repetí gente entre días** cuando puedas. Quien ya conoce el producto y el stand rinde más el segundo día que alguien nuevo.
@@ -64,11 +66,11 @@ Todo esto está desarrollado en [turnos y horarios del staff en un evento largo]
 
 Si el stand junta nombres, mails o teléfonos, el equipo tiene que saber qué decir antes de cargarlos. La Ley 25.326 de Protección de los Datos Personales exige que el consentimiento sea libre, expreso e informado, y que antes de recabar los datos se le informe a la persona, entre otras cosas, para qué se van a usar, quiénes pueden recibirlos, quién es el responsable de la base y que puede pedir acceso, rectificación o supresión.
 
-En la práctica: escribí ese texto en el brief, que esté a la vista en la tablet o el formulario, y que nadie del equipo improvise promesas para conseguir un contacto más. Cómo se arma ese brief está en [cómo armar el brief para promotoras de una activación](/blog/como-armar-el-brief-para-promotoras-de-una-activacion).
+En la práctica, escribí ese texto en el brief, que esté a la vista en la tablet o el formulario, y que nadie del equipo improvise promesas para conseguir un contacto más. Cómo se arma ese brief está en [cómo armar el brief para promotoras de una activación](/blog/como-armar-el-brief-para-promotoras-de-una-activacion).
 
 ## Qué preguntarle al organizador
 
-Cada feria tiene su reglamento para expositores, y no conviene suponer que es igual al de la última. Antes de confirmar al equipo, pedí por escrito:
+Cada feria tiene su reglamento para expositores y puede cambiar de una edición a otra. Antes de confirmar al equipo, pedí por escrito:
 
 - **Cómo se acredita al staff del expositor** y hasta qué fecha se cargan los nombres.
 - **Qué datos piden** de cada persona.
@@ -78,17 +80,17 @@ Cada feria tiene su reglamento para expositores, y no conviene suponer que es ig
 
 ## Errores comunes
 
-- **Dimensionar por metros y no por horario.** Dos personas pueden atender un stand chico, pero no durante todo el día sin relevo.
+- **Calcular por metros en lugar de por horario.** Dos personas pueden atender un stand chico, pero no durante todo el día sin relevo.
 - **Juntar demo y captación en la misma persona en un stand con mucha gente.** Mientras explica, la fila de los que solo querían dejar sus datos se va.
 - **No acreditar a tiempo al equipo.** El nombre que no se cargó a tiempo puede quedar en la puerta.
 - **Olvidarse del desarme.** La noche del cierre todos quieren irse, y el stand se desarma con menos gente de la que se necesita.
-- **Mandar gente sin conocer el producto.** Un brief en la puerta no reemplaza una capacitación previa.
+- **Mandar gente que no conoce el producto.** Un brief dado en la puerta no alcanza y conviene capacitar antes.
 
 ## Cómo se arma el equipo en LABURO
 
 En LABURO cargás el stand con los roles y publicás la búsqueda: se postula la gente de un pool de más de 1.200 fichas y vos elegís a quién contratar, y conviene confirmar que nadie esté asignado a otro evento que se pise, algo importante cuando la feria coincide con otras fechas de temporada. Cada persona recibe una oferta con el pago, los horarios y las condiciones (convocatoria, vestimenta, tareas), y la acepta con un click desde el teléfono. Si el stand es parte de una participación más grande de tu empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
 
-## Registrá tu productora
+## Para empezar
 
 Si exponés o armás stands para marcas, [registrá tu productora o empresa en LABURO](/registrar-productora): es gratis y podés empezar a armar el equipo de tu próxima feria.
 

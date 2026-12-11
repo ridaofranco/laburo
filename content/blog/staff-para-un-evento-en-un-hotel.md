@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué personal pone el hotel en un evento?"
     a: "Lo habitual es que el hotel cubra lo que tiene que ver con su servicio de banquetes: cocina, mozos, maître o jefe de salón y, en muchos casos, la seguridad del edificio. Cada hotel lo define distinto, así que tiene que quedar escrito en la propuesta del área de eventos antes de que armes tu equipo."
   - q: "¿Qué staff suele llevar la productora a un evento en un hotel?"
-    a: "Lo que es propio del evento y no del edificio: acreditación, hostess y recepción, runners, coordinación, promotoras si hay marcas, y la técnica que no provea el hotel o un proveedor contratado aparte. La regla práctica es que el hotel atiende a sus salones y la productora atiende a su evento."
+    a: "Lo que es propio del evento y no del edificio: acreditación, hostess y recepción, runners, coordinación, promotoras si hay marcas, y la técnica que no provea el hotel o un proveedor contratado aparte. En general, el hotel se ocupa de sus salones y la productora de su evento."
   - q: "¿Puedo traer mozos o bartenders propios a un hotel?"
     a: "Depende del hotel. Muchos hoteles no permiten gastronomía externa en sus salones o la permiten solo con condiciones. Preguntalo al área de eventos por escrito antes de convocar a nadie, porque es de las cosas que más cambian de una casa a otra."
   - q: "¿Cómo se hace un montaje de noche en un hotel?"
@@ -22,15 +22,17 @@ faqs:
     a: "Creás la cuenta de productora gratis y cargás el evento con los roles. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona que elegís recibe una oferta con el pago y los horarios, incluido el de ingreso por servicio, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
-Un evento en un hotel tiene una ventaja y una trampa. La ventaja: hay cocina, salones, baños, personal propio y alguien que conoce el edificio. La trampa: el hotel es una casa con sus reglas y sus huéspedes, y si no está claro quién hace qué, el día del evento aparecen huecos (nadie en la acreditación) o choques (tus mozos y los del hotel en el mismo salón). Esta nota ordena qué suele poner el hotel, qué suele traer la productora y cómo coordinar para que no haya sorpresas.
+## ¿Qué personal pone el hotel y qué lleva la productora?
+
+En un evento en un hotel, el hotel suele poner su servicio de banquetes (cocina, mozos y jefe de salón) y la seguridad del edificio, y la productora lleva lo propio del evento: acreditación, hostess, runners, coordinación y la técnica que el hotel no provea. Cada hotel lo define distinto, y si no queda escrito quién hace qué, el día del evento puede faltar alguien en la acreditación o cruzarse tu equipo con el del hotel. Abajo va el detalle y cómo coordinar con el área de eventos.
 
 ## Qué suele poner el hotel
 
-Cada hotel arma su propuesta distinto, así que lo que sigue es lo habitual, no una regla. Lo que vale es lo que diga por escrito el área de eventos.
+Cada hotel arma su propuesta distinto, así que lo que sigue es lo habitual y lo que vale es lo que diga por escrito el área de eventos.
 
 - **Banquetes.** Cocina, mozos, jefe de salón o maître, armado de mesas y mantelería. Es el corazón del servicio del hotel y casi siempre lo hace su propio personal.
-- **Bebidas.** Muchas veces la barra también es del hotel. Si querés barra propia o bartenders de afuera, preguntalo antes: es de lo primero que se restringe.
-- **Seguridad del edificio.** El hotel cuida su edificio y a sus huéspedes. Eso no es lo mismo que el control de acceso a tu salón: la persona de seguridad del hotel no va a chequear tu lista de invitados.
+- **Bebidas.** Muchas veces la barra también es del hotel. Si querés barra propia o bartenders de afuera, preguntalo antes, porque es de lo primero que los hoteles restringen.
+- **Seguridad del edificio.** El hotel cuida su edificio y a sus huéspedes. El control de acceso a tu salón es otra cosa, y la persona de seguridad del hotel no va a chequear tu lista de invitados.
 - **Técnica básica.** Algunos hoteles tienen sonido y proyección propios o un proveedor de técnica que trabaja dentro de la casa. Preguntá si se puede traer técnica externa y con qué condiciones.
 - **Mantenimiento y limpieza** de los espacios comunes.
 
@@ -49,8 +51,8 @@ Todo lo que es del evento y no del edificio:
 
 El área de eventos (o banquetes) es tu interlocutor. Antes de convocar a una sola persona, cerrá con ellos:
 
-1. **Quién hace qué, por escrito.** Una lista simple de dos columnas: lo que pone el hotel y lo que pone la productora. Lo que no está en ninguna columna es un hueco.
-2. **Un contacto para el día del evento.** No el comercial que te vendió el salón: la persona que va a estar en el hotel ese día, con su teléfono.
+1. **Quién hace qué, por escrito.** Una lista simple de dos columnas: lo que pone el hotel y lo que pone la productora. Si algo no está en ninguna de las dos, nadie lo va a cubrir.
+2. **Un contacto para el día del evento**, que sea la persona que va a estar en el hotel ese día y no el comercial que te vendió el salón.
 3. **Horarios de la casa.** Desde cuándo se puede entrar a montar, hasta cuándo hay que desarmar y si hay otro evento antes o después en el mismo salón.
 4. **Cuántas personas externas van a entrar.** El hotel suele pedir una lista con nombre y documento del staff y de los proveedores.
 5. **Dónde come y dónde se cambia tu equipo.** No todos los hoteles ofrecen comida ni vestuario al staff externo. Si no lo hay, avisale a tu gente antes.
@@ -80,10 +82,10 @@ Cada hotel tiene las suyas y conviene pedirlas por escrito para pasárselas al e
 
 ## Si trabajás en un evento en un hotel
 
-- **Llegá por la entrada que te indicaron,** no por el lobby.
+- **Entrá por la puerta que te indicaron**, que casi nunca es la del lobby.
 - **Tené tu documento a mano:** es probable que te busquen en una lista.
-- **Respetá los espacios del hotel:** sos invitado en una casa que sigue funcionando mientras trabajás.
-- **Preguntá a tu coordinación, no al personal del hotel,** salvo que te digan lo contrario.
+- **Respetá los espacios del hotel**, que sigue funcionando con huéspedes mientras trabajás.
+- **Las dudas consultalas con tu coordinación** y no con el personal del hotel, salvo que te digan lo contrario.
 
 ## Cómo se arma en LABURO
 
@@ -93,6 +95,6 @@ Cada hotel tiene las suyas y conviene pedirlas por escrito para pasárselas al e
 
 Si el evento es de una empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Si es un congreso en un hotel, en [staff para un congreso o convención](/blog/staff-para-un-congreso-o-convencion) está el equipo por área, y para calcular cuántas personas hacen falta, [cuánta gente necesito para mi evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
-## Armá tu equipo para el hotel
+## Para empezar
 
 Si producís eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario en cada oferta.

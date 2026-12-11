@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué staff necesita un evento infantil?"
     a: "Como base: recepción con lista y control de retiro, animación, alguien que mire el espacio y los baños, y el equipo de comida y bebida. En eventos grandes se suma una coordinación que no atienda otra cosa. Cuántas personas por rol depende de cuántos chicos van, de su edad y de si los adultos se quedan o se van."
   - q: "¿Cómo se controla quién retira a cada chico?"
-    a: "Se acuerda antes con quien organiza: cada chico entra anotado en una lista con el nombre del adulto que lo trae y del que lo va a buscar. A la salida, la recepción entrega a cada chico solo a la persona anotada y marca la hora. Si viene otra persona, no lo decide la recepción: se llama al contacto de la familia o de la organización."
+    a: "Se acuerda antes con quien organiza: cada chico entra anotado en una lista con el nombre del adulto que lo trae y del que lo va a buscar. A la salida, la recepción entrega a cada chico solo a la persona anotada y marca la hora. Si viene otra persona, la recepción no lo decide sola y llama al contacto de la familia o de la organización."
   - q: "¿Qué mirar al elegir personal que va a estar con chicos?"
     a: "Experiencia previa con chicos, trato tranquilo y la capacidad de seguir una regla aunque haya presión, como no entregar a un chico a alguien que no está en la lista. Conviene hablar con la persona antes, explicarle el puesto con detalle y que nadie del staff quede a solas con un chico fuera de la vista del resto del equipo."
   - q: "¿Los adultos se quedan o se van en un evento infantil?"
@@ -22,7 +22,9 @@ faqs:
     a: "Creás la cuenta de productora gratis y cargás el evento con los roles (Animador/a, Recepcionista, Host / Anfitrión, Personal de limpieza). Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
-Un evento infantil grande (un cumpleaños con mucho público, una jornada de marca para familias, una fiesta de fin de año de colegio o de club) tiene una regla que ordena todo lo demás: **cada chico que entra tiene que salir con la persona correcta.** La animación, la comida y la decoración importan, pero el staff se arma alrededor de esa regla. Esta nota repasa los roles, lo que conviene decidir antes y cómo elegir a la gente.
+## ¿Qué staff necesita un evento infantil?
+
+Un evento infantil necesita recepción con lista y control de retiro, animación, alguien que mire el espacio y los baños y el equipo de comida y bebida, y en eventos grandes una coordinación que no atienda otra cosa. Sea un cumpleaños con mucho público, una jornada de marca para familias o una fiesta de colegio o de club, el staff se arma para que **cada chico que entra salga con la persona que lo tiene que retirar**. Abajo van los roles, lo que conviene decidir antes y cómo elegir a la gente.
 
 Si el evento es una fiesta de 15, los invitados son adolescentes y el armado es otro: está en [staff para una fiesta de 15](/blog/staff-para-una-fiesta-de-15).
 
@@ -37,11 +39,11 @@ Muchos eventos de marca mezclan las dos: el adulto se queda en una zona y el chi
 
 ## Recepción con control de retiro
 
-Es el puesto más importante y no conviene sumarle otras tareas.
+Es el puesto más importante y conviene no sumarle otras tareas.
 
 - **Lista armada antes.** Nombre del chico, adulto que lo trae, adulto que lo retira y un teléfono. Si es un evento abierto, la lista se arma en la entrada, en el momento.
 - **Una identificación para cada chico.** Una pulsera o un sticker con un número que coincida con la lista. El adulto se queda con el mismo número, como en un guardarropa: la lógica es la misma que se explica en [guardarropa en un evento](/blog/guardarropa-en-un-evento).
-- **Retiro solo contra lista.** A la salida, el chico se entrega a la persona anotada y se marca la hora. Si viene otra persona, no lo decide la recepción: se llama al contacto de la familia o de la organización. Esa regla va escrita en la oferta del puesto, para que nadie la discuta en la puerta.
+- **Retiro solo contra lista.** A la salida, el chico se entrega a la persona anotada y se marca la hora. Si viene otra persona, la recepción llama al contacto de la familia o de la organización. Esa regla va escrita en la oferta del puesto, para que nadie la discuta en la puerta.
 - **Una sola puerta de salida.** Si hay varias, todas menos una se cierran o quedan con alguien del equipo.
 
 Si además hay control de accesos para un público grande, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion).
@@ -57,7 +59,7 @@ Lo que hay que pasarle a la animación: edades, cantidad de chicos, duración, e
 
 ## Seguridad del espacio
 
-Acá no se trata de seguridad privada sino de mirar el lugar con ojos de chico:
+Esto no es seguridad privada: se trata de recorrer el lugar pensando en lo que puede hacer un chico.
 
 - **Recorrido previo** con el salón: escaleras, piletas, puertas que dan a la calle, cables, vidrios, mesas con bordes.
 - **Zonas cerradas** o con alguien del equipo: cocina, depósito, salida de proveedores, pileta.
@@ -71,7 +73,7 @@ Si el evento es al aire libre o en una quinta, hay más para revisar en [quinta 
 En un evento infantil los baños se usan mucho y con ayuda. Definí:
 
 - **Quién acompaña** a los chicos más chicos, si los adultos no están. Lo más prolijo es que acompañen de a dos personas del staff, o que el chico vaya con otro chico y alguien del equipo espere en la puerta.
-- **Limpieza y reposición** durante todo el evento, no solo al final. El detalle está en [personal de limpieza en un evento](/blog/personal-de-limpieza-en-un-evento).
+- **Limpieza y reposición** durante todo el evento, además del final. El detalle está en [personal de limpieza en un evento](/blog/personal-de-limpieza-en-un-evento).
 
 ## Comida y bebida
 
@@ -95,9 +97,9 @@ Si la organización tiene requisitos propios (un apto, un certificado, una capac
 ## Errores comunes
 
 - **No definir si los adultos se quedan** hasta el día del evento.
-- **Recepción que también reparte comida o anima.** Cuando llega el retiro, nadie mira la lista.
-- **Entregar a un chico «porque lo conocía».** La regla es la lista, siempre.
-- **Cerrar el staff con el último juego.** El retiro es el final del trabajo, y recepción es el último puesto en irse.
+- **Recepción que también reparte comida o anima**, y que en el retiro no puede estar con la lista.
+- **Entregar a un chico a alguien que no está en la lista** porque parecía conocerlo.
+- **Liberar al staff con el último juego**, cuando el trabajo termina con el retiro y la recepción es el último puesto en irse.
 
 Para la cuenta por rol y por ritmo, la lógica completa está en [cuánta gente necesito para mi evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
@@ -107,6 +109,6 @@ Para la cuenta por rol y por ritmo, la lógica completa está en [cuánta gente 
 2. **Cada persona recibe la oferta con el pago, los horarios y las reglas del puesto,** incluida la del retiro.
 3. **La persona la acepta con un click** desde el teléfono y queda confirmada. El día del evento ficha entrada y salida desde el celular.
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si organizás eventos para familias, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario claros en cada oferta.

@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué staff necesito para una fiesta de 15?"
     a: "Lo básico es recepción con la lista de invitados, mozos, barra, guardarropa y una persona de coordinación que hable con el salón y con la familia. Antes de contratar, preguntale al salón qué roles ya incluye, para no duplicar mozos o barra. Lo que cambia respecto de otras fiestas es que la mayoría de los invitados son menores, y eso define la barra y la salida."
   - q: "¿Se puede servir alcohol en una fiesta de 15?"
-    a: "A los menores, no: la Ley 24.788 prohíbe en todo el país el expendio de bebidas alcohólicas a menores de 18 años. Si hay barra para adultos, conviene que esté separada o con una regla clara de a quién se le sirve. La regla tiene que estar escrita en el brief de la barra y la decide la familia con el salón, no el bartender en el momento."
+    a: "A los menores no se les puede servir alcohol: la Ley 24.788 prohíbe en todo el país el expendio de bebidas alcohólicas a menores de 18 años. Si hay barra para adultos, conviene que esté separada o con una regla clara de a quién se le sirve. La regla tiene que estar escrita en el brief de la barra y la decide la familia con el salón antes del evento, para que el bartender no tenga que resolverlo en el momento."
   - q: "¿Cómo se controla la entrada en una fiesta de 15?"
     a: "Con una lista de invitados cerrada antes del evento, que la familia entrega y la recepción usa en la puerta. Quien no está en la lista no pasa sin consultar a la persona de la familia designada para eso. Así nadie del staff tiene que decidir solo si alguien entra."
   - q: "¿Cómo se organiza la salida de los menores?"
@@ -22,19 +22,21 @@ faqs:
     a: "Creás la cuenta de productora gratis y cargás la fiesta con los roles que te faltan. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona que elegís recibe una propuesta con el pago, el horario y las condiciones. La acepta con un click desde el teléfono y queda confirmada. El día del evento el staff ficha entrada y salida desde el celular."
 ---
 
-Una fiesta de 15 se parece a un casamiento en el armado, pero tiene una diferencia que cambia casi todo: la mayoría de los invitados son menores. Eso define cómo se controla la puerta, qué sirve la barra y, sobre todo, cómo se van al final. Esta nota repasa cada rol y lo que conviene dejar acordado con el salón y con la familia antes de la fecha.
+## ¿Qué staff necesita una fiesta de 15?
+
+Una fiesta de 15 necesita recepción con la lista de invitados, mozos, barra, guardarropa y una persona de coordinación que hable con el salón y con la familia. El armado se parece al de un casamiento, pero como la mayoría de los invitados son menores cambian el control de la puerta, lo que sirve la barra y cómo se van al final. Abajo va cada rol y lo que conviene acordar antes con el salón y con la familia.
 
 ## Primero: qué trae el salón y qué pone la familia
 
-Antes de contar personas, preguntá qué incluye el salón. Si contratás mozos por tu lado sin preguntar, terminás con el doble de gente en el salón y la mitad sin tarea.
+Antes de contar personas, preguntá qué incluye el salón. Si contratás mozos por tu lado sin preguntar, podés terminar con el doble de gente y la mitad sin tarea.
 
-Hacé una lista simple con tres columnas: lo que pone el salón, lo que pone la familia y lo que pone la producción. Cada rol de esta nota va en una de las tres. Lo que no está en ninguna es lo que se olvida.
+Hacé una lista simple con tres columnas: lo que pone el salón, lo que pone la familia y lo que pone la producción. Cada rol de esta nota va en una de las tres, y si alguno no está en ninguna es que nadie lo cubre.
 
-Y definí una sola persona de la familia como contacto el día del evento. No la quinceañera ni la madre, que van a estar en la fiesta: alguien de confianza que pueda contestar «¿este chico está invitado?» o «¿con quién se va esta chica?» sin dejar de lado lo que pasa en la pista.
+Y definí una sola persona de la familia como contacto el día del evento. Conviene que no sea la quinceañera ni la madre, que van a estar en la fiesta, sino alguien de confianza que pueda contestar «¿este chico está invitado?» o «¿con quién se va esta chica?» sin dejar de lado lo que pasa en la pista.
 
 ## Recepción y control de invitados
 
-La recepción es el primer filtro y, en un 15, el más importante.
+En un 15 la recepción es el primer control y el más importante.
 
 - **Lista de invitados cerrada.** La familia la entrega unos días antes, con nombre y apellido. Si hay invitados que llegan en grupo (el curso del colegio, por ejemplo), conviene que vengan agrupados en la lista.
 - **Qué hacer con quien no está en la lista.** No lo decide la recepción: se llama al contacto de la familia. Eso tiene que estar escrito en la propuesta del puesto.
@@ -50,24 +52,24 @@ Coordiná con el salón quién manda en el servicio. Si los mozos son del salón
 
 ## Barra sin alcohol para menores
 
-Acá no hay margen: la Ley 24.788 prohíbe en todo el territorio nacional el expendio de bebidas alcohólicas a menores de 18 años.
+En esto no hay margen, porque la Ley 24.788 prohíbe en todo el territorio nacional el expendio de bebidas alcohólicas a menores de 18 años.
 
 En la práctica, en un 15 eso se resuelve con una de dos formas, que decide la familia con el salón:
 
 1. **Barra sin alcohol para todos.** Tragos sin alcohol, gaseosas, jugos y agua. Es lo más simple de controlar.
 2. **Barra sin alcohol para menores y una barra aparte para adultos.** Separada físicamente o con un horario distinto, y con una regla escrita de a quién se le sirve y cómo se pide la edad si hay dudas.
 
-Lo que no funciona es dejar la decisión al bartender en el momento. La regla va en el brief de la barra antes del evento. En [cómo contratar bartenders para un evento corporativo](/blog/como-contratar-bartenders-para-evento-corporativo) hay más sobre cómo armar ese brief, y la parte de menores aplica igual.
+La decisión no puede quedar en manos del bartender en el momento, así que la regla va en el brief de la barra antes del evento. En [cómo contratar bartenders para un evento corporativo](/blog/como-contratar-bartenders-para-evento-corporativo) hay más sobre cómo armar ese brief, y la parte de menores aplica igual.
 
 ## Guardarropa
 
-En una fiesta de 15 el guardarropa recibe camperas, carteras y, muchas veces, el cambio de ropa o de calzado para la pista. Eso suma bolsas, no solo perchas.
+En una fiesta de 15 el guardarropa recibe camperas, carteras y, muchas veces, el cambio de ropa o de calzado para la pista. Eso suma bolsas además de perchas.
 
-Lo de siempre aplica: ticket numerado, percheros por tramos, cartel con lo que no se recibe y dimensionar por la salida. Y en un 15 la salida es todavía más concentrada, porque muchas familias pasan a buscar a la misma hora. Todo el detalle está en [guardarropa en un evento](/blog/guardarropa-en-un-evento).
+Valen las mismas reglas de siempre: ticket numerado, percheros por tramos, cartel con lo que no se recibe y dimensionar por la salida. Y en un 15 la salida es todavía más concentrada, porque muchas familias pasan a buscar a la misma hora. Todo el detalle está en [guardarropa en un evento](/blog/guardarropa-en-un-evento).
 
 ## Coordinación con el salón y la familia
 
-Una persona de coordinación que no esté atendiendo otra cosa. Su trabajo es:
+Hace falta una persona de coordinación que no esté atendiendo otra cosa, y su trabajo es este:
 
 - Tener el cronograma del evento (entrada, vals, cena, carioca, mesa dulce, cierre) y avisarle a cada rol qué viene.
 - Ser el único puente con el contacto de la familia y con el encargado del salón.
@@ -91,7 +93,7 @@ Si la fiesta es larga, armá relevos: en [turnos y horarios del staff en un even
 - **Contratar mozos sin preguntar qué trae el salón.**
 - **No tener lista de invitados** o tenerla en el teléfono de alguien de la familia que está bailando.
 - **Dejar la regla del alcohol librada al criterio de la barra.**
-- **Pensar la salida como el final del trabajo**, cuando es el momento que más cuidado pide.
+- **Desarmar el equipo antes de la salida**, que es el momento que más cuidado pide.
 
 La cuenta por rol está en [staff para un casamiento](/blog/staff-para-un-casamiento).
 
@@ -99,7 +101,7 @@ La cuenta por rol está en [staff para un casamiento](/blog/staff-para-un-casami
 
 En LABURO cargás la fiesta con los roles (Recepcionista, Mozo / Camarero, Bartender, Guardarropa y Coordinador/a de invitados están en el catálogo) y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe una propuesta con el pago, el horario (incluido el de cierre) y las condiciones, donde va la regla de la barra y el procedimiento de salida. La persona la acepta con un click desde el teléfono y queda confirmada. El día del evento el staff ficha entrada y salida desde el celular. Para el equipo de servicio, mirá [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos).
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si estás armando el staff de una fiesta de 15, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario escritos en cada propuesta.
 

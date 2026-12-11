@@ -11,7 +11,7 @@ order: 102
 lang: es
 faqs:
   - q: "¿Qué es el briefing del staff en un evento?"
-    a: "Es la reunión corta que se hace con todo el equipo antes de abrir puertas para explicar qué evento es, qué hace cada uno, a quién se consulta y qué no se hace. Ordena a gente que muchas veces no trabajó junta nunca. Bien dado, evita la mayoría de los errores del día."
+    a: "Es la reunión corta que se hace con todo el equipo antes de abrir puertas para explicar qué evento es, qué hace cada uno, a quién se consulta y qué no se hace. Sirve para ordenar a gente que muchas veces nunca trabajó junta y evita buena parte de los errores del día."
   - q: "¿Cuánto tiene que durar el briefing del staff?"
     a: "Entre 10 y 20 minutos alcanza para la mayoría de los eventos. Si dura más, la gente deja de escuchar y se pierde lo importante. Lo que no entra en ese tiempo va por escrito, antes o después, y se repasa puesto por puesto."
   - q: "¿Cuándo conviene dar el briefing?"
@@ -22,11 +22,13 @@ faqs:
     a: "Quien coordina el staff ese día, porque es a quien el equipo va a buscar cuando algo pase. Si hay alguien de producción o del cliente que quiera decir unas palabras, que lo haga al principio y corto. Lo operativo lo da el coordinador."
 ---
 
-El briefing es la reunión corta que se hace con todo el staff antes de abrir puertas: qué evento es, qué hace cada uno, a quién se le pregunta y qué no se hace. Dura entre 10 y 20 minutos y, bien dado, evita la mayoría de los errores del día. Esta nota es para productoras, agencias y empresas que arman un equipo para un evento y quieren que ese equipo salga a trabajar sabiendo lo mismo.
+## ¿Qué se dice en el briefing del staff?
 
-## Por qué el briefing importa tanto
+El briefing es la reunión corta que se hace con todo el staff antes de abrir puertas para contar qué evento es, qué hace cada uno, a quién se le pregunta y qué no se hace. Dura entre 10 y 20 minutos y lo da quien coordina el equipo ese día. Esta nota es para productoras, agencias y empresas que arman un equipo para un evento y quieren que ese equipo salga a trabajar sabiendo lo mismo.
 
-En un evento, buena parte del staff no trabajó junto nunca. Llegan de distintos lados, conocen su oficio pero no conocen este evento, este lugar ni a esta gente. El briefing es el único momento en que todos escuchan lo mismo al mismo tiempo. Lo que no se dice ahí, cada uno lo resuelve como le parece, y eso se nota en la puerta, en la barra y en cómo se le contesta a un invitado.
+## Para qué sirve
+
+En un evento, buena parte del staff no trabajó junto nunca. Llegan de distintos lados, conocen su oficio pero no conocen este evento, este lugar ni a esta gente. El briefing es el único momento en que todos escuchan lo mismo al mismo tiempo, y lo que no se dice ahí cada uno lo resuelve a su manera.
 
 ## Cuándo darlo
 
@@ -48,11 +50,11 @@ Un orden que funciona:
 
 ## Cómo darlo para que se recuerde
 
-- **Corto y parado.** De 10 a 20 minutos. Si se alarga, la gente desconecta.
+- **Corto y parado**, de 10 a 20 minutos, porque si se alarga la gente deja de escuchar.
 - **En el lugar, no en un salón aparte.** Si podés, recorré los puestos mientras hablás: la puerta, la barra, el guardarropa, la salida de emergencia.
 - **Con nombres, no con roles.** «Martina, vos en la puerta con la lista» se recuerda más que «los recepcionistas en la entrada».
-- **Por escrito también.** Mandá antes un resumen con horarios, dirección, dress code y a quién reportan, y repetí lo mismo en el briefing. Lo que se lee y después se escucha queda.
-- **Con lugar para preguntas.** Cerrá con «¿alguna duda?» y esperá de verdad. Las preguntas de ese momento te ahorran problemas a las once de la noche.
+- **Por escrito también.** Mandá antes un resumen con horarios, dirección, dress code y a quién reportan, y repetí lo mismo en el briefing para que se acuerden.
+- **Con lugar para preguntas.** Cerrá preguntando si hay dudas y dales tiempo para contestar, porque lo que se aclara en ese momento no te lo preguntan a las once de la noche.
 
 ## Qué mandar antes por escrito
 
@@ -79,6 +81,6 @@ Lo da quien coordina el staff ese día, porque es a quien el equipo va a buscar 
 
 Después del evento, lo que viste en el briefing y durante el día te sirve para [evaluar al staff](/blog/como-evaluar-al-staff-despues-del-evento) y saber a quién volver a llamar.
 
-## Armá el equipo con LABURO
+## Cómo se consigue staff en LABURO
 
-Si estás armando el staff para un evento corporativo, una fiesta o una activación, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Para pedir el equipo, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.100 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono.
+Si estás armando el staff para un evento corporativo, una fiesta o una activación, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Para pedir el equipo, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono.

@@ -11,7 +11,7 @@ order: 65
 lang: es
 faqs:
   - q: "¿Qué staff necesita una feria gastronómica?"
-    a: "Además de lo que pone cada puesto, la organización suele cubrir acreditación de expositores, control de acceso si hay entrada, limpieza y residuos, runners de reposición, cajas o venta de fichas si hay un sistema central y orientación al público. La cantidad de cada puesto depende del flujo de gente y del armado del predio, no de una regla fija."
+    a: "Además de lo que pone cada puesto, la organización suele cubrir acreditación de expositores, control de acceso si hay entrada, limpieza y residuos, runners de reposición, cajas o venta de fichas si hay un sistema central y orientación al público. La cantidad de cada puesto depende del flujo de gente y del armado del predio."
   - q: "¿Quién tiene que tener carnet de manipulador en una feria de comida?"
     a: "Según la ANMAT, toda persona que esté o pueda estar en contacto con alimentos tiene que tener el carnet de manipulador. En una feria eso alcanza a quien cocina, sirve, arma platos o reparte degustaciones. El carnet tiene validez en todo el país y vigencia de tres años desde su emisión."
   - q: "¿Qué hace la acreditación de expositores en una feria?"
@@ -22,11 +22,13 @@ faqs:
     a: "Creás tu cuenta de productora gratis y cargás la feria con los roles (Runner, Control de accesos, Personal de limpieza, Cajero/a y otros del catálogo). Publicás la búsqueda, se postula la gente del pool de tu provincia y tu ciudad y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para ese evento."
 ---
 
-Una feria gastronómica tiene dos equipos que trabajan a la vez: el de cada puesto, que cocina y vende, y el de la organización, que hace que el predio funcione. Esta nota es sobre el segundo. Si armás un mercado con puestos y food trucks, acá están los roles que casi siempre hacen falta, qué hace cada uno y qué conviene dejar escrito antes de abrir.
+## ¿Qué staff necesita una feria gastronómica?
+
+Además de la gente de cada puesto, que cocina y vende, la organización de una feria gastronómica suele cubrir la acreditación de expositores, el control de acceso si hay entrada, la limpieza y los residuos, runners de reposición, cajas si hay un sistema central de fichas y orientación al público. Esta nota es sobre ese equipo de la organización, para quien arma un mercado con puestos y food trucks.
 
 ## Primero, separá qué pone cada puesto y qué pone la organización
 
-El error más común es suponer. Antes de convocar a nadie, escribí en el reglamento del expositor:
+Antes de convocar a nadie, escribí en el reglamento del expositor qué le toca a cada uno, porque si se da por supuesto suele quedar algo sin cubrir:
 
 - **Quién atiende el puesto** (siempre el expositor) y si su gente necesita credencial.
 - **Quién limpia qué.** Lo habitual es que cada puesto mantenga su espacio y la organización se ocupe de los espacios comunes, los cestos y la zona de residuos. Si no está escrito, el sector de mesas queda sin dueño.
@@ -37,7 +39,7 @@ Con eso claro, sabés qué roles te tocan a vos.
 
 ## Acreditación de puestos y expositores
 
-Es el primer turno del día y el que más ordena todo lo demás. Quien acredita:
+Es el primer turno del día y ordena todo lo que viene después. Quien acredita:
 
 - Recibe a cada puesto o food truck con una lista cerrada (nombre, responsable, ubicación asignada, cantidad de personas).
 - Entrega credenciales o pulseras a la gente del puesto, para que después el control de acceso sepa quién es expositor y quién público.
@@ -53,7 +55,7 @@ Si la feria es libre y gratuita, quizás alcance con orientación en los ingreso
 
 En una feria de comida la gente ve la limpieza en las mesas todo el tiempo. Lo que hay que cubrir:
 
-- **Mesas y espacios comunes** durante toda la jornada, no solo al cierre.
+- **Mesas y espacios comunes** durante toda la jornada, además del cierre.
 - **Cestos**: vaciarlos antes de que desborden. En el pico de almuerzo o de la noche se llenan mucho más rápido.
 - **Zona de residuos** de los puestos (aceite, cajas, restos), separada del público.
 - **Sanitarios**, si están dentro del predio.
@@ -62,7 +64,7 @@ Cuánta gente poner depende del tamaño del predio y del flujo, y se ajusta mira
 
 ## Runners de reposición
 
-Los runners son los que mueven cosas: hielo, bolsas de residuos, insumos de limpieza, agua para el staff y, si la organización lo ofrece, reposición desde un depósito común a los puestos. Sin runners, cada puesto deja su lugar en el peor momento para ir a buscar algo. Conviene que tengan un recorrido definido y un canal directo con coordinación. Más sobre el puesto en [qué hace un runner en un evento](/blog/que-hace-un-runner-en-un-evento).
+Los runners son los que mueven cosas: hielo, bolsas de residuos, insumos de limpieza, agua para el staff y, si la organización lo ofrece, reposición desde un depósito común a los puestos. Si no hay runners, cada puesto tiene que dejar su lugar en el pico para ir a buscar algo. Conviene que tengan un recorrido definido y un canal directo con coordinación. Más sobre el puesto en [qué hace un runner en un evento](/blog/que-hace-un-runner-en-un-evento).
 
 ## Cajas o fichas, si hay sistema central
 
@@ -76,7 +78,7 @@ Si cada puesto cobra por su cuenta, este rol no lo cubrís vos.
 
 ## Orientación al público
 
-Una o dos personas que sepan dónde está cada cosa (sanitarios, cajas, puestos sin TACC o vegetarianos si los hay, salida, primeros auxilios) le bajan la carga a todo el resto. Es un buen lugar para alguien con trato fácil y que conozca el plano del predio de memoria.
+Una o dos personas que sepan dónde está cada cosa (sanitarios, cajas, puestos sin TACC o vegetarianos si los hay, salida, primeros auxilios) le sacan muchas consultas al resto del equipo. Es un buen lugar para alguien con trato fácil y que conozca el plano del predio de memoria.
 
 ## Carnet de manipulador para quien toque alimentos
 
@@ -86,7 +88,7 @@ Si tu feria tiene un espacio de degustación propio, ese equipo tiene sus propia
 
 ## Si la feria es al aire libre
 
-Calor, sombra para los puestos fijos, agua para el staff y un plan de lluvia decidido antes: todo eso aplica igual que en un festival. Lo tenés desarrollado en [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre).
+Si la feria es al aire libre, el calor, la sombra para los puestos fijos, el agua para el staff y el plan de lluvia se resuelven igual que en un festival. Lo tenés desarrollado en [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre).
 
 ## Cómo se arma en LABURO
 
@@ -99,7 +101,7 @@ LABURO tiene un pool de más de 1.200 fichas, y a tu búsqueda se postula esa ge
 
 Si también necesitás gente de gastronomía para un puesto propio, mirá [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos).
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si estás organizando una feria o un mercado, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás los roles de la feria y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario en cada oferta.
 

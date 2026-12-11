@@ -13,20 +13,22 @@ faqs:
   - q: "¿Qué puestos de staff necesita un congreso?"
     a: "Casi siempre aparecen acreditación, recepción y orientación, control de ingreso a las salas, asistentes de sala para los micrófonos y los tiempos, técnica de sonido y video, runners, guardarropa y el personal del coffee break. Si hay oradores en otro idioma se suman intérpretes, y si hay plenario con escenario, alguien a cargo del escenario."
   - q: "¿Cómo calculo cuánta gente necesito en un congreso?"
-    a: "Se calcula por momento y no por el total de asistentes. El pico de la acreditación de la mañana, los cambios de sala entre bloques y el coffee break piden cosas distintas. Para cada momento definís cuántos puestos tienen que funcionar a la vez, midiendo el ritmo real de cada tarea, y de ahí salen los turnos."
+    a: "Se calcula por momento del día más que por el total de asistentes. El pico de la acreditación de la mañana, los cambios de sala entre bloques y el coffee break piden cosas distintas. Para cada momento definís cuántos puestos tienen que funcionar a la vez, midiendo el ritmo real de cada tarea, y de ahí salen los turnos."
   - q: "¿Qué hace un asistente de sala en un congreso?"
-    a: "Está dentro de una sala durante las charlas: controla el ingreso, lleva el micrófono al público en las preguntas, avisa al orador de los tiempos, reporta problemas técnicos y deja la sala lista para el bloque siguiente. Es el que hace que cada sala funcione sin que producción tenga que estar adentro."
+    a: "Está dentro de una sala durante las charlas: controla el ingreso, lleva el micrófono al público en las preguntas, avisa al orador de los tiempos, reporta problemas técnicos y deja la sala lista para el bloque siguiente. Gracias a ese puesto, producción no tiene que estar adentro de cada sala."
   - q: "¿Los intérpretes de un congreso se contratan como staff?"
     a: "Los intérpretes son un perfil profesional propio y la cabina de simultánea suele ser un proveedor aparte, con su equipo técnico. Lo que sí se coordina con el resto del staff es la entrega de receptores al público, la señalética y los tiempos de cada bloque. En LABURO existe el rol Traductor/a / intérprete para buscar ese perfil."
   - q: "¿Cómo armo el staff de un congreso en LABURO?"
     a: "Creás la cuenta de productora gratis y declarás la dotación por rol del evento: Acreditador/a, Recepcionista, Orientador/a, Runner, Traductor/a / intérprete, técnica y gastronomía están en el catálogo. Publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y el horario, y en el tablero ves cuántos lugares están cubiertos."
 ---
 
-Un congreso o una convención no es un evento grande: son varios eventos chicos que pasan a la vez, en salas distintas, con un mismo público que se mueve entre ellos cada cuarenta minutos. Por eso el staff no se arma como el de una fiesta. Esta nota repasa los puestos que hacen falta, cómo se reparten por momento y por sala, y qué errores se repiten.
+## ¿Qué puestos de staff necesita un congreso?
 
-## Los momentos del día, no el total de asistentes
+Un congreso necesita acreditación, recepción y orientación, asistentes de sala, técnica de sonido y video, runners, guardarropa y personal para el coffee break, y si hay oradores en otro idioma, intérpretes. La cantidad se calcula por momento del día, porque en un congreso pasan varias cosas a la vez en salas distintas y el mismo público se mueve entre ellas cada tanto. Abajo va cada puesto y cómo se reparte el equipo durante la jornada.
 
-Lo primero es dejar de pensar en «somos tantos». Un congreso tiene momentos con necesidades muy distintas:
+## Los momentos del día
+
+Más que el total de asistentes, lo que define el equipo son los momentos del día, que tienen necesidades muy distintas:
 
 - **La apertura de la mañana.** Casi todo el público llega en la misma franja y tiene que acreditarse antes de la primera charla. Es el pico más fuerte del día.
 - **Los bloques de charlas.** El público se reparte en salas. Cada sala necesita a alguien adentro.
@@ -40,15 +42,15 @@ Cada momento pide una cantidad distinta de gente en cada puesto. La forma de hac
 
 ### Acreditación
 
-Es la primera impresión y el primer cuello de botella. El acreditador busca al asistente en el sistema, entrega credencial o pulsera y resuelve los casos que no aparecen en la lista. Conviene separar el mostrador de los acreditados previos del de inscripción en el lugar y del de casos especiales (oradores, prensa, invitados). El detalle del puesto está en [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso).
+Es el primer contacto del asistente con el congreso y el primer lugar donde se puede armar cola. El acreditador busca al asistente en el sistema, entrega credencial o pulsera y resuelve los casos que no aparecen en la lista. Conviene separar el mostrador de los acreditados previos del de inscripción en el lugar y del de casos especiales (oradores, prensa, invitados). El detalle del puesto está en [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso).
 
 ### Recepción y orientación
 
-Recepcionistas, hostess y orientadores reciben, indican a qué sala ir y responden lo que el programa no aclara. En los cambios de sala se ubican en pasillos y bifurcaciones, no en un mostrador. Qué perfil se pide está en [hostess y recepción en eventos corporativos](/blog/hostess-y-recepcion-en-eventos-corporativos).
+Recepcionistas, hostess y orientadores reciben, indican a qué sala ir y responden lo que el programa no aclara. En los cambios de sala conviene que se ubiquen en pasillos y bifurcaciones en lugar de quedarse en un mostrador. Qué perfil se pide está en [hostess y recepción en eventos corporativos](/blog/hostess-y-recepcion-en-eventos-corporativos).
 
 ### Asistentes de sala
 
-Uno por sala, como mínimo, durante cada bloque. Controla el ingreso si la sala tiene cupo, lleva el micrófono al público en las preguntas, le avisa al orador cuánto tiempo le queda, reporta cualquier falla técnica y deja la sala lista para el bloque siguiente. Es el puesto que más se subestima: sin él, producción termina corriendo de sala en sala.
+Uno por sala, como mínimo, durante cada bloque. Controla el ingreso si la sala tiene cupo, lleva el micrófono al público en las preguntas, le avisa al orador cuánto tiempo le queda, reporta cualquier falla técnica y deja la sala lista para el bloque siguiente. Es el puesto que más se subestima, y si falta, producción termina corriendo de sala en sala.
 
 ### Plenario y escenario
 
@@ -83,15 +85,15 @@ La gente no queda fija en un puesto todo el día. Un esquema habitual:
 3. **En el coffee break**, los asistentes de sala dejan las salas listas y algunos refuerzan la orientación.
 4. **Al cierre**, vuelve el refuerzo a guardarropa y salida.
 
-Ese movimiento tiene que estar escrito en la grilla y explicado en el briefing. Si no, a media mañana tenés cinco personas en un mostrador vacío y salas sin nadie.
+Ese movimiento tiene que estar escrito en la grilla y explicado en el briefing, para que a media mañana no queden cinco personas en un mostrador vacío y salas sin nadie.
 
 ## Errores comunes
 
-- **Dimensionar por asistentes y no por momento.** El equipo que alcanza para las salas no alcanza para la acreditación de la mañana.
-- **Salas sin asistente.** El orador termina pidiendo el micrófono a gritos.
-- **No prever los cambios de sala.** Pasillos sin orientación y bloques que arrancan tarde.
+- **Calcular por asistentes en lugar de por momento.** El equipo que alcanza para las salas no alcanza para la acreditación de la mañana.
+- **Dejar salas sin asistente**, con lo que nadie le lleva el micrófono al público ni le avisa al orador los tiempos.
+- **No prever los cambios de sala**, que sin orientación en los pasillos hacen que los bloques arranquen tarde.
 - **Contar con la técnica del salón sin confirmarlo por escrito.**
-- **Brief genérico.** Cada puesto necesita saber su sala, su horario, a quién reporta y qué hace en cada momento del día.
+- **Dar un brief genérico**, cuando cada puesto necesita saber su sala, su horario, a quién reporta y qué hace en cada momento del día.
 
 ## Cómo se arma en LABURO
 
@@ -99,6 +101,6 @@ En LABURO declarás la dotación por rol del congreso y publicás la búsqueda, 
 
 Para la puerta completa, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion). Si el congreso es de una empresa o una cámara, está [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
 
-## Armá el equipo de tu congreso
+## Para empezar
 
 [Creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás la dotación y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario de cada turno en la oferta.

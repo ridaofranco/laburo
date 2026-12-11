@@ -11,9 +11,9 @@ order: 19
 lang: es
 faqs:
   - q: "¿Qué perfil de bartender conviene para un evento corporativo?"
-    a: "Alguien con experiencia en barras de evento, no solo de bar o restaurante, porque el ritmo del pico y el armado en un lugar ajeno son otra cosa. En un evento de empresa suma mucho el trato: el bartender es de las pocas personas del staff que conversa con cada invitado. Si la carta tiene coctelería, pedí que la experiencia en tragos esté en el perfil."
+    a: "Conviene alguien con experiencia en barras de evento, además de bar o restaurante, porque el ritmo del pico y el armado en un lugar ajeno son distintos. En un evento de empresa suma mucho el trato: el bartender es de las pocas personas del staff que conversa con cada invitado. Si la carta tiene coctelería, pedí que la experiencia en tragos esté en el perfil."
   - q: "¿Cuántos bartenders necesito para mi evento?"
-    a: "Se calcula por ritmo, no por invitados. Estimás cuántas consumiciones hay que despachar en la hora más cargada y lo dividís por lo que despacha una posición de barra en una hora con tu carta. El resultado son las posiciones simultáneas; después sumás ayudantes de barra y relevos si el evento es largo."
+    a: "Se calcula por el ritmo de la barra en la hora más cargada, más que por cantidad de invitados. Estimás cuántas consumiciones hay que despachar en la hora más cargada y lo dividís por lo que despacha una posición de barra en una hora con tu carta. El resultado son las posiciones simultáneas; después sumás ayudantes de barra y relevos si el evento es largo."
   - q: "¿Los bartenders necesitan carnet de manipulador de alimentos?"
     a: "Según el artículo 21 del Código Alimentario Argentino, lo necesita toda persona que esté o pueda estar en contacto con alimentos, y en una barra se manipulan hielo, fruta y bebidas. El carnet dura tres años y vale en todo el país. Conviene pedirlo vigente al convocar."
   - q: "¿Qué tengo que acordar con los bartenders antes del evento?"
@@ -22,7 +22,9 @@ faqs:
     a: "Creás la cuenta de productora gratis, cargás el evento y declarás la dotación por rol, por ejemplo bartenders y ayudantes de barra por separado. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con pago y horarios y la acepta con un click desde el teléfono."
 ---
 
-En un evento de empresa la barra es el lugar donde los invitados hacen fila sin que nadie se lo haya pedido.. Si se traba, es lo primero que se comenta. Esta nota es para quien contrata (productoras, agencias, áreas de marketing o recursos humanos): qué perfil pedir, cómo calcular cuántas barras y bartenders, qué preguntar antes y qué tiene que poner cada parte.
+## ¿Cómo contrato bartenders para un evento de empresa?
+
+Para un evento corporativo conviene pedir bartenders con experiencia en barras de evento y buen trato con el invitado, calcular cuántos hacen falta según lo que despacha la barra en la hora más cargada y dejar escrito antes quién pone las bebidas, el hielo y la cristalería. Esta nota es para quien contrata, sea una productora, una agencia o el área de marketing o de recursos humanos de una empresa, y cuenta qué perfil pedir, cómo hacer la cuenta y qué preguntar antes de confirmar.
 
 ## Primero: ¿bartenders sueltos o barra tercerizada?
 
@@ -35,10 +37,10 @@ Las dos funcionan si está escrito quién pone qué. Si vas por un proveedor, en
 
 ## Qué perfil pedir
 
-No pidas "gente de barra". Pedí roles separados:
+En lugar de pedir "gente de barra", conviene pedir roles separados:
 
 - **Bartender:** prepara y sirve. Mirá en el perfil en qué tipo de barra trabajó: volumen, coctelería, eventos masivos. Un bartender de bar de autor y uno de fiesta de 800 personas hacen trabajos distintos.
-- **Ayudante de barra:** repone, corta, trae hielo, lava y ordena para que el bartender no se mueva de su posición. Es el rol que más se olvida y el que sostiene el ritmo.
+- **Ayudante de barra:** repone, corta, trae hielo, lava y ordena para que el bartender no se mueva de su posición. Es el rol que más se olvida, y sin él el bartender tiene que dejar la barra cada vez que falta algo.
 
 Para un evento corporativo, además:
 
@@ -50,7 +52,7 @@ Más criterios generales en [qué mirar antes de contratar personal para un even
 
 ## Cuántas barras y cuántos bartenders: la cuenta por ritmo
 
-No hay un número de bartenders cada cien invitados que sirva para todos los eventos. Depende de la carta, del formato y de cuánta gente llega a la barra al mismo tiempo. Lo que sí hay es una forma de calcularlo:
+No hay un número de bartenders cada cien invitados que sirva para todos los eventos. Depende de la carta, del formato y de cuánta gente llega a la barra al mismo tiempo. Se puede calcular así:
 
 1. **Encontrá el pico.** En un evento corporativo suele estar al abrir la recepción, después de las palabras de bienvenida o cuando termina la parte formal. Estimá cuántos invitados van a estar en ese momento.
 2. **Estimá las consumiciones por hora en el pico.** Cuántas pide cada invitado en esa hora, según el tipo de evento y la carta. Es tu estimación, y mejora con tus propios eventos anteriores.
@@ -61,7 +63,7 @@ No hay un número de bartenders cada cien invitados que sirva para todos los eve
 
 Un ejemplo para ver la mecánica, con números supuestos y no de referencia: si en la hora pico esperás 600 consumiciones y en tu prueba una posición despachó 100 por hora, necesitás 6 posiciones al mismo tiempo. Si la carta cambia a coctelería, ese 100 baja y las posiciones suben.
 
-La carta es la variable que más mueve la cuenta. Simplificarla (pocos tragos, alguno ya batido de antes) es muchas veces más barato que sumar gente. La cuenta completa del evento está en [cuánta gente necesito para mi evento](/blog/cuanta-gente-necesito-para-mi-evento), y la grilla de horarios en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
+La carta es la variable que más mueve la cuenta, y simplificarla, con pocos tragos o alguno ya batido de antes, muchas veces sale más barato que sumar gente. La cuenta completa del evento está en [cuánta gente necesito para mi evento](/blog/cuanta-gente-necesito-para-mi-evento), y la grilla de horarios en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
 ## Qué preguntar antes de confirmar
 
@@ -88,7 +90,7 @@ Una regla para escribir en el brief: la Ley 24.788 prohíbe en todo el país el 
 
 ## Errores comunes
 
-- **Calcular por invitados y no por pico.** Quinientos invitados repartidos en cuatro horas no son quinientos en la primera media hora.
+- **Calcular por invitados en lugar de por pico.** Quinientos invitados repartidos en cuatro horas cargan la barra mucho menos que quinientos en la primera media hora.
 - **No contratar ayudantes de barra.** El bartender sale a buscar hielo y la barra deja de servir en el peor momento.
 - **Carta de coctelería con dotación de cerveza.** La carta define el ritmo; si cambia la carta, se rehace la cuenta.
 - **Convocar a la hora de apertura.** Sin tiempo de armado, el primer invitado espera que se corte la fruta.
