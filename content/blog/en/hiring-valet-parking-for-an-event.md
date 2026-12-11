@@ -11,7 +11,7 @@ order: 95
 lang: en
 faqs:
   - q: "What does valet parking do at an event?"
-    a: "It takes the guest's car at the entrance, hands over a ticket, parks it in the agreed spot and brings it back at the exit. In between, it looks after the keys, notes the car's condition when receiving it and manages traffic at the door so a queue doesn't form in the street. It is the guest's first and last contact with the event."
+    a: "It takes the guest's car at the entrance, hands over a ticket, parks it in the agreed spot and brings it back at the exit. In between, it looks after the keys, notes the car's condition when receiving it and manages traffic at the door so a queue doesn't form in the street. Guests see it when they arrive and again when they leave."
   - q: "How many valets do I need for my event?"
     a: "It comes down to how many cars arrive in the busiest window and how long it takes a valet to park and walk back to the door. With those two figures you know how many cars one person moves per hour and how many people you need at the peak. Add one person who stays at the key desk and doesn't drive."
   - q: "What driving licence should a valet have?"
@@ -22,11 +22,15 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. The event is loaded with the valet role, the area and the arrival and departure times, and the search is posted: people from the pool, which has more than 1,200 applicants, apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours and accepts it from their phone. To find out how to get started, write to us on WhatsApp."
 ---
 
-Valet parking is the first thing a guest sees on arrival and the last thing when they leave. If it works, nobody notices. If it fails, the line of cars in the street, the key that can't be found or the car with a scratch are what the guest takes home from the event. This guide is for production companies, businesses and organisers adding valet parking to a wedding, a gala, a launch or a corporate event: what it does, how many people you need, how to look after the keys and what paperwork to ask for.
+## How many valets do you need for an event?
+
+You need enough valets to move the cars that arrive in the busiest hour, which you work out from that number and the minutes one valet takes to park a car and walk back, plus one person at the key desk who doesn't drive. As a reference, with a car park 8 minutes away for the round trip, one valet moves about 7 cars an hour.
+
+This guide is for production companies, businesses and organisers adding valet parking to a wedding, a gala, a launch or a corporate event in Argentina. It covers what the service does, how to do the calculation, how to log the keys, which driving licence to ask for and what to agree with the venue. Valet parking is the first and last thing a guest sees, so a queue of cars in the street or a lost key is what people remember.
 
 ## What the valet does
 
-Four tasks, in this order:
+The job has four parts, in this order:
 
 - **Receiving.** The guest pulls up at the door, the valet opens it, greets them, looks over the car and hands over the ticket.
 - **Parking.** Takes the car to the agreed spot (the venue's car park, a nearby car park, a reserved area) and comes back to the door.
@@ -39,19 +43,19 @@ At LABURO the role is called **valet parking**. If the event transports guests (
 
 ## How many people you need
 
-The total number of cars isn't enough: what matters is **how many arrive together**. At a wedding or a gala, almost everyone arrives within the same half hour and leaves within the same half hour. You need three figures:
+What decides the team is **how many cars arrive at the same time**, more than the total. At a wedding or a gala almost everyone arrives within the same half hour and leaves within the same half hour. You need three figures:
 
 1. **How many cars you expect.** It comes from the guest list and from how many are coming in their own car (ask in the RSVP).
 2. **The busiest arrival window.** What share of those cars arrives in the first hour, and the same for departure.
 3. **The time for one full round trip.** Receiving, driving to the spot, parking, leaving the key and walking back to the door. It depends on the distance: a car park inside the venue is not the same as one two blocks away.
 
-**An example with assumed figures** (only to show the calculation, not real data): you expect 80 cars and estimate that 56 arrive in the first hour. If one full round trip takes 8 minutes, one valet moves about 7 cars an hour. For 56 cars in that hour you need 8 valets driving, plus one person at the key desk who doesn't drive. If almost everyone leaves together, the team has to be at full strength again at that moment, not running at half capacity.
+**An example with assumed figures** (only to show the calculation, not real data): you expect 80 cars and estimate that 56 arrive in the first hour. If one full round trip takes 8 minutes, one valet moves about 7 cars an hour. For 56 cars in that hour you need 8 valets driving, plus one person at the key desk who doesn't drive. If almost everyone leaves together, the full team has to be back on at that moment.
 
-The hours in between are usually quiet. That is when breaks are organised, but nobody leaves before the end: the departure peak is the one that shows most. How to build that grid is in [shift planning for long events](/en/blog/shift-planning-for-long-events), and the general logic in [how many staff for an event](/en/blog/how-many-staff-for-an-event).
+The hours in between are usually quiet and that is when breaks go, but nobody should leave before the end, because guests notice the wait at departure more than at arrival. How to build that grid is in [shift planning for long events](/en/blog/shift-planning-for-long-events), and the general logic in [how many staff for an event](/en/blog/how-many-staff-for-an-event).
 
 ## The key log
 
-This is where the guest's trust is most at stake. A simple system that works:
+Guests hand you their car keys, so this part has to be tidy. This is the system we use:
 
 | Step | What's done |
 |---|---|
