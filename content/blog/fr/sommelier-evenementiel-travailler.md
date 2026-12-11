@@ -11,26 +11,28 @@ order: 85
 lang: fr
 faqs:
   - q: "Que fait un sommelier sur un événement ?"
-    a: "Cela dépend du format. Lors d'un dîner par plats, il veille à ce que chaque vin sorte avec son plat, à la bonne température et dans le bon verre, et il guide les serveurs. Lors d'une dégustation ou sur un stand, il présente les vins au public et explique chaque étiquette. Dans les deux cas, le vin et la carte sont déjà définis par l'organisateur : votre travail est de bien les servir et de bien les raconter."
+    a: "Cela dépend du format. Lors d'un dîner par plats, il veille à ce que chaque vin sorte avec son plat, à la bonne température et dans le bon verre, et il guide les serveurs. Lors d'une dégustation ou sur un stand, il présente les vins au public et explique chaque étiquette. Dans les deux cas, le vin et la carte sont déjà définis par l'organisateur, et vous êtes là pour bien les servir et bien les présenter."
   - q: "Qu'est-ce qui change entre sommelier en restaurant et sur un événement ?"
     a: "Au restaurant, vous avez une cave que vous connaissez et vous conseillez selon chaque table. Sur un événement, la sélection est courte, choisie par quelqu'un d'autre (un domaine, une marque ou l'organisateur) et servie à toute la salle en bloc. La logistique pèse davantage : combien de bouteilles ouvrir, quand rafraîchir, combien de verres par invité et comment se coordonner avec le maître d'hôtel."
   - q: "Puis-je servir du vin à un mineur lors d'une dégustation ?"
     a: "En Argentine, non. La loi 24.788 interdit dans tout le pays la vente de toute boisson alcoolisée aux moins de dix-huit ans, et cela ne change pas parce qu'il s'agit d'une dégustation ou qu'elle est gratuite. Si vous doutez de l'âge de quelqu'un, vous ne servez pas et vous prévenez votre responsable. Ailleurs, appliquez la règle de votre pays."
   - q: "Que dit la loi argentine sur les concours de boisson lors d'un événement ?"
-    a: "L'article 7 de la loi 24.788 interdit sur tout le territoire argentin les concours, tournois ou événements qui obligent à boire des boissons alcoolisées en dénaturant la dégustation. Une dégustation, c'est goûter et découvrir un produit, pas voir qui boit le plus. Si on vous demande d'organiser cela, prévenez et refusez."
+    a: "L'article 7 de la loi 24.788 interdit sur tout le territoire argentin les concours, tournois ou événements qui obligent à boire des boissons alcoolisées en dénaturant la dégustation. Une dégustation sert à goûter et découvrir un produit. Si on vous demande d'organiser un concours de ce type, refusez et prévenez votre responsable."
   - q: "Comment trouver du travail de sommelier sur des événements avec LABURO ?"
     a: "Vous vous inscrivez gratuitement en déposant votre CV, cochez sommelier et, si vous le faites aussi, serveur ou barman, et complétez votre zone et vos disponibilités. Vous rejoignez le vivier de plus de 1 200 candidats. Quand une entreprise publie une recherche pour ce poste dans votre zone, vous postulez depuis votre profil et, si elle vous retient, vous recevez l'offre avec les dates, les horaires et la rémunération, que vous acceptez ou non depuis votre téléphone."
 ---
 
-Sur un événement, le vin ne se choisit pas table par table : quelqu'un l'a choisi avant, il arrive en cartons et il doit être bien servi dans des centaines de verres au même moment. C'est là qu'intervient le sommelier. Ce guide s'adresse à ceux qui connaissent le vin et veulent travailler dans l'événementiel : les formats que vous rencontrerez, ce qui change par rapport au restaurant, ce que dit la loi argentine et comment remplir votre profil pour recevoir des dates.
+## Que fait un sommelier sur un événement ?
 
-## Ce que fait un sommelier sur un événement
+Le sommelier veille à ce que le vin choisi par l'organisateur, un domaine ou une marque soit bien servi : à la bonne température, dans le bon verre et au bon moment, souvent en guidant les serveurs. Lors d'une dégustation ou sur un stand, il présente aussi les vins au public et répond aux questions.
 
-Le rôle change beaucoup selon le type d'événement. Les formats les plus fréquents :
+Ce guide s'adresse aux personnes qui connaissent le vin et veulent travailler dans l'événementiel. Il présente les formats que vous rencontrerez, ce qui change par rapport au restaurant, ce que dit la loi argentine et comment remplir votre profil pour postuler.
+
+Le rôle change beaucoup selon le type d'événement. Voici les formats les plus fréquents.
 
 ### Le dîner par plats avec accords
 
-Mariages, dîners de gala, dîners d'entreprise. Chaque plat a son vin et votre travail est qu'il arrive en même temps que l'assiette. Cela implique :
+Mariages, dîners de gala, dîners d'entreprise. Chaque plat a son vin, et vous veillez à ce qu'il arrive en même temps que l'assiette. Pour cela, il faut gérer :
 
 - **La température.** Savoir quand sortir les blancs du froid et quand ouvrir les rouges.
 - **Les verres.** Quel verre va avec chaque vin et combien il en faut par invité.
@@ -39,48 +41,48 @@ Mariages, dîners de gala, dîners d'entreprise. Chaque plat a son vin et votre 
 
 ### La dégustation ou le stand d'un domaine
 
-Sur un salon, un lancement ou une activation, le sommelier présente les vins au public. Ici, raconter compte plus que servir : expliquer chaque étiquette en quelques mots, répondre aux questions et garder la table en ordre même avec une file. Comment se monte une équipe de ce type, du côté du recruteur, est dans [l'équipe de sampling ou de dégustation](/fr/blog/equipe-sampling-degustation-marque).
+Sur un salon, un lancement ou une activation, le sommelier présente les vins au public. Ici, on vous demande surtout d'expliquer chaque étiquette en quelques mots, de répondre aux questions et de garder la table en ordre même quand il y a une file. Comment se monte une équipe de ce type, du côté du recruteur, est dans [l'équipe de sampling ou de dégustation](/fr/blog/equipe-sampling-degustation-marque).
 
 ### Le bar à vins
 
-Certains événements ajoutent un bar dédié aux vins ou aux effervescents. C'est proche d'un bar à cocktails : pics de public, réassort, ordre. La différence, c'est qu'on vous demandera ce que vous servez.
+Certains événements ajoutent un bar dédié aux vins ou aux effervescents. Le travail ressemble à celui d'un bar à cocktails, avec des pics de public et du réassort, sauf que les invités vous poseront des questions sur ce que vous servez.
 
-## Ce qui change par rapport au restaurant
+## Qu'est-ce qui change par rapport au restaurant ?
 
-- **La sélection n'est pas la vôtre.** Elle est définie par un domaine, une marque ou l'organisateur. Votre travail est de la connaître par cœur et de bien la servir.
-- **Tout sort en bloc.** Vous ne conseillez pas table par table : toute la salle boit le même vin au même plat.
-- **La logistique pèse autant que le palais.** Glace, froid, verres propres, débouchage à temps, bouteilles vides à retirer.
+- **La sélection est choisie par quelqu'un d'autre**, un domaine, une marque ou l'organisateur, et vous devez la connaître par cœur.
+- **Tout sort en bloc.** Toute la salle boit le même vin avec le même plat, donc vous conseillez peu table par table.
+- **La logistique prend beaucoup de place** : glace, froid, verres propres, débouchage à temps et bouteilles vides à retirer.
 - **Le lieu est nouveau.** Demandez avant où l'on stocke le vin, s'il y a du froid disponible et qui réassortit les verres.
 - **La vacation est celle de l'événement.** Elle comprend l'arrivée en avance pour préparer et le fait de rester pour la fermeture si c'est convenu.
 
-## Ce qu'on vous demande
+## Que demande-t-on à un sommelier sur un événement ?
 
 - **Connaître la sélection avant l'événement.** Si on vous envoie la liste, étudiez-la : cépage, région, présentation de chaque étiquette.
-- **Parler simplement.** Le public d'un événement ne connaît pas toujours le vin. Deux phrases claires valent mieux qu'une fiche technique.
+- **Parler simplement.** Le public d'un événement ne connaît pas toujours le vin, donc présentez chaque étiquette en deux phrases claires plutôt qu'avec une fiche technique.
 - **Une présentation soignée** et la tenue indiquée par le recruteur. Confirmez-la avant.
 - **La coordination avec la salle et le bar.** Le maître d'hôtel donne les temps et le bar peut partager verres et froid avec vous.
 - **Du discernement avec l'alcool.** Servir des doses de dégustation quand c'est le format, et arrêter quand il le faut.
 
 Si votre travail implique des aliments (fromages, pains, bouchées d'accord), mieux vaut avoir le carnet de manipulateur à jour en Argentine. Ce que c'est et comment l'obtenir est dans [le carnet de manipulateur d'aliments](/fr/blog/formation-hygiene-alimentaire-evenementiel).
 
-## Ce que dit la loi argentine
+## Que dit la loi argentine sur l'alcool ?
 
 En Argentine, la loi 24.788 de lutte contre l'alcoolisme comporte deux articles qui vous concernent directement :
 
 - **Article 1.** Il interdit sur tout le territoire national la vente de toute boisson alcoolisée aux moins de dix-huit ans. Cela ne change pas parce que la dégustation est gratuite ou que l'événement est privé. Si vous doutez de l'âge de quelqu'un, vous ne servez pas et vous prévenez votre responsable.
-- **Article 7.** Il interdit les concours, tournois ou événements de toute nature qui obligent à boire des boissons alcoolisées en dénaturant la dégustation. Une dégustation, c'est goûter, pas rivaliser pour savoir qui boit le plus. Si quelqu'un vous propose cela, refusez et prévenez.
+- **Article 7.** Il interdit les concours, tournois ou événements de toute nature qui obligent à boire des boissons alcoolisées en dénaturant la dégustation. Si quelqu'un vous propose un concours de ce type, refusez et prévenez votre responsable.
 
 La même loi interdit de boire de l'alcool à l'intérieur des stades pendant les activités de masse, sauf dans les lieux et horaires autorisés par l'autorité (article 4). Si l'on vous convoque pour un événement dans un stade, demandez ce qui est autorisé. Ailleurs, les règles dépendent de votre pays.
 
-## Quoi demander avant d'accepter
+## Que demander avant d'accepter ?
 
 - **Le format** : dîner avec accords, dégustation, stand ou bar.
 - **Si vous devez servir vous-même ou guider les serveurs.**
 - **À quelle heure vous arrivez** et s'il y a du froid et des verres sur place.
 - **Ce que vous devez apporter** : tire-bouchon, tablier, tenue.
-- **La rémunération** et les modalités de paiement.
+- **La rémunération** et les modalités de paiement, qui doivent figurer dans l'offre.
 
-## Comment remplir votre profil sur LABURO
+## Comment remplir votre profil sur LABURO ?
 
 1. **Déposez votre CV.** Une bonne partie du formulaire se remplit seule ; ensuite, vous relisez ce qui est mal rempli.
 2. **Cochez sommelier** et, si vous le faites aussi, **serveur** ou **barman**. On peut cocher plusieurs métiers.
