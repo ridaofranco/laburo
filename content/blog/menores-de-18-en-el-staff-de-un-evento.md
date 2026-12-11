@@ -22,13 +22,15 @@ faqs:
     a: "En LABURO cargás tu fecha de nacimiento en el perfil. Con menos de 18, la ley es la misma que en cualquier trabajo: te sirven solo las fechas de día, cortas y con los papeles en regla."
 ---
 
+## ¿Se puede trabajar en eventos con 16 o 17 años?
+
 Sí, con 16 o 17 años se puede trabajar en eventos en Argentina. El problema es el horario: la ley no deja que un menor de 18 trabaje entre las 20 y las 6, y la mayoría de los eventos pasan justo ahí. Además la jornada no puede pasar de 6 horas, no hay horas extra y hacen falta la autorización de los padres, el certificado de escolaridad y un certificado médico. O sea que una fiesta, un casamiento o un recital quedan afuera, y lo que queda son cosas de día, como una activación de tarde, una feria o un evento deportivo a la mañana.
 
 Lo escribimos para los dos lados: para el que tiene 16 o 17 y quiere arrancar, y para el que arma un equipo y le preguntan «¿puedo llevar a mi sobrino que tiene 17?».
 
 ## Desde qué edad se puede
 
-La [Ley 26.390](https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141792/norma.htm) elevó la edad mínima de admisión al empleo a 16 años y prohíbe el trabajo de menores de 16 en todas sus formas. Así que no hay excepción para «una changa» o «una sola noche». Entre los 16 y los 17 inclusive, la ley lo llama trabajo adolescente y lo permite con restricciones.
+La [Ley 26.390](https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141792/norma.htm) elevó la edad mínima de admisión al empleo a 16 años y prohíbe el trabajo de menores de 16 en todas sus formas. No hay excepción para «una changa» o «una sola noche». Entre los 16 y los 17 inclusive, la ley lo llama trabajo adolescente y lo permite con restricciones.
 
 La página del [Ministerio de Capital Humano sobre trabajo infantil y adolescente](https://www.argentina.gob.ar/trabajo/orientacion/trabajo-infantil) dice lo mismo: el trabajo adolescente está permitido con protecciones especiales, y lo que está prohibido del todo es el trabajo peligroso, penoso o insalubre.
 
@@ -36,7 +38,7 @@ La página del [Ministerio de Capital Humano sobre trabajo infantil y adolescent
 
 Para eventos, esto es lo que más pesa. La ley prohíbe ocupar a menores de 18 en trabajos nocturnos, y la Ley de Contrato de Trabajo toma como nocturno el horario de las 20 a las 6 del día siguiente. El Ministerio lo pone así: las jornadas tienen que ser en horario vespertino y no se permiten actividades en horario nocturno.
 
-Bajalo a fechas concretas. Una fiesta de fin de año que arranca a las 21 queda afuera entera, y un casamiento con recepción a las 20 también. Un recital que abre puertas a las 19 te deja, con suerte, una hora antes del límite, y para eso no vale la pena ir. Sí entra un evento de mañana o de tarde que termina antes de las 20, con el desarme incluido.
+En fechas concretas: Una fiesta de fin de año que arranca a las 21 queda afuera entera, y un casamiento con recepción a las 20 también. Un recital que abre puertas a las 19 te deja, con suerte, una hora antes del límite, y para eso no vale la pena ir. Sí entra un evento de mañana o de tarde que termina antes de las 20, con el desarme incluido.
 
 ## Hasta 6 horas y sin horas extra
 
