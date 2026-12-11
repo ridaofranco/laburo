@@ -22,11 +22,15 @@ faqs:
     a: "Confermi la presenza di ogni persona, giri il posto con il referente locale se sei già lì, controlli che il materiale sia arrivato e ripassi orari di ingresso e di chiusura. Chiarisci anche come torna ognuno a casa o all'alloggio."
 ---
 
-Produrre un evento lontano dalla tua base pone una domanda che nella tua città non compare: porti la tua gente o formi la squadra sul posto? Questa guida aiuta a decidere postazione per postazione, spiega come cercare staff per provincia e città, cosa chiarire su rimborsi e alloggio e come coordinare una squadra che non conosci di persona. In Argentina le distanze tra province sono grandi e spesso significano ore di viaggio, ma la logica vale per qualsiasi trasferta.
+## Conviene portare la propria squadra o ingaggiare sul posto per un evento in un'altra provincia?
+
+Di solito si mandano le persone che dirigono (coordinamento, capi postazione, tecnica chiave) e si ingaggiano sul posto quelle che eseguono. Portare tutta la squadra moltiplica viaggi, alloggio e pasti, mentre ingaggiare tutti sul posto ti lascia senza nessuno che conosce il piano.
+
+Questa guida aiuta a decidere postazione per postazione, spiega come cercare staff per provincia e città, cosa chiarire su rimborsi e alloggio e come coordinare una squadra che non conosci di persona. In Argentina le distanze tra province sono grandi e spesso significano ore di viaggio, ma la logica vale per qualsiasi trasferta.
 
 ## Squadra locale o persone che viaggiano
 
-Non è una decisione tutto o niente. Quello che di solito funziona è **dividere la squadra in due**:
+Quello che di solito funziona è **dividere la squadra in due**:
 
 - **Chi viaggia.** Coordinamento generale, referenti di area e le postazioni che devono conoscere a fondo il tuo modo di lavorare o il brand. Sono poche persone e portano con sé il metodo.
 - **Chi si ingaggia sul posto.** Accoglienza, promoter, bar, camerieri, accessi, montaggio e smontaggio. Sono postazioni che si imparano con un buon brief e in cui conoscere la città aiuta: come si arriva, dove si parcheggia, come si torna all'alba.
@@ -60,7 +64,7 @@ Anche per le persone del posto bisogna chiarire una cosa: se il luogo è lontano
 
 ## Coordinamento a distanza
 
-Con una squadra che non conosci di persona, quello che non è scritto non esiste.
+Con una squadra che non conosci di persona conviene mettere tutto per iscritto, perché quello che si dice solo al telefono si perde.
 
 - **Un brief che si capisca senza di te.** Orari, indirizzo esatto, ingresso del personale, abbigliamento, cosa fa ogni postazione e a chi risponde. Il modello del [brief per le promoter](/it/blog/brief-per-hostess-promoter-attivazione) funziona per qualsiasi ruolo.
 - **Un solo referente sul posto.** La persona che tutti chiamano. Se viaggi tu, sei tu; altrimenti, qualcuno con il potere di decidere.
@@ -86,7 +90,7 @@ Con una squadra che non conosci di persona, quello che non è scritto non esiste
 ## Come si copre con LABURO
 
 1. **Carichi l'evento con i ruoli** e pubblichi la ricerca: dal pool di più di 1.200 profili si candidano le persone di quella provincia e città.
-2. **Ogni persona riceve l'offerta con compenso, orario e quello che copri** di viaggio e alloggio.
+2. **Scegli tu chi ingaggiare, e ogni persona scelta riceve l'offerta con compenso, orario e quello che copri** di viaggio e alloggio.
 3. **La persona la accetta con un clic** dal telefono e risulta confermata.
 
 ## Produci un evento lontano dalla tua base in Argentina?

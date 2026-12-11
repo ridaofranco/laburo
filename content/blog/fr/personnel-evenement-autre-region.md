@@ -22,11 +22,15 @@ faqs:
     a: "Vous confirmez la présence de chaque personne, parcourez le lieu avec le référent local si vous êtes déjà sur place, vérifiez que le matériel est arrivé et revoyez les horaires d'entrée et de fermeture. Vous précisez aussi comment chacun rentre chez lui ou au logement."
 ---
 
-Produire un événement loin de votre base pose une question qui n'existe pas dans votre ville : emmenez-vous vos gens ou constituez-vous l'équipe sur place ? Ce guide aide à décider poste par poste, explique comment chercher du personnel par province et ville, ce qu'il faut préciser sur les frais et le logement, et comment coordonner une équipe que vous ne connaissez pas en personne. (L'Argentine est découpée en provinces, et les distances entre elles peuvent être longues.)
+## Faut-il emmener son équipe ou recruter sur place pour un événement dans une autre région ?
+
+Le plus souvent, on envoie les personnes qui dirigent (coordination, chefs de poste, technique clé) et on recrute sur place celles qui exécutent. Emmener toute l'équipe multiplie les trajets, le logement et les repas, alors que tout recruter sur place vous laisse sans personne qui connaît le plan.
+
+Ce guide aide à décider poste par poste, explique comment chercher du personnel par province et ville, ce qu'il faut préciser sur les frais et le logement, et comment coordonner une équipe que vous ne connaissez pas en personne. (L'Argentine est découpée en provinces, et les distances entre elles peuvent être longues.)
 
 ## Équipe locale ou équipe qui voyage
 
-Ce n'est pas tout ou rien. Ce qui fonctionne souvent, c'est de **diviser l'équipe en deux** :
+Ce qui fonctionne souvent, c'est de **diviser l'équipe en deux** :
 
 - **Ce qui voyage.** La coordination générale, les référents de secteur et les postes qui doivent connaître votre façon de travailler ou la marque en profondeur. Ce sont peu de personnes, et elles portent la méthode.
 - **Ce qui se recrute sur place.** Accueil du public, animatrices, bar, serveurs, accès, montage et démontage. Ce sont des postes qui s'apprennent avec un bon brief et où connaître la ville est un plus : comment y aller, où se garer, comment rentrer au petit matin.
@@ -58,7 +62,7 @@ Pour les gens du coin aussi, il faut préciser quelque chose : si le lieu est lo
 
 ## La coordination à distance
 
-Avec une équipe que vous ne connaissez pas en personne, ce qui n'est pas écrit n'existe pas.
+Avec une équipe que vous ne connaissez pas en personne, il vaut mieux tout mettre par écrit, parce que ce qui est seulement dit au téléphone se perd.
 
 - **Un brief qui se comprend sans vous.** Horaires, adresse exacte, accès du personnel, tenue, ce que fait chaque poste et à qui il rend compte. Le modèle du [brief des animatrices](/fr/blog/brief-animateurs-activation-de-marque) convient à n'importe quel poste.
 - **Un seul référent sur place.** La personne que tout le monde appelle. Si vous voyagez, c'est vous ; sinon, quelqu'un qui a le pouvoir de décider.
@@ -84,7 +88,7 @@ C'est le jour qui compte le plus quand l'événement est loin :
 ## Comment on le couvre sur LABURO
 
 1. **Vous enregistrez l'événement avec les postes** et publiez la recherche : dans le vivier de plus de 1 200 fiches, les gens de cette province et de cette ville postulent.
-2. **Chaque personne reçoit l'offre avec la rémunération, l'horaire et ce que vous prenez en charge** en transport et logement.
+2. **Vous choisissez qui engager, et chaque personne retenue reçoit l'offre avec la rémunération, l'horaire et ce que vous prenez en charge** en transport et logement.
 3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée.
 
 ## Vous organisez un événement en Argentine ?
