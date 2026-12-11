@@ -22,7 +22,9 @@ faqs:
     a: "Sí. Una disposición de febrero de 2024 de la Dirección General de Seguridad Privada establece que los prestadores que contraten vigiladores sin armas para eventos masivos y locales bailables tienen que hacerles hacer antes el Curso para Vigilador Privado Especialización Locales Bailables y Eventos Masivos, del Instituto Superior de Seguridad Pública."
 ---
 
-Si estás armando un evento en la Ciudad de Buenos Aires y vas a poner seguridad, no alcanza con poner a alguien en la puerta. La seguridad privada es una actividad regulada por la Ciudad, con empresas habilitadas, personal registrado y obligaciones también para quien la contrata. Esta nota resume qué dice la norma porteña, en base al texto oficial, para que sepas qué pedir.
+## ¿Qué exige la Ciudad para contratar seguridad privada en un evento?
+
+En la Ciudad de Buenos Aires la seguridad privada de un evento la tiene que prestar una empresa habilitada por el Gobierno porteño, con vigiladores registrados que llevan su credencial a la vista, y quien contrata tiene que pedir antes el certificado de habilitación. La regula el Libro VI de la Ley 5688, que también pone obligaciones a quien contrata. Esta nota resume qué dice la norma porteña, en base al texto oficial, para que sepas qué pedir.
 
 **Aclaración:** esto es información general para orientarte, no asesoramiento legal. Para tu caso concreto, consultá con la autoridad o con un profesional.
 
