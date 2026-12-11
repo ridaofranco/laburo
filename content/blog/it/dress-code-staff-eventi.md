@@ -15,39 +15,41 @@ faqs:
   - q: "Chi fornisce la divisa quando l'evento è di un brand?"
     a: "Dipende da ogni proposta. A volte il brand o l'agenzia consegna il capo con il logo e tu metti il resto (pantaloni, scarpe); altre volte ti chiedono tutto. Prima di accettare chiedi cosa ti danno, cosa metti tu, quando lo ritiri e se va restituito."
   - q: "Che scarpe conviene usare per lavorare negli eventi?"
-    a: "Quelle che ti chiedono e, dentro quel limite, le più comode possibili: starai molte ore in piedi o camminando. Nel montaggio possono chiedere scarpe antinfortunistiche; in sala o all'accoglienza, scarpa chiusa e curata. Se ti chiedono il tacco, domanda per quante ore e se c'è un momento per cambiarti."
+    a: "Quelle che ti chiedono e, dentro quel limite, le più comode possibili, perché starai molte ore in piedi o camminando. Nel montaggio possono chiedere scarpe antinfortunistiche; in sala o all'accoglienza, scarpa chiusa e curata. Se ti chiedono il tacco, domanda per quante ore e se c'è un momento per cambiarti."
   - q: "Dove vedo che abbigliamento mi chiedono su LABURO?"
     a: "Nella proposta che ti arriva, nel campo delle condizioni. È lì che l'agenzia specifica quello che è particolare di quell'evento: abbigliamento, scarpe o quello che devi portare. Se non dice niente sui vestiti, chiedilo prima di accettare."
   - q: "Cosa faccio se non ho i vestiti che mi chiedono?"
-    a: "Dillo prima di accettare, non il giorno dell'evento. A volte si risolve (l'agenzia ti presta un capo o accetta un'alternativa simile) e a volte no. Quello che non conviene è accettare e arrivare con altro: è uno dei motivi più evitabili per non essere richiamati."
+    a: "Dillo prima di accettare. A volte si risolve, perché l'agenzia ti presta un capo o accetta un'alternativa simile, e a volte no. Se accetti e arrivi vestito in un altro modo, rischi di non essere scelto la volta successiva."
 ---
 
-In un evento, l'abbigliamento dello staff non è un dettaglio. È quello che dice all'ospite a chi chiedere, quello che fa sì che la tecnica non si veda sul palco e quello che il brand paga quando organizza un'attivazione. Per questo quasi ogni proposta contiene qualcosa sull'abbigliamento, ed è una delle cose che più conviene chiarire prima di dire di sì.
+## Come ci si veste per lavorare nello staff di un evento?
 
-Questa guida ripassa cosa ti possono chiedere, cosa tenere pronto e cosa domandare.
+Per lavorare nello staff di un evento ci si veste come chiede la proposta: di solito total black, la divisa del brand o un abbigliamento formale da sala, con scarpe comode e chiuse e una presenza curata. Se la proposta non dice niente sui vestiti, conviene chiederlo prima di accettare, insieme a cosa fornisce l'organizzazione.
+
+L'abbigliamento serve all'ospite per capire a chi chiedere, permette alla tecnica di non farsi notare sul palco e, nelle attivazioni, porta l'immagine del brand. In questa nota trovi i codici più comuni, cosa tenere pronto e cosa domandare.
 
 ## Total black
 
-È il codice più comune. Significa che **tutto ciò che si vede è nero**: maglietta o camicia, pantaloni, calze e scarpe. Niente stampe, niente loghi, niente dettagli lucidi.
+È il codice più comune e significa che tutto ciò che si vede è nero: maglietta o camicia, pantaloni, calze e scarpe, senza stampe, loghi o dettagli lucidi.
 
-Si chiede soprattutto nei ruoli che devono passare inosservati: tecnica, backstage, montaggio durante l'evento, sala e bar in molti casi. L'idea è che l'ospite veda l'evento, non la squadra.
+Si chiede soprattutto nei ruoli che devono passare inosservati, come tecnica, backstage, montaggio durante l'evento e, in molti casi, sala e bar.
 
 Dubbi tipici che conviene chiarire prima:
 
-- **Maglietta o camicia?** Non è la stessa cosa in un evento aziendale e in un concerto.
-- **Vanno bene i jeans neri?** A volte sì, a volte no.
-- **Sneakers nere o scarpe?** Dipende dall'evento.
+- **Maglietta o camicia?** In un evento aziendale si chiede più spesso la camicia che in un concerto.
+- **Vanno bene i jeans neri?** Dipende dall'evento.
+- **Sneakers nere o scarpe?** Anche questo cambia da un evento all'altro.
 - **Maniche lunghe?** In alcune sale si chiedono anche quando fa caldo.
 
-Un consiglio: se lavori spesso, tieni un completo nero solo per gli eventi, in buono stato e non scolorito. Ti risparmia ogni volta la domanda «cosa mi metto?».
+Se lavori spesso, conviene tenere un completo nero solo per gli eventi, in buono stato e non scolorito, così è sempre pronto.
 
 ## Divisa del brand
 
 Nelle attivazioni, nel sampling, negli stand e negli eventi aziendali è normale che il brand voglia la squadra con i suoi capi: maglietta, felpa, cappellino o gilet con il logo. Quello che devi chiarire:
 
 - **Cosa ti danno e cosa metti tu.** Spesso ti danno il capo sopra e tu metti pantaloni e scarpe di un colore definito.
-- **La taglia.** Comunicala quando te la chiedono e con precisione: una divisa che non ti sta si nota nelle foto.
-- **Quando e dove la ritiri.** A volte si consegna sul posto; altre, giorni prima.
+- **La taglia.** Comunicala con precisione quando te la chiedono, perché una divisa che non ti sta si nota nelle foto.
+- **Quando e dove la ritiri,** che a volte è sul posto e a volte giorni prima.
 - **Se va restituita** alla fine e in che condizioni.
 - **Se va lavata tra una giornata e l'altra** quando l'evento dura più giorni, e chi se ne occupa.
 
@@ -61,14 +63,14 @@ Chiedi se il grembiule o il gilet lo fornisce la sala o se lo porti tu.
 
 ## Scarpe
 
-Le scarpe sono la cosa più sottovalutata e quella che si soffre di più. Starai molte ore in piedi o camminando.
+Alle scarpe si pensa poco, ma starai molte ore in piedi o camminando e sono quelle che fanno più male a fine turno.
 
 - **Nel montaggio e nella tecnica** possono chiederti scarpe antinfortunistiche. In quel caso chiedi se te le danno o se le porti tu. Di più su questo in [montaggio e smontaggio di eventi](/it/blog/montaggio-smontaggio-eventi-sicurezza).
 - **In sala e all'accoglienza** di solito si chiede una scarpa chiusa e curata.
 - **Se ti chiedono il tacco,** domanda per quante ore, se c'è un momento per cambiarti e dove lasciare l'altro paio.
-- **All'aperto** (prato, sabbia, pedane), una scarpa stabile vale più di una bella.
+- **All'aperto** (prato, sabbia, pedane) conviene una scarpa stabile.
 
-Prova le scarpe prima. Inaugurare scarpe nuove in una giornata di dieci ore è una pessima idea.
+Prova le scarpe prima dell'evento, perché un paio nuovo in una giornata di dieci ore fa male quasi sempre.
 
 ## Presenza
 
@@ -80,7 +82,7 @@ Oltre ai vestiti, chi ingaggia guarda come arrivi:
 - **Accessori ridotti al minimo.** Se il ruolo è tecnico o di montaggio, niente che si possa impigliare.
 - **Badge o identificativo** ben visibile se te lo danno.
 
-Presenza non vuol dire bellezza: vuol dire cura. Quello che conta è che si veda che sei arrivato pronto per lavorare.
+Si guarda la cura, e l'aspetto fisico non c'entra: deve vedersi che sei arrivato pronto per lavorare.
 
 ## Cosa domandare prima di accettare
 
@@ -92,11 +94,11 @@ La lista per qualsiasi proposta:
 4. **C'è un posto per cambiarsi** e lasciare le proprie cose sul luogo?
 5. **Cambia qualcosa se l'evento è all'aperto** o se piove?
 
-Se ti chiedono qualcosa che non hai, dillo in quel momento. A volte si risolve con un'alternativa e a volte no, ma è molto meglio saperlo prima che arrivare con altro.
+Se ti chiedono qualcosa che non hai, dillo in quel momento. A volte si risolve con un'alternativa e a volte no, ma è meglio che chi ti ingaggia lo sappia prima dell'evento.
 
 ## Su LABURO
 
-Ogni proposta che ricevi su LABURO contiene il compenso, la data, il luogo, gli orari e un campo di **condizioni**: lì l'agenzia può scrivere l'abbigliamento, le scarpe e quello che devi portare. Leggilo la sera prima, non sull'autobus, come dice [il primo giorno di lavoro a un evento](/it/blog/primo-giorno-di-lavoro-a-un-evento). E se non dice niente sui vestiti, chiedilo prima di accettare: è una domanda che mostra che sei un professionista.
+Ogni proposta che ricevi su LABURO contiene il compenso, la data, il luogo, gli orari e un campo di **condizioni**: lì l'agenzia può scrivere l'abbigliamento, le scarpe e quello che devi portare. Leggilo con calma la sera prima, come consiglia [il primo giorno di lavoro a un evento](/it/blog/primo-giorno-di-lavoro-a-un-evento). E se non dice niente sui vestiti, chiedilo prima di accettare.
 
 ## Vuoi lavorare negli eventi in Argentina?
 

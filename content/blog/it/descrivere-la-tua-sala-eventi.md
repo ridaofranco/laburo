@@ -22,43 +22,47 @@ faqs:
     a: "Sì. Quando la pubblichi ti arriva per email un link per entrare nel tuo pannello, da dove modifichi i dati, carichi le foto e vedi le richieste. Se compili di nuovo il modulo di registrazione con la stessa email, i dati non vengono sovrascritti: per cambiare qualcosa, entra nel pannello."
 ---
 
-Chi cerca una sala per un evento non ne gira venti: guarda una lista, scarta in fretta e contatta due o tre posti. Quello che decide se la tua sala supera questo primo filtro è come l'hai descritta. Questa guida è per proprietari e gestori di sale, quinte (le case di campagna con giardino che in Argentina si affittano per le feste) e spazi per eventi che vogliono farsi trovare dalle persone giuste, e ricevere richieste di eventi che ci stanno davvero.
+## Come si descrive una sala per eventi perché arrivino richieste giuste?
 
-## La capienza, detta con onestà
+Una sala per eventi si descrive con la capienza reale per ogni formato, la zona e gli accessi, foto che mostrino lo spazio com'è, cosa include l'affitto e cosa si paga a parte, e i tipi di evento che fai davvero. Su LABURO questi dati servono anche alla ricerca: chi cerca una sala filtra per numero di persone, provincia e parola chiave.
 
-È la prima cosa che ti chiederanno e la prima con cui ti cercheranno. Su LABURO la capienza si inserisce con due numeri: **massimo di persone** (obbligatorio) e **minimo di persone** (facoltativo). Se qualcuno cerca una sala per 180, gli mostriamo le sale dove 180 è tra il minimo e il massimo.
+Chi cerca una sala di solito guarda una lista, scarta in fretta e contatta due o tre posti, e decide molto in base a come è descritta. Questa nota è per proprietari e gestori di sale, quinte (le case di campagna con giardino che in Argentina si affittano per le feste) e spazi per eventi.
 
-Il problema è che la capienza di una sala non è un numero solo: dipende dal formato. Non ci sta la stessa gente seduta a mangiare che in piedi a un cocktail o in file di sedie davanti a un palco. Perché la ricerca lavori a tuo favore:
+## La capienza reale
 
-- **Nel massimo, metti ciò che ci sta davvero nel tuo formato più ampio**, quello che offri e che puoi sostenere con la tua abilitazione, i tuoi bagni e la tua uscita. Gonfiarlo ti porta richieste che poi devi rifiutare, e una visita in cui il cliente scopre che non ci sta.
-- **Se hai un minimo per affittarla, inseriscilo come minimo.** Così non ti arrivano richieste di feste da 20 persone per una sala da 400.
-- **Nella descrizione, racconta la capienza per formato.** Per esempio: quanti ci stanno a banchetto con tavoli rotondi, quanti a un cocktail in piedi, quanti in platea. È il dato che il cliente vorrà confermare e gli risparmia una domanda.
-- **Se conosci la superficie, inseriscila in m².** C'è un campo apposito e serve a chi sta calcolando il proprio allestimento.
+È la prima cosa che ti chiederanno e il primo filtro della ricerca. Su LABURO la capienza si inserisce con due numeri: **massimo di persone** (obbligatorio) e **minimo di persone** (facoltativo). Se qualcuno cerca una sala per 180, gli mostriamo le sale dove 180 è tra il minimo e il massimo.
 
-Dall'altra parte, chi organizza l'evento ragiona così. Lo spieghiamo in [come scegliere una location per eventi in base alla capienza](/it/blog/scegliere-location-eventi-per-capienza): leggerlo ti aiuta a rispondere prima che te lo chiedano.
+La capienza però cambia con il formato: a un cocktail in piedi o in platea davanti a un palco ci stanno più persone che sedute a mangiare. Per questo conviene:
+
+- **Mettere nel massimo quello che ci sta davvero nel formato più ampio** che offri e che puoi sostenere con la tua abilitazione, i tuoi bagni e le tue uscite. Un numero gonfiato ti porta richieste che poi devi rifiutare, o visite in cui il cliente scopre che il suo evento non ci sta.
+- **Inserire il minimo, se ne hai uno per affittarla,** così non ti arrivano richieste di feste da 20 persone per una sala da 400.
+- **Raccontare nella descrizione la capienza per formato,** per esempio quanti ci stanno a banchetto con tavoli rotondi, a un cocktail in piedi e in platea, perché è il dato che il cliente vorrà confermare.
+- **Inserire la superficie in m²,** se la conosci, nel campo apposito, che serve a chi sta calcolando il proprio allestimento.
+
+Come ragiona dall'altra parte chi organizza l'evento lo spieghiamo in [come scegliere una location per eventi in base alla capienza](/it/blog/scegliere-location-eventi-per-capienza): leggerlo ti aiuta a rispondere prima che te lo chiedano.
 
 ## Zona e accessi
 
-L'altra metà della ricerca è dove si trova. La **provincia è obbligatoria**: senza di essa non compari in nessuna ricerca per zona. Poi ci sono la **città o località** e l'**indirizzo**, che si vedono nella tua scheda.
+L'altro filtro della ricerca è la zona. La **provincia è obbligatoria**, perché senza non compari in nessuna ricerca per zona. Poi ci sono la **città o località** e l'**indirizzo**, che si vedono nella tua scheda.
 
-Inseriscili entrambi. Buona parte della decisione dipende da quanto dista la sala da dove vive la gente che ci andrà, e nessuno chiede informazioni su un posto che non sa collocare. Quello che non ha un campo proprio, raccontalo nella descrizione:
+Conviene inserirli tutti e due, perché chi cerca vuole sapere quanto dista la sala da dove vivono gli invitati. Quello che non ha un campo proprio va nella descrizione:
 
 - Come si arriva con i mezzi pubblici e da quale viale o strada.
 - Se c'è spazio per far entrare i camion dei fornitori e da dove si scarica.
 - Se l'accesso ha scale o una rampa.
 
-Se la tua sala è accessibile in sedia a rotelle o ha bagni per persone con disabilità, ci sono opzioni per segnalarlo in «Qué tiene». Segnalale solo se è così da cima a fondo.
+Se la tua sala è accessibile in sedia a rotelle o ha bagni per persone con disabilità, ci sono opzioni per segnalarlo in «Qué tiene». Segnalale solo se valgono per tutto il percorso, dall'ingresso alla sala e ai bagni.
 
 ## Foto utili
 
-Le foto si caricano dal tuo pannello, dopo la registrazione: **fino a 8, e la prima è la copertina**. Una sala senza foto compare nella lista solo con il testo, e accanto a una con le foto perde.
+Le foto si caricano dal tuo pannello, dopo la registrazione: **fino a 8, e la prima è la copertina**. Una sala senza foto compare nella lista solo con il testo, e chi cerca di solito apre prima quelle con le foto.
 
 Cosa conviene mostrare:
 
-- **La sala intera, vuota e con la luce del giorno.** È la foto che fa vedere le dimensioni reali. Buona candidata per la copertina.
+- **La sala intera, vuota e con la luce del giorno,** che fa vedere le dimensioni reali ed è una buona foto di copertina.
 - **La sala allestita per un evento**, se hai foto tue di un allestimento reale.
 - **L'ingresso e la facciata**, perché la gente sappia cosa troverà arrivando.
-- **Bagni, cucina, spazio esterno, parcheggio**, quello che hai e che ti distingue.
+- **Bagni, cucina, spazio esterno e parcheggio,** se li hai.
 
 Evita le foto con tanti filtri o così ravvicinate che non si capisce lo spazio. E se una foto mostra qualcosa che non c'è più (un parco che ora è un parcheggio, un bancone che è stato tolto), toglila.
 
@@ -67,20 +71,20 @@ Evita le foto con tanti filtri o così ravvicinate che non si capisce lo spazio.
 Il modulo ha tre punti per questo, e conviene usarli tutti:
 
 - **«Qué tiene».** Una lista da spuntare: parcheggio, aria condizionata, riscaldamento, cucina attrezzata, stoviglie, arredi, impianto audio, illuminazione, schermo o proiettore, WiFi, spazio all'aperto, piscina, quincho o griglia (la zona barbecue coperta tipica argentina), camerini, sicurezza, generatore, tra gli altri. Segna ciò che è incluso nell'affitto.
-- **Si può portare un catering esterno?** Sì, no o senza risposta. È una delle prime cose che decide se un cliente va avanti o no, quindi se conosci la risposta, rispondi.
-- **Ha il parcheggio?** Lo stesso.
+- **Si può portare un catering esterno?** Sì, no o senza risposta. Per molti clienti decide se andare avanti o no, quindi conviene rispondere.
+- **Ha il parcheggio?** Anche qui conviene rispondere.
 
-Quello che si paga a parte o ha delle condizioni (orario di chiusura, se l'impianto audio è della sala o si ingaggia a parte, se la pulizia è inclusa) va nella descrizione, detto chiaramente. Una richiesta che arriva sapendo cosa include il prezzo è una richiesta che va avanti.
+Quello che si paga a parte o ha delle condizioni (orario di chiusura, se l'impianto audio è della sala o si ingaggia a parte, se la pulizia è inclusa) va nella descrizione, scritto chiaramente. Così chi ti scrive sa già cosa include l'affitto e la richiesta ha più probabilità di andare avanti.
 
 ## Per cosa si affitta e come ti trovano per parola chiave
 
 In «Para qué se alquila» segni i tipi di evento: matrimonio, festa di 15 anni, evento aziendale, congresso o convention, lancio di prodotto, formazione, spettacolo dal vivo, fiera o expo, tra gli altri. Segna quelli che fai davvero.
 
-Conta perché la ricerca per parola dell'elenco delle sale guarda il nome, la frase che ti descrive, la descrizione, la città, i tipi di evento e ciò che hai segnato in «Qué tiene». Chi scrive «casamiento» o «quincho» ti vedrà se l'hai inserito. La piattaforma è in spagnolo, quindi contano le parole che usa il cliente argentino.
+Conta perché la ricerca per parola chiave dell'elenco delle sale guarda il nome, la frase che ti descrive, la descrizione, la città, i tipi di evento e ciò che hai segnato in «Qué tiene». Chi scrive «casamiento» o «quincho» ti vedrà se l'hai inserito. La piattaforma è in spagnolo, quindi contano le parole che usa il cliente argentino.
 
-Per questo, due campi di testo valgono oro:
+Per questo contano molto due campi di testo:
 
-- **«En una línea, qué es».** È la prima cosa che si legge sotto il nome nella lista. Qualcosa di concreto, come «Sala con parco e quincho», funziona meglio di uno slogan.
+- **«En una línea, qué es».** È la prima cosa che si legge sotto il nome nella lista, e funziona meglio qualcosa di concreto come «Sala con parco e quincho».
 - **«Contá cómo es».** Qui va tutto ciò che non ha un campo: la capienza per formato, gli accessi, quello che si paga a parte, gli orari. Scrivilo come lo racconteresti a qualcuno al telefono.
 
 La stessa descrizione ti serve anche fuori da LABURO. Molta gente cerca una sala su Google Maps: lì valgono le stesse regole, cioè categoria giusta, foto vere, orari, servizi e risposte alle domande frequenti.
