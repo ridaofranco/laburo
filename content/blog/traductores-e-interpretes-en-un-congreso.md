@@ -17,22 +17,24 @@ faqs:
   - q: "¿Qué le tengo que mandar al intérprete antes del congreso?"
     a: "El programa con horarios, las presentaciones de los oradores, los textos que se van a leer, una lista de nombres propios, siglas y términos técnicos, y cualquier material previo del tema. AIIC establece que los documentos de trabajo y los textos que se leen en la conferencia se envíen por adelantado. Cuanto antes llegue, mejor se prepara."
   - q: "¿La cabina de interpretación la trae el intérprete?"
-    a: "En general no: la cabina, la consola, los receptores y los auriculares para el público son equipamiento técnico que se contrata a un proveedor aparte. Conviene pedirlo junto con el sonido del salón y coordinar entre ambos que la señal llegue limpia a la cabina."
+    a: "En general no la trae: la cabina, la consola, los receptores y los auriculares para el público son equipamiento técnico que se contrata a un proveedor aparte. Conviene pedirlo junto con el sonido del salón y coordinar entre ambos que la señal llegue limpia a la cabina."
   - q: "¿Cómo encuentro traductores o intérpretes en LABURO?"
     a: "Creás la cuenta gratis de productora y cargás el congreso con el rol Traductor/a / intérprete. Publicás la búsqueda, se postulan los intérpretes del pool y elegís a la persona; recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para ese evento."
 ---
 
-Un congreso con invitados de afuera necesita resolver el idioma en varios lugares a la vez: el escenario, los materiales impresos, la mesa de acreditación y la delegación que llega al aeropuerto. Cada uno pide un perfil distinto, y el error más común es contratar «un traductor» para cubrir todo. Esta nota es para quien organiza: qué perfil pedir, cuántos hacen falta y qué tenés que preparar vos para que el trabajo salga bien.
+## ¿Cuántos intérpretes necesito para un congreso?
+
+Para interpretación simultánea hacen falta, como regla general, al menos dos intérpretes por idioma y por cabina, según las normas de AIIC, y más si la jornada es larga o el tema es técnico. Además conviene separar los cuatro trabajos que suelen confundirse en un congreso con invitados de afuera: la traducción escrita, la interpretación simultánea, la consecutiva y el acompañamiento bilingüe de delegaciones. Esta nota es para quien organiza.
 
 ## Cuatro trabajos que se confunden
 
 ### Traducción escrita
 
-Es el trabajo sobre textos: el programa, las presentaciones, los folletos, la señalética, los certificados, los contenidos de la web del evento. Se hace antes (o después, si hay actas o materiales finales) y no necesita estar en el salón. El traductor necesita plazos: un programa que llega la noche anterior se traduce apurado y se nota.
+Es el trabajo sobre textos: el programa, las presentaciones, los folletos, la señalética, los certificados, los contenidos de la web del evento. Se hace antes (o después, si hay actas o materiales finales) y no necesita estar en el salón. El traductor necesita tiempo, y un programa que llega la noche anterior sale traducido apurado.
 
 ### Interpretación simultánea
 
-El intérprete trabaja desde una cabina mientras el orador habla, y el público escucha la versión en su idioma por auriculares. Es la opción para plenarios, paneles y cualquier sesión donde no se puede frenar el ritmo. Necesita cabina, equipos de transmisión y receptores para el público: no se improvisa con un micrófono de mano.
+El intérprete trabaja desde una cabina mientras el orador habla, y el público escucha la versión en su idioma por auriculares. Es la opción para plenarios, paneles y cualquier sesión donde no se puede frenar el ritmo. Necesita cabina, equipos de transmisión y receptores para el público.
 
 ### Interpretación consecutiva
 
@@ -40,7 +42,7 @@ El orador habla un tramo, hace una pausa, y el intérprete lo repite en el otro 
 
 ### Acompañamiento bilingüe de delegaciones
 
-Es el perfil que acompaña a un grupo de visitantes: los recibe, los guía por el predio, resuelve consultas prácticas y hace de puente en charlas informales. No es interpretación de conferencia y no reemplaza a la cabina. Muchas veces lo cubre un perfil de recepción con buen idioma, como los que se describen en [hostess y recepción en eventos corporativos](/blog/hostess-y-recepcion-en-eventos-corporativos).
+Es el perfil que acompaña a un grupo de visitantes: los recibe, los guía por el predio, resuelve consultas prácticas y hace de puente en charlas informales. Es un trabajo distinto de la interpretación de conferencia y no reemplaza a la cabina. Muchas veces lo cubre un perfil de recepción con buen idioma, como los que se describen en [hostess y recepción en eventos corporativos](/blog/hostess-y-recepcion-en-eventos-corporativos).
 
 ## Por qué la simultánea se trabaja en pareja
 
@@ -50,7 +52,7 @@ Esas mismas normas dicen que el número tiene que subir cuando la jornada es lar
 
 Para tu planificación, eso significa:
 
-- **Contá parejas, no personas sueltas.** Una cabina por idioma de destino, con su equipo de intérpretes.
+- **Contá parejas de intérpretes.** Una cabina por idioma de destino, con su equipo de intérpretes.
 - **Si hay sesiones en paralelo,** cada sala con simultánea necesita su propia cabina y su propio equipo.
 - **Consultá al intérprete** cuántos colegas necesita según la duración y el tema. Es quien mejor sabe dimensionar su equipo.
 
@@ -69,7 +71,7 @@ Y lo que conviene preguntarle a quien contratás: con qué combinación de idiom
 
 ## La cabina es otro proveedor
 
-Los intérpretes ponen el oficio; el equipamiento lo pone un proveedor técnico. Eso incluye las cabinas, las consolas de los intérpretes, el sistema de transmisión y los receptores y auriculares para el público. Las normas de AIIC también piden buenas condiciones de sonido, visibilidad y comodidad, y visión directa del orador y de la sala.
+El equipamiento de interpretación lo pone un proveedor técnico, aparte de los intérpretes. Eso incluye las cabinas, las consolas de los intérpretes, el sistema de transmisión y los receptores y auriculares para el público. Las normas de AIIC también piden buenas condiciones de sonido, visibilidad y comodidad, y visión directa del orador y de la sala.
 
 Algunas cosas para coordinar:
 
@@ -82,9 +84,9 @@ En [servicios de LABURO](/servicios) podés buscar proveedores de sonido y técn
 ## Errores comunes
 
 - **Contratar un solo intérprete para una jornada de simultánea.** Va contra las normas profesionales y la calidad cae a medida que pasan las horas.
-- **Mandar el material a último momento.** El intérprete prepara el vocabulario antes, no en la cabina.
-- **Pedirle a un traductor escrito que interprete en vivo,** o al revés. Son oficios distintos.
-- **Usar consecutiva en un plenario largo.** Duplica los tiempos y desarma el programa.
+- **Mandar el material a último momento**, cuando el intérprete necesita preparar el vocabulario antes.
+- **Pedirle a un traductor escrito que interprete en vivo,** o al revés, porque son oficios distintos.
+- **Usar consecutiva en un plenario largo**, que duplica los tiempos y corre todo el programa.
 - **Olvidarse de los receptores** en el presupuesto o en la logística de entrega y devolución.
 - **No avisar cambios de orador o de horario** a la cabina. El intérprete necesita saber quién habla y de qué.
 
@@ -98,9 +100,9 @@ En LABURO, Traductor/a / intérprete es uno de los roles del catálogo, dentro d
 
 Si estás armando todo el equipo de un congreso o una jornada de empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
 
-## Registrá tu productora
+## Para empezar
 
-Para buscar y convocar intérpretes, traductores y el resto del staff, [registrá tu productora en LABURO](/registrar-productora): es gratis.
+Para publicar la búsqueda de intérpretes, traductores y el resto del staff, [registrá tu productora en LABURO](/registrar-productora): es gratis.
 
 ## Fuentes
 
