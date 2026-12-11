@@ -11,7 +11,7 @@ order: 24
 lang: fr
 faqs:
   - q: "Que fait un coordinateur du personnel sur un événement ?"
-    a: "Il s'assure que tous les postes sont couverts et fonctionnent : il confirme qui vient, fait le briefing, établit le planning des vacations et des pauses, contrôle qui est arrivé, gère les absences et fait le lien entre l'équipe et la production. Il ne fait pas le travail de chaque poste, il regarde l'équipe entière."
+    a: "Il s'assure que tous les postes sont couverts et fonctionnent : il confirme qui vient, fait le briefing, établit le planning des vacations et des pauses, contrôle qui est arrivé, gère les absences et fait le lien entre l'équipe et la production. Il ne tient pas de poste lui-même et suit l'équipe entière."
   - q: "Quand ai-je besoin d'un coordinateur du personnel ?"
     a: "Quand ni vous ni votre producteur ne pourrez suivre l'équipe pendant l'événement : parce que vous devez vous occuper du client ou de la scène, parce qu'il y a plusieurs secteurs ou vacations, ou parce que l'équipe est nouvelle pour vous. Si, à un moment de l'événement, personne ne pouvait répondre à « qui est à la porte en ce moment ? », il vous faut quelqu'un à ce poste."
   - q: "Combien de personnes un coordinateur peut-il gérer ?"
@@ -19,28 +19,32 @@ faqs:
   - q: "Quelle différence entre coordinateur et référent de secteur ?"
     a: "Le référent est responsable d'un seul secteur (un bar, une porte, un groupe d'animatrices) et travaille à l'intérieur. Le coordinateur est au-dessus des référents, regarde tout l'événement et parle avec la production. Dans les petites équipes, le coordinateur est le seul échelon ; dans les grandes, la chaîne a les deux."
   - q: "Y a-t-il des coordinateurs sur LABURO ?"
-    a: "Oui. Le catalogue de postes comprend coordinateur logistique, coordinateur des invités et coordinateur des bénévoles, ainsi que chargé de production terrain et régisseur plateau. Vous les ajoutez à l'effectif de votre événement et vous publiez la recherche pour que postulent les personnes du vivier qui font ce travail. Chaque personne reçoit l'offre avec la rémunération, l'horaire et les conditions, comme pour n'importe quel autre poste."
+    a: "Oui. Le catalogue de postes comprend coordinateur logistique, coordinateur des invités et coordinateur des bénévoles, ainsi que chargé de production terrain et régisseur plateau. Vous les ajoutez à l'effectif de votre événement et vous publiez la recherche pour que postulent les personnes du vivier qui font ce travail. Vous choisissez qui engager, et la personne retenue reçoit l'offre avec la rémunération, l'horaire et les conditions, comme pour n'importe quel autre poste."
 ---
 
-Il arrive un moment où l'événement ne tient plus dans votre tête. Vous êtes avec le client, on vous appelle de la scène, il manque de la glace à un bar et quelqu'un de la porte vous demande s'il peut aller manger. Si tout passe par vous, l'équipe se retrouve sans responsable au moment où elle en a le plus besoin. C'est pour cela qu'existe le coordinateur ou la coordinatrice du personnel. Ce guide explique ce qu'il fait, les signes que votre événement en a besoin et comment organiser la chaîne de commandement pour que ça fonctionne.
+## Quand faut-il un coordinateur du personnel ?
+
+Il en faut un quand ni vous ni votre producteur ne pourrez suivre l'équipe pendant l'événement : parce que vous serez avec le client ou à la scène, parce qu'il y a plusieurs secteurs ou des vacations qui se croisent, ou parce que l'équipe ne vous connaît pas. Le coordinateur confirme qui vient, fait le briefing, tient le planning des pauses, gère les absences et sert de lien entre l'équipe et la production.
+
+Pendant l'événement, vous pouvez être avec le client au moment où il manque de la glace à un bar et où quelqu'un de la porte demande s'il peut aller manger. Si tout passe par vous, l'équipe n'a personne à qui s'adresser. Ce guide explique ce qu'il fait, les signes que votre événement en a besoin et comment organiser la chaîne de commandement pour que ça fonctionne.
 
 ## Ce que fait un coordinateur du personnel
 
-Le coordinateur ne tient pas un poste : il veille à ce que **tous** les postes soient couverts et fonctionnent.
+Le coordinateur ne tient pas de poste lui-même. Il veille à ce que **tous** les postes soient couverts et fonctionnent.
 
 - **Il confirme la convocation.** Il sait qui vient, à quelle heure et à quel poste, et le revérifie la veille.
 - **Il fait le briefing.** Avant l'ouverture, il réunit l'équipe et explique de quel événement il s'agit, ce que fait chacun, qui consulter et ce qu'on ne fait pas.
 - **Il établit le planning des vacations et des pauses.** Qui est à chaque poste, quand il va manger et qui le remplace.
 - **Il contrôle qui est arrivé** et qui est à son poste pendant tout l'événement.
 - **Il gère les absences.** Il réorganise le planning et prévient la production s'il faut un remplaçant.
-- **Il filtre les questions.** L'équipe s'adresse à lui, pas à vous. Il règle ce qu'il peut et vous remonte le reste.
+- **Il filtre les questions.** L'équipe s'adresse à lui plutôt qu'à vous. Il règle ce qu'il peut et vous remonte le reste.
 - **Il clôt la journée.** Restitution du matériel et des badges, personne qui part sans prévenir, et un compte rendu court pour la production.
 
 Si vous voulez le détail du poste vu par celui qui l'occupe, il est dans [devenir coordinateur d'équipe dans l'événementiel](/fr/blog/devenir-coordinateur-equipe-evenementiel).
 
 ## Les signes que votre événement en a besoin
 
-Il n'y a pas de nombre de personnes à partir duquel il devient obligatoire. Mais il y a des signes clairs :
+Il n'y a pas de nombre de personnes à partir duquel il devient obligatoire, mais certains signes ne trompent pas :
 
 1. **Vous serez occupé ailleurs.** Si votre place pendant l'événement est avec le client, sur scène ou à la technique, personne ne surveille l'équipe.
 2. **Il y a plusieurs secteurs séparés.** Porte, bar, salle, vestiaire, coulisses. Si vous ne les voyez pas tous depuis un même endroit, quelqu'un doit les parcourir.
@@ -60,15 +64,15 @@ La chaîne doit être courte et connue de tous. Un schéma qui convient à la pl
 - **Les référents de secteur,** quand l'événement est grand ou a des secteurs séparés : quelqu'un de l'équipe qui prend en charge un bar, une porte ou un groupe, et rend compte au coordinateur.
 - **Le reste de l'équipe :** chaque personne sait qui est son référent ou, s'il n'y en a pas, qui est le coordinateur.
 
-Trois règles pour que la chaîne fonctionne :
+Pour que la chaîne fonctionne, il faut respecter trois choses :
 
 1. **Chaque personne a un seul responsable pendant l'événement.** Si la production donne des ordres directement au bar pendant que le coordinateur dit autre chose, l'équipe ne sait plus qui écouter.
 2. **Tout le monde sait qui est qui.** On le dit au briefing et on le répète : « pour toute question, voyez-la ; si vous ne la trouvez pas, voyez-le ».
-3. **Le coordinateur doit pouvoir joindre chaque référent en quelques minutes.** S'il n'y arrive pas, il faut ajouter des référents, pas courir plus vite.
+3. **Le coordinateur doit pouvoir joindre chaque référent en quelques minutes.** S'il n'y arrive pas, il faut ajouter des référents.
 
 ## Ce qu'il faut transmettre au coordinateur
 
-Un coordinateur sans information n'est qu'un membre de l'équipe de plus. Avant l'événement, transmettez-lui :
+Le coordinateur a besoin de la même information que vous. Avant l'événement, transmettez-lui :
 
 - **L'effectif par poste et par horaire**, avec les noms et les contacts.
 - **Le plan du lieu** avec les secteurs, la réserve, les toilettes et les sorties.
@@ -79,10 +83,10 @@ Un coordinateur sans information n'est qu'un membre de l'équipe de plus. Avant 
 
 ## Erreurs fréquentes
 
-- **Nommer coordinateur celui qui tient le mieux le bar.** Être bon à un poste n'est pas la même chose que superviser une équipe. Si vous le sortez du bar, vous perdez votre meilleur barman.
-- **Un coordinateur qui finit par tenir un poste.** Donner un coup de main un moment, d'accord ; y rester, non.
+- **Nommer coordinateur celui qui tient le mieux le bar.** Superviser une équipe demande d'autres qualités que bien tenir un poste, et en le sortant du bar vous perdez votre meilleur barman.
+- **Un coordinateur qui finit par tenir un poste.** Il peut donner un coup de main un moment, mais s'il y reste, plus personne ne suit l'équipe.
 - **Court-circuiter le coordinateur.** Si vous donnez des consignes directement à l'équipe, vous lui retirez son autorité devant tout le monde.
-- **Ne pas lui demander de compte rendu de clôture.** C'est la meilleure information dont vous disposerez pour le prochain événement et pour [évaluer le personnel après l'événement](/fr/blog/evaluer-personnel-apres-evenement).
+- **Ne pas lui demander de compte rendu de clôture.** Ce compte rendu vous servira pour le prochain événement et pour [évaluer le personnel après l'événement](/fr/blog/evaluer-personnel-apres-evenement).
 
 ## Comment on le couvre sur LABURO
 

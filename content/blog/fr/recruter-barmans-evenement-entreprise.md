@@ -11,9 +11,9 @@ order: 13
 lang: fr
 faqs:
   - q: "Quel profil de barman pour un événement d'entreprise ?"
-    a: "Quelqu'un qui a l'expérience des bars d'événement, pas seulement d'un bar ou d'un restaurant, parce que le rythme du pic et l'installation dans un lieu inconnu sont autre chose. Sur un événement d'entreprise, le contact compte beaucoup : le barman est l'une des rares personnes de l'équipe à échanger avec chaque invité. Si la carte comporte des cocktails, demandez que cette expérience figure dans le profil."
+    a: "Quelqu'un qui a l'expérience des bars d'événement en plus d'un bar ou d'un restaurant, parce que le rythme du pic et l'installation dans un lieu inconnu demandent une autre habitude. Sur un événement d'entreprise, le contact compte beaucoup : le barman est l'une des rares personnes de l'équipe à échanger avec chaque invité. Si la carte comporte des cocktails, demandez que cette expérience figure dans le profil."
   - q: "Combien de barmans faut-il pour mon événement ?"
-    a: "On calcule selon la cadence, pas selon les invités. Vous estimez combien de consommations il faut servir pendant l'heure la plus chargée et vous divisez par ce qu'un poste de bar sert en une heure avec votre carte. Le résultat donne les postes simultanés ; ajoutez ensuite des commis de bar et des relèves si l'événement est long."
+    a: "On calcule à partir de la cadence. Vous estimez combien de consommations il faut servir pendant l'heure la plus chargée et vous divisez par ce qu'un poste de bar sert en une heure avec votre carte. Le résultat donne les postes simultanés ; ajoutez ensuite des commis de bar et des relèves si l'événement est long."
   - q: "Les barmans ont-ils besoin d'un carnet de manipulateur d'aliments ?"
     a: "En Argentine, selon l'article 21 du Code alimentaire argentin, toute personne qui est ou peut être en contact avec des aliments en a besoin, et au bar on manipule glace, fruits et boissons. Le carnet dure trois ans et vaut dans tout le pays. Il est conseillé de le demander en cours de validité au moment de convoquer. Ailleurs, les exigences d'hygiène dépendent de votre pays."
   - q: "Que convenir avec les barmans avant l'événement ?"
@@ -22,11 +22,15 @@ faqs:
     a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement et déclarez l'effectif par poste, par exemple barmans et commis de bar séparément. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone."
 ---
 
-Sur un événement d'entreprise, le bar est l'endroit où les invités font la queue sans que personne ne le leur ait demandé. S'il coince, c'est la première chose dont on parle. Ce guide s'adresse à ceux qui recrutent (producteurs, agences, services marketing ou ressources humaines) : quel profil demander, comment calculer le nombre de bars et de barmans, quoi demander avant et ce que chaque partie doit fournir.
+## Comment recruter des barmans pour un événement d'entreprise ?
 
-## D'abord : barmans en direct ou bar sous-traité ?
+On calcule d'abord le nombre de postes de bar : les consommations attendues à l'heure la plus chargée, divisées par ce qu'un poste sert en une heure avec votre carte. On recrute ensuite séparément des barmans qui ont l'expérience des bars d'événement et des commis de bar, et on écrit dans l'offre les horaires, la tenue, la carte et qui fournit les boissons, la glace et le matériel.
 
-Il y a deux voies, et mieux vaut choisir avant de chercher du monde :
+Sur un événement d'entreprise, une file au bar se remarque vite et les invités en parlent. Ce guide s'adresse à ceux qui recrutent (producteurs, agences, services marketing ou ressources humaines) : quel profil demander, comment calculer le nombre de bars et de barmans, quoi demander avant et ce que chaque partie doit fournir.
+
+## Barmans recrutés par vous ou bar sous-traité
+
+Il y a deux façons de faire, et mieux vaut choisir avant de chercher du monde :
 
 - **Bar sous-traité :** un prestataire arrive avec le bar, les boissons, la verrerie et sa propre équipe. Vous définissez la carte et les horaires.
 - **Barmans recrutés par vous :** vous gérez les boissons, la glace et l'équipement (ou la salle, ou le traiteur), et vous recrutez les personnes qui servent.
@@ -35,10 +39,10 @@ Les deux fonctionnent si l'on écrit qui fournit quoi. Si vous passez par un pre
 
 ## Quel profil demander
 
-Ne demandez pas « du personnel de bar ». Demandez des postes séparés :
+Plutôt que « du personnel de bar », demandez des postes séparés :
 
-- **Barman :** prépare et sert. Regardez dans le profil dans quel type de bar il a travaillé : volume, cocktails, événements de masse. Un barman de bar à cocktails d'auteur et un barman de soirée à 800 personnes font des métiers différents.
-- **Commis de bar :** réassortit, coupe, apporte la glace, lave et range pour que le barman ne quitte pas son poste. C'est le poste qu'on oublie le plus et celui qui tient le rythme.
+- **Barman :** prépare et sert. Regardez dans le profil dans quel type de bar il a travaillé : volume, cocktails, événements de masse. Un barman de bar à cocktails et un barman de soirée à 800 personnes n'ont pas les mêmes réflexes.
+- **Commis de bar :** réassortit, coupe, apporte la glace, lave et range pour que le barman ne quitte pas son poste. C'est le poste qu'on oublie le plus souvent, et c'est lui qui permet au bar de garder son rythme.
 
 Pour un événement d'entreprise, en plus :
 
@@ -50,7 +54,7 @@ D'autres critères généraux sont dans [ce qu'il faut regarder avant de recrute
 
 ## Combien de bars et de barmans : le calcul par cadence
 
-Il n'existe pas de nombre de barmans pour cent invités valable pour tous les événements. Cela dépend de la carte, du format et du nombre de personnes qui arrivent au bar en même temps. Ce qui existe, c'est une façon de le calculer :
+Il n'existe pas de nombre de barmans pour cent invités valable pour tous les événements. Cela dépend de la carte, du format et du nombre de personnes qui arrivent au bar en même temps, et le calcul se fait ainsi :
 
 1. **Trouvez le pic.** Sur un événement d'entreprise, il se situe souvent à l'ouverture de la réception, après les discours d'accueil ou à la fin de la partie officielle. Estimez combien d'invités seront présents à ce moment-là.
 2. **Estimez les consommations par heure au pic.** Combien chaque invité commande dans cette heure, selon le type d'événement et la carte. C'est votre estimation, et elle s'affine avec vos propres événements.
@@ -72,7 +76,7 @@ La carte est la variable qui pèse le plus. La simplifier (peu de cocktails, cer
 
 ## Ce que chaque partie doit fournir
 
-Écrivez-le dans l'offre, point par point. La répartition habituelle est la suivante, mais seul compte ce que vous convenez :
+Écrivez-le dans l'offre, point par point. La répartition habituelle est la suivante, et c'est ce que vous écrivez qui fait foi :
 
 | Élément | Qui le fournit (à définir) |
 |---|---|
@@ -88,11 +92,11 @@ Une règle à écrire dans le brief : en Argentine, la loi 24.788 interdit dans 
 
 ## Erreurs fréquentes
 
-- **Calculer d'après les invités et non d'après le pic.** Cinq cents invités répartis sur quatre heures, ce n'est pas cinq cents dans la première demi-heure.
-- **Ne pas recruter de commis de bar.** Le barman part chercher de la glace et le bar cesse de servir au pire moment.
+- **Calculer d'après le total des invités.** Cinq cents invités répartis sur quatre heures demandent beaucoup moins de postes que cinq cents dans la première demi-heure.
+- **Ne pas recruter de commis de bar.** Le barman part chercher de la glace et le bar s'arrête au moment le plus chargé.
 - **Une carte de cocktails avec un effectif de service bière.** La carte définit la cadence ; si la carte change, on refait le calcul.
 - **Convoquer à l'heure d'ouverture.** Sans temps d'installation, le premier invité attend qu'on coupe les fruits.
-- **Ne pas garder de marge.** Au bar, une absence se voit immédiatement. Si cela vous arrive, lisez [que faire en cas d'absence le jour de l'événement](/fr/blog/absence-personnel-jour-evenement).
+- **Ne pas garder de marge.** Au bar, une absence se remarque tout de suite. Si cela vous arrive, lisez [que faire en cas d'absence le jour de l'événement](/fr/blog/absence-personnel-jour-evenement).
 
 ## Comment faire sur LABURO
 
@@ -100,8 +104,8 @@ Sur LABURO, barman et commis de bar sont des postes distincts dans la famille ba
 
 1. **Vous créez gratuitement votre compte producteur.**
 2. **Vous enregistrez l'événement et déclarez l'effectif par poste :** combien de barmans et combien de commis de bar. Le tableau de bord montre combien de places sont couvertes et combien manquent.
-3. **Vous publiez la recherche pour le bar** et les personnes d'un vivier de plus de 1 200 fiches postulent ; si vous préférez en parler avec nous, écrivez-nous par WhatsApp ou par le formulaire du site.
-4. **Chaque personne reçoit l'offre avec la rémunération, les horaires et ce qu'elle doit apporter.** Elle l'accepte en un clic depuis son téléphone.
+3. **Vous publiez la recherche pour le bar**, les personnes d'un vivier de plus de 1 200 fiches postulent et vous choisissez qui engager ; si vous préférez en parler avec nous, écrivez-nous par WhatsApp ou par le formulaire du site.
+4. **Chaque personne retenue reçoit l'offre avec la rémunération, les horaires et ce qu'elle doit apporter.** Elle l'accepte en un clic depuis son téléphone.
 
 ## Sources
 
