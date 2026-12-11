@@ -1,7 +1,7 @@
 ---
 title: "Comment constituer le personnel d'un événement et quels postes prévoir"
 seoTitle: "Postes du personnel événementiel : la liste | LABURO"
-description: "Les familles de postes dont un événement a besoin, comment calculer le personnel par point de service et par rotation, et les postes oubliés dans le budget."
+description: "Les familles de postes dont un événement a besoin, comment calculer le personnel par point de service et par rotation, et les postes oubliés."
 slug: "postes-du-personnel-evenementiel"
 traduccionDe: "como-armar-staff-evento-roles"
 kicker: "Guide"
@@ -96,4 +96,4 @@ Cette répartition des postes ne sort pas d'un manuel. C'est la façon dont [SOM
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20postes%20du%20personnel%20%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20postes%20du%20personnel%20%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

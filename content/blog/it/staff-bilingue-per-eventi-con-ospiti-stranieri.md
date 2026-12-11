@@ -1,7 +1,7 @@
 ---
 title: "Staff bilingue per un evento con ospiti stranieri: quali ruoli e come chiederlo"
 seoTitle: "Staff Bilingue per Eventi con Ospiti Stranieri | LABURO"
-description: "Quali ruoli dello staff devono parlare un'altra lingua quando arrivano ospiti dall'estero, che livello chiedere, come verificarlo e come formare la squadra."
+description: "Quali ruoli dello staff devono parlare un'altra lingua quando arrivano ospiti dall'estero, che livello chiedere, come verificarlo e la squadra."
 slug: "staff-bilingue-per-eventi-con-ospiti-stranieri"
 traduccionDe: "staff-bilingue-para-un-evento-con-extranjeros"
 kicker: "Guida"
@@ -56,4 +56,4 @@ Lo staff bilingue accoglie, orienta e risolve quello che succede sul momento. Se
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e location per eventi creata da SOMOS DER a Buenos Aires. Ogni ricerca di staff ha un campo per gli altri requisiti in cui indichi la lingua e cosa deve saper fare la persona in quella lingua, e si candidano le persone del bacino, che conta più di 1.100 candidati. L'app è in spagnolo: raccontaci data, luogo e ruoli che ti servono e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20bilingue%20per%20eventi%20e%20vorrei%20parlare%20del%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20bilingue%20per%20eventi%20e%20vorrei%20parlare%20del%20mio%20evento%20in%20Argentina.).

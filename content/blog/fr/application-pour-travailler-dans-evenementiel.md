@@ -1,7 +1,7 @@
 ---
 title: "Application pour travailler dans l'événementiel : quoi vérifier avant de donner vos données"
 seoTitle: "Appli pour travailler dans l'événementiel | LABURO"
-description: "Avant de confier votre pièce d'identité et votre téléphone à une appli ou un groupe de l'événementiel : qui est derrière, ce qu'on demande, si c'est payant."
+description: "Avant de confier votre pièce d'identité et votre téléphone à une appli de l'événementiel : qui est derrière, ce qu'on demande et si c'est payant."
 slug: "application-pour-travailler-dans-evenementiel"
 traduccionDe: "app-para-trabajar-en-eventos-que-mirar"
 kicker: "Guide"
@@ -90,4 +90,4 @@ Si vous avez décidé où vous inscrire, la suite consiste à soigner votre prof
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20applications%20pour%20travailler%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20applications%20pour%20travailler%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

@@ -1,7 +1,7 @@
 ---
 title: "Quanto far pagare l'affitto della tua sala eventi: un metodo per costruire la tariffa"
 seoTitle: "Quanto Far Pagare l'Affitto della Sala Eventi | LABURO"
-description: "Come fare la tariffa della tua sala o quinta: a evento, a ora o a persona, cosa include, stagione, giorno della settimana, ore extra, acconto e costi fissi."
+description: "Come fare la tariffa della tua sala o quinta: a evento, a ora o a persona, cosa include, stagione, giorno della settimana, ore extra e costi fissi."
 slug: "quanto-far-pagare-affitto-sala-eventi"
 traduccionDe: "cuanto-cobrar-el-alquiler-de-tu-salon-de-eventos"
 kicker: "Guida"
@@ -127,4 +127,4 @@ Per sapere quanti eventi al mese servono alla tua sala per coprire i costi fissi
 
 ## Hai una sala per eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Pubblicare la sala è gratis: inserisci il numero massimo di persone, la zona, per cosa si affitta e cosa ha, e le richieste ti arrivano per email. Opera in Argentina e l'app è in spagnolo: se hai una sala lì, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20quanto%20far%20pagare%20l'affitto%20di%20una%20sala%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua sala è in Argentina, puoi [pubblicarla su LABURO](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20quanto%20far%20pagare%20l'affitto%20di%20una%20sala%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.) e ti aiutiamo a creare la scheda.

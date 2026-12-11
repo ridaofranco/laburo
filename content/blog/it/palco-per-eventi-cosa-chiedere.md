@@ -1,7 +1,7 @@
 ---
 title: "Palco o pedana per un evento: cosa chiedere al fornitore"
 seoTitle: "Noleggio Palco per Eventi: Cosa Chiedere | LABURO"
-description: "Cosa dire al fornitore di palco o pedana: misure, altezza, accessi, parapetti, copertura, terreno e montaggio. Come chiedere preventivi e confrontarli bene."
+description: "Cosa dire al fornitore di palco o pedana: misure, altezza, accessi, parapetti, copertura, terreno e montaggio."
 slug: "palco-per-eventi-cosa-chiedere"
 traduccionDe: "escenario-o-tarima-para-un-evento-que-pedir"
 kicker: "Guida"
@@ -91,4 +91,4 @@ Se sul palco va uno schermo, aggiungi quello che racconta la guida sul [ledwall 
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e location per eventi creata da SOMOS DER a Buenos Aires. Nell'elenco puoi filtrare i fornitori per la categoria palchi e strutture e chiedere un preventivo a ciascuno. Per lo staff pubblichi la ricerca e si candidano le persone del bacino, che conta più di 1.100 candidati. Raccontaci data, luogo e cosa ti serve e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20palco%20per%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20palco%20per%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

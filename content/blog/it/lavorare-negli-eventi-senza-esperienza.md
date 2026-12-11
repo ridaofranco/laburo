@@ -1,7 +1,7 @@
 ---
 title: "Come trovare il primo lavoro negli eventi senza esperienza"
 seoTitle: "Lavorare negli Eventi senza Esperienza | LABURO"
-description: "Quali lavori negli eventi si trovano senza esperienza, cosa scrivere nel profilo, come costruire referenze da zero e come affrontare il primo giorno sul posto."
+description: "Quali lavori negli eventi si trovano senza esperienza, cosa scrivere nel profilo, come costruire referenze da zero e come affrontare il primo giorno."
 slug: "lavorare-negli-eventi-senza-esperienza"
 traduccionDe: "trabajar-en-eventos-sin-experiencia"
 kicker: "Guida"
@@ -17,7 +17,7 @@ faqs:
   - q: "Come trovo referenze per il mio primo lavoro negli eventi?"
     a: "Valgono le referenze di lavori fuori dal settore, se c'entrano con quello che farai: il responsabile di un bar, un capo magazziniere, un negozio con servizio al pubblico. Chiedi il permesso a quella persona prima di dare il suo contatto. Dopo il primo evento, la referenza più forte è il tuo storico: essere arrivato puntuale e aver finito il turno."
   - q: "Creare un profilo mi garantisce lavoro?"
-    a: "No. Il profilo ti inserisce nel bacino da cui si costruiscono le squadre degli eventi, per ruolo, zona ed esperienza. Quando un evento ha bisogno del tuo ruolo nella tua zona, può arrivarti una proposta con ruolo, data, orari e compenso, e decidi tu se accettare. Non c'è un numero di eventi garantito."
+    a: "No. Il profilo ti inserisce nel bacino da cui si costruiscono le squadre degli eventi, per ruolo, zona ed esperienza. Quando un'azienda pubblica una ricerca per il tuo ruolo nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con ruolo, data, orari e compenso, e decidi tu se accettare. Non c'è un numero di eventi garantito."
   - q: "Quando vengo pagato per il primo evento?"
     a: "Lo decide chi ti ingaggia, e deve essere chiaro prima di accettare. L'importo deve essere scritto nella proposta; data e modalità di pagamento chiedile prima di dire sì, non dopo l'evento."
 ---
@@ -93,4 +93,4 @@ Se vuoi vedere l'altro lato, leggi [i ruoli dello staff per eventi](/it/blog/ruo
 
 ## Cerchi lavoro negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20negli%20eventi%20senza%20esperienza%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20negli%20eventi%20senza%20esperienza%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

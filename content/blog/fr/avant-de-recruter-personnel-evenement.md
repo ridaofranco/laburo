@@ -1,7 +1,7 @@
 ---
 title: "Ce qu'il faut vérifier avant de recruter du personnel pour un événement"
 seoTitle: "Avant de recruter du personnel événementiel | LABURO"
-description: "Les six points à vérifier avant de confirmer du personnel ponctuel, et ce qui tourne mal en pratique quand tout se règle par une chaîne WhatsApp et un tableur."
+description: "Les six points à vérifier avant de confirmer du personnel ponctuel, et ce qui tourne mal quand tout se règle par WhatsApp et un tableur."
 slug: "avant-de-recruter-personnel-evenement"
 traduccionDe: "que-mirar-antes-de-contratar-personal-evento"
 kicker: "Guide"
@@ -85,4 +85,4 @@ Ce filtre est celui qu'applique [SOMOS DER](https://somosder.com/fr/) avant de c
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO compte plus de 1 200 fiches réelles avec expérience et CV, et la recherche est publiée : les personnes du vivier de votre zone postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit une offre avec rémunération, dates et horaires qu'elle accepte en un clic. Dites-nous ce dont votre événement a besoin : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20ce%20qu'il%20faut%20v%C3%A9rifier%20avant%20de%20recruter%20du%20personnel%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20ce%20qu'il%20faut%20v%C3%A9rifier%20avant%20de%20recruter%20du%20personnel%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

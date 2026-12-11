@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come sommelier negli eventi: cosa fai e cosa ti chiedono"
 seoTitle: "Lavorare come Sommelier negli Eventi | LABURO"
-description: "Cosa fa un sommelier in un evento (abbinamenti, servizio, degustazione), cosa cambia rispetto al ristorante, cosa dice la Legge 24.788 e come fare il profilo."
+description: "Cosa fa un sommelier in un evento (abbinamenti, servizio, degustazione), cosa cambia rispetto al ristorante, cosa dice la Legge 24.788 e il profilo."
 slug: "lavorare-come-sommelier-negli-eventi"
 traduccionDe: "trabajar-de-sommelier-en-eventos"
 kicker: "Guida"
@@ -97,4 +97,4 @@ Quando un'azienda pubblica una ricerca per un sommelier nella tua zona, ti candi
 
 ## Vuoi lavorare come sommelier negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20sommelier%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20sommelier%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

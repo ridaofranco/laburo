@@ -108,4 +108,4 @@ Se il prossimo passo è definire i ruoli, leggi [i ruoli dello staff per eventi]
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo e ruoli che ti servono e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20quanto%20staff%20serve%20per%20un%20evento%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20quanto%20staff%20serve%20per%20un%20evento%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

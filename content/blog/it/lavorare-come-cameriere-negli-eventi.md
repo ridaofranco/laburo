@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come cameriere negli eventi: cosa cambia e cosa ti chiedono"
 seoTitle: "Lavorare come Cameriere negli Eventi | LABURO"
-description: "Com'è lavorare come cameriere negli eventi: servizio a portate, piatti impiattati, banchetto e cocktail con vassoio, cosa ti chiedono e come fare il profilo."
+description: "Lavorare come cameriere negli eventi: servizio a portate, piatti impiattati, banchetto e cocktail con vassoio, cosa ti chiedono e il profilo."
 slug: "lavorare-come-cameriere-negli-eventi"
 traduccionDe: "trabajar-de-mozo-en-eventos"
 kicker: "Guida"
@@ -84,7 +84,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 3. **Completi la tua disponibilità.** Nel profilo puoi segnare se sei disponibile nel fine settimana, se puoi viaggiare e se hai un mezzo tuo.
 4. **Racconta la tua esperienza concreta.** Quali formati hai fatto (a portate, banchetto, cocktail), in che tipo di eventi e se hai il carnet. In [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi) ci sono esempi.
 
-La squadra si forma per ruolo e zona con persone di un bacino di oltre 1.200 candidati. Quando ti scelgono, ti arriva un'offerta con la paga e gli orari, e la accetti dal telefono.
+Le aziende pubblicano le loro ricerche per ruolo e zona e le persone del pool, che conta oltre 1.200 candidati, si candidano. Se l'azienda ti sceglie, ti arriva un'offerta con la paga e gli orari, e la accetti dal telefono.
 
 Perché ti richiamino, quello che pesa di più è mantenere la parola: arrivare, fare bene il servizio e restare fino alla chiusura. Le case di produzione possono salvarti come preferito per la volta successiva. Altre idee in [come farsi chiamare spesso per gli eventi](/it/blog/farsi-chiamare-spesso-per-eventi).
 
@@ -96,4 +96,4 @@ Se sei tu a ingaggiare e cerchi camerieri, LABURO ti aiuta anche dall'altra part
 
 ## Vuoi lavorare come cameriere negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20cameriere%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20cameriere%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

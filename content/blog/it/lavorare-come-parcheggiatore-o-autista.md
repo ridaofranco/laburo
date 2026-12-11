@@ -19,7 +19,7 @@ faqs:
   - q: "Posso bere un po' di alcol se lavoro come valet o autista in un evento?"
     a: "No. In Argentina la Legge 24.449, con il testo della Legge 27.714, vieta di guidare qualsiasi veicolo con un tasso alcolemico superiore a zero. In un evento questo significa zero alcol per tutto il turno, anche se c'è open bar e anche se sposti auto solo all'interno dell'area."
   - q: "Come si trova lavoro da valet o autista negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, segna Valet parking, Autista o Conducente di navetta (se ne possono segnare diversi), la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando un evento chiede quel ruolo nella sua zona, riceve una proposta con date, orari e paga, e decide se accettarla."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, segna Valet parking, Autista o Conducente di navetta (se ne possono segnare diversi), la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando un'azienda pubblica una ricerca per quel ruolo nella sua zona, si candida e, se viene scelto, riceve una proposta con date, orari e paga e decide se accettarla."
 ---
 
 In un evento, chi guida è la prima e l'ultima persona che vede l'invitato. Il valet gli apre la portiera dell'auto all'arrivo e gliela restituisce quando se ne va. L'autista o il conducente della navetta lo porta dall'hotel e lo riaccompagna indietro. Questa guida è per chi vuole fare questo lavoro: cosa fa ogni ruolo, che patente prevede la legge argentina, cosa ti chiederanno e come compilare il profilo perché ti arrivi l'offerta.
@@ -88,7 +88,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Altre idee in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un evento chiede valet, autista o navetta nella tua zona, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti, e la confermi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi un profilo completo, con la patente in vista, è quello che ti distingue. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per valet, autista o navetta nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti, e la confermi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi un profilo completo, con la patente in vista, è quello che ti distingue. Iscriversi è gratis.
 
 ## Fonti
 
@@ -96,4 +96,4 @@ Quando un evento chiede valet, autista o navetta nella tua zona, ti arriva una p
 
 ## Vuoi lavorare come valet o autista negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20parcheggiatore%20valet%20o%20autista%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20parcheggiatore%20valet%20o%20autista%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

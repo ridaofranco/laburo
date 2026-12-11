@@ -98,4 +98,4 @@ La stagione si prepara in primavera, che in Argentina va da settembre a novembre
 
 ## Vuoi lavorare negli eventi d'estate in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavoro%20estivo%20negli%20eventi%20al%20mare%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavoro%20estivo%20negli%20eventi%20al%20mare%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

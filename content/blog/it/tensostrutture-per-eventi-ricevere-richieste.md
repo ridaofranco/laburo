@@ -1,7 +1,7 @@
 ---
 title: "Tensostrutture e palchi per eventi: come farti chiedere un preventivo"
 seoTitle: "Tensostrutture per Eventi: Ricevere Richieste | LABURO"
-description: "Per chi noleggia tensostrutture, palchi e pedane: misure dichiarate con onestà, sopralluogo tecnico, montaggio e smontaggio, e vento e pioggia come condizione."
+description: "Per chi noleggia tensostrutture, palchi e pedane: misure oneste, sopralluogo tecnico, montaggio e smontaggio, e vento e pioggia come condizione."
 slug: "tensostrutture-per-eventi-ricevere-richieste"
 traduccionDe: "carpas-y-estructuras-para-eventos-que-te-pidan-precio"
 kicker: "Guida"
@@ -80,4 +80,4 @@ Quando ti arriva una richiesta, rispondi prima con le domande che mancano e con 
 
 ## Hai un servizio per eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Opera in Argentina, pubblicarsi è gratis e l'app è in spagnolo: se noleggi tensostrutture o palchi lì, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20tensostrutture%20e%20palchi%20per%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua attività è in Argentina, puoi [iscriverla su LABURO](/registrar-proveedor), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20tensostrutture%20e%20palchi%20per%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.) e ti aiutiamo a creare la scheda.

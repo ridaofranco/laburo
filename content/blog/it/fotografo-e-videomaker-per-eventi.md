@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come fotografo o videomaker negli eventi: cosa concordare e come presentarti"
 seoTitle: "Fotografo e Videomaker per Eventi | LABURO"
-description: "Come lavorare da fotografo o videomaker in eventi privati e aziendali: cosa concordare prima, consegna e diritti d'uso, e come mostrare il tuo lavoro su LABURO."
+description: "Lavorare da fotografo o videomaker in eventi privati e aziendali: cosa concordare prima, consegna e diritti d'uso, e come mostrare il tuo lavoro."
 slug: "fotografo-e-videomaker-per-eventi"
 traduccionDe: "trabajar-de-fotografo-o-filmmaker-en-eventos"
 kicker: "Guida"
@@ -88,6 +88,6 @@ In entrambi i casi: che il link porti a lavori di eventi reali, separati dal per
 
 Se la fotografia di eventi è già la tua attività e non solo date sparse, il passo successivo è ragionare su pacchetti, prezzo per copertura, consegna con data, contratto e acconto.
 
-## Hai un servizio di foto o video per eventi in Argentina?
+## Vuoi lavorare come fotografo o videomaker negli eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires, e l'app è in spagnolo. Se lavori in Argentina come fotografo, operatore o montatore, o hai un tuo servizio, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20fotografi%20e%20videomaker%20per%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20fotografi%20e%20videomaker%20per%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

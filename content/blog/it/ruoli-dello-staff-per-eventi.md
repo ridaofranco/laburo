@@ -1,7 +1,7 @@
 ---
 title: "Come si organizza lo staff di un evento e quali ruoli servono"
 seoTitle: "Ruoli dello Staff per Eventi: Lista Completa | LABURO"
-description: "Le famiglie di ruoli di cui ha bisogno un evento, come calcolare le persone per punto di servizio e per turno, e le figure che restano sempre fuori dal budget."
+description: "Le famiglie di ruoli di cui ha bisogno un evento, come calcolare le persone per punto di servizio e per turno, e le figure che restano fuori dal budget."
 slug: "ruoli-dello-staff-per-eventi"
 traduccionDe: "como-armar-staff-evento-roles"
 kicker: "Guida"
@@ -96,4 +96,4 @@ Questa ripartizione dei ruoli non viene da un manuale. È il modo in cui [SOMOS 
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo e ruoli che ti servono e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20ruoli%20dello%20staff%20per%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20ruoli%20dello%20staff%20per%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

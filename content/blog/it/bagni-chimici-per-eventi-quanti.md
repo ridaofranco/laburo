@@ -1,7 +1,7 @@
 ---
 title: "Bagni chimici per un evento: quanti noleggiarne e cosa chiedere"
 seoTitle: "Bagni Chimici per Eventi: Quanti Servono | LABURO"
-description: "Come calcolare quanti bagni chimici noleggiare per un evento all'aperto, dove posizionarli, ogni quanto pulirli e cosa chiedere al fornitore prima di firmare."
+description: "Come calcolare quanti bagni chimici noleggiare per un evento all'aperto, dove metterli, ogni quanto pulirli e cosa chiedere al fornitore."
 slug: "bagni-chimici-per-eventi-quanti"
 traduccionDe: "banos-quimicos-para-un-evento-cuantos-y-que-pedir"
 kicker: "Guida"
@@ -109,4 +109,4 @@ Su LABURO una casa di produzione, un'azienda o un organizzatore crea l'account g
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo e ruoli che ti servono e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20bagni%20chimici%20per%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20bagni%20chimici%20per%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).

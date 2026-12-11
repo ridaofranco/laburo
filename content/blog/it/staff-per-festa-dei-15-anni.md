@@ -1,7 +1,7 @@
 ---
 title: "Staff per una festa dei 15 anni: quali ruoli servono e come proteggere i minori"
 seoTitle: "Staff per una Festa dei 15 Anni | LABURO"
-description: "Accoglienza con lista, camerieri, bar analcolico per i minori, guardaroba e uscita ordinata: come organizzare lo staff di una festa dei 15 anni in Argentina."
+description: "Accoglienza con lista, camerieri, bar analcolico per i minori, guardaroba e uscita ordinata: lo staff di una festa dei 15 anni in Argentina."
 slug: "staff-per-festa-dei-15-anni"
 traduccionDe: "staff-para-una-fiesta-de-15"
 kicker: "Guida"
@@ -105,4 +105,4 @@ Su LABURO la casa di produzione carica la festa con i ruoli (receptionist, camer
 
 ## Organizzi una festa dei 15 anni in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, sala e ruoli che ti mancano e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20una%20festa%20dei%2015%20anni%20e%20vorrei%20parlarne%20per%20la%20mia%20festa.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20una%20festa%20dei%2015%20anni%20e%20vorrei%20parlarne%20per%20la%20mia%20festa.).

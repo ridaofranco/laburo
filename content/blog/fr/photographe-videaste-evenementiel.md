@@ -1,7 +1,7 @@
 ---
 title: "Travailler comme photographe ou vidéaste dans l'événementiel : quoi convenir et comment se montrer"
 seoTitle: "Photographe ou vidéaste événementiel | LABURO"
-description: "Travailler comme photographe ou vidéaste sur des événements privés et d'entreprise : quoi convenir avant, livraison et droits d'usage, et montrer son travail."
+description: "Travailler comme photographe ou vidéaste sur des événements privés et d'entreprise : quoi convenir avant, livraison, droits d'usage et portfolio."
 slug: "photographe-videaste-evenementiel"
 traduccionDe: "trabajar-de-fotografo-o-filmmaker-en-eventos"
 kicker: "Guide"
@@ -88,4 +88,4 @@ Dans les deux cas : que le lien mène à de vraies réalisations sur des événe
 
 ## Vous travaillez dans l'événementiel en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements, et s'inscrire est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire comme personnel ou publier votre service, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20photographe%20ou%20vid%C3%A9aste%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20photographe%20ou%20vid%C3%A9aste%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

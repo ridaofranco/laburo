@@ -1,7 +1,7 @@
 ---
 title: "Personnel bilingue pour un événement avec des invités étrangers : quels postes et comment le demander"
 seoTitle: "Personnel Bilingue pour un Événement | LABURO"
-description: "Quels postes du personnel doivent parler une autre langue quand des invités viennent de l'étranger, quel niveau demander, comment le tester et monter l'équipe."
+description: "Quels postes doivent parler une autre langue quand des invités viennent de l'étranger, quel niveau demander, comment le tester et monter l'équipe."
 slug: "personnel-bilingue-evenement-invites-etrangers"
 traduccionDe: "staff-bilingue-para-un-evento-con-extranjeros"
 kicker: "Guide"
@@ -56,4 +56,4 @@ Le personnel bilingue accueille, oriente et règle ce qui se présente sur le mo
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Chaque recherche de personnel a un champ pour les autres exigences où vous indiquez la langue et ce que la personne doit pouvoir faire dans cette langue, et les personnes du vivier, qui compte plus de 1 100 candidats, postulent. L'application est en espagnol : dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20bilingue%20pour%20%C3%A9v%C3%A9nements%20et%20j'aimerais%20parler%20de%20mon%20%C3%A9v%C3%A9nement%20en%20Argentine.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20bilingue%20pour%20%C3%A9v%C3%A9nements%20et%20j'aimerais%20parler%20de%20mon%20%C3%A9v%C3%A9nement%20en%20Argentine.).

@@ -1,7 +1,7 @@
 ---
 title: "Staff per un'attivazione in un centro commerciale: squadra, orari e regole del centro"
 seoTitle: "Staff per Attivazione in Centro Commerciale | LABURO"
-description: "Lo staff di un'attivazione in un centro commerciale: promoter, sampling, montaggio dello stand fuori orario, regole del centro per iscritto e turni con cambi."
+description: "Lo staff di un'attivazione in un centro commerciale: promoter, sampling, montaggio dello stand fuori orario, regole del centro per iscritto e turni."
 slug: "staff-attivazione-centro-commerciale"
 traduccionDe: "staff-para-una-activacion-en-un-shopping"
 kicker: "Guida"
@@ -91,4 +91,4 @@ Su LABURO, Promotor/a, Sampling / degustación e Montaje y desmontaje sono ruoli
 
 ## Organizzi un'attivazione in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi l'attivazione e il team ti forma la squadra, con compenso e orario in ogni offerta. L'app è in spagnolo; [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un'attivazione%20in%20un%20centro%20commerciale%20e%20vorrei%20parlarne%20per%20un'attivazione%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un'attivazione%20in%20un%20centro%20commerciale%20e%20vorrei%20parlarne%20per%20un'attivazione%20in%20Argentina.).

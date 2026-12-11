@@ -1,7 +1,7 @@
 ---
 title: "Come scegliere una location per un evento in base al numero di persone"
 seoTitle: "Scegliere la Location di un Evento per Capienza | LABURO"
-description: "Come scegliere una location in base a quanti siete e al formato (in piedi, banchetto o platea), cosa chiedere prima di prenotare e come cercare per capienza."
+description: "Come scegliere una location in base a quanti siete e al formato (in piedi, banchetto o platea), cosa chiedere prima di prenotare e come cercarla."
 slug: "scegliere-location-eventi-per-capienza"
 traduccionDe: "como-elegir-salon-para-un-evento-por-capacidad"
 kicker: "Guida"
@@ -95,4 +95,4 @@ Se hai una sala e vuoi comparire in quella ricerca, leggi [come descrivere la tu
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo e numero di persone e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20scegliere%20una%20location%20per%20capienza%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20scegliere%20una%20location%20per%20capienza%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).

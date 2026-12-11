@@ -1,7 +1,7 @@
 ---
 title: "Food truck a un evento: quando convengono, quanti metterne e cosa chiedere"
 seoTitle: "Food Truck per Eventi: Come Ingaggiarli | LABURO"
-description: "Quando conviene aggiungere food truck a un evento, quanti metterne in base a invitati e fascia, che documenti chiedere, cosa serve dal luogo e cosa domandare."
+description: "Quando aggiungere food truck a un evento, quanti metterne in base a invitati e fascia oraria, che documenti chiedere e cosa serve dal luogo."
 slug: "food-truck-per-eventi-come-ingaggiarli"
 traduccionDe: "food-trucks-en-un-evento-como-contratarlos"
 kicker: "Guida"
@@ -121,4 +121,4 @@ Come preparare quella richiesta perché ti rispondano in fretta e con offerte co
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Food truck e catering si trovano nell'elenco dei servizi, e per lo staff che ti serve intorno (runner, pulizie, controllo accessi) pubblichi la ricerca e si candidano le persone del pool. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20food%20truck%20per%20eventi%20e%20vorrei%20organizzare%20il%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20food%20truck%20per%20eventi%20e%20vorrei%20organizzare%20il%20mio%20evento%20in%20Argentina.).

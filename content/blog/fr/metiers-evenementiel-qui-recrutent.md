@@ -1,7 +1,7 @@
 ---
 title: "Quels métiers de l'événementiel recrutent le plus et ce qui fait qu'un poste est mieux payé"
 seoTitle: "Les métiers de l'événementiel qui recrutent | LABURO"
-description: "Les 11 familles de postes recrutés dans l'événementiel, celles qu'on retrouve presque partout, celles de niche et les facteurs qui font qu'un poste vaut plus."
+description: "Les 11 familles de postes recrutés dans l'événementiel, celles qu'on retrouve presque partout, celles de niche et ce qui fait qu'un poste vaut plus."
 slug: "metiers-evenementiel-qui-recrutent"
 traduccionDe: "oficios-de-eventos-con-mas-salida"
 kicker: "Guide"
@@ -92,4 +92,4 @@ La demande décrite ici est celle que constate [SOMOS DER](https://somosder.com/
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20m%C3%A9tiers%20de%20l'%C3%A9v%C3%A9nementiel%20qui%20recrutent%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20m%C3%A9tiers%20de%20l'%C3%A9v%C3%A9nementiel%20qui%20recrutent%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

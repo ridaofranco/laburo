@@ -1,7 +1,7 @@
 ---
 title: "La tenue du personnel événementiel : ce qu'on peut vous demander et quoi demander avant"
 seoTitle: "Tenue du personnel événementiel | LABURO"
-description: "La tenue demandée au personnel événementiel : tout en noir, uniforme de marque, chaussures et présentation. Quoi préparer et quoi demander avant d'accepter."
+description: "La tenue demandée au personnel événementiel : tout en noir, uniforme de marque, chaussures et présentation."
 slug: "tenue-personnel-evenementiel"
 traduccionDe: "dress-code-del-staff-de-eventos"
 kicker: "Guide"
@@ -100,4 +100,4 @@ Chaque offre que vous recevez sur LABURO comporte la rémunération, la date, le
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20tenue%20du%20personnel%20%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20tenue%20du%20personnel%20%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

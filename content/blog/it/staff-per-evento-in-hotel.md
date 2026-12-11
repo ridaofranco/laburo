@@ -1,7 +1,7 @@
 ---
 title: "Staff per un evento in hotel: cosa mette l'hotel e cosa porti tu"
 seoTitle: "Staff per un Evento in Hotel: Cosa Portare | LABURO"
-description: "Evento in hotel: cosa copre di solito la struttura, cosa porta la produzione, come coordinarsi con l'ufficio eventi, montaggi notturni e accessi di servizio."
+description: "Evento in hotel: cosa copre di solito la struttura, cosa porta la produzione, come coordinarsi con l'ufficio eventi, montaggi notturni e accessi."
 slug: "staff-per-evento-in-hotel"
 traduccionDe: "staff-para-un-evento-en-un-hotel"
 kicker: "Guida"
@@ -95,4 +95,4 @@ Se è un congresso in hotel, in [staff per un congresso o una convention](/it/bl
 
 ## Organizzi un evento in hotel in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi i ruoli e il team ti forma la squadra, con compenso e orario in ogni offerta. L'app è in spagnolo; [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un%20evento%20in%20hotel%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un%20evento%20in%20hotel%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20Argentina.).

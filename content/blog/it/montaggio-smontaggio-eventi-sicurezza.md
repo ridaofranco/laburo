@@ -1,7 +1,7 @@
 ---
 title: "Montaggio e smontaggio di eventi: cosa chiede il mestiere e come proteggere il corpo"
 seoTitle: "Montaggio e Smontaggio Eventi in Sicurezza | LABURO"
-description: "Orari, carichi, altezza e lavoro notturno nell'allestimento e smontaggio di eventi, con quello che dicono le norme argentine sul sollevamento manuale dei pesi."
+description: "Orari, carichi, altezza e lavoro notturno nell'allestimento e smontaggio di eventi, con le norme argentine sul sollevamento manuale dei pesi."
 slug: "montaggio-smontaggio-eventi-sicurezza"
 traduccionDe: "montaje-y-desmontaje-de-eventos-como-cuidarte"
 kicker: "Guida"
@@ -100,4 +100,4 @@ Tutte le fonti sono ufficiali argentine, in spagnolo:
 
 ## Lavori nel montaggio in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Opera in Argentina e l'app è in spagnolo: chi lavora compila gratis il profilo e segna i ruoli che sa fare, e chi organizza mette per iscritto gli orari di allestimento e smontaggio fin dal primo messaggio. Per saperne di più, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20montaggio%20e%20smontaggio%20di%20eventi%20e%20vorrei%20avere%20pi%C3%B9%20informazioni%20su%20LABURO%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20montaggio%20e%20smontaggio%20di%20eventi%20e%20vorrei%20avere%20pi%C3%B9%20informazioni%20su%20LABURO%20in%20Argentina.).

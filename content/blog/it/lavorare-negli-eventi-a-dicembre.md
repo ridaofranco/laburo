@@ -1,7 +1,7 @@
 ---
 title: "Lavorare negli eventi a dicembre: come ottenere più date in alta stagione"
 seoTitle: "Lavorare negli Eventi a Dicembre | LABURO"
-description: "Come prepararsi a lavorare negli eventi a dicembre: profilo e disponibilità aggiornati, la tua agenda, condizioni per iscritto e come reggere tutto il mese."
+description: "Prepararsi a lavorare negli eventi a dicembre: profilo e disponibilità aggiornati, la tua agenda, condizioni per iscritto e come reggere il mese."
 slug: "lavorare-negli-eventi-a-dicembre"
 traduccionDe: "trabajar-en-eventos-en-diciembre-temporada-alta"
 kicker: "Guida"
@@ -19,7 +19,7 @@ faqs:
   - q: "Cosa devo confermare prima di accettare una data di fine anno?"
     a: "Il compenso, gli orari di entrata e di uscita, che abbigliamento chiedono, se c'è da mangiare e come torni se finisce a notte fonda. Queste condizioni devono restare scritte nell'offerta. A dicembre gli eventi tendono ad allungarsi, quindi chiedi anche cosa succede se resti più ore del previsto."
   - q: "Come trovo lavori negli eventi per dicembre su LABURO?"
-    a: "LABURO opera in Argentina e l'app è solo in spagnolo. Con il profilo completo di ruoli, zone e disponibilità, vedi i lavori disponibili dal tuo account e ti candidi, e quando un evento cerca il tuo ruolo nella tua zona può arrivarti un'offerta da accettare dal telefono. Per sapere come entrare, scrivici su WhatsApp."
+    a: "LABURO opera in Argentina e l'app è solo in spagnolo. Con il profilo completo di ruoli, zone e disponibilità, vedi i lavori disponibili dal tuo account e ti candidi, e se l'azienda ti sceglie ti arriva un'offerta da accettare dal telefono. Per sapere come entrare, scrivici su WhatsApp."
 ---
 
 Dicembre è il mese in cui il lavoro negli eventi si muove di più. In Argentina è insieme la fine dell'anno e l'inizio dell'estate: feste aziendali di fine anno, matrimoni, compleanni, chiusure di stagione, eventi di marca prima delle feste. Le date ci sono per chi vuole prenderle, ma si distribuiscono in fretta e vanno a chi è pronto prima. Questa guida serve ad arrivare al 1° dicembre con tutto risolto e a reggere il mese senza esaurirti.
@@ -84,8 +84,8 @@ Le date che fai bene a dicembre sono quelle che ti fanno richiamare a gennaio e 
 
 1. **Il profilo è gratuito**, con ruoli, zone e disponibilità.
 2. **Vedi i lavori disponibili** dal tuo account e ti candidi a quelli che fanno per te.
-3. **Può arrivarti un'offerta** quando un evento cerca il tuo ruolo nella tua zona, con compenso e orari, e la accetti dal telefono.
+3. **Ti arriva un'offerta** quando l'azienda che ha pubblicato la ricerca ti sceglie, con compenso e orari, e la accetti dal telefono.
 
 ## Cerchi lavoro negli eventi in Argentina questo dicembre?
 
-LABURO è la piattaforma di staff per eventi creata da [SOMOS DER](https://somosder.com/it/) a Buenos Aires, ed entrare nel pool è gratuito. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavoro%20negli%20eventi%20a%20dicembre%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavoro%20negli%20eventi%20a%20dicembre%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

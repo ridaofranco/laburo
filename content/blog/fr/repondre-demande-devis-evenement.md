@@ -1,7 +1,7 @@
 ---
 title: "Comment répondre à une demande de devis pour un événement et être choisi"
 seoTitle: "Répondre à une demande de devis | LABURO"
-description: "Pour les prestataires : quand répondre à une demande de devis d'événement, quoi inclure pour être comparable, quoi demander avant de chiffrer et quoi éviter."
+description: "Pour les prestataires : quand répondre à une demande de devis d'événement, quoi inclure pour être comparable et quoi demander avant de chiffrer."
 slug: "repondre-demande-devis-evenement"
 traduccionDe: "como-responder-un-pedido-de-presupuesto-de-evento"
 kicker: "Guide"
@@ -97,4 +97,4 @@ Pour recevoir des demandes, il faut d'abord qu'on vous trouve. Ce qu'il faut ren
 
 ## Vous êtes prestataire événementiel en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements, et s'y publier est gratuit. L'application est en espagnol et fonctionne en Argentine. Pour savoir comment publier votre service ou votre salle, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20r%C3%A9ponses%20aux%20demandes%20de%20devis%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre entreprise est en Argentine, vous pouvez [l'inscrire sur LABURO](/registrar-proveedor), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20r%C3%A9ponses%20aux%20demandes%20de%20devis%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

@@ -1,7 +1,7 @@
 ---
 title: "Come disdire un evento che hai già accettato senza bruciarti la prossima chiamata"
 seoTitle: "Disdire un Evento già Accettato | LABURO"
-description: "Se hai già accettato un evento e non puoi andare: quando avvisare, con che canale, come proporre un sostituto e come rifiutare in tempo una proposta su LABURO."
+description: "Hai accettato un evento e non puoi andare: quando avvisare, con che canale, come proporre un sostituto e come rifiutare in tempo su LABURO."
 slug: "disdire-un-evento-gia-accettato"
 traduccionDe: "como-bajarte-de-un-evento-que-ya-aceptaste"
 kicker: "Guida"
@@ -86,4 +86,4 @@ Prima di accettare, verifica che orario, luogo e ritorno a casa ti vadano bene. 
 
 ## Vuoi lavorare negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: crei il tuo profilo gratis, ti arrivano proposte con ruolo, data, luogo e compenso e le accetti o rifiuti dal telefono. Opera in Argentina e l'app è in spagnolo: se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20disdire%20un%20evento%20gi%C3%A0%20accettato%20e%20vorrei%20sapere%20come%20lavorare%20negli%20eventi%20con%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20disdire%20un%20evento%20gi%C3%A0%20accettato%20e%20vorrei%20sapere%20come%20lavorare%20negli%20eventi%20con%20LABURO.).

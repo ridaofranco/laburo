@@ -1,7 +1,7 @@
 ---
 title: "Comment constituer une équipe de sampling ou de dégustation pour une marque"
 seoTitle: "Équipe de sampling ou de dégustation | LABURO"
-description: "Ce que fait une équipe de sampling ou de dégustation, combien de personnes selon les points et horaires, quel profil, quels papiers vérifier et quoi reporter."
+description: "Ce que fait une équipe de sampling ou de dégustation, combien de personnes selon les points et horaires, quel profil et quels papiers vérifier."
 slug: "equipe-sampling-degustation-marque"
 traduccionDe: "equipo-de-sampling-o-degustacion"
 kicker: "Guide"
@@ -103,4 +103,4 @@ Comment rédiger le brief qui alimente tout cela est expliqué dans [le brief de
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20%C3%A9quipes%20de%20sampling%20et%20de%20d%C3%A9gustation%20et%20j'aimerais%20en%20parler%20pour%20mon%20op%C3%A9ration.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20%C3%A9quipes%20de%20sampling%20et%20de%20d%C3%A9gustation%20et%20j'aimerais%20en%20parler%20pour%20mon%20op%C3%A9ration.).

@@ -1,7 +1,7 @@
 ---
 title: "Comment évaluer le personnel après l'événement et constituer votre liste de confiance"
 seoTitle: "Évaluer le personnel après l'événement | LABURO"
-description: "Ce qu'il faut observer chez le personnel (ponctualité, présence, initiative), comment le noter dès la fin, bâtir votre liste de confiance et faire un retour."
+description: "Ce qu'il faut observer chez le personnel (ponctualité, présence, initiative), comment le noter à la fin et bâtir votre liste de confiance."
 slug: "evaluer-personnel-apres-evenement"
 traduccionDe: "como-evaluar-al-staff-despues-del-evento"
 kicker: "Guide"
@@ -84,4 +84,4 @@ Pour qui travaille dans l'événementiel, un retour clair est ce qui permet d'ê
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20l'%C3%A9valuation%20du%20personnel%20apr%C3%A8s%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20l'%C3%A9valuation%20du%20personnel%20apr%C3%A8s%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

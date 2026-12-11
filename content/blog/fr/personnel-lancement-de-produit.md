@@ -1,7 +1,7 @@
 ---
 title: "Le personnel d'un lancement de produit : postes, répétition et qui parle à la presse"
 seoTitle: "Personnel pour un lancement de produit | LABURO"
-description: "Accréditation presse, hôtesses, animatrices qui connaissent le produit, runners et technique : constituer le personnel d'un lancement, avec brief et répétition."
+description: "Accréditation presse, hôtesses, animatrices qui connaissent le produit, runners et technique : le personnel d'un lancement, avec brief et répétition."
 slug: "personnel-lancement-de-produit"
 traduccionDe: "staff-para-un-lanzamiento-de-producto"
 kicker: "Guide"
@@ -109,4 +109,4 @@ Sur LABURO, vous enregistrez le lancement avec les postes (hôte d'accréditatio
 
 ## Vous organisez un lancement en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20d'un%20lancement%20de%20produit%20et%20j'aimerais%20en%20parler%20pour%20notre%20lancement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20d'un%20lancement%20de%20produit%20et%20j'aimerais%20en%20parler%20pour%20notre%20lancement.).

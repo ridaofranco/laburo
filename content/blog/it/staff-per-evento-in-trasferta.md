@@ -1,7 +1,7 @@
 ---
 title: "Staff per un evento in trasferta: squadra del posto o persone che viaggiano"
 seoTitle: "Staff per un Evento in Trasferta | LABURO"
-description: "Lo staff di un evento in un'altra provincia: squadra locale o persone in viaggio, ricerca per provincia e città, rimborsi chiari e coordinamento a distanza."
+description: "Lo staff di un evento in un'altra provincia: squadra locale o persone in viaggio, ricerca per provincia e città, rimborsi chiari e coordinamento."
 slug: "staff-per-evento-in-trasferta"
 traduccionDe: "staff-para-un-evento-en-otra-provincia"
 kicker: "Guida"
@@ -91,4 +91,4 @@ Con una squadra che non conosci di persona, quello che non è scritto non esiste
 
 ## Produci un evento lontano dalla tua base in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi l'evento con i ruoli e il team ti forma la squadra a destinazione, con compenso e orario in ogni offerta. L'app è in spagnolo; [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un%20evento%20in%20trasferta%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20un'altra%20provincia%20argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un%20evento%20in%20trasferta%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20un'altra%20provincia%20argentina.).

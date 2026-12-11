@@ -1,7 +1,7 @@
 ---
 title: "Groupe électrogène pour un événement : quoi demander et comment calculer la puissance"
 seoTitle: "Groupe électrogène pour un événement | LABURO"
-description: "Quand un groupe électrogène est nécessaire et quoi transmettre au loueur : liste des consommations, secours, carburant, emplacement, tableau et qui l'exploite."
+description: "Quand un groupe électrogène est nécessaire et quoi transmettre au loueur : consommations, secours, carburant, emplacement, tableau et exploitation."
 slug: "groupe-electrogene-evenement-puissance"
 traduccionDe: "grupo-electrogeno-para-un-evento-que-pedir"
 kicker: "Guide"
@@ -109,4 +109,4 @@ Demandez tout par écrit et comparez sur la même liste de consommations. Commen
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Dites-nous la date, le lieu et ce dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20groupes%20%C3%A9lectrog%C3%A8nes%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20groupes%20%C3%A9lectrog%C3%A8nes%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

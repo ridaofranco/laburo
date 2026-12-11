@@ -1,7 +1,7 @@
 ---
 title: "Qu'est-ce qu'un régisseur plateau sur un événement et comment le devenir"
 seoTitle: "Régisseur plateau sur un événement : le rôle | LABURO"
-description: "Ce que fait un régisseur plateau (stage manager) avant, pendant et après un spectacle ou un congrès, ce qui le distingue du producteur et comment le devenir."
+description: "Ce que fait un régisseur plateau (stage manager) avant, pendant et après un spectacle ou un congrès, la différence avec le producteur et le métier."
 slug: "regisseur-plateau-evenement-role"
 traduccionDe: "que-es-un-stage-manager-en-un-evento"
 kicker: "Guide"
@@ -101,4 +101,4 @@ Le guide complet, champ par champ, est dans [quoi mettre dans votre profil pour 
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20r%C3%A9gisseur%20plateau%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20r%C3%A9gisseur%20plateau%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

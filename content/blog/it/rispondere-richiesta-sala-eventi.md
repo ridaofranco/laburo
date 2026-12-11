@@ -90,4 +90,4 @@ Se ti succede spesso che chiedano il prezzo e poi spariscano, guarda cosa hanno 
 
 ## Hai una sala per eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Pubblicare la tua sala è gratis e richiede pochi minuti, ma LABURO opera in Argentina e l'app è in spagnolo: se hai una sala lì, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20rispondere%20alle%20richieste%20per%20una%20sala%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua sala è in Argentina, puoi [pubblicarla su LABURO](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20rispondere%20alle%20richieste%20per%20una%20sala%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.) e ti aiutiamo a creare la scheda.

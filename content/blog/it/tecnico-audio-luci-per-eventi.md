@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come tecnico audio o luci negli eventi: cosa fai e come si entra"
 seoTitle: "Tecnico Audio e Luci per Eventi | LABURO"
-description: "Cosa fa un tecnico audio o luci in un evento, dal montaggio allo smontaggio, come si entra nel mestiere da assistente e come segnare i ruoli tecnici su LABURO."
+description: "Cosa fa un tecnico audio o luci in un evento, dal montaggio allo smontaggio, come si entra nel mestiere da assistente e come segnarlo su LABURO."
 slug: "tecnico-audio-luci-per-eventi"
 traduccionDe: "trabajar-de-tecnico-de-sonido-o-luces-en-eventos"
 kicker: "Guida"
@@ -104,4 +104,4 @@ Se un giorno vuoi avere la tua attrezzatura, il passo successivo è pensare al n
 
 ## Vuoi lavorare come tecnico negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20tecnico%20audio%20e%20luci%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20tecnico%20audio%20e%20luci%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

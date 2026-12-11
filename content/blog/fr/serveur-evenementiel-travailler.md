@@ -82,7 +82,7 @@ Comment l'obtenir, sa durée et ce que dit la norme sont expliqués dans [le car
 3. **Vous complétez vos disponibilités.** Dans le profil, vous pouvez indiquer si vous êtes disponible le week-end, si vous pouvez vous déplacer et si vous avez un véhicule.
 4. **Racontez votre expérience concrète.** Quels formats vous avez faits (par plats, banquet, cocktail), sur quel type d'événements et si vous avez le carnet. [Quoi mettre dans votre profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel) donne des exemples.
 
-L'équipe se constitue par poste et par zone avec des gens d'un vivier de plus de 1 200 candidats. Quand on vous choisit, vous recevez une offre avec la rémunération et les horaires, et vous l'acceptez depuis votre téléphone.
+Les organisateurs publient leurs recherches par poste et par zone, et les personnes du vivier, qui compte plus de 1 200 candidats, y postulent. Si l'organisateur vous choisit, vous recevez une offre avec la rémunération et les horaires, et vous l'acceptez depuis votre téléphone.
 
 Pour être rappelé, ce qui pèse le plus, c'est de tenir parole : venir, bien faire le service et rester jusqu'à la fermeture. Les agences peuvent vous garder en favori pour la prochaine fois. Plus d'idées dans [être rappelé souvent dans l'événementiel](/fr/blog/etre-rappele-souvent-evenementiel). Et si vous voulez évoluer, lisez [travailler comme maître d'hôtel dans l'événementiel](/fr/blog/maitre-hotel-evenementiel-travailler).
 
@@ -92,4 +92,4 @@ Pour être rappelé, ce qui pèse le plus, c'est de tenir parole : venir, bien f
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20serveur%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20serveur%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

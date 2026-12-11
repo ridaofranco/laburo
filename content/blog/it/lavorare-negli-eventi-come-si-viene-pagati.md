@@ -1,7 +1,7 @@
 ---
 title: "Com'è lavorare negli eventi e come si viene pagati"
 seoTitle: "Lavorare negli Eventi: Come si Viene Pagati | LABURO"
-description: "Com'è davvero il lavoro occasionale negli eventi, come si entra nel pool, come arrivano le proposte e quando si viene pagati. Senza giri di parole né promesse."
+description: "Com'è davvero il lavoro occasionale negli eventi, come si entra nel pool, come arrivano le proposte e quando si viene pagati."
 slug: "lavorare-negli-eventi-come-si-viene-pagati"
 traduccionDe: "como-es-trabajar-en-eventos-y-como-se-cobra"
 kicker: "Guida"
@@ -13,7 +13,7 @@ faqs:
   - q: "Quando si viene pagati per un lavoro in un evento?"
     a: "Su LABURO il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto. Questa è la regola ed è scritta nell'offerta che ricevi prima di accettare, insieme all'importo, alle date e agli orari."
   - q: "Come trovo lavoro negli eventi?"
-    a: "Inserendo il tuo profilo nel pool: compili il modulo pubblico di LABURO con i tuoi dati, carichi il CV, scegli i mestieri che sai fare e indichi la tua disponibilità e la tua zona. Da lì, quando c'è un evento che ha bisogno del tuo ruolo nella tua zona e nella tua fascia oraria, ti arriva una proposta per email. Non si paga niente per stare nel pool. LABURO opera in Argentina."
+    a: "Inserendo il tuo profilo nel pool: compili il modulo pubblico di LABURO con i tuoi dati, carichi il CV, scegli i mestieri che sai fare e indichi la tua disponibilità e la tua zona. Da lì, quando un'azienda pubblica una ricerca per il tuo ruolo nella tua zona e nella tua fascia oraria, ti candidi e, se ti sceglie, ti arriva una proposta per email. Non si paga niente per stare nel pool. LABURO opera in Argentina."
   - q: "Devo creare un account o una password per accettare un lavoro?"
     a: "No. La proposta arriva per email con un link personale: apri il link, vedi ruolo, date, orari e compenso, e accetti o rifiuti lì stesso. Il link scade, quindi conviene rispondere in fretta: una proposta scaduta non si può più accettare."
   - q: "Lavorare negli eventi è un impiego fisso?"
@@ -89,4 +89,4 @@ Se stai iniziando ora, leggi anche [lavorare negli eventi senza esperienza](/it/
 
 ## Vuoi lavorare negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Inserire il profilo è gratis e richiede pochi minuti, ma l'app è in spagnolo: se hai dubbi su come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20com'%C3%A8%20lavorare%20negli%20eventi%20e%20come%20si%20viene%20pagati%20e%20vorrei%20iscrivermi%20a%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20com'%C3%A8%20lavorare%20negli%20eventi%20e%20come%20si%20viene%20pagati%20e%20vorrei%20iscrivermi%20a%20LABURO.).

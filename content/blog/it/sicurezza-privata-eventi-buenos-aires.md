@@ -1,7 +1,7 @@
 ---
 title: "Sicurezza privata negli eventi a Buenos Aires: cosa devi sapere"
 seoTitle: "Sicurezza Privata negli Eventi a Buenos Aires | LABURO"
-description: "Cosa richiede la Città di Buenos Aires per ingaggiare sicurezza privata a un evento: azienda autorizzata, vigilanti con tesserino e cosa chiedere per iscritto."
+description: "Cosa richiede la Città di Buenos Aires per la sicurezza privata a un evento: azienda autorizzata, vigilanti con tesserino e cosa chiedere per iscritto."
 slug: "sicurezza-privata-eventi-buenos-aires"
 traduccionDe: "seguridad-privada-en-eventos-caba"
 kicker: "Guida"
@@ -110,4 +110,4 @@ LABURO non offre sicurezza privata come staff proprio: la sicurezza la ingaggi d
 
 ## Organizzi un evento a Buenos Aires?
 
-LABURO è la piattaforma di SOMOS DER a Buenos Aires per staff, fornitori e sale per eventi. Se sei un'azienda di sicurezza autorizzata puoi pubblicare il tuo servizio gratis; se organizzi, ti aiutiamo con la squadra di accredito. L'app è in spagnolo: per parlarne, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulla%20sicurezza%20privata%20negli%20eventi%20a%20Buenos%20Aires%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulla%20sicurezza%20privata%20negli%20eventi%20a%20Buenos%20Aires%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

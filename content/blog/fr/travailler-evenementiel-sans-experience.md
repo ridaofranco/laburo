@@ -1,7 +1,7 @@
 ---
 title: "Comment décrocher votre premier job dans l'événementiel sans expérience"
 seoTitle: "Travailler dans l'événementiel sans expérience | LABURO"
-description: "Quels postes de l'événementiel sont accessibles sans expérience, quoi mettre dans votre profil, comment obtenir des références et réussir votre premier jour."
+description: "Quels postes de l'événementiel sont accessibles sans expérience, quoi mettre dans votre profil, comment avoir des références et le premier jour."
 slug: "travailler-evenementiel-sans-experience"
 traduccionDe: "trabajar-en-eventos-sin-experiencia"
 kicker: "Guide"
@@ -17,7 +17,7 @@ faqs:
   - q: "Comment obtenir des références pour mon premier job événementiel ?"
     a: "Les références d'emplois hors événementiel comptent si elles ont un lien avec ce que vous ferez : un responsable de bar, un chef d'entrepôt, un commerce avec accueil du public. Demandez la permission à la personne avant de donner son contact. Après votre premier événement, la meilleure référence, c'est votre propre parcours : être arrivé à l'heure et avoir tenu la vacation."
   - q: "Créer un profil me garantit-il du travail ?"
-    a: "Non. Le profil vous place dans le vivier à partir duquel on constitue les équipes, par poste, zone et expérience. Quand un événement a besoin de votre poste dans votre zone, vous pouvez recevoir une proposition avec le poste, la date, les horaires et la rémunération, et vous décidez si vous acceptez. Aucun nombre d'événements n'est garanti."
+    a: "Non. Le profil vous place dans le vivier et vous permet de postuler aux recherches que publient les organisateurs, par poste et par zone. Quand un organisateur publie une recherche pour votre poste dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec le poste, la date, les horaires et la rémunération, et vous décidez si vous acceptez. Aucun nombre d'événements n'est garanti."
   - q: "Quand suis-je payé pour mon premier événement ?"
     a: "C'est celui qui vous recrute qui le fixe, et cela doit être clair avant d'accepter. Le montant doit figurer dans la proposition ; la date et le mode de paiement, demandez-les avant de dire oui, pas après l'événement."
 ---
@@ -93,4 +93,4 @@ Pour voir l'autre côté, lisez [les postes du personnel événementiel](/fr/blo
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20sans%20exp%C3%A9rience%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20sans%20exp%C3%A9rience%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

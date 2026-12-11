@@ -1,7 +1,7 @@
 ---
 title: "Quels documents vérifier quand vous recrutez du personnel extra"
 seoTitle: "Documents pour recruter du personnel extra | LABURO"
-description: "Le dossier minimum de chaque personne qui travaille sur votre événement : identité, droit de travailler, conditions acceptées, heures et données bien gardées."
+description: "Le dossier minimum de chaque personne qui travaille sur votre événement : identité, droit de travailler, conditions acceptées, heures et données."
 slug: "documents-recruter-personnel-extra"
 traduccionDe: "documentacion-para-contratar-personal-eventual"
 kicker: "Guide"
@@ -92,4 +92,4 @@ C'est le dossier que monte [SOMOS DER](https://somosder.com/fr/) avant chaque é
 
 ## Vous organisez un événement en Argentine ?
 
-Sur LABURO, chaque personne du vivier s'est inscrite avec ses informations, sa pièce d'identité et son consentement, et chaque confirmation est écrite avec le poste, l'horaire, le montant et le délai de paiement. Dites-nous ce dont votre événement a besoin : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20documents%20pour%20recruter%20du%20personnel%20extra%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20documents%20pour%20recruter%20du%20personnel%20extra%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

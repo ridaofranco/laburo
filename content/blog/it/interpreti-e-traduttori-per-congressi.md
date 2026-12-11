@@ -1,7 +1,7 @@
 ---
 title: "Interpreti e traduttori per un congresso: che profilo e quanti te ne servono"
 seoTitle: "Interpreti e Traduttori per Congressi | LABURO"
-description: "Traduzione scritta, interpretazione simultanea, consecutiva o accompagnamento bilingue: che profilo chiede il tuo congresso, quanti interpreti e cosa preparare."
+description: "Traduzione scritta, interpretazione simultanea, consecutiva o accompagnamento bilingue: che profilo serve al congresso e quanti interpreti."
 slug: "interpreti-e-traduttori-per-congressi"
 traduccionDe: "traductores-e-interpretes-en-un-congreso"
 kicker: "Guida"
@@ -103,4 +103,4 @@ Su LABURO, Traduttore e interprete è uno dei ruoli del catalogo, tra gli altri 
 
 ## Organizzi un congresso in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo, lingue e ruoli che ti servono e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20interpreti%20e%20traduttori%20per%20congressi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20interpreti%20e%20traduttori%20per%20congressi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

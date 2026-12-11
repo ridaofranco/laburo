@@ -1,7 +1,7 @@
 ---
 title: "Come passare da staff a coordinatore o coordinatrice di squadra negli eventi"
 seoTitle: "Da Staff a Coordinatore negli Eventi | LABURO"
-description: "Cosa fa un coordinatore dello staff in un evento, quali capacità lo distinguono, come capire se sei pronto e come fare il salto senza errori alla prima data."
+description: "Cosa fa un coordinatore dello staff in un evento, quali capacità lo distinguono, come capire se sei pronto e come affrontare la prima data."
 slug: "da-staff-a-coordinatore-eventi"
 traduccionDe: "de-staff-a-coordinador-de-equipo-en-eventos"
 kicker: "Guida"
@@ -99,4 +99,4 @@ Per alcuni coordinatori il passo successivo è lavorare in proprio, come produtt
 
 ## Vuoi lavorare negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Opera in Argentina e l'app è in spagnolo: il profilo è gratuito, scegli ruoli e zona, e le offerte arrivano con compenso e orario prima di decidere. Se vuoi fare il salto a coordinare, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20passare%20da%20staff%20a%20coordinatore%20negli%20eventi%20e%20vorrei%20sapere%20come%20lavorare%20con%20LABURO%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20passare%20da%20staff%20a%20coordinatore%20negli%20eventi%20e%20vorrei%20sapere%20come%20lavorare%20con%20LABURO%20in%20Argentina.).

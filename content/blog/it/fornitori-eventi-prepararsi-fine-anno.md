@@ -83,4 +83,4 @@ Annota quali date hai rifiutato per mancanza di capacità, quali rinforzi hanno 
 
 ## Sei un fornitore di eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Pubblicare il tuo servizio è gratuito, e LABURO non fa da intermediario né trattiene commissioni. Opera in Argentina e l'app è in spagnolo: se vuoi arrivare alla stagione con la scheda pronta, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20per%20i%20fornitori%20di%20eventi%20a%20fine%20anno%20e%20vorrei%20pubblicare%20il%20mio%20servizio%20su%20LABURO%20in%20Argentina.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua attività è in Argentina, puoi [iscriverla su LABURO](/registrar-proveedor), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20per%20i%20fornitori%20di%20eventi%20a%20fine%20anno%20e%20vorrei%20pubblicare%20il%20mio%20servizio%20su%20LABURO%20in%20Argentina.) e ti aiutiamo a creare la scheda.

@@ -1,7 +1,7 @@
 ---
 title: "Staff per una sfilata o un evento di moda: ruoli, numeri e orari"
 seoTitle: "Staff per una Sfilata o un Evento di Moda | LABURO"
-description: "Come organizzare lo staff di una sfilata: backstage, accrediti, guardaroba, hostess, runner e accessi, come dimensionare la squadra e coprire le prove lunghe."
+description: "Lo staff di una sfilata: backstage, accrediti, guardaroba, hostess, runner e accessi, come dimensionare la squadra e coprire le prove lunghe."
 slug: "staff-per-sfilata-di-moda"
 traduccionDe: "staff-para-un-desfile-o-evento-de-moda"
 kicker: "Guida"
@@ -94,4 +94,4 @@ Per l'accoglienza, il profilo è sviluppato in [hostess e accoglienza negli even
 
 ## Organizzi una sfilata in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi la sfilata con ruoli, zona e orari di ogni blocco, e il team ti forma lo staff con persone di un pool di più di 1.200 candidati, che ricevono l'offerta con compenso e orari e confermano dal telefono. L'app è in spagnolo; [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20una%20sfilata%20di%20moda%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20una%20sfilata%20di%20moda%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20Argentina.).

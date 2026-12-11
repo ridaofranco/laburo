@@ -1,7 +1,7 @@
 ---
 title: "Traiteur événementiel : comment être trouvé et recevoir des demandes de devis"
 seoTitle: "Traiteur événementiel : recevoir des devis | LABURO"
-description: "Pour les traiteurs : comment présenter vos formules, le menu type, ce que comprend votre service, les quantités minimales et comment répondre à chaque demande."
+description: "Pour les traiteurs : comment présenter vos formules, le menu type, ce que comprend le service, les quantités minimales et répondre aux demandes."
 slug: "traiteur-evenementiel-recevoir-demandes-devis"
 traduccionDe: "catering-para-eventos-como-aparecer-y-que-te-pidan-precio"
 kicker: "Guide"
@@ -105,4 +105,4 @@ Si un producteur vous invite à une demande de cotation, vous recevez un lien po
 
 ## Vous êtes prestataire événementiel en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements, et s'y publier est gratuit. L'application est en espagnol et fonctionne en Argentine. Si vous êtes traiteur en Argentine et voulez savoir comment publier votre service, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20traiteurs%20%C3%A9v%C3%A9nementiels%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre entreprise est en Argentine, vous pouvez [l'inscrire sur LABURO](/registrar-proveedor), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20traiteurs%20%C3%A9v%C3%A9nementiels%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

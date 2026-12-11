@@ -19,7 +19,7 @@ faqs:
   - q: "Puis-je servir de l'alcool à un mineur si l'événement le permet ?"
     a: "Non. En Argentine, la loi 24.788 interdit sur tout le territoire la vente de toute boisson alcoolisée aux moins de dix-huit ans, et cela ne dépend pas de ce que dit l'événement. Si vous avez un doute sur l'âge de quelqu'un, vous ne servez pas et vous prévenez votre responsable."
   - q: "Comment trouver du travail de barman sur des événements avec LABURO ?"
-    a: "Vous vous inscrivez gratuitement en déposant votre CV, cochez barman ou commis de bar, votre zone et vos disponibilités, et rejoignez le vivier de plus de 1 200 candidats. Quand un événement demande ce poste dans votre zone, vous recevez une offre avec les dates, les horaires et la rémunération, et vous décidez si vous l'acceptez."
+    a: "Vous vous inscrivez gratuitement en déposant votre CV, cochez barman ou commis de bar, votre zone et vos disponibilités, et rejoignez le vivier de plus de 1 200 candidats. Quand un organisateur publie une recherche pour ce poste dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec les dates, les horaires et la rémunération, et vous décidez si vous l'acceptez."
 ---
 
 Si vous avez déjà travaillé derrière un bar, vous avez le métier. Ce qui change sur un événement, c'est tout le reste : le lieu, la carte, le rythme et celui qui vous recrute. Ce guide s'adresse à ceux qui veulent travailler comme barman dans l'événementiel : ce qui est différent, ce qu'on va vous demander, les papiers à avoir et comment remplir votre profil pour qu'on vous trouve.
@@ -85,4 +85,4 @@ Plus de détails dans [quoi mettre dans votre profil pour travailler dans l'év�
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, avec un vivier de plus de 1 200 candidats, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20barman%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20barman%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

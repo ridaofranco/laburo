@@ -1,7 +1,7 @@
 ---
 title: "Loi 26.370 : ce que la loi argentine exige du personnel de contrôle d'accès des événements"
 seoTitle: "Loi 26.370 : contrôle d'accès en Argentine | LABURO"
-description: "Ce que disent la loi argentine 26.370 et le décret 1824/2009 sur le personnel de porte : conditions, carte, nombre de contrôleurs et quoi exiger au recrutement."
+description: "Ce que disent la loi argentine 26.370 et le décret 1824/2009 sur le personnel de porte : conditions, carte, nombre de contrôleurs et recrutement."
 slug: "loi-26370-controle-acces-argentine"
 traduccionDe: "ley-26370-admision-y-permanencia-personal-de-puerta"
 kicker: "Guide"
@@ -110,4 +110,4 @@ Ayez votre carte en cours de validité sur vous, le badge visible sur la poitrin
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20loi%2026.370%20et%20le%20contr%C3%B4le%20d'acc%C3%A8s%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20loi%2026.370%20et%20le%20contr%C3%B4le%20d'acc%C3%A8s%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

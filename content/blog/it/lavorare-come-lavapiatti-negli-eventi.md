@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come lavapiatti negli eventi: cosa fai e cosa ti chiedono"
 seoTitle: "Lavorare come Lavapiatti negli Eventi | LABURO"
-description: "Com'è lavorare come lavapiatti negli eventi: dove si monta il lavaggio, il ritmo del servizio, le stoviglie a noleggio, cosa portare e come compilare il profilo."
+description: "Lavorare come lavapiatti negli eventi: dove si monta il lavaggio, il ritmo del servizio, le stoviglie a noleggio, cosa portare e il profilo."
 slug: "lavorare-come-lavapiatti-negli-eventi"
 traduccionDe: "trabajar-de-bachero-en-eventos"
 kicker: "Guida"
@@ -83,8 +83,8 @@ Molti iniziano al lavaggio e poi passano ad aiuto cuoco, perché conoscono già 
 
 Più dettagli in [profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un evento cerca un lavapiatti nella tua zona, ricevi un'offerta con ruolo, date, orari e paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
+Quando un'azienda pubblica una ricerca per un lavapiatti nella tua zona, ti candidi e, se ti sceglie, ti arriva un'offerta con ruolo, date, orari e paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
 
 ## Vuoi lavorare negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20lavapiatti%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20lavapiatti%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

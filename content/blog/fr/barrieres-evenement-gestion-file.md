@@ -1,7 +1,7 @@
 ---
 title: "Barrières pour un événement : quoi demander et comment organiser la file"
 seoTitle: "Barrières pour un événement : la file d'attente | LABURO"
-description: "Quelles barrières pour les files et les entrées, comment planifier le parcours et les points de contrôle, calculer le nombre de barrières et qui gère la file."
+description: "Quelles barrières pour les files et les entrées, comment planifier le parcours et les contrôles, combien de barrières prévoir et qui gère la file."
 slug: "barrieres-evenement-gestion-file"
 traduccionDe: "vallado-para-un-evento-que-pedir"
 kicker: "Guide"
@@ -105,4 +105,4 @@ Les exigences concrètes (nombre et largeur des sorties, plans d'évacuation, au
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements, avec un vivier de plus de 1 200 candidats. Dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20barri%C3%A8res%20et%20la%20gestion%20de%20la%20file%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20barri%C3%A8res%20et%20la%20gestion%20de%20la%20file%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

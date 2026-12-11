@@ -1,7 +1,7 @@
 ---
 title: "Mineurs dans le personnel d'un événement : ce que dit la loi"
 seoTitle: "Mineurs dans le Personnel Événementiel | LABURO"
-description: "Recruter ou travailler à 16 ou 17 ans sur un événement en Argentine : accord des parents, journée de 6 heures, rien entre 20 h et 6 h et les documents exigés."
+description: "Travailler à 16 ou 17 ans sur un événement en Argentine : accord des parents, journée de 6 heures, rien entre 20 h et 6 h et les documents exigés."
 slug: "mineurs-personnel-evenementiel-argentine"
 traduccionDe: "menores-de-18-en-el-staff-de-un-evento"
 kicker: "Guide"
@@ -67,4 +67,4 @@ Demandez la date de naissance au moment de recruter, ne la supposez pas. Si quel
 
 ## Vous constituez l'équipe d'un événement en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par [SOMOS DER](https://somosder.com/fr/) à Buenos Aires : vous saisissez l'événement avec les postes et les horaires réels, et la recherche est publiée : les personnes du vivier postulent et l'entreprise qui l'a publiée choisit qui engager. Pour savoir comment cela fonctionne pour votre événement, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20mineurs%20dans%20le%20personnel%20%C3%A9v%C3%A9nementiel%20et%20je%20voudrais%20savoir%20comment%20fonctionne%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20mineurs%20dans%20le%20personnel%20%C3%A9v%C3%A9nementiel%20et%20je%20voudrais%20savoir%20comment%20fonctionne%20LABURO.).

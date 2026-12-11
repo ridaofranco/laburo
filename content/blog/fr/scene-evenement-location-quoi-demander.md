@@ -1,7 +1,7 @@
 ---
 title: "Scène ou estrade pour un événement : que demander au prestataire"
 seoTitle: "Location de scène pour un événement : quoi demander | LABURO"
-description: "Les infos à donner au prestataire de scène ou d'estrade : dimensions, hauteur, accès, garde-corps, toit, sol et montage. Demander des devis et bien comparer."
+description: "Les infos à donner au prestataire de scène ou d'estrade : dimensions, hauteur, accès, garde-corps, toit, sol et montage."
 slug: "scene-evenement-location-quoi-demander"
 traduccionDe: "escenario-o-tarima-para-un-evento-que-pedir"
 kicker: "Guide"
@@ -91,4 +91,4 @@ Si un écran va sur scène, ajoutez ce que dit le guide sur les [écrans LED pou
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Son annuaire permet de filtrer les prestataires par la catégorie scène et structures et de demander un devis à chacun. Pour le personnel, vous publiez la recherche et les personnes du vivier, qui compte plus de 1 100 candidats, postulent. Dites-nous la date, le lieu et vos besoins, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20location%20de%20sc%C3%A8ne%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20location%20de%20sc%C3%A8ne%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler.).

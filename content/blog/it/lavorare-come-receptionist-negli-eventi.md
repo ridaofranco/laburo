@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come receptionist o host negli eventi: cosa fai e cosa ti chiedono"
 seoTitle: "Lavorare come Receptionist negli Eventi | LABURO"
-description: "Cosa fa un receptionist o host in un evento: accogliere, gestire la lista, orientare e seguire i VIP. Differenze con hostess e addetto accrediti, requisiti."
+description: "Cosa fa un receptionist o host in un evento: accogliere, gestire la lista, orientare e seguire i VIP."
 slug: "lavorare-come-receptionist-negli-eventi"
 traduccionDe: "trabajar-de-recepcionista-o-host-en-eventos"
 kicker: "Guida"
@@ -87,4 +87,4 @@ Separa nel brief quello che è accredito, accoglienza e orientamento interno, co
 
 ## Vuoi lavorare nell'accoglienza degli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20receptionist%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20receptionist%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

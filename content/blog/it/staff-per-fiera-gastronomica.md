@@ -1,7 +1,7 @@
 ---
 title: "Staff per una fiera gastronomica: postazioni, accessi, pulizie e rifornimento"
 seoTitle: "Staff per una Fiera Gastronomica | LABURO"
-description: "Lo staff di una fiera o di un mercato gastronomico con stand e food truck: accredito espositori, accessi, pulizie, runner, casse e attestato per chi tocca cibo."
+description: "Lo staff di una fiera o di un mercato gastronomico con stand e food truck: accredito espositori, accessi, pulizie, runner, casse e attestato."
 slug: "staff-per-fiera-gastronomica"
 traduccionDe: "staff-para-una-feria-gastronomica"
 kicker: "Guida"
@@ -103,4 +103,4 @@ LABURO ha un pool di più di 1.200 profili, e sono quelle le persone che si cand
 
 ## Organizzi una fiera gastronomica in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: carichi i ruoli della fiera e il team ti forma la squadra, con compenso e orario in ogni offerta. L'app è in spagnolo; [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20una%20fiera%20gastronomica%20e%20vorrei%20parlarne%20per%20una%20fiera%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20una%20fiera%20gastronomica%20e%20vorrei%20parlarne%20per%20una%20fiera%20in%20Argentina.).

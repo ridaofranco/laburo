@@ -1,7 +1,7 @@
 ---
 title: "Come rispondere a una richiesta di preventivo per un evento e farti scegliere"
 seoTitle: "Rispondere a una Richiesta di Preventivo | LABURO"
-description: "Per i fornitori: quando rispondere a una richiesta di preventivo per un evento, cosa includere perché si possa confrontare, cosa chiedere prima e cosa evitare."
+description: "Per i fornitori: quando rispondere a una richiesta di preventivo per un evento, cosa includere perché si possa confrontare e cosa chiedere prima."
 slug: "rispondere-richiesta-preventivo-evento"
 traduccionDe: "como-responder-un-pedido-de-presupuesto-de-evento"
 kicker: "Guida"
@@ -99,4 +99,4 @@ Perché ti arrivino richieste, prima devono trovarti. In [la scheda del fornitor
 
 ## Hai un servizio o una sala per eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Pubblicarsi è gratis, ma LABURO opera in Argentina e l'app è in spagnolo: se lavori lì, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20rispondere%20a%20una%20richiesta%20di%20preventivo%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se lavori in Argentina, puoi iscrivere [il tuo servizio](/registrar-proveedor) o [la tua sala](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20rispondere%20a%20una%20richiesta%20di%20preventivo%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.) e ti aiutiamo a creare la scheda.

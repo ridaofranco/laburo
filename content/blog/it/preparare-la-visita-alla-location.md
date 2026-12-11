@@ -1,7 +1,7 @@
 ---
 title: "Come preparare la visita alla tua location perché finisca in una prenotazione"
 seoTitle: "Preparare la Visita alla Location | LABURO"
-description: "Per chi gestisce una sala: quando offrire la visita, cosa mostrare e in che ordine, cosa tenere a portata di mano, cosa ti chiederanno e come proseguire dopo."
+description: "Per chi gestisce una sala: quando offrire la visita, cosa mostrare e in che ordine, cosa tenere a portata di mano e cosa ti chiederanno."
 slug: "preparare-la-visita-alla-location"
 traduccionDe: "como-preparar-la-visita-a-tu-salon"
 kicker: "Guida"
@@ -105,4 +105,4 @@ La visita inizia dalla scheda: se le foto e la descrizione sono fedeli, la perso
 
 ## Hai una sala per eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Pubblicare la sala è gratis, ma LABURO opera in Argentina e l'app è in spagnolo: se hai una sala lì, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20preparare%20la%20visita%20alla%20location%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua sala è in Argentina, puoi [pubblicarla su LABURO](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20preparare%20la%20visita%20alla%20location%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.) e ti aiutiamo a creare la scheda.

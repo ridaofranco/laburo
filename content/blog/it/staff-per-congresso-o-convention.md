@@ -1,7 +1,7 @@
 ---
 title: "Staff per un congresso o una convention: quali ruoli servono e come si organizzano"
 seoTitle: "Staff per un Congresso o una Convention | LABURO"
-description: "Lo staff di un congresso o di una convention: accrediti, sale, plenaria, interpreti, coffee break e runner. Come dividere la squadra per momento e per sala."
+description: "Lo staff di un congresso o di una convention: accrediti, sale, plenaria, interpreti, coffee break e runner."
 slug: "staff-per-congresso-o-convention"
 traduccionDe: "staff-para-un-congreso-o-convencion"
 kicker: "Guida"
@@ -99,4 +99,4 @@ Su LABURO dichiari l'organico per ruolo del congresso e pubblichi la ricerca, a 
 
 ## Organizzi un congresso in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: dichiari l'organico e il team ti forma la squadra, con compenso e orario di ogni turno nell'offerta. L'app è in spagnolo; raccontaci il tuo congresso e [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un%20congresso%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sullo%20staff%20per%20un%20congresso%20e%20vorrei%20parlarne%20per%20un%20evento%20in%20Argentina.).

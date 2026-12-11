@@ -1,7 +1,7 @@
 ---
 title: "Come preparare il brief per le hostess e i promoter di un'attivazione di marca"
 seoTitle: "Brief per Hostess e Promoter di un'Attivazione | LABURO"
-description: "Cosa deve contenere il brief per i promoter di un'attivazione: messaggio, obiettivo, orari, divisa, prodotto, cosa dire, imprevisti e chiusura. Con un modello."
+description: "Cosa deve contenere il brief per i promoter di un'attivazione: messaggio, obiettivo, orari, divisa, prodotto, cosa dire, imprevisti e chiusura."
 slug: "brief-per-hostess-promoter-attivazione"
 traduccionDe: "como-armar-el-brief-para-promotoras-de-una-activacion"
 kicker: "Guida"
@@ -123,4 +123,4 @@ Il foglio di marca mandalo a parte, prima del giorno.
 
 ## Organizzi un'attivazione in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo e ruoli che ti servono e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20brief%20per%20i%20promoter%20di%20un'attivazione%20e%20vorrei%20parlarne%20per%20la%20mia%20azione%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20brief%20per%20i%20promoter%20di%20un'attivazione%20e%20vorrei%20parlarne%20per%20la%20mia%20azione%20in%20Argentina.).

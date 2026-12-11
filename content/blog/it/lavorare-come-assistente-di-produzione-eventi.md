@@ -19,7 +19,7 @@ faqs:
   - q: "Com'è l'orario di un assistente di produzione?"
     a: "Di solito è tra i primi ad arrivare e gli ultimi ad andarsene, perché il lavoro inizia con l'allestimento e finisce quando l'ultimo fornitore ritira le sue cose. Per questo le giornate sono lunghe e a volte ci sono giorni di montaggio prima dell'evento. Chiedi sempre l'orario di convocazione e quello di fine smontaggio, non solo quello dell'evento."
   - q: "Come trovo lavoro come assistente di produzione con LABURO?"
-    a: "LABURO opera in Argentina e l'app è solo in spagnolo. Ti iscrivi gratis, carichi il CV e segni assistente di produzione tra i tuoi mestieri, insieme agli altri che fai. Quando un evento chiede quel ruolo nella tua zona, ti arriva una proposta con date, orari e paga, e rispondi dal telefono."
+    a: "LABURO opera in Argentina e l'app è solo in spagnolo. Ti iscrivi gratis, carichi il CV e segni assistente di produzione tra i tuoi mestieri, insieme agli altri che fai. Quando un'azienda pubblica una ricerca per quel ruolo nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con date, orari e paga, e rispondi dal telefono."
 ---
 
 L'assistente di produzione è chi risolve quello che serve alla produzione perché l'evento si faccia: accoglie i fornitori, controlla che arrivi quanto ordinato, va a comprare quello che manca e aiuta a rispettare la scaletta. Non ha una postazione fissa: va dove serve. Questa guida è per chi vuole lavorare come assistente di produzione negli eventi: cosa si fa, cosa ti chiederanno e come si inizia.
@@ -74,8 +74,8 @@ Da assistente, il passo successivo di solito è direttore di produzione sul camp
 
 Altre idee in [profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un evento chiede un assistente di produzione nella tua zona, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
+Quando un'azienda pubblica una ricerca per un assistente di produzione nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
 
 ## Vuoi lavorare negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da [SOMOS DER](https://somosder.com/it/) a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20assistente%20di%20produzione%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20assistente%20di%20produzione%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

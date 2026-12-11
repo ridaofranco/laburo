@@ -1,7 +1,7 @@
 ---
 title: "Réserver le personnel pour décembre : comment anticiper la haute saison"
 seoTitle: "Réserver le personnel pour décembre | LABURO"
-description: "Anticiper la saison de fin d'année quand on a plusieurs événements : carte des dates, profils clés d'abord, quand convoquer, comment confirmer et remplaçants."
+description: "Anticiper la fin d'année quand on a plusieurs événements : carte des dates, profils clés d'abord, quand convoquer, comment confirmer et remplaçants."
 slug: "reserver-personnel-decembre-haute-saison"
 traduccionDe: "reservar-staff-para-diciembre-temporada-alta"
 kicker: "Guide"
@@ -95,4 +95,4 @@ Si le désistement est déjà arrivé, la marche à suivre est dans [que faire e
 
 ## Vous organisez des événements en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, avec un vivier de plus de 1 200 fiches. Dites-nous vos dates, vos lieux et les postes dont vous avez besoin : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20pour%20r%C3%A9server%20le%20personnel%20de%20d%C3%A9cembre%20et%20j'aimerais%20en%20parler%20pour%20nos%20%C3%A9v%C3%A9nements.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20pour%20r%C3%A9server%20le%20personnel%20de%20d%C3%A9cembre%20et%20j'aimerais%20en%20parler%20pour%20nos%20%C3%A9v%C3%A9nements.).

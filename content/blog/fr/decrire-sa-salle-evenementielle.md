@@ -1,7 +1,7 @@
 ---
 title: "Comment décrire votre salle pour qu'on la trouve et qu'on vous contacte"
 seoTitle: "Décrire sa salle événementielle | LABURO"
-description: "Comment présenter votre salle avec une capacité honnête selon le format, la zone et les accès, des photos utiles, ce qui est inclus ou non, pour être trouvé."
+description: "Présenter votre salle avec une capacité honnête selon le format, la zone et les accès, des photos utiles et ce qui est inclus, pour être trouvé."
 slug: "decrire-sa-salle-evenementielle"
 traduccionDe: "como-describir-tu-salon-para-que-te-encuentren"
 kicker: "Guide"
@@ -85,4 +85,4 @@ C'est pourquoi deux champs de texte valent de l'or :
 
 ## Vous avez une salle en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Publier votre salle est gratuit et les demandes arrivent par e-mail. L'application est en espagnol et fonctionne en Argentine. Pour savoir comment publier votre salle, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20description%20d'une%20salle%20%C3%A9v%C3%A9nementielle%20et%20j'aimerais%20publier%20ma%20salle%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre salle est en Argentine, vous pouvez [la publier sur LABURO](/registrar-salon), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20description%20d'une%20salle%20%C3%A9v%C3%A9nementielle%20et%20j'aimerais%20publier%20ma%20salle%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

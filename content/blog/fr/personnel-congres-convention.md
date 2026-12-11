@@ -1,7 +1,7 @@
 ---
 title: "Le personnel d'un congrès ou d'une convention : quels postes prévoir et comment les organiser"
 seoTitle: "Personnel pour un congrès ou une convention | LABURO"
-description: "Le personnel d'un congrès ou d'une convention : accréditation, salles, plénière, traduction, pause-café et runners. Répartir l'équipe par moment et par salle."
+description: "Le personnel d'un congrès ou d'une convention : accréditation, salles, plénière, traduction, pause-café et runners."
 slug: "personnel-congres-convention"
 traduccionDe: "staff-para-un-congreso-o-convencion"
 kicker: "Guide"
@@ -99,4 +99,4 @@ Sur LABURO, vous déclarez l'effectif par poste du congrès et vous publiez la r
 
 ## Vous organisez un congrès en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Dites-nous la date, le lieu et les postes dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20d'un%20congr%C3%A8s%20et%20j'aimerais%20en%20parler%20pour%20notre%20congr%C3%A8s.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20d'un%20congr%C3%A8s%20et%20j'aimerais%20en%20parler%20pour%20notre%20congr%C3%A8s.).

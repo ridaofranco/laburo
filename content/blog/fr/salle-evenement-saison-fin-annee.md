@@ -85,4 +85,4 @@ La saison de fin d'année se gagne en octobre et novembre : un calendrier organi
 
 ## Vous avez une salle en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Publier votre salle est gratuit et les demandes arrivent par e-mail. L'application est en espagnol et fonctionne en Argentine. Pour savoir comment publier votre salle, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20saison%20de%20fin%20d'ann%C3%A9e%20pour%20une%20salle%20et%20j'aimerais%20publier%20ma%20salle%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre salle est en Argentine, vous pouvez [la publier sur LABURO](/registrar-salon), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20saison%20de%20fin%20d'ann%C3%A9e%20pour%20une%20salle%20et%20j'aimerais%20publier%20ma%20salle%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

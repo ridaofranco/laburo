@@ -1,7 +1,7 @@
 ---
 title: "La tua sala nella stagione di fine anno: date, turni e cosa mettere per iscritto"
 seoTitle: "Sala Eventi a Fine Anno: Come Prepararla | LABURO"
-description: "La tua sala a novembre e dicembre: feste aziendali, feste di diploma e di fine anno. Date, orari, doppi turni, cosa chiedere per iscritto e scheda aggiornata."
+description: "La tua sala a novembre e dicembre con feste aziendali, di diploma e di fine anno: date, orari, doppi turni, cosa chiedere per iscritto e scheda."
 slug: "sala-eventi-stagione-fine-anno"
 traduccionDe: "salon-de-eventos-temporada-de-fin-de-ano"
 kicker: "Guida"
@@ -85,4 +85,4 @@ La stagione di fine anno si vince a ottobre e novembre: calendario ordinato, ora
 
 ## Hai una sala per eventi in Argentina?
 
-LABURO è la piattaforma di SOMOS DER a Buenos Aires che riunisce staff, fornitori e sale per eventi. Pubblicare la sala è gratis e le richieste ti arrivano via mail. Opera in Argentina e l'app è in spagnolo; se vuoi saperne di più, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulla%20sala%20eventi%20nella%20stagione%20di%20fine%20anno%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua sala è in Argentina, puoi [pubblicarla su LABURO](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulla%20sala%20eventi%20nella%20stagione%20di%20fine%20anno%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.) e ti aiutiamo a creare la scheda.

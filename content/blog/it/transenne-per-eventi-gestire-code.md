@@ -105,4 +105,4 @@ I requisiti concreti (numero e larghezza delle uscite, piani di evacuazione, aut
 
 ## Organizzi un evento con biglietto in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo, pubblico previsto e ruoli che ti servono per gli ingressi, e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulle%20transenne%20e%20la%20gestione%20delle%20code%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulle%20transenne%20e%20la%20gestione%20delle%20code%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

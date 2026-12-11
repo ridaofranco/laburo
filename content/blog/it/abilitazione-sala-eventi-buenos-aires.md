@@ -1,7 +1,7 @@
 ---
 title: "Abilitazione di una sala eventi a Buenos Aires: cos'è e cosa chiedere"
 seoTitle: "Abilitazione Sala Eventi a Buenos Aires | LABURO"
-description: "Cos'è l'abilitazione di una sala nella Città di Buenos Aires, gli strumenti ufficiali dell'AGC per verificarla e cosa chiedere alla sala prima di prenotare."
+description: "Cos'è l'abilitazione di una sala nella Città di Buenos Aires, gli strumenti ufficiali dell'AGC per verificarla e cosa chiedere prima di prenotare."
 slug: "abilitazione-sala-eventi-buenos-aires"
 traduccionDe: "habilitacion-de-salon-de-eventos-en-caba"
 kicker: "Guida"
@@ -90,4 +90,4 @@ Tutte le fonti sono pagine ufficiali del Governo della Città di Buenos Aires, i
 
 ## Cerchi o hai una sala per eventi a Buenos Aires?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Nell'elenco delle sale si filtra per numero di persone e zona e si contatta direttamente; se hai una sala, pubblicarla è gratuito. La piattaforma opera in Argentina e l'app è in spagnolo: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sull'abilitazione%20delle%20sale%20eventi%20a%20Buenos%20Aires%20e%20vorrei%20avere%20pi%C3%B9%20informazioni%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua sala è in Argentina, puoi [pubblicarla su LABURO](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sull'abilitazione%20delle%20sale%20eventi%20a%20Buenos%20Aires%20e%20vorrei%20avere%20pi%C3%B9%20informazioni%20su%20LABURO.) e ti aiutiamo a creare la scheda.

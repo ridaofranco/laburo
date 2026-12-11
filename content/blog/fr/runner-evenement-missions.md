@@ -1,7 +1,7 @@
 ---
 title: "Que fait un runner sur un événement et pourquoi c'est la meilleure porte d'entrée"
 seoTitle: "Runner sur un événement : les missions | LABURO"
-description: "Ce que fait un runner sur un événement, ce qu'on attend de vous, une journée type avant, pendant et après, et vers quels postes de production cela peut mener."
+description: "Ce que fait un runner sur un événement, ce qu'on attend de vous, une journée type avant, pendant et après, et les postes de production qui suivent."
 slug: "runner-evenement-missions"
 traduccionDe: "que-hace-un-runner-en-un-evento"
 kicker: "Guide"
@@ -82,4 +82,4 @@ Dans l'expérience, racontez concrètement ce que vous avez fait : quel type d'�
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20runner%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20runner%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

@@ -1,7 +1,7 @@
 ---
 title: "Comment on travaille dans l'événementiel et comment on est payé"
 seoTitle: "Travailler dans l'événementiel et être payé | LABURO"
-description: "Comment fonctionne vraiment le travail ponctuel dans l'événementiel, comment rejoindre le vivier, comment arrivent les offres et quand on est payé. Sans détour."
+description: "Comment fonctionne vraiment le travail ponctuel dans l'événementiel, comment rejoindre le vivier, comment arrivent les offres et quand on est payé."
 slug: "travailler-dans-evenementiel-remuneration"
 traduccionDe: "como-es-trabajar-en-eventos-y-como-se-cobra"
 kicker: "Guide"
@@ -13,7 +13,7 @@ faqs:
   - q: "Quand est-on payé pour un travail sur un événement ?"
     a: "Sur LABURO, quand c'est SOMOS DER qui recrute, le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail. C'est la règle, et elle est écrite dans l'offre que vous recevez avant d'accepter, avec le montant, les dates et les horaires."
   - q: "Comment trouver du travail dans l'événementiel ?"
-    a: "En créant votre profil dans le vivier : vous remplissez le formulaire public de LABURO avec vos informations, déposez votre CV, choisissez les métiers que vous savez faire et indiquez vos disponibilités et votre zone. Ensuite, quand un événement a besoin de votre poste dans votre zone et sur votre créneau, vous recevez une offre par e-mail. Il n'y a rien à payer pour être dans le vivier."
+    a: "En créant votre profil dans le vivier : vous remplissez le formulaire public de LABURO avec vos informations, déposez votre CV, choisissez les métiers que vous savez faire et indiquez vos disponibilités et votre zone. Ensuite, quand un organisateur publie une recherche pour votre poste dans votre zone et sur votre créneau, vous postulez et, s'il vous choisit, vous recevez une offre par e-mail. Il n'y a rien à payer pour être dans le vivier."
   - q: "Faut-il créer un compte ou un mot de passe pour accepter une mission ?"
     a: "Non. L'offre arrive par e-mail avec un lien personnel : vous l'ouvrez, voyez le poste, les dates, les horaires et la rémunération, et vous acceptez ou refusez directement. Le lien expire, il vaut donc mieux répondre vite : une offre expirée ne peut plus être acceptée."
   - q: "Travailler dans l'événementiel, est-ce un emploi fixe ?"
@@ -51,7 +51,7 @@ Un conseil pratique : un profil vague n'est pas choisi. « J'ai de l'expérience
 
 ## Comment arrive le travail
 
-Quand un événement a besoin de votre poste, dans votre zone et sur votre créneau de disponibilité, **vous recevez une offre par e-mail**.
+Quand un organisateur publie une recherche pour votre poste, dans votre zone et sur votre créneau de disponibilité, vous postulez et, s'il vous choisit, **vous recevez une offre par e-mail**.
 
 Cette offre indique, avant que vous acceptiez : **le poste, les dates, les horaires et la rémunération**. Rien à découvrir après ni à négocier sur WhatsApp : tout est écrit.
 
@@ -89,4 +89,4 @@ Pour aller plus loin, lisez [quoi mettre dans votre profil pour travailler dans 
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20la%20r%C3%A9mun%C3%A9ration%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20la%20r%C3%A9mun%C3%A9ration%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

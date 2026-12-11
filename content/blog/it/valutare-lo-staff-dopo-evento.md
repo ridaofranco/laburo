@@ -1,7 +1,7 @@
 ---
 title: "Come valutare lo staff dopo l'evento e costruire la tua lista di fiducia"
 seoTitle: "Valutare lo Staff Dopo l'Evento | LABURO"
-description: "Cosa guardare dello staff (puntualità, presenza, iniziativa), come annotarlo appena finisce l'evento, come fare la lista per la data dopo e dare un feedback."
+description: "Cosa guardare dello staff (puntualità, presenza, iniziativa), come annotarlo appena finisce l'evento, la lista per la data dopo e il feedback."
 slug: "valutare-lo-staff-dopo-evento"
 traduccionDe: "como-evaluar-al-staff-despues-del-evento"
 kicker: "Guida"
@@ -86,4 +86,4 @@ Per chi lavora negli eventi, un feedback chiaro è ciò che gli permette di esse
 
 ## Organizzi eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: creare l'account da casa di produzione è gratis e ogni evento ti lascia una squadra migliore per il successivo. Opera in Argentina e l'app è in spagnolo: per saperne di più, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20valutare%20lo%20staff%20dopo%20un%20evento%20e%20vorrei%20sapere%20come%20usare%20LABURO%20per%20i%20miei%20eventi%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20valutare%20lo%20staff%20dopo%20un%20evento%20e%20vorrei%20sapere%20come%20usare%20LABURO%20per%20i%20miei%20eventi%20in%20Argentina.).

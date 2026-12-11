@@ -1,7 +1,7 @@
 ---
 title: "Tentes et structures événementielles : comment recevoir des demandes de devis"
 seoTitle: "Tentes et structures : recevoir des devis | LABURO"
-description: "Pour les loueurs de tentes, scènes et estrades : des dimensions honnêtes, la visite technique, le montage et le démontage, le vent et la pluie comme condition."
+description: "Pour les loueurs de tentes, scènes et estrades : dimensions honnêtes, visite technique, montage et démontage, le vent et la pluie comme condition."
 slug: "tentes-et-structures-evenementielles-devis"
 traduccionDe: "carpas-y-estructuras-para-eventos-que-te-pidan-precio"
 kicker: "Guide"
@@ -78,4 +78,4 @@ Quand une demande arrive, répondez d'abord avec les questions qui manquent et a
 
 ## Vous êtes prestataire événementiel en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements, et s'y publier est gratuit. L'application est en espagnol et fonctionne en Argentine. Si vous louez tentes, scènes ou estrades en Argentine et voulez savoir comment publier votre service, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20tentes%20et%20structures%20%C3%A9v%C3%A9nementielles%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre entreprise est en Argentine, vous pouvez [l'inscrire sur LABURO](/registrar-proveedor), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20tentes%20et%20structures%20%C3%A9v%C3%A9nementielles%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

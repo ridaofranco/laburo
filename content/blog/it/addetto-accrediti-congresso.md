@@ -1,7 +1,7 @@
 ---
 title: "Cosa fa un addetto agli accrediti in un congresso: prima, durante e dopo l'apertura"
 seoTitle: "Addetto agli Accrediti in un Congresso | LABURO"
-description: "Cosa fa un addetto agli accrediti in un congresso o evento aziendale, che profilo si chiede, come organizzare le postazioni nel picco e quali errori evitare."
+description: "Cosa fa un addetto agli accrediti in un congresso o evento aziendale, che profilo si chiede, come organizzare le postazioni nel picco e gli errori."
 slug: "addetto-accrediti-congresso"
 traduccionDe: "que-hace-un-acreditador-en-un-congreso"
 kicker: "Guida"
@@ -106,4 +106,4 @@ Se stai organizzando l'ingresso completo, guarda anche [il guardaroba per eventi
 
 ## Vuoi lavorare agli accrediti in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Opera in Argentina e l'app è in spagnolo: il profilo è gratuito, scegli il ruolo e la zona, e le offerte arrivano con compenso e orario prima di decidere. Se invece organizzi un congresso e ti servono addetti agli accrediti, vale lo stesso: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sull'addetto%20agli%20accrediti%20in%20un%20congresso%20e%20vorrei%20avere%20pi%C3%B9%20informazioni%20su%20LABURO%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sull'addetto%20agli%20accrediti%20in%20un%20congresso%20e%20vorrei%20avere%20pi%C3%B9%20informazioni%20su%20LABURO%20in%20Argentina.).

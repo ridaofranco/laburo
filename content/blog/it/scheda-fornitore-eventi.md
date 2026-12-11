@@ -1,7 +1,7 @@
 ---
 title: "Scheda fornitore per eventi: cosa inserire perché ti chiedano un preventivo"
 seoTitle: "Scheda Fornitore per Eventi che Vende | LABURO"
-description: "Come compilare la tua scheda fornitore su LABURO perché ti trovino e ti chiedano un preventivo: categoria, un servizio per voce, province, prezzo da e domande."
+description: "Come compilare la tua scheda fornitore su LABURO perché ti trovino e ti chiedano un preventivo: categoria, un servizio per voce, province e prezzo da."
 slug: "scheda-fornitore-eventi"
 traduccionDe: "ficha-de-proveedor-de-eventos-que-te-pidan-precio"
 kicker: "Guida"
@@ -96,4 +96,4 @@ Rivedi la tua scheda con questa lista: un servizio per categoria, province selez
 
 ## Sei un fornitore di eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Pubblicare la scheda è gratuito e LABURO non fa da intermediario né trattiene commissioni. Opera in Argentina e l'app è in spagnolo: se vuoi sapere come pubblicare il tuo servizio, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulla%20scheda%20fornitore%20per%20eventi%20e%20vorrei%20pubblicare%20il%20mio%20servizio%20su%20LABURO%20in%20Argentina.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua attività è in Argentina, puoi [iscriverla su LABURO](/registrar-proveedor), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulla%20scheda%20fornitore%20per%20eventi%20e%20vorrei%20pubblicare%20il%20mio%20servizio%20su%20LABURO%20in%20Argentina.) e ti aiutiamo a creare la scheda.

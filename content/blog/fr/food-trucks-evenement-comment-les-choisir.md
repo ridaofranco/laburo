@@ -1,7 +1,7 @@
 ---
 title: "Food trucks sur un événement : quand c'est utile, combien en prévoir et quoi leur demander"
 seoTitle: "Food trucks pour un événement : comment choisir | LABURO"
-description: "Quand ajouter des food trucks à un événement, combien en prévoir selon les invités et le créneau, quels papiers demander, leurs besoins sur place et le devis."
+description: "Quand ajouter des food trucks à un événement, combien en prévoir selon les invités et le créneau, quels papiers demander et leurs besoins sur place."
 slug: "food-trucks-evenement-comment-les-choisir"
 traduccionDe: "food-trucks-en-un-evento-como-contratarlos"
 kicker: "Guide"
@@ -121,4 +121,4 @@ Comment construire cette demande pour recevoir des réponses rapides et comparab
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Dites-nous la date, le lieu et ce dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20food%20trucks%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20food%20trucks%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

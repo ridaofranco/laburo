@@ -1,7 +1,7 @@
 ---
 title: "Come organizzare turni e orari dello staff in un evento lungo"
 seoTitle: "Turni dello Staff in un Evento Lungo | LABURO"
-description: "Come preparare la griglia dei turni di un evento lungo o di più giorni: blocchi, sovrapposizione nei cambi, convocazione scritta e nessuno impegnato due volte."
+description: "Come preparare la griglia dei turni di un evento lungo o di più giorni: blocchi, sovrapposizione nei cambi, convocazione scritta e niente doppioni."
 slug: "turni-dello-staff-evento-lungo"
 traduccionDe: "turnos-y-horarios-del-staff-en-un-evento-largo"
 kicker: "Guida"
@@ -101,4 +101,4 @@ Se l'evento lungo ha un bar o un servizio di ristorazione, la squadra di sala e 
 
 ## Organizzi un evento lungo in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires: dichiari l'organico per ruolo, mandi proposte con orario e paga dentro e vedi in un pannello quanti posti sono coperti e quanti mancano. Raccontaci data, luogo e ruoli: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20turni%20dello%20staff%20in%20un%20evento%20lungo%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sui%20turni%20dello%20staff%20in%20un%20evento%20lungo%20e%20vorrei%20parlarne%20per%20il%20mio%20evento.).

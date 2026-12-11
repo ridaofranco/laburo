@@ -1,7 +1,7 @@
 ---
 title: "Lavorare negli eventi da studente: come conciliarlo con l'università"
 seoTitle: "Lavorare negli Eventi da Studente | LABURO"
-description: "Come conciliare gli eventi con l'università: fine settimana, stagioni ed esami, come segnare la disponibilità reale nel profilo e quali ruoli convengono di più."
+description: "Conciliare gli eventi con l'università: fine settimana, stagioni ed esami, come segnare la disponibilità reale nel profilo e quali ruoli convengono."
 slug: "lavorare-negli-eventi-da-studente"
 traduccionDe: "trabajar-en-eventos-siendo-estudiante"
 kicker: "Guida"
@@ -57,7 +57,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Nel profilo, nella sezione su 
 - **Mezzo proprio.**
 - **Con quanto anticipo puoi accettare un lavoro:** disponibilità immediata, con 24 o 48 ore di preavviso, con una settimana di preavviso o da concordare.
 
-In più scegli **dove vuoi lavorare** e **i ruoli per cui ti candidi.** La regola è una sola: **segna quello che puoi mantenere, non quello che suona meglio.** Se hai lezione il sabato mattina, non spuntare il fine settimana senza specificarlo nella tua esperienza. Se vivi lontano e dipendi dai mezzi pubblici, non segnare il mezzo proprio. La squadra si forma per ruolo e zona con persone di un bacino di oltre 1.200 candidati, sulla base di quello che dice il tuo profilo: se poi non puoi, il problema è di entrambe le parti.
+In più scegli **dove vuoi lavorare** e **i ruoli per cui ti candidi.** La regola è una sola: **segna quello che puoi mantenere, non quello che suona meglio.** Se hai lezione il sabato mattina, non spuntare il fine settimana senza specificarlo nella tua esperienza. Se vivi lontano e dipendi dai mezzi pubblici, non segnare il mezzo proprio. L'azienda che pubblica la ricerca sceglie in base a quello che dice il tuo profilo, quindi se poi non puoi venire il problema è suo quanto tuo.
 
 Per il resto del profilo (foto, esperienza, CV), guarda [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
@@ -103,4 +103,4 @@ In Argentina la Legge 26.390 vieta il lavoro delle persone sotto i 16 anni. Tra 
 
 ## Studi e vuoi lavorare negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20negli%20eventi%20da%20studente%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20negli%20eventi%20da%20studente%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

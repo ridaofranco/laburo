@@ -1,7 +1,7 @@
 ---
 title: "Service audio e luci per eventi: come trovare clienti"
 seoTitle: "Service Audio e Luci: Come Trovare Clienti | LABURO"
-description: "Per i service audio e luci: cosa mostrare nella scheda, cosa chiedere prima del preventivo (luogo, persone, orari, energia) e come rendere chiare le condizioni."
+description: "Per i service audio e luci: cosa mostrare nella scheda, cosa chiedere prima del preventivo (luogo, persone, orari, energia) e condizioni chiare."
 slug: "service-audio-luci-trovare-clienti"
 traduccionDe: "sonido-e-iluminacion-para-eventos-como-conseguir-clientes"
 kicker: "Guida"
@@ -73,4 +73,4 @@ Rivedi la scheda con questa lista: un servizio per categoria, province segnate, 
 
 ## Hai un service audio o luci in Argentina?
 
-LABURO è la piattaforma di SOMOS DER a Buenos Aires che collega staff, fornitori e sale per eventi. Pubblicare il tuo servizio è gratis e le richieste di preventivo arrivano via mail. L'app è in spagnolo; se vuoi saperne di più, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20trovare%20clienti%20per%20un%20service%20audio%20e%20luci%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua attività è in Argentina, puoi [iscriverla su LABURO](/registrar-proveedor), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20trovare%20clienti%20per%20un%20service%20audio%20e%20luci%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.) e ti aiutiamo a creare la scheda.

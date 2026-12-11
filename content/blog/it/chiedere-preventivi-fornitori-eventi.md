@@ -1,7 +1,7 @@
 ---
 title: "Come chiedere preventivi ai fornitori di eventi e riuscire a confrontarli"
 seoTitle: "Chiedere Preventivi ai Fornitori di Eventi | LABURO"
-description: "Quali dati dare ad audio, catering o strutture perché ti quotino la stessa cosa, cosa chiedere prima di scegliere e come confrontarli senza mischiare valute."
+description: "Quali dati dare ad audio, catering o strutture perché ti quotino la stessa cosa, cosa chiedere prima di scegliere e come confrontare i preventivi."
 slug: "chiedere-preventivi-fornitori-eventi"
 traduccionDe: "como-pedir-presupuesto-a-proveedores-de-eventos"
 kicker: "Guida"
@@ -103,4 +103,4 @@ Se oltre al fornitore ti manca la gente, per stimare quanta te ne serve guarda [
 
 ## Organizzi un evento in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Raccontaci data, luogo e cosa ti serve e ti diciamo come possiamo aiutarti: [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20chiedere%20preventivi%20ai%20fornitori%20di%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20su%20come%20chiedere%20preventivi%20ai%20fornitori%20di%20eventi%20e%20vorrei%20parlarne%20per%20il%20mio%20evento%20in%20Argentina.).

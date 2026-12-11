@@ -19,7 +19,7 @@ faqs:
   - q: "Quali ruoli video ci sono su LABURO?"
     a: "Nella categoria Tecnica (audio, luci, video) ci sono Tecnico video e LED e Operatore di regia video, insieme ad audio, luci, stagehand, rigger, elettricista e backline. Nella categoria Audiovisivo ci sono Operatore di ripresa, Montatore e Streaming e trasmissione. Segna solo quelli che fai davvero: puoi sceglierne diversi."
   - q: "Come si trova lavoro da tecnico video o regia con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, segna Tecnico video e LED o Operatore di regia video, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando un evento chiede quel ruolo nella sua zona, riceve una proposta con date, orari e paga, e decide se accettarla."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, segna Tecnico video e LED o Operatore di regia video, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando un'azienda pubblica una ricerca per quel ruolo nella sua zona, si candida e, se viene scelto, riceve una proposta con date, orari e paga e decide se accettarla."
 ---
 
 In molti eventi quello che il pubblico guarda di più non è il palco ma lo schermo. Lì compare il relatore in primo piano, la presentazione, il video del marchio, il conto alla rovescia. Dietro a tutto questo ci sono due mestieri: chi monta e cura l'immagine (tecnico video o ledwall) e chi decide quale immagine va in onda in ogni momento (operatore di regia video, quello che usa lo switcher). Questa guida è per chi vuole lavorare in questo campo: cosa fa ognuno, come si entra e come compilare il profilo perché ti arrivi l'offerta.
@@ -88,8 +88,8 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Altre idee in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un evento chiede un tecnico video, LED o di regia nella tua zona, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti, e la confermi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi un profilo completo e chiaro è quello che ti distingue. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per un tecnico video, LED o di regia nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti, e la confermi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi un profilo completo e chiaro è quello che ti distingue. Iscriversi è gratis.
 
 ## Vuoi lavorare nel video per eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20tecnico%20video%20e%20ledwall%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20tecnico%20video%20e%20ledwall%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

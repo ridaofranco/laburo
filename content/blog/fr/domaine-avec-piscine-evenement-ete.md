@@ -1,7 +1,7 @@
 ---
 title: "Domaine ou salle avec piscine pour les événements d'été : quoi préparer avant la saison"
 seoTitle: "Domaine avec piscine pour événements d'été | LABURO"
-description: "Pour les propriétaires de domaines et de salles avec jardin : montrer l'extérieur, plan pluie et ombre, horaires selon la chaleur, règles de piscine et voisins."
+description: "Pour les domaines et salles avec jardin : montrer l'extérieur, plan pluie et ombre, horaires selon la chaleur, règles de piscine et voisins."
 slug: "domaine-avec-piscine-evenement-ete"
 traduccionDe: "quinta-o-salon-con-pileta-para-eventos-en-verano"
 kicker: "Guide"
@@ -90,4 +90,4 @@ Les demandes d'été commencent avant l'été. Pour revoir comment y répondre, 
 
 ## Vous avez une salle en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Publier est gratuit, et les demandes arrivent par e-mail et restent enregistrées dans votre espace. L'application est en espagnol et fonctionne en Argentine. Pour savoir comment publier votre domaine, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20domaines%20avec%20piscine%20pour%20les%20%C3%A9v%C3%A9nements%20d'%C3%A9t%C3%A9%20et%20j'aimerais%20publier%20mon%20domaine%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre salle est en Argentine, vous pouvez [la publier sur LABURO](/registrar-salon), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20domaines%20avec%20piscine%20pour%20les%20%C3%A9v%C3%A9nements%20d'%C3%A9t%C3%A9%20et%20j'aimerais%20publier%20mon%20domaine%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

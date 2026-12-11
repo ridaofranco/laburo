@@ -1,7 +1,7 @@
 ---
 title: "Son et lumière pour événements : comment trouver des clients"
 seoTitle: "Son et lumière événementiel : trouver des clients | LABURO"
-description: "Pour les entreprises de son et lumière : quoi montrer sur la fiche, quoi demander avant de chiffrer (lieu, public, horaires, énergie) et des conditions claires."
+description: "Pour les entreprises de son et lumière : quoi montrer sur la fiche, quoi demander avant de chiffrer (lieu, public, horaires, énergie) et conditions."
 slug: "son-et-lumiere-evenementiel-trouver-clients"
 traduccionDe: "sonido-e-iluminacion-para-eventos-como-conseguir-clientes"
 kicker: "Guide"
@@ -69,4 +69,4 @@ Si en haute saison il vous manque du monde pour installer ou opérer, LABURO com
 
 ## Vous êtes prestataire événementiel en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements, et s'y publier est gratuit. L'application est en espagnol et fonctionne en Argentine. Pour savoir comment publier votre service de son ou de lumière, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20son%20et%20la%20lumi%C3%A8re%20pour%20%C3%A9v%C3%A9nements%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre entreprise est en Argentine, vous pouvez [l'inscrire sur LABURO](/registrar-proveedor), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20son%20et%20la%20lumi%C3%A8re%20pour%20%C3%A9v%C3%A9nements%20et%20j'aimerais%20publier%20mon%20service%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

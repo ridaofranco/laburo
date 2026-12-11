@@ -1,7 +1,7 @@
 ---
 title: "Travailler dans l'événementiel quand on est étudiant : comment concilier avec les études"
 seoTitle: "Travailler dans l'événementiel étudiant | LABURO"
-description: "Concilier l'événementiel et les études : week-ends, saisons et examens, comment indiquer vos vraies disponibilités dans le profil et quels postes conviennent."
+description: "Concilier l'événementiel et les études : week-ends, saisons et examens, comment indiquer vos vraies disponibilités et quels postes conviennent."
 slug: "travailler-evenementiel-etudiant"
 traduccionDe: "trabajar-en-eventos-siendo-estudiante"
 kicker: "Guide"
@@ -57,7 +57,7 @@ Dans le profil LABURO, dans la section expérience et disponibilités, il y a de
 - **Véhicule personnel.**
 - **Le délai pour accepter une mission :** disponibilité immédiate, avec 24 à 48 heures de préavis, avec une semaine de préavis ou à convenir.
 
-Vous choisissez aussi **où vous voulez travailler** et **les postes visés.** La règle est unique : **cochez ce que vous pouvez tenir, pas ce qui sonne le mieux.** Si vous avez cours le samedi matin, ne cochez pas le week-end sans le préciser dans votre expérience. Si vous habitez loin et dépendez des transports en commun, ne cochez pas véhicule personnel. L'équipe se constitue par poste et par zone avec des gens d'un vivier de plus de 1 200 candidats, à partir de ce que dit votre profil : si ensuite vous ne pouvez pas, c'est un problème pour les deux côtés.
+Vous choisissez aussi **où vous voulez travailler** et **les postes visés.** La règle est unique : **cochez ce que vous pouvez tenir, pas ce qui sonne le mieux.** Si vous avez cours le samedi matin, ne cochez pas le week-end sans le préciser dans votre expérience. Si vous habitez loin et dépendez des transports en commun, ne cochez pas véhicule personnel. L'organisateur qui publie la recherche choisit à partir de ce que dit votre profil, donc si vous ne pouvez finalement pas venir, c'est un problème pour lui comme pour vous.
 
 Pour le reste du profil (photo, expérience, CV), lisez [quoi mettre dans votre profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel).
 
@@ -103,4 +103,4 @@ En Argentine, la loi 26.390 interdit le travail des moins de 16 ans. Entre 16 et
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et créer votre profil est gratuit. L'application est en espagnol. Si vous étudiez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20quand%20on%20est%20%C3%A9tudiant%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20quand%20on%20est%20%C3%A9tudiant%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

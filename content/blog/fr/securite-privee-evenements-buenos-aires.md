@@ -1,7 +1,7 @@
 ---
 title: "La sécurité privée lors des événements dans la ville de Buenos Aires : ce qu'il faut savoir"
 seoTitle: "Sécurité privée sur les événements à Buenos Aires | LABURO"
-description: "Ce qu'exige la ville de Buenos Aires pour recruter de la sécurité privée sur un événement : entreprise autorisée, agents avec badge et quoi demander par écrit."
+description: "Ce qu'exige la ville de Buenos Aires pour la sécurité privée sur un événement : entreprise autorisée, agents avec badge et quoi demander par écrit."
 slug: "securite-privee-evenements-buenos-aires"
 traduccionDe: "seguridad-privada-en-eventos-caba"
 kicker: "Guide"
@@ -110,4 +110,4 @@ LABURO ne propose pas de sécurité privée parmi son personnel : la sécurité 
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Dites-nous la date, le lieu et ce dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20s%C3%A9curit%C3%A9%20priv%C3%A9e%20lors%20des%20%C3%A9v%C3%A9nements%20%C3%A0%20Buenos%20Aires%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20s%C3%A9curit%C3%A9%20priv%C3%A9e%20lors%20des%20%C3%A9v%C3%A9nements%20%C3%A0%20Buenos%20Aires%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

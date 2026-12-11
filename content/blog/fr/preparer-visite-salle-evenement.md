@@ -105,4 +105,4 @@ La visite commence sur la fiche : si les photos et la description sont fidèles,
 
 ## Vous avez une salle en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Publier votre salle est gratuit. L'application est en espagnol et fonctionne en Argentine. Pour savoir comment publier votre salle, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20pr%C3%A9paration%20de%20la%20visite%20d'une%20salle%20et%20j'aimerais%20publier%20ma%20salle%20sur%20LABURO.).
+LABURO est la plateforme créée par SOMOS DER à Buenos Aires où les prestataires et les salles de l'événementiel peuvent figurer gratuitement. Si votre salle est en Argentine, vous pouvez [la publier sur LABURO](/registrar-salon), avec un formulaire en espagnol, ou [nous écrire sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20pr%C3%A9paration%20de%20la%20visite%20d'une%20salle%20et%20j'aimerais%20publier%20ma%20salle%20sur%20LABURO.) pour qu'on vous aide à créer la fiche.

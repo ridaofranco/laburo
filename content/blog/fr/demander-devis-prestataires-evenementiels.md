@@ -1,7 +1,7 @@
 ---
 title: "Comment demander un devis aux prestataires événementiels et pouvoir comparer"
 seoTitle: "Demander un devis aux prestataires | LABURO"
-description: "Quelles données donner au son, au traiteur ou aux structures pour des devis comparables, quoi demander avant de choisir et comparer sans mélanger les devises."
+description: "Quelles données donner au son, au traiteur ou aux structures pour des devis comparables, quoi demander avant de choisir et comment comparer."
 slug: "demander-devis-prestataires-evenementiels"
 traduccionDe: "como-pedir-presupuesto-a-proveedores-de-eventos"
 kicker: "Guide"
@@ -103,4 +103,4 @@ Si en plus du prestataire il vous manque l'équipe, lisez [combien de personnel 
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Dites-nous la date, le lieu et ce dont vous avez besoin, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20demandes%20de%20devis%20aux%20prestataires%20%C3%A9v%C3%A9nementiels%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20les%20demandes%20de%20devis%20aux%20prestataires%20%C3%A9v%C3%A9nementiels%20et%20j'aimerais%20en%20parler%20pour%20mon%20%C3%A9v%C3%A9nement.).

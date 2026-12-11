@@ -1,7 +1,7 @@
 ---
 title: "Come organizzare una squadra di sampling o degustazione per un brand"
 seoTitle: "Squadra di Sampling e Degustazione | LABURO"
-description: "Cosa fa una squadra di sampling o degustazione, quante persone mettere in base a punti e orari, che profilo chiedere, quali documenti guardare e cosa riportare."
+description: "Cosa fa una squadra di sampling o degustazione, quante persone mettere in base a punti e orari, che profilo chiedere e quali documenti guardare."
 slug: "squadra-sampling-e-degustazione"
 traduccionDe: "equipo-de-sampling-o-degustacion"
 kicker: "Guida"
@@ -103,4 +103,4 @@ Come preparare il brief che alimenta tutto questo è spiegato nella guida su [il
 
 ## Organizzi un'azione di sampling in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Se sei un'agenzia o un brand, pubblichi la ricerca per il sampling, le persone del pool si candidano e ognuna di quelle che scegli riceve l'offerta con compenso e orari e conferma dal telefono. La piattaforma opera in Argentina e l'app è in spagnolo: raccontaci date, punti e zona e [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulle%20squadre%20di%20sampling%20e%20degustazione%20e%20vorrei%20organizzare%20un'azione%20in%20Argentina.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo, le persone del pool della tua zona si candidano e sei tu a scegliere chi ingaggiare. Nella nostra pagina [event staffing in Argentina](/en/event-staffing-argentina), in inglese, spieghiamo come funziona, anche per chi organizza dall'estero. Per parlarci di data, luogo e ruoli, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulle%20squadre%20di%20sampling%20e%20degustazione%20e%20vorrei%20organizzare%20un'azione%20in%20Argentina.).

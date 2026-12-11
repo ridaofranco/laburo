@@ -84,8 +84,8 @@ Beaucoup de caissiers font aussi du bar, de la vente de merchandising ou de l'ac
 
 Plus de détails dans [le profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel).
 
-Quand un événement cherche un caissier dans votre zone, vous recevez une offre avec le rôle, les dates, les horaires et la rémunération avant d'accepter, et vous répondez depuis votre téléphone. Vous êtes dans un vivier de plus de 1 100 candidats : ce qui vous distingue, c'est un profil complet et clair.
+Quand un organisateur publie une recherche pour un caissier dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec le rôle, les dates, les horaires et la rémunération avant d'accepter, et vous répondez depuis votre téléphone. Vous êtes dans un vivier de plus de 1 100 candidats : ce qui vous distingue, c'est un profil complet et clair.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, et rejoindre le vivier est gratuit. L'application est en espagnol. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20caissier%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20m%C3%A9tier%20de%20caissier%20dans%20l'%C3%A9v%C3%A9nementiel%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

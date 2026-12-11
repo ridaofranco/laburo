@@ -1,7 +1,7 @@
 ---
 title: "Travailler dans l'événementiel en décembre : décrocher plus de dates en haute saison"
 seoTitle: "Travailler dans l'Événementiel en Décembre | LABURO"
-description: "Comment se préparer à travailler en événementiel en décembre : profil et disponibilités à jour, votre propre agenda, conditions par écrit et tenir tout le mois."
+description: "Se préparer à travailler en événementiel en décembre : profil et disponibilités à jour, votre agenda, conditions par écrit et tenir tout le mois."
 slug: "travailler-evenementiel-decembre"
 traduccionDe: "trabajar-en-eventos-en-diciembre-temporada-alta"
 kicker: "Guide"
@@ -19,7 +19,7 @@ faqs:
   - q: "Que faut-il confirmer avant d'accepter une date de fin d'année ?"
     a: "La rémunération, les horaires d'arrivée et de fin, la tenue demandée, s'il y a un repas et comment vous rentrez si cela finit au petit matin. Ces conditions doivent figurer par écrit dans l'offre. En décembre les événements s'allongent souvent, demandez donc aussi ce qui se passe si vous restez plus longtemps que prévu."
   - q: "Comment trouver des missions événementielles pour décembre sur LABURO ?"
-    a: "LABURO opère en Argentine et l'application n'existe qu'en espagnol. Une fois votre profil rempli avec vos postes, vos zones et vos disponibilités, vous voyez les missions disponibles depuis votre compte et vous postulez, et quand un événement demande votre poste dans votre zone, une offre peut vous arriver à accepter depuis votre téléphone. Pour savoir comment nous rejoindre, écrivez-nous sur WhatsApp."
+    a: "LABURO opère en Argentine et l'application n'existe qu'en espagnol. Une fois votre profil rempli avec vos postes, vos zones et vos disponibilités, vous voyez les missions disponibles depuis votre compte et vous postulez, et si l'organisateur vous choisit, une offre vous arrive et vous l'acceptez depuis votre téléphone. Pour savoir comment nous rejoindre, écrivez-nous sur WhatsApp."
 ---
 
 Décembre est le mois où le travail dans l'événementiel bouge le plus. En Argentine, c'est à la fois la fin de l'année et le début de l'été : fêtes de fin d'année d'entreprise, mariages, anniversaires, clôtures de saison, événements de marque avant les fêtes. Il y a des dates pour qui veut les prendre, mais elles partent vite et reviennent à ceux qui sont prêts les premiers. Ce guide sert à arriver au 1er décembre avec tout réglé et à tenir le mois sans vous épuiser.
@@ -84,8 +84,8 @@ Les dates que vous faites bien en décembre sont celles qui font qu'on vous rapp
 
 1. **Votre profil est gratuit**, avec postes, zones et disponibilités.
 2. **Vous voyez les missions disponibles** depuis votre compte et postulez à celles qui vous conviennent.
-3. **Une offre peut vous arriver** quand un événement demande votre poste dans votre zone, avec la rémunération et les horaires, et vous l'acceptez depuis votre téléphone.
+3. **Une offre vous arrive** quand l'organisateur qui a publié la recherche vous choisit, avec la rémunération et les horaires, et vous l'acceptez depuis votre téléphone.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ce décembre ?
 
-LABURO est la plateforme de staff événementiel créée par [SOMOS DER](https://somosder.com/fr/) à Buenos Aires, et rejoindre le vivier est gratuit. Si vous vivez en Argentine et voulez savoir comment vous inscrire, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20en%20d%C3%A9cembre%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Elle fonctionne en Argentine et rejoindre le vivier est gratuit. Pour vous inscrire, passez par la page [travailler dans l'événementiel avec LABURO](/sumate), qui est en espagnol. Quand une agence ou un organisateur publie une recherche pour votre poste et votre zone, vous postulez et c'est lui qui choisit qui engager. Si vous avez une question, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20travail%20dans%20l'%C3%A9v%C3%A9nementiel%20en%20d%C3%A9cembre%20et%20j'aimerais%20savoir%20comment%20rejoindre%20LABURO.).

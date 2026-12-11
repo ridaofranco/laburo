@@ -1,7 +1,7 @@
 ---
 title: "Lavorare come barman negli eventi: cosa ti chiedono e come trovare date"
 seoTitle: "Lavorare come Barman negli Eventi | LABURO"
-description: "Cosa cambia tra il bar di un evento e quello di un locale, cosa ti chiedono (velocità, mise en place, cassa, modi), attestato, alcol ai minori e profilo giusto."
+description: "Cosa cambia tra il bar di un evento e quello di un locale, cosa ti chiedono (velocità, mise en place, cassa, modi), attestato e alcol ai minori."
 slug: "lavorare-come-barman-negli-eventi"
 traduccionDe: "trabajar-de-bartender-en-eventos"
 kicker: "Guida"
@@ -81,7 +81,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Più dettagli in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando c'è un evento che chiede barman nella tua zona, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per barman nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
 
 Se più avanti vuoi smettere di lavorare a chiamata e avere un tuo servizio bar, il passo successivo è pensarlo come un'attività: prezzo per persona o per ora, resa di ogni bottiglia, ghiaccio e rotture.
 
@@ -91,4 +91,4 @@ Se più avanti vuoi smettere di lavorare a chiamata e avere un tuo servizio bar,
 
 ## Vuoi lavorare come barman negli eventi in Argentina?
 
-LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, ed entrare nel bacino è gratis. Se vivi in Argentina e vuoi sapere come iscriverti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20barman%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).
+LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Funziona in Argentina ed entrare nel pool è gratuito. Per iscriverti passa dalla pagina [lavorare negli eventi con LABURO](/sumate), che è in spagnolo. Quando un'agenzia o un organizzatore pubblica una ricerca per il tuo ruolo e la tua zona, ti candidi e sono loro a scegliere chi ingaggiare. Se hai dubbi, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20lavorare%20come%20barman%20negli%20eventi%20e%20vorrei%20sapere%20come%20entrare%20in%20LABURO.).

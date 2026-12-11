@@ -90,4 +90,4 @@ Le richieste per l'estate cominciano prima dell'estate. Se vuoi ripassare come r
 
 ## Hai una villa o una sala per eventi in Argentina?
 
-LABURO è la piattaforma di SOMOS DER a Buenos Aires che riunisce staff, fornitori e sale per eventi. Pubblicare la sala è gratis e le richieste arrivano via mail e restano salvate nel tuo pannello. Opera in Argentina e l'app è in spagnolo; se vuoi saperne di più, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulle%20location%20con%20piscina%20per%20eventi%20estivi%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua sala è in Argentina, puoi [pubblicarla su LABURO](/registrar-salon), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sulle%20location%20con%20piscina%20per%20eventi%20estivi%20e%20vorrei%20sapere%20come%20pubblicare%20la%20mia%20sala%20su%20LABURO.) e ti aiutiamo a creare la scheda.

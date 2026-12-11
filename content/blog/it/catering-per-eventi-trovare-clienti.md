@@ -107,4 +107,4 @@ Per l'altro lato del business, il prezzo e i clienti che non arrivano da LABURO,
 
 ## Hai un catering per eventi in Argentina?
 
-LABURO è la piattaforma di staff, fornitori e sale per eventi creata da SOMOS DER a Buenos Aires. Opera in Argentina, pubblicarsi è gratis e l'app è in spagnolo: se hai un catering lì e vuoi sapere come pubblicarti, [scrivici su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20catering%20per%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.).
+LABURO è la piattaforma creata da SOMOS DER a Buenos Aires dove fornitori e sale per eventi possono comparire gratis. Se la tua attività è in Argentina, puoi [iscriverla su LABURO](/registrar-proveedor), con un modulo in spagnolo, oppure [scriverci su WhatsApp](https://wa.me/5491171540675?text=Ciao!%20Ho%20letto%20la%20vostra%20guida%20sul%20catering%20per%20eventi%20e%20vorrei%20sapere%20come%20pubblicare%20il%20mio%20servizio%20su%20LABURO.) e ti aiutiamo a creare la scheda.

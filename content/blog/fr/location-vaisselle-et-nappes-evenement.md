@@ -1,7 +1,7 @@
 ---
 title: "Location de vaisselle et de nappes pour un événement : que demander"
 seoTitle: "Location de Vaisselle et Nappes pour un Événement | LABURO"
-description: "Ce qu'il faut dire au loueur de vaisselle et de linge : menu, quantités, réserve, lavage, casse, livraison et reprise. Comment demander et comparer les devis."
+description: "Ce qu'il faut dire au loueur de vaisselle et de linge : menu, quantités, réserve, lavage, casse, livraison et reprise."
 slug: "location-vaisselle-et-nappes-evenement"
 traduccionDe: "vajilla-y-manteleria-para-un-evento-que-pedir"
 kicker: "Guide"
@@ -73,4 +73,4 @@ Si un élément de la demande compte pour vous, comme des nappes d'une couleur p
 
 ## Vous organisez un événement en Argentine ?
 
-LABURO est la plateforme créée par SOMOS DER à Buenos Aires pour trouver personnel, prestataires et salles pour événements. Son annuaire permet de filtrer les prestataires par la catégorie vaisselle et linge de table et de demander un devis à chacun. Pour le personnel, serveurs et aides de cuisine compris, vous publiez la recherche et les personnes du vivier, qui compte plus de 1 100 candidats, postulent. Dites-nous la date, le lieu et vos besoins, et nous vous dirons comment vous aider : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20location%20de%20vaisselle%20et%20de%20nappes%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20la%20location%20de%20vaisselle%20et%20de%20nappes%20pour%20un%20%C3%A9v%C3%A9nement%20et%20j'aimerais%20en%20parler.).

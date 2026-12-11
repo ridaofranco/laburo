@@ -1,7 +1,7 @@
 ---
 title: "Le personnel d'un défilé ou d'un événement de mode : postes, effectif et horaires"
 seoTitle: "Personnel pour un défilé de mode | LABURO"
-description: "Constituer le personnel d'un défilé : coulisses, accréditation, vestiaire, hôtesses, runners et accès, comment dimensionner et couvrir les longues répétitions."
+description: "Le personnel d'un défilé : coulisses, accréditation, vestiaire, hôtesses, runners et accès, comment dimensionner et couvrir les longues répétitions."
 slug: "personnel-defile-de-mode"
 traduccionDe: "staff-para-un-desfile-o-evento-de-moda"
 kicker: "Guide"
@@ -94,4 +94,4 @@ Pour l'accueil, le profil est développé dans [l'hôtesse d'accueil en événem
 
 ## Vous organisez un défilé en Argentine ?
 
-LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires, avec un vivier de plus de 1 200 candidats. Dites-nous la date, le lieu, les postes et les horaires de chaque bloc : [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20d'un%20d%C3%A9fil%C3%A9%20de%20mode%20et%20j'aimerais%20en%20parler%20pour%20notre%20d%C3%A9fil%C3%A9.).
+LABURO est la plateforme de personnel événementiel créée par SOMOS DER à Buenos Aires. Vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et c'est vous qui choisissez qui engager. Notre page [event staffing in Argentina](/en/event-staffing-argentina), en anglais, explique comment ça fonctionne, y compris quand on organise depuis l'étranger. Pour nous parler de la date, du lieu et des postes, [écrivez-nous sur WhatsApp](https://wa.me/5491171540675?text=Bonjour%20!%20J'ai%20lu%20votre%20guide%20sur%20le%20personnel%20d'un%20d%C3%A9fil%C3%A9%20de%20mode%20et%20j'aimerais%20en%20parler%20pour%20notre%20d%C3%A9fil%C3%A9.).
