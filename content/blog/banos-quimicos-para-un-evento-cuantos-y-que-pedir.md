@@ -19,54 +19,56 @@ faqs:
   - q: "¿Cuándo tienen que llegar y retirarse los baños químicos?"
     a: "Antes de que empiece el armado del público y después de que se haya ido todo el mundo. Algunos municipios ponen plazo: la ordenanza de Malargüe pide colocarlos con doce horas de antelación y retirarlos dentro de las doce horas posteriores. Fijá el horario de entrega y retiro por escrito y confirmá que el camión llega hasta el lugar donde van."
   - q: "¿Cómo consigo el personal de limpieza y sanitarios en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con los roles que necesitás (por ejemplo, limpieza o electricista); publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores (baños químicos, generadores) los encontrás en el directorio /servicios y les pedís precio por formulario."
+    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con los roles que necesitás (por ejemplo, limpieza o electricista); publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores (baños químicos, generadores) los encontrás en el directorio /servicios y les pedís precio por formulario."
 ---
 
-En un evento al aire libre, los baños son de las primeras cosas que la gente juzga y de las últimas que se planifican. Una fila de veinte minutos, una unidad sin papel a las once de la noche o un baño cerrado porque el camión no pudo entrar a vaciarlo arruinan una buena producción. Esta nota es para productoras, empresas y organizadores que van a alquilar baños químicos: cómo calcular la cantidad, dónde ubicarlos, cómo sostenerlos durante el evento y qué preguntarle al proveedor antes de firmar.
+## ¿Cuántos baños químicos hay que alquilar para un evento?
+
+La cantidad mínima la fija el municipio donde se hace el evento, así que lo primero es preguntar ahí. Después se ajusta hacia arriba según la gente en el pico, las horas de evento, si hay alcohol, la proporción de mujeres y varones, las unidades accesibles y los baños aparte para staff y artistas. Abajo va dónde ubicarlos, cómo mantenerlos durante el evento y qué preguntarle al proveedor antes de firmar.
 
 ## Primero: qué pide tu municipio
 
-No existe una cifra nacional de baños por persona. Cada municipio la define para los eventos de su jurisdicción, y muchas veces la presentación de la contratación es requisito para el permiso. Dos ejemplos oficiales:
+La cantidad de baños por persona la define cada municipio para los eventos de su jurisdicción, y muchas veces la presentación de la contratación es requisito para el permiso. Dos ejemplos oficiales:
 
 - La [Ordenanza 2.140/2021 de Malargüe (Mendoza)](https://hcd.malargue.gov.ar/hcdpdf/On%202140%202021%20banos%20quimicos%20en%20eventos%20publicos.pdf) obliga a instalar baños químicos en eventos masivos cuando los sanitarios del lugar no alcanzan, deja la cantidad y la ubicación en manos de la autoridad municipal según el público, pide la constancia de contratación para autorizar el evento y exige unidades adaptadas para personas con discapacidad.
 - El [Decreto 70/2018 de Neuquén](https://e-legis-ar.msal.gov.ar/htdocs/legisalud/migration/pdf/29904.pdf) pide a los municipios que exijan sanitarios adecuados al desarrollo del evento, agua potable gratuita en cantidad proporcional a los asistentes y servicio de limpieza del predio al terminar.
 
-Antes de pedir presupuesto, preguntá en el municipio donde se hace el evento qué cantidad exige y si hay que presentar algo. Esa es tu base: lo que sigue sirve para ajustar hacia arriba según tu evento.
+Antes de pedir presupuesto, preguntá en el municipio donde se hace el evento qué cantidad exige y si hay que presentar algo. Esa es tu base, y lo que sigue sirve para ajustar hacia arriba según tu evento.
 
 ## Cómo se calcula la cantidad
 
 El proveedor te va a preguntar estos datos. Tenelos antes de llamar:
 
-1. **Gente en el pico.** No el total de entradas vendidas, sino cuántas personas hay al mismo tiempo en el momento más lleno.
-2. **Horas de evento.** Una tarde de tres horas no se parece a un festival de doce. A más horas, más usos por persona y más servicio de limpieza en el medio.
+1. **Gente en el pico.** Cuántas personas hay al mismo tiempo en el momento más lleno, que suele ser menos que el total de entradas vendidas.
+2. **Horas de evento.** Una tarde de tres horas pide mucho menos que un festival de doce. A más horas, más usos por persona y más servicio de limpieza en el medio.
 3. **Si hay alcohol.** Con barra abierta la gente va más seguido al baño. Es de los factores que más mueven la cuenta.
 4. **Cuánta gente de cada género.** Las filas de mujeres suelen ser las más largas. Si podés, separá unidades por sector y sumá mingitorios para varones, que ocupan menos lugar y descomprimen.
 5. **Unidades accesibles.** Al menos una, aunque tu municipio no fije número. Más si el evento es grande o el predio es extenso.
 6. **Staff y artistas.** El personal y los camarines necesitan baños propios, separados del público, para no hacer fila con los asistentes.
 
-Con esos datos el proveedor te propone una cantidad. Comparala con lo que pide el municipio y quedate con la mayor. Si dudás, es más barato sumar una unidad que manejar una fila que se desborda.
+Con esos datos el proveedor te propone una cantidad. Comparala con lo que pide el municipio y quedate con la mayor. Si dudás, sumá una unidad.
 
 ## Dónde ubicarlos
 
-- **Repartidos, no en un solo bloque**, si el predio es grande. La gente no camina hasta la otra punta: usa lo que tiene cerca o lo que no debe.
+- **Repartidos en varios puntos** si el predio es grande, porque la gente usa lo que tiene cerca.
 - **Lejos de la zona de comida y de las barras**, por olor, pero no tan lejos que haya que atravesar el público.
 - **Sobre piso firme y parejo.** En pasto, después de una lluvia, la zona de baños es la primera que se embarra. Si hay chance de lluvia, mirá el [plan B de lluvia para el staff](/blog/plan-b-de-lluvia-para-el-staff-de-un-evento-al-aire-libre).
 - **Con luz.** Si el evento sigue de noche, la zona de baños tiene que estar iluminada.
-- **Con acceso para el camión.** El que entrega, el que hace el servicio en el medio y el que retira. Si el camión no llega, el baño no se vacía.
+- **Con acceso para el camión.** El que entrega, el que hace el servicio en el medio y el que retira. Si el camión no llega, no se puede vaciar.
 - **La unidad accesible** cerca de un camino sin escalones ni pasto alto, y señalizada.
 
 ## Lavamanos, papel y jabón
 
-El baño químico solo no alcanza. Pedí aparte:
+Además de los baños, pedí aparte:
 
 - **Lavamanos o piletas** con agua y jabón cerca de los baños. Algunas unidades traen lavamanos integrado y otras no: preguntalo.
-- **Alcohol en gel** como complemento, no como reemplazo.
+- **Alcohol en gel** como complemento del agua y el jabón.
 - **Papel y jabón de reposición** para todo el evento, y quién los repone.
 - **Cestos de residuos** junto a la salida de los baños.
 
 ## Limpieza y reposición durante el evento
 
-Acá es donde más se nota la diferencia. Hay dos niveles:
+Hay dos niveles:
 
 - **El servicio del proveedor.** El camión que vacía, limpia y repone. Acordá cuántos servicios incluye el precio y en qué horarios, sobre todo en eventos largos o con alcohol. Que no coincida con el momento de más público.
 - **El personal de sanitarios propio.** Una o más personas que recorren la zona entre servicio y servicio: reponen papel, limpian lo rápido, ordenan la fila, cierran una unidad si se rompe y avisan a coordinación. En LABURO es parte del rol de limpieza y mantenimiento.
@@ -90,7 +92,7 @@ Pedí todo por escrito y compará presupuestos sobre la misma base: misma cantid
 
 ## Errores comunes
 
-- **Calcular por entradas vendidas** y no por la gente en el pico.
+- **Calcular por entradas vendidas** en lugar de por la gente en el pico.
 - **Olvidar el alcohol** en la cuenta.
 - **Un solo bloque de baños** en un predio grande.
 - **Ningún servicio en el medio** en un evento largo.
@@ -98,9 +100,9 @@ Pedí todo por escrito y compará presupuestos sobre la misma base: misma cantid
 - **Sin unidad accesible**, o accesible en papel pero puesta sobre pasto o con un escalón.
 - **Nadie a cargo de los baños** entre un servicio y el otro.
 
-## Armá el equipo
+## Cómo se hace en LABURO
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con los roles que necesitás (por ejemplo, limpieza o electricista) y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores de baños químicos los encontrás en el directorio [/servicios](/servicios) y les pedís precio por formulario. Si además necesitás cubrir seguridad y operación, mirá la página de [seguridad, limpieza y servicios de operación para eventos](/para/seguridad-limpieza-y-servicios-de-operacion-para-eventos-publicar).
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con los roles que necesitás (por ejemplo, limpieza o electricista) y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores de baños químicos los encontrás en el directorio [/servicios](/servicios) y les pedís precio por formulario. Si además necesitás cubrir seguridad y operación, mirá la página de [seguridad, limpieza y servicios de operación para eventos](/para/seguridad-limpieza-y-servicios-de-operacion-para-eventos-publicar).
 
 ## Fuentes
 
