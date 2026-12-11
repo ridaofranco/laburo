@@ -19,36 +19,40 @@ faqs:
   - q: "Une scène demande-t-elle une autorisation ou des documents ?"
     a: "Cela dépend du lieu, de la commune et de la taille de la structure. Beaucoup de salles demandent une documentation technique pour les structures montées sur place, et pour un événement en plein air la commune peut aussi la demander. Vérifiez auprès du lieu ce qui est exigé et demandez au prestataire de confirmer par écrit qu'il peut la fournir."
   - q: "Ce guide vaut-il si mon événement n'a pas lieu en Argentine ?"
-    a: "Les questions à poser à un prestataire de scène sont à peu près les mêmes partout, donc l'essentiel reste utile. Autorisations et documents dépendent de chaque pays et de chaque ville. LABURO opère en Argentine : son annuaire de prestataires et son personnel concernent des événements là-bas."
+    a: "Les questions à poser à un prestataire de scène sont à peu près les mêmes partout, donc l'essentiel reste utile. Autorisations et documents dépendent de chaque pays et de chaque ville. LABURO fonctionne en Argentine : son annuaire de prestataires et son vivier de personnel concernent des événements là-bas."
 ---
 
-Lors d'un événement avec une scène, tout le monde regarde au même endroit. Si l'estrade bouge, si l'intervenant n'est pas visible du fond ou si le toit n'est pas monté avant la pluie, cela se voit tout de suite. Ce guide s'adresse aux agences, entreprises et organisateurs qui doivent louer une scène ou une estrade : quoi demander, quelles informations donner et quoi vérifier avant de choisir un prestataire.
+## Que demander au prestataire pour louer une scène ou une estrade ?
 
-## Estrade ou scène : ce dont vous avez vraiment besoin
+Donnez-lui la date et les horaires de montage et de démontage, l'adresse, les dimensions approximatives, ce qui se passera sur scène, le type de sol et l'accès du camion, et dites si vous avez besoin d'un toit, d'un escalier, d'une rampe ou de garde-corps. Avec la même information, chaque prestataire chiffre la même chose et vous pouvez comparer les devis.
 
-Tous les événements n'ont pas les mêmes besoins.
+Ce guide s'adresse aux agences, entreprises et organisateurs qui louent une scène ou une estrade. Il explique comment choisir le format, quoi écrire dans la demande, quoi demander avant de choisir et quoi vérifier pour la sécurité et la météo.
+
+## Faut-il une estrade ou une scène ?
+
+Le format dépend de ce qui se passe dessus et du nombre de personnes qui doivent voir.
 
 - **Estrade basse** : une présentation en salle, un toast, quelques mots du dirigeant, un DJ pendant une fête. Il suffit que l'on voie la personne depuis les tables du fond.
 - **Scène moyenne** : un groupe, un court défilé, une remise de prix. Il faut de la place pour le matériel, un escalier confortable et, en extérieur, penser au toit.
 - **Grande scène avec toit** : un concert ou un festival. La structure se pense alors avec le son, la lumière et les écrans, qui y sont accrochés ou posés.
 
-Avant de demander des prix, écrivez en deux lignes ce qui se passera sur scène et combien de personnes doivent le voir. Cette réponse organise tout le reste.
+Avant de demander des prix, écrivez en deux lignes ce qui se passera sur scène et combien de personnes doivent le voir : le reste de la demande en découle.
 
-## Ce que votre demande doit contenir
+## Que doit contenir votre demande de devis ?
 
 Pour obtenir un bon devis (et pouvoir comparer), donnez la même information à chaque prestataire :
 
 1. **Date, horaire de montage, horaire de l'événement et horaire de démontage.**
 2. **Adresse et type de lieu** : salle, terrain, place, terrasse, intérieur ou extérieur.
 3. **Dimensions approximatives** : largeur, profondeur et hauteur. Si vous ne les connaissez pas, dites ce qui va dessus et demandez une recommandation.
-4. **Ce qui se passe dessus** : intervenants, groupe, DJ, défilé, danse. Deux personnes derrière un pupitre, ce n'est pas un groupe qui saute.
+4. **Ce qui se passe dessus** : intervenants, groupe, DJ, défilé, danse. Un groupe qui saute sur scène demande une structure plus solide que deux personnes derrière un pupitre.
 5. **Le sol** : herbe, terre, béton, parquet. Cela change la mise à niveau et la protection nécessaire.
 6. **L'accès** : si un camion peut entrer, s'il y a des escaliers ou un monte-charge, à quelle distance se trouve le déchargement.
 7. **Ce qu'il vous faut en plus** : toit, escalier, rampe, garde-corps, jupe de scène (le tissu qui cache la structure), moquette ou sol noir.
 
 Pour bâtir une demande comparable, voir [comment demander des devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels).
 
-## Quoi demander avant de choisir
+## Que demander avant de choisir le prestataire ?
 
 Avec deux ou trois devis en main, posez les questions qui ne sont souvent pas écrites :
 
@@ -59,9 +63,9 @@ Avec deux ou trois devis en main, posez les questions qui ne sont souvent pas é
 - **Quelle documentation technique ils peuvent fournir** si le lieu ou la commune la demande.
 - **Combien de temps à l'avance confirmer** et ce qui se passe si la date change.
 
-## Monter et descendre de scène en sécurité
+## Comment monter et descendre de scène en sécurité ?
 
-Ce qu'on oublie le plus souvent, c'est la façon de monter sur la scène et d'en descendre.
+On oublie souvent de prévoir comment les gens montent sur la scène et en descendent.
 
 - **Un escalier stable avec main courante**, placé là où il ne gêne ni le public ni les câbles.
 - **Une rampe** si une personne en fauteuil roulant doit monter ou si du matériel lourd monte sur un chariot.
@@ -71,23 +75,23 @@ Ce qu'on oublie le plus souvent, c'est la façon de monter sur la scène et d'en
 
 Les exigences concrètes dépendent du lieu, de la taille de la structure et de l'autorisation de l'événement. Confirmez-les avec le responsable du lieu et la personne chargée de la sécurité avant de valider le plan.
 
-## En plein air : pensez à la météo
+## Que prévoir en plein air ?
 
 En extérieur, la scène est la première exposée à la météo. Demandez un toit s'il y aura du matériel ou des personnes dessus pendant des heures, renseignez-vous sur les bâches latérales contre le vent et convenez avec le prestataire de qui décide d'arrêter si le temps se gâte. Pour le reste de l'équipe, voir le [plan pluie pour le personnel d'un événement en plein air](/fr/blog/plan-pluie-personnel-evenement-plein-air). Pour un festival, [le personnel d'un festival en plein air](/fr/blog/personnel-festival-plein-air) aide aussi.
 
-## Le montage, c'est aussi une équipe
+## Qui d'autre faut-il prévoir pour le montage ?
 
-Le prestataire monte sa structure, mais d'autres personnes travaillent autour : décharger le matériel, ranger les câbles, installer les chaises, tout démonter à la fin. Mieux vaut savoir à l'avance ce que fait l'équipe du prestataire et ce que vous devez couvrir. Comment ces équipes travaillent et se protègent : [montage et démontage d'un événement](/fr/blog/montage-demontage-evenement-se-proteger).
+Le prestataire monte sa structure, et d'autres personnes travaillent autour : décharger le matériel, ranger les câbles, installer les chaises, tout démonter à la fin. Demandez à l'avance ce que fait l'équipe du prestataire et ce que vous devez couvrir avec votre propre personnel. Comment ces équipes travaillent et se protègent : [montage et démontage d'un événement](/fr/blog/montage-demontage-evenement-se-proteger).
 
 Si un écran va sur scène, ajoutez ce que dit le guide sur les [écrans LED pour un événement](/fr/blog/ecrans-led-evenement-quoi-demander) : structure et écran se planifient ensemble.
 
-## Erreurs fréquentes
+## Quelles erreurs éviter ?
 
 - **Demander « une scène » sans dimensions** et sans dire ce qui va dessus.
 - **Comparer des prix qui ne comprennent pas la même chose** (l'un avec transport et montage, l'autre sans).
-- **Penser à l'escalier en dernier**, qui finit au milieu d'un passage.
+- **Penser à l'escalier en dernier**, et le retrouver au milieu d'un passage.
 - **Ne pas demander quel est le sol** et découvrir le jour même une pente ou une herbe molle.
-- **Monter sans marge** avant la balance son.
+- **Prévoir un montage sans marge** avant la balance son.
 
 ## Vous organisez un événement en Argentine ?
 

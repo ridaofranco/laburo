@@ -11,7 +11,7 @@ order: 12
 lang: fr
 faqs:
   - q: "Que répondre en premier à quelqu'un qui demande des informations sur ma salle ?"
-    a: "Si la date est libre, si la salle convient pour ce nombre de personnes dans le format décrit et ce que comprend la location. Ce sont les trois informations dont la personne a besoin pour continuer avec vous ou passer à la salle suivante. Tout le reste peut aller dans un second message."
+    a: "Si la date est libre, si la salle convient pour ce nombre de personnes dans le format décrit et ce que comprend la location. Avec ces trois informations, la personne sait si elle peut continuer avec vous. Le reste peut aller dans un second message."
   - q: "Comment une demande pour une salle arrive-t-elle sur LABURO ?"
     a: "La personne remplit le formulaire de votre fiche dans l'annuaire des salles avec son nom, son e-mail et, si elle le souhaite, son téléphone. La demande arrive dans votre boîte mail et reste aussi enregistrée dans votre espace. Si vous cliquez sur répondre dans l'e-mail, vous écrivez directement à cette personne."
   - q: "Quelles informations contient la demande ?"
@@ -19,12 +19,16 @@ faqs:
   - q: "Faut-il proposer une visite de la salle ?"
     a: "Oui, quand la date est libre et que la capacité convient. Proposez deux ou trois créneaux précis plutôt qu'un « quand vous voulez », et si possible à une heure proche de celle de l'événement, pour que la personne voie la lumière et l'accès tels qu'ils seront ce jour-là."
   - q: "Comment expliquer l'acompte et les délais de réservation sans perdre le client ?"
-    a: "Par écrit et dans l'ordre : jusqu'à quand vous gardez la date sans engagement, le montant de l'acompte et quand il se paie, ce qui se passe en cas d'annulation et quand se paie le solde. Plus c'est clair dès le premier e-mail, moins il y a de discussions ensuite."
+    a: "Par écrit et dans l'ordre : jusqu'à quand vous gardez la date sans engagement, le montant de l'acompte et quand il se paie, ce qui se passe en cas d'annulation et quand se paie le solde. Si c'est écrit dès le premier e-mail, il y aura moins de discussions ensuite."
 ---
 
-Une demande pour votre salle vient de quelqu'un qui a déjà regardé votre fiche, vu vos photos et décidé de vous écrire. Votre réponse détermine si cette personne vient visiter la salle ou passe à la suivante sur sa liste. Ce guide suit l'ordre : quoi répondre d'abord, quoi demander en retour, comment proposer la visite, comment annoncer les délais et l'acompte, et comment relancer.
+## Comment répondre à une demande pour votre salle ?
 
-## Comment la demande vous arrive sur LABURO
+Dites d'abord si la date est libre, si la salle convient pour le nombre de personnes dans le format demandé et ce que comprend la location. Ensuite, posez les questions qui vous manquent pour chiffrer, proposez une visite avec des créneaux précis et écrivez les conditions de réservation et d'acompte.
+
+La personne qui vous écrit a déjà regardé votre fiche et vos photos, et elle écrit souvent à plusieurs salles en même temps. Ce guide suit l'ordre de l'échange, de la première réponse jusqu'à la relance.
+
+## Comment la demande vous arrive-t-elle sur LABURO ?
 
 Quand quelqu'un remplit le formulaire de votre fiche dans l'annuaire des salles, la demande arrive dans la boîte mail que vous avez indiquée en vous publiant. Si vous cliquez sur répondre, l'e-mail part vers la personne qui vous a écrit, pas vers LABURO. Chaque demande reste aussi enregistrée dans votre espace, avec l'indication que l'e-mail est bien parti ou non : si un jour vous ne la voyez pas dans votre boîte, elle est là. Si la personne a laissé son téléphone, vous pouvez aussi lui écrire sur WhatsApp depuis votre espace.
 
@@ -40,19 +44,19 @@ Si vous n'avez pas créé votre propre formulaire, la demande contient toujours 
 
 S'il vous manque toujours la même information (besoin d'une cuisine, traiteur extérieur, présence de mineurs), vous pouvez l'ajouter comme question à votre formulaire depuis votre espace. Sur la fiche, la personne a déjà lu que vous lui enverrez le prix et la disponibilité par e-mail après avoir lu sa demande : c'est ce qu'elle attend.
 
-## Ce que votre réponse doit dire en premier
+## Que dire dans les premières lignes ?
 
 La personne écrit souvent à plusieurs salles le même jour. Les premières lignes de votre e-mail doivent répondre à trois questions, dans cet ordre :
 
 1. **Si la date est libre.** Si elle ne l'est pas, dites-le dès la première phrase et proposez la date libre la plus proche ou l'autre créneau du même jour, si vous en avez un.
-2. **Si la salle convient pour ce nombre dans ce format.** 120 personnes assises à table ou 120 en cocktail debout avec bar, ce n'est pas pareil. Dites pour quel format vous atteignez le nombre demandé. Si ce n'est pas le cas, dites-le aussi : mieux vaut perdre la demande aujourd'hui qu'avoir une salle débordée le jour de l'événement. La logique complète de la capacité est dans [choisir une salle selon le nombre de personnes](/fr/blog/choisir-salle-evenement-capacite).
-3. **Ce qui est inclus et ce qui ne l'est pas.** Mobilier, sonorisation, cuisine, personnel de nettoyage, parking, horaire d'installation. Si le client doit apporter ou louer quelque chose à part, écrivez-le ici et pas dans le contrat.
+2. **Si la salle convient pour ce nombre dans ce format.** Une salle qui reçoit 120 personnes en cocktail debout avec bar n'en reçoit pas forcément 120 assises à table, donc dites pour quel format vous atteignez le nombre demandé. Si la salle ne convient pas, dites-le aussi, parce qu'une salle trop pleine le jour de l'événement vous causera plus de problèmes qu'une demande perdue. La logique complète de la capacité est dans [choisir une salle selon le nombre de personnes](/fr/blog/choisir-salle-evenement-capacite).
+3. **Ce qui est inclus et ce qui ne l'est pas.** Mobilier, sonorisation, cuisine, personnel de nettoyage, parking, horaire d'installation. Si le client doit apporter ou louer quelque chose à part, écrivez-le dès cette réponse, sans attendre le contrat.
 
 Ensuite vient le prix, si vous pouvez déjà le donner, ou ce qu'il vous manque pour le donner. Pour construire la proposition elle-même (postes, conditions, validité), lisez [répondre à une demande de devis](/fr/blog/repondre-demande-devis-evenement).
 
-## Quoi demander en retour
+## Quelles questions poser en retour ?
 
-Poser des questions est utile si chacune sert à chiffrer. Celles qui manquent le plus souvent :
+Posez les questions qui vous servent à chiffrer. Celles qui manquent le plus souvent sont les suivantes.
 
 - **L'horaire exact**, s'il n'a pas été indiqué, et s'il faut entrer avant pour installer la décoration ou la technique.
 - **Le format** : assis, debout, avec piste, avec scène.
@@ -60,17 +64,17 @@ Poser des questions est utile si chacune sert à chiffrer. Celles qui manquent l
 - **S'il y a des mineurs**, pour les fêtes des 15 ans ou les anniversaires.
 - **Comment les invités se déplacent** : en voiture, en navette ou en transports en commun.
 
-Regroupez toutes les questions dans un seul message, numérotées. Cinq questions dans un e-mail obtiennent une réponse ; cinq e-mails d'une question chacun lassent.
+Regroupez toutes les questions dans un seul message, numérotées, pour que la personne puisse répondre en une fois.
 
-## Comment proposer la visite
+## Comment proposer la visite ?
 
-Si la date est libre et que la capacité convient, l'étape suivante est que la personne voie la salle. Proposez **deux ou trois créneaux précis** (« mardi 18 h, jeudi 11 h ou samedi 10 h »), pas « passez quand vous voulez ». Si possible, l'un de ces créneaux doit ressembler à l'horaire de l'événement : une salle vue le matin à la lumière du jour n'a pas le même aspect que le soir.
+Si la date est libre et que la capacité convient, l'étape suivante est que la personne voie la salle. Proposez **deux ou trois créneaux précis**, par exemple « mardi 18 h, jeudi 11 h ou samedi 10 h », plutôt qu'un « passez quand vous voulez ». Si possible, prévoyez un créneau proche de l'horaire de l'événement, parce qu'une salle vue le matin à la lumière du jour a un autre aspect le soir.
 
 Pour la visite, ayez sous la main ce qu'on vous demande souvent : le plan ou les dimensions, l'emplacement du bar, l'entrée des prestataires, les toilettes et la sortie de secours, le stationnement. Si votre salle se trouve dans la ville de Buenos Aires, on peut aussi vous interroger sur l'autorisation d'exploitation : ce qu'il faut avoir en tête est dans [l'autorisation d'une salle d'événements à Buenos Aires](/fr/blog/autorisation-salle-evenement-buenos-aires). Le guide [préparer la visite de votre salle](/fr/blog/preparer-visite-salle-evenement) va plus loin.
 
-## Délais de réservation et acompte, annoncés clairement
+## Comment annoncer les délais de réservation et l'acompte ?
 
-La partie qui crée le plus de discussions ensuite est celle qu'on écrit le moins au début. Dans l'e-mail où vous donnez le prix, ou au plus tard après la visite, mettez par écrit :
+Les conditions de réservation sont souvent ce qui provoque des discussions plus tard, donc écrivez-les tôt. Dans l'e-mail où vous donnez le prix, ou au plus tard après la visite, mettez par écrit :
 
 - **Jusqu'à quand vous gardez la date** sans engagement, avec le jour exact.
 - **Le montant de l'acompte, comment il se paie et à partir de quand la date est confirmée.**
@@ -80,11 +84,11 @@ La partie qui crée le plus de discussions ensuite est celle qu'on écrit le moi
 
 Les conditions sont les vôtres. L'important est qu'elles soient écrites, avec des dates et non « quelques jours avant », et qu'elles soient les mêmes pour tout le monde.
 
-## La relance
+## Comment relancer sans insister ?
 
-Si vous avez envoyé le prix sans réponse, un message de relance ne dérange pas : souvent, la personne attend l'avis de son chef, de sa famille ou d'une autre salle. Qu'il soit court et apporte une information nouvelle : « Je garde la date libre jusqu'à vendredi ; ensuite je la libère. » Sans réponse, un second message quelques jours plus tard suffit. Au-delà, ce n'est plus de la relance.
+Si vous avez envoyé le prix sans réponse, un message de relance ne dérange pas : souvent, la personne attend l'avis de son chef, de sa famille ou d'une autre salle. Qu'il soit court et apporte une information nouvelle : « Je garde la date libre jusqu'à vendredi ; ensuite je la libère. » Sans réponse, un second message quelques jours plus tard suffit ; après cela, n'insistez plus.
 
-Si on vous dit non, demandez pourquoi en une seule ligne : prix, date, capacité ou emplacement. Cette réponse vous dit quoi changer sur votre fiche. Et vérifiez de temps en temps que votre fiche dit la même chose que vos e-mails : [décrire sa salle pour qu'on la trouve](/fr/blog/decrire-sa-salle-evenementielle) donne la marche à suivre.
+Si on vous dit non, demandez pourquoi en une seule ligne : prix, date, capacité ou emplacement. La réponse vous aide à savoir quoi changer sur votre fiche. Et vérifiez de temps en temps que votre fiche dit la même chose que vos e-mails : [décrire sa salle pour qu'on la trouve](/fr/blog/decrire-sa-salle-evenementielle) donne la marche à suivre.
 
 ## Vous avez une salle en Argentine ?
 
