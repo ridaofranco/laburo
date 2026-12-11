@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When a company posts a search for that role in your area, you can apply from your profile and, if the company picks you, you get an offer with dates, hours and pay that you accept or not from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
-At a wedding or a gala dinner, guests see waiters coming and going in sync, plates arriving hot at every table at once and a toast that starts just as everyone has a full glass. Behind that there is one person setting the pace: the maître d' or floor manager. This guide is for people who work at events and want to reach that role: what it coordinates, how to get there from waiter and how to add it to your profile.
+## What does a maître d' do at an event?
+
+The maître d' or floor manager sets the pace of service at a wedding or gala dinner: they assign sections to the waiters, decide when each course goes out so plates reach every table hot, and make sure glasses are full for the toast. Most people get there after several seasons as event waiters who have also led a small group.
+
+This guide is for people who work at events and want to reach that role: what it coordinates, how to get there from waiter and how to add it to your profile.
 
 If you are still on the floor with a tray, the basics of the trade (course-by-course service, plating, cocktail service) are in [event waiter jobs](/en/blog/event-waiter-jobs). Here we pick up where that guide ends.
 

@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina, the app is only in Spanish and joining its pool of more than 1,200 applicants is free. When an event needs a valet, driver or shuttle driver in your area, you get an offer with dates, hours and pay, and you decide whether to accept it. To find out how to join, write to us on WhatsApp."
 ---
 
-At an event, the people who drive are the first and last people a guest sees. The valet opens the car door on arrival and hands the car back on departure. The driver or shuttle driver brings the guest from the hotel and takes them back. This guide is for anyone who wants to do that work: what each role does, which licence the law sets in Argentina, what you'll be asked for and how to set up your profile so the offer reaches you.
+## What does a valet or event driver do, and which licence do you need?
+
+A valet takes the guest's car at the door, parks it and brings it back at the exit, while a driver or shuttle driver takes guests between the hotel and the venue. In Argentina, Traffic Law 24,449 sets a class B licence for cars and vans and the professional class D for passenger transport, with zero alcohol while driving.
+
+The people who drive are the first and last people a guest sees at an event. This guide is for anyone who wants to do that work: what each role does, which licence the law sets in Argentina, what you'll be asked for and how to set up your profile so the offer reaches you.
 
 ## Three roles that look alike but aren't the same
 
@@ -40,13 +44,13 @@ The work isn't even. There are two busy moments and a long stretch in between.
 
 **Arrival.** Almost all guests arrive within the same half hour. You receive, greet, check the car, hand over the ticket, park and get back to the door fast. Every minute you take turns into a queue in the street.
 
-**The middle.** It is quiet. Keys are organised, cars are moved if needed, breaks are taken in turns. It isn't free time: you need to be reachable.
+**The middle.** It is quiet. Keys are organised, cars are moved if needed, breaks are taken in turns. You still need to be reachable during that time.
 
 **Departure.** It is the peak that shows most, because guests are tired and want to leave right away. That is when the whole team is needed again.
 
 How whoever hires puts that team together (how many valets, how the peak is calculated, how keys are logged) is in [hiring valet parking for an event](/en/blog/hiring-valet-parking-for-an-event). Reading it helps you understand what's expected of you. What's down to you, in short:
 
-- **The car is only handed over against the ticket.** If someone has lost it, the person at the key desk sorts it out with coordination, not you on the pavement.
+- **The car is only handed over against the ticket.** If someone has lost it, the person at the key desk sorts it out with coordination.
 - **The key always goes back on the board.** You never keep one in your pocket "to save time".
 - **If you see a dent or a scratch when you take the car, it gets noted.** That is what protects you if a complaint turns up later.
 - **Drive as if the car were borrowed, because it is.** Slowly, with no unnecessary manoeuvres and without touching anything inside that you don't need to.
@@ -60,7 +64,7 @@ All of this comes from Argentina's National Traffic Law 24,449, updated text:
 - **Professional licences (article 20):** classes C, D and E are professional driver licences, and to get them you must have held class B for at least a year.
 - **Ages (article 11):** 21 for classes C, D and E; 17 for the others, including B.
 - **Carrying it (article 40, point a):** to drive, the driver must be licensed for that type of vehicle and carry the licence.
-- **Zero alcohol (article 48, point a):** driving any vehicle with a blood alcohol level above zero is banned (text as amended by Law 27,714). At an event, with an open bar nearby, this is not negotiable: zero throughout the shift.
+- **Zero alcohol (article 48, point a):** driving any vehicle with a blood alcohol level above zero is banned (text as amended by Law 27,714). At an event with an open bar nearby, that means not a single drink throughout the shift.
 
 In practice: before marking a role, check which licence you hold and when it expires. If the offer is to drive a vehicle your licence doesn't cover, don't accept it. If you are outside Argentina, the licence rules depend on local law.
 

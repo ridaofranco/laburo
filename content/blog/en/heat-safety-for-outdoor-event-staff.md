@@ -17,16 +17,20 @@ faqs:
   - q: "What should I do if someone on the team has heat stroke during the event?"
     a: "The official guidance is to call an emergency service right away or take the person to the nearest health center without delay. Meanwhile, move them to a cool, ventilated place, remove clothing, cool them down by wetting the body with water and give them water only if they are conscious. Do not give fever medication or rub the skin with alcohol."
   - q: "Can staff drink alcohol or energy drinks to get through the heat?"
-    a: "It is not a good idea. Argentina's Ministry of Health advises avoiding alcohol, because it dehydrates, and drinks with caffeine or lots of sugar on hot days. In practice the event rule is simple: safe drinking water for the whole team, within reach and without having to ask."
+    a: "It is not a good idea. Argentina's Ministry of Health advises avoiding alcohol, because it dehydrates, and drinks with caffeine or lots of sugar on hot days. At the event, that means safe drinking water for the whole team, within reach and without having to ask."
   - q: "How do I tell staff in advance that the job is outdoors in the sun?"
     a: "Put it in the job details before anyone accepts: the hours of exposure, what to bring (cap, sunscreen, water bottle, light clothing) and where they will rest. When people know beforehand that they will be working outdoors and at what time, they come prepared and fewer drop out on the day."
 ---
 
-At an outdoor summer event, heat is a workplace risk for your staff, not a detail. People on access control, bars, parking or setup spend hours in the sun, move around a lot and often cannot leave their post. This guide is for whoever puts the team together: what to plan beforehand, how to organize the day and what to do if someone falls ill, following the official guidance of Argentina's Ministry of Health.
+## How do you protect event staff from heat at an outdoor event?
+
+Plan water for the whole team all day, a shaded place to rest and shifts that rotate the people working in the sun, and tell staff beforehand to bring a cap, sunscreen and light clothing. Learn the signs of heat exhaustion and heat stroke, because heat stroke needs an emergency call straight away.
+
+At an outdoor summer event in Argentina, heat is a workplace risk. People on access control, bars, parking or setup spend hours in the sun, move around a lot and often cannot leave their post. This guide is for whoever puts the team together: what to plan beforehand, how to organize the day and what to do if someone falls ill, following the official guidance of Argentina's Ministry of Health.
 
 ## Why heat is a planning issue
 
-The Ministry of Health lists people exposed to heat in their work environment among the groups that need to take precautions during a heat alert. At an event, that is almost the entire outdoor team. The problem is rarely that someone does not look after themselves: it is that there is nowhere to get water, no shade nearby or nobody to relieve them.
+The Ministry of Health lists people exposed to heat in their work environment among the groups that need to take precautions during a heat alert. At an event, that is almost the entire outdoor team. In our experience, people get ill because there is nowhere to get water, no shade nearby or nobody to relieve them.
 
 That is why heat is handled at the planning stage, just like rain. If you already have a [rain plan for your outdoor staff](/en/blog/rain-plan-for-outdoor-event-staff), the heat plan looks very similar: check the forecast, plan the resources and decide who tells whom.
 

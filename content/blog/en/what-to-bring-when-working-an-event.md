@@ -22,9 +22,13 @@ faqs:
     a: "In the offer you received: it has the role, the event, the date, the place, the pay and a conditions field where whoever hires spells out anything specific, such as dress code or whether you need to bring something. Read it the night before and, if something isn't clear, ask before you leave home."
 ---
 
-Half the problems of a shift have nothing to do with the work itself: the phone that dies in the middle of the night, the shoes that start hurting in hour three, the cold in the early morning after you took your jacket off for the photo. This guide is the list of what's worth having ready before you leave, the basics for any role and the extras that help depending on the position.
+## What should you bring when you work at an event?
 
-It isn't a list for bringing everything: it's so you can choose what goes in your bag depending on the event.
+Bring your ID, a charged phone with a power bank (you clock in from it), comfortable shoes or a spare pair, a warm layer for the early hours, water and whatever the conditions of your offer ask for. Many bad shifts come from small things like a dead phone or sore feet in hour three.
+
+This guide is the list of what's worth having ready before you leave, the basics for any role and the extras that help depending on the position.
+
+You don't need all of it every time; choose what goes in your bag depending on the event.
 
 ## First: reread the offer
 

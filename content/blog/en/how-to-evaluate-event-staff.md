@@ -22,7 +22,11 @@ faqs:
     a: "In private, soon and with concrete examples: what they did well, what they need to change and what you expect next time. If you're going to call them again, tell them: it's the best sign that the feedback is meant to help them improve, not to let them go."
 ---
 
-The event is over, everything has been taken down and the production company is already thinking about the next date. That's exactly the moment when the most valuable information gets lost: who worked well, who arrived late, who solved a problem without anyone asking. This guide is for people who hire event staff and want every event to leave something written down for the next one.
+## How do you evaluate event staff?
+
+Right after the event, write a short note on each person covering punctuality, presentation, how they did their post and whether they solved problems on their own, then keep the ones you'd call again on a list with more than one person per post. If you wait until the next date, you'll have forgotten who arrived late and who covered for someone without being asked.
+
+This guide is for people who hire event staff and want every event to leave something written down for the next one.
 
 ## Why evaluate on the same day
 
@@ -67,7 +71,7 @@ All of this is **private to your production company**: the person doesn't see th
 With your notes up to date, the trusted list practically builds itself. A few ideas to make it really useful:
 
 - **Organise by post, not just by person.** Someone excellent at reception may not perform the same at the bar. The favourite note is the place to make that clear.
-- **Have replacements.** A trusted list with only one person per post isn't a list: it's a risk. When someone drops out at the last minute, what saves the event is having someone to call. We cover it in [what to do when event staff don't show up](/en/blog/event-staff-no-show-what-to-do).
+- **Have replacements.** If your trusted list has only one person per post, a single dropout leaves you without anyone. When someone drops out at the last minute, what saves the event is having someone to call. We cover it in [what to do when event staff don't show up](/en/blog/event-staff-no-show-what-to-do).
 - **Review it from time to time.** People's availability changes, they move or they stop working at events. Remove from your favourites anyone who no longer fits and add whoever worked well at the last event.
 - **Call your list first.** For the next date, send offers to your favourites before opening the search to new people. That way the core of the team already knows how you work.
 

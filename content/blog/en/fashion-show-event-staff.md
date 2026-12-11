@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If your show is in Argentina, write to us on WhatsApp with the roles you need (for example Registration staff, Cloakroom, Hostess, Runner or Production assistant). The search is posted, people from the pool, which has more than 1,200 applicants, apply and the company that posted it chooses who to hire. Each person chosen receives the offer with the pay and hours and accepts it from their phone."
 ---
 
-A fashion show lasts twenty minutes on the runway and twelve hours of work. What the audience sees is the looks going out on time, an entrance with no queues and a tidy venue. What they don't see is the people holding all that together since the morning: backstage, at the door and among the guests. This guide is for production companies, agencies and brands that have to put together the operational staff for a fashion show or fashion event.
+## What staff does a fashion show need?
+
+A fashion show needs backstage staff (dressers' assistants, order and runners), registration and access control at the door, hostesses for the guests and a cloakroom, sized from the dress rehearsal and the arrival peak. The runway lasts about twenty minutes but the working day can run to twelve hours, so the full schedule, rehearsals included, has to be written into each offer.
+
+This guide is for production companies, agencies and brands that have to put together the operational staff for a fashion show or fashion event.
 
 ## Two worlds: backstage and front of house
 

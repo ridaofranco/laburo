@@ -22,7 +22,11 @@ faqs:
     a: "The supplier profile doesn't have a photo gallery. You show your work through your Instagram and your website on the supplier profile, and through the portfolio field on the staff profile. What matters is that the link leads to real event work."
 ---
 
-Photography and video are among the few event trades that leave something lasting: what you capture is what the client will look at afterwards, and what they will show others. This guide is for anyone who wants to work as an event photographer or videographer: how it works at LABURO, what changes between a social event and a corporate one, what to agree beforehand and how to show your work.
+## How do you work as an event photographer or videographer?
+
+You agree beforehand which moments can't be missed, who the key people are, the delivery time and format and how the client may use the images, and you show your work through a portfolio link in your profile. Social events (weddings, quinceañeras) and corporate events ask for different styles and paperwork, so it pays to say which ones you do.
+
+What you capture is what the client keeps and shows others after the event. This guide is for anyone who wants to work as an event photographer or videographer: how it works at LABURO, what changes between a social event and a corporate one, what to agree beforehand and how to show your work.
 
 ## Two ways to be on LABURO
 
@@ -70,7 +74,7 @@ If you are asked for a quote, [how to reply to an event quote request](/en/blog/
 ## On the day of the event
 
 - **Arrive early.** Get to know the venue, the light and the routes before people arrive.
-- **Bring backup.** Spare batteries and cards. Kit that runs out of battery at the key moment can't be fixed.
+- **Bring backup.** Spare batteries and cards. Bring spare batteries and cards, because a flat battery at the key moment can't be fixed later.
 - **Introduce yourself to production.** Make sure they know who you are and where you'll be.
 - **Don't block anyone.** Not the audience, not other cameras, not the stage.
 

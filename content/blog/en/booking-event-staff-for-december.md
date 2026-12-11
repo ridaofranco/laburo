@@ -22,7 +22,11 @@ faqs:
     a: "On LABURO each event has its own board showing who has confirmed, and the Calendar shows all your events for the month with how many confirmed staff each one has. When searching, you can also hide people who are already assigned to one of your events. That way you don't send a second offer to someone who is already working with you that night."
 ---
 
-If you have a single event in December, the challenge is getting there in time. If you have five, eight or twelve, the challenge is different: stopping them from clashing, making sure key people aren't handed out at random and having a planned replacement for every dropout. This guide is for production companies and agencies heading into the end-of-year season with several dates. If yours is a single company party, the step by step is in [staffing a company end-of-year party](/en/blog/staffing-a-company-end-of-year-party).
+## How do you book event staff for several events in December?
+
+Put all your December dates on one calendar, secure the key people (coordinators and scarce technical roles) first and assign them on purpose, send clear offers early and keep a reserve for the busiest nights. With five or more events the risk is booking the same person twice or leaving the biggest night without backup.
+
+This guide is for production companies and agencies heading into the end-of-year season with several dates. If yours is a single company party, the step by step is in [staffing a company end-of-year party](/en/blog/staffing-a-company-end-of-year-party).
 
 In Argentina, where LABURO operates, the end-of-year season runs through November and December and rolls straight into summer.
 
@@ -71,9 +75,9 @@ Start with your **Favourites**: people who have already worked well with you are
 
 ## Step 4: calling and confirming
 
-**When to call people:** as soon as an event has a date, venue and headcount. There's no number of weeks that works for everyone; what always holds is that in peak season, getting there first with a clear offer counts for more than at any other time of year.
+**When to call people:** as soon as an event has a date, venue and headcount. No number of weeks works for everyone, but in peak season sending a clear offer before others do counts more than at any other time of year.
 
-**What counts as confirmed:** only an accepted offer. On LABURO each offer carries the role, the event, the date, the pay and the conditions, and the person accepts or declines it from the link. You see the status of each one: sent, seen, accepted, declined or expired. Offers expire, and anyone with one about to expire gets a reminder. An expired offer isn't a pending yes: it's an open spot.
+**What counts as confirmed:** only an accepted offer. On LABURO each offer carries the role, the event, the date, the pay and the conditions, and the person accepts or declines it from the link. You see the status of each one: sent, seen, accepted, declined or expired. Offers expire, and anyone with one about to expire gets a reminder. Treat an expired offer as an open spot.
 
 **So you don't double-book anyone:** when searching, turn on the option to hide people already assigned to one of your events. It saves you sending a second offer to someone who is already working with you that night.
 

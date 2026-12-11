@@ -22,7 +22,11 @@ faqs:
     a: "It depends on where your property is and how much shade you have, but in general the sunniest hours are the hardest for being outside. Offer slots that make the most of the afternoon and sunset, and be honest about which parts of the grounds are shaded at each time of day."
 ---
 
-In summer, a country house (what Argentines call a *quinta*) or a venue with a garden and pool has something an indoor venue doesn't: the outdoors. But the outdoors brings questions an indoor venue never gets: what happens if it rains, where the shade is, whether the pool can be used, where people park and how late music can play. This guide is for owners and managers of country houses and venues with outdoor space who want to reach the season with those answers ready.
+## How do you prepare a venue with a pool for the summer event season?
+
+Show the outdoor space as it really is in your photos, have a written rain plan and a shade plan, suggest event hours that avoid the worst heat, put the pool rules in writing in every booking and settle music and parking with the neighbours in mind. Clients renting a country house (what Argentines call a *quinta*) in summer ask about all of this, and having the answers ready speeds up bookings.
+
+This guide is for owners and managers of country houses and venues with outdoor space who want to reach the season with those answers ready.
 
 ## Show the outdoors as it really is
 
@@ -39,7 +43,7 @@ When you list the venue, under **"What it has"** you can tick Outdoor space, Poo
 
 ## Rain plan: in writing before the booking
 
-The question "what if it rains?" always comes. The answer has to be specific:
+Almost every client asks what happens if it rains. The answer has to be specific:
 
 - **How many people fit under cover**, and in what layout. 100 people seated is not the same as 100 standing. If the covered area isn't enough for the whole event, say so before the booking.
 - **What gets moved and who moves it.** Tables, bar, sound. If everything has to go inside, someone has to do it and that takes time.

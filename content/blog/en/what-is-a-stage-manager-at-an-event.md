@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is in Spanish. In your profile you mark Stage manager among your positions (it's in Production and logistics) along with the ones you already do, and you detail which events you worked on and in what role. If you have running orders or a portfolio, add the link: it's what people looking for this profile check. Write to us on WhatsApp to know how to join."
 ---
 
-At a conference, a gala or a concert, the audience sees a speaker who walks on just as the video ends, a band that starts as the lights go down and a finale that arrives on time. Behind it there's a person at the side of the stage, with a radio and a running order, who said "go" at every moment. That person is the stage manager. This guide explains what they do, how the role differs from other production positions and how you become one.
+## What does a stage manager do at an event?
+
+The stage manager makes sure everything on stage happens in the planned order and at the planned moment: they build or follow the running order, give cues to sound, lighting and video, tell speakers and artists when to go on and handle changes live from the side of the stage. Most people get there after working as production assistants, stage runners or technical crew.
+
+At a conference, a gala or a concert, the speaker who walks on just as the video ends was sent by someone at the side of the stage with a radio and a running order. This guide explains what that person does before, during and after the show, how the role differs from the producer's and how you become one.
 
 ## What a stage manager does
 
@@ -90,7 +94,7 @@ In every case, what brings you closer to the role is asking to be at rehearsals,
 
 ## How to build your profile so you get called
 
-People looking for a stage manager aren't looking for just anyone: they're looking for someone who has already been on a stage. Your profile has to show that.
+People hiring a stage manager look for someone who has already worked on and around a stage. Your profile has to show that.
 
 - **Mark Stage manager and also the positions you already do** (production assistant, stagehand, backline). That way you get called for those while you build experience in the other.
 - **Describe your experience specifically:** what type of event (conference, show, gala), what size and what you did. "Assisted the stage manager at a two-day conference with twenty speakers" says much more than "production experience".

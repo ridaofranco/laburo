@@ -13,7 +13,7 @@ faqs:
   - q: "Should I hire local staff or bring people in for an event on the coast?"
     a: "It depends on the position. Local people know the town, don't need accommodation and can sort out a replacement quickly, but in high season they're usually busy. People who travel give you roles you can't find locally, or people you trust, in exchange for arranging accommodation, transport and meals. Often the best answer is a mix."
   - q: "What do you need to spell out when calling in staff who travel?"
-    a: "Everything other than the shift pay: whether there's accommodation and where, how the outbound and return journey works, whether there are expenses and for what, who pays for meals and which days are included. It has to be written in the offer before the person accepts, not talked about afterwards."
+    a: "Everything other than the shift pay: whether there's accommodation and where, how the outbound and return journey works, whether there are expenses and for what, who pays for meals and which days are included. It has to be written in the offer before the person accepts."
   - q: "How do you organise staff shifts in the heat?"
     a: "By rotating the posts most exposed to the sun with others in the shade, with water for the team throughout the day and planned breaks. Argentina's Ministry of Health recommends avoiding direct sun exposure between 10 a.m. and 4 p.m. and wearing loose, light, light-coloured clothing."
   - q: "How far ahead should you book staff for a summer event?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the event and its roles. You post the search and people already on the coast apply, along with those who said they can travel, and you choose who to hire. Each person receives the offer with the pay, hours and what's included, and accepts it from their phone."
 ---
 
-A summer event on the coast has everything any event has, plus three complications: the town is full, the people who know the job have already committed their season, and the weather decides more than in any indoor venue. This guide is for the people hiring: how to build the team, what to sort out if people are travelling and what to have decided beforehand. If you're staff and want to work on the coast, the guide for you is [summer event jobs on the coast](/en/blog/summer-event-jobs-on-the-coast).
+## How do you staff a summer event on the coast?
+
+Book early, mix local staff with people who travel for the roles you can't find in town, write accommodation, travel and meals into each offer, rotate the posts in full sun and have a rain plan. In high season on the Argentine coast the towns are full and experienced people commit for the whole summer, so the key roles need to be confirmed first.
+
+This guide is for the people hiring: how to build the team, what to sort out if people are travelling and what to have decided beforehand. If you're staff and want to work on the coast, the guide for you is [summer event jobs on the coast](/en/blog/summer-event-jobs-on-the-coast).
 
 In Argentina, the summer season runs from December to February, and seaside towns fill up with events, beach clubs and brand activations.
 
@@ -53,7 +57,7 @@ A mix that tends to work: coordination and key roles travel, and the rest of the
 
 ## Accommodation, transport and expenses: spelled out
 
-What causes problems at an event with travelling staff is almost never the shift pay. It's everything else. Before sending the offer, write down:
+At events with travelling staff, the problems usually come from everything around the shift pay. It's everything else. Before sending the offer, write down:
 
 - **Accommodation.** If production provides it, where it is, from which night to which morning and whether it's shared.
 - **Travel.** How people get to the town and back, who buys the ticket and for which date.

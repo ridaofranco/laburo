@@ -15,18 +15,22 @@ faqs:
   - q: "How do I write my experience if I've never worked at an event?"
     a: "Without making anything up and being specific about what you have done. The form asks whether you have event experience and you can answer no: you can be in the pool without previous experience. If you've worked in hospitality, customer service, logistics or driving, describe it in detail in the experience field: what you did, for how long and at what kind of place. And fill in your area and availability properly, since those are the most used filters. A well-filled profile with no experience does better than one with experience written badly."
   - q: "Is it worth uploading my CV to the profile?"
-    a: "Yes, for two reasons. First, it speeds things up: the CV is read and a good part of the form fills itself in, and you review and correct it. Second, the producer can see your CV when they open your profile. After uploading it, check field by field what was filled in: anything filled in wrongly that you don't fix is what later keeps you out of a search."
+    a: "Yes, for two reasons. First, it speeds things up: the CV is read and a good part of the form fills itself in, and you review and correct it. Second, the producer can see your CV when they open your profile. After uploading it, check field by field what was filled in: a field filled in wrongly can keep you out of searches."
   - q: "Should I tick every position on the list so I get called more?"
-    a: "No. Ticking twenty trades doesn't put you in more useful searches: it puts you in searches where you don't fit, and the most likely result is an offer for something you can't do. Tick what you really know how to do and, if you want to branch out, add the positions where you'd be willing to start from scratch and say so in your experience details."
+    a: "No. If you tick twenty trades you'll show up in searches where you don't fit and may get offers for things you can't do. Tick what you really know how to do and, if you want to branch out, add the positions where you'd be willing to start from scratch and say so in your experience details."
 ---
 
-On the other side there's no mysterious algorithm. There's a producer who needs, say, four bar staff in the city of Córdoba for a Saturday night, who opens the pool, filters and looks at cards.
+## What should you put in your profile to get picked for event work?
+
+Fill in the positions you can really do, your province and city, your availability and how much notice you need, because those fields are the filters producers use to find people. Then describe your experience with specifics (which events, which roles, how many guests, which brands), since that is what makes a producer choose you over the next card.
+
+Behind each search there is a producer who needs, say, four bar staff in the city of Córdoba for a Saturday night, opens the pool, applies filters and reads the cards. Below is each part of the profile and the mistakes that leave one with no offers.
 
 Everything below is about making sure you show up on that screen, and that when you do, they open your profile.
 
 ## First: the fields that are filters
 
-This is the part almost nobody knows. **Several fields in your profile aren't decorative: they're the filters used to build the staff for each event.** If they're empty or filled in badly, you don't appear on the list, however much experience you have.
+Many people don't know this. **Several fields in your profile are the filters used to build the staff for each event.** If they're empty or filled in badly, you don't appear on the list, however much experience you have.
 
 **The positions you apply for.** They're chosen from a specific list, organised by families: bar and hospitality, access and registration, production and logistics, sound, lighting and video tech, audiovisual, guest service and experience, sales and commercial, cleaning and maintenance, health and safety, transport, and other profiles. The producer searches by role, so if you didn't tick the position, you don't exist for that search.
 
@@ -76,7 +80,7 @@ If your role is audiovisual (photo, camera, drone, editing, streaming), add your
 
 ## Contact details: obvious, and yet
 
-Offers arrive **by email**. An email address with a typo is a profile that never hears about anything.
+Offers arrive **by email**. With a typo in your email address, offers never reach you.
 
 Enter your email and phone or WhatsApp correctly. And check your spam folder in the first few days, because offers have an expiry date: the link expires, and an expired offer can no longer be accepted.
 

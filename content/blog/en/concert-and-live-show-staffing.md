@@ -13,7 +13,7 @@ faqs:
   - q: "What staff positions does a concert or live show need?"
     a: "The ones that almost always appear are door and ticket control, floor and aisles, bar, dressing rooms and production assistance, runners, and load-in and load-out alongside the technical crew. The exact list comes from the venue's floor plan: every door, every bar and every area is a position someone has to cover while it's open."
   - q: "What are the hardest moments of a show for the staff?"
-    a: "The two peaks: entry, when the whole audience wants to get in before the show starts, and exit, when almost everyone leaves together at the end. In between, the bar has its own peaks during the breaks. The team is sized for those moments, not for the night's average."
+    a: "The two peaks: entry, when the whole audience wants to get in before the show starts, and exit, when almost everyone leaves together at the end. In between, the bar has its own peaks during the breaks. The team is sized for those moments."
   - q: "How do I work out how many people to put on the door at a show?"
     a: "Measure the real pace: how many people per minute one control point lets through with your set-up, timed in a trial or at a previous show. Then decide how many minutes you want the audience to take to get in, and divide. There's no fixed number for every venue, because it depends on the type of ticket, bag searches and the team's experience."
   - q: "Why does the staff need a meeting point?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If your show is in Argentina, write to us on WhatsApp with the headcount by role and what you're missing. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours and accepts it from their phone, and on the night confirmed staff clock in and out from their phone."
 ---
 
-A concert or live show packs a lot into a few hours: the audience arrives almost all at once, the band has a time slot that doesn't move and the technical crew needs space to load in and out without anyone getting in the way. This guide covers the positions you almost always need, how to calculate them by measured pace and how to organise communication so the team doesn't get lost in the venue. If your event is in the daytime and outdoors, [outdoor festival staffing](/en/blog/outdoor-festival-staffing) will help too.
+## What staff does a concert or live show need?
+
+A concert usually needs door and ticket control, floor and aisle staff, bar, dressing room and production assistants, runners, and a load-in and load-out crew working with the technicians. You size the team for the two peaks of the night, when the audience comes in and when it leaves, using the measured pace of each control point, and you set a fixed meeting point because radios fail in the noise.
+
+The audience arrives almost all at once, the band's slot doesn't move and the technical crew needs room to load in and out. This guide covers the positions you almost always need, how to calculate them by measured pace and how to organise communication so the team doesn't get lost in the venue. If your event is in the daytime and outdoors, [outdoor festival staffing](/en/blog/outdoor-festival-staffing) will help too.
 
 ## The positions at a show
 
@@ -42,7 +46,7 @@ A show has two moments that shape the whole set-up.
 1. **Entry.** The audience arrives concentrated in the last hour before the show. If the door can't cope, the queue is still outside when the band has already started, and that's the first complaint of the night. Opening doors in good time and separating queues by ticket type spreads the peak.
 2. **Exit.** At the end almost everyone leaves together. Aisles, the cloakroom if there is one and the doors need to be covered until the last person is out. If there's a cloakroom, it's sized for the exit: explained in [how to run an event cloakroom](/en/blog/how-to-run-an-event-cloakroom).
 
-The most common mistake is planning the team for the night's average. The average doesn't exist: there are peaks and there's dead time.
+The most common mistake is planning the team for the night's average. An average figure won't help, because the night has peaks and quiet stretches.
 
 ## How to calculate by measured pace
 

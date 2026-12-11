@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the platform is in Spanish. You load the conference with the number of registration staff it needs and post the search: people from the pool in your area apply and you choose who to hire. Each person receives the offer with pay and hours, accepts it with one click from their phone and is confirmed for that event. Write to us on WhatsApp to find out how to get started."
 ---
 
-At a conference or a corporate event, the first impression doesn't come from the stage: it comes from the registration desk. If the queue moves, the event starts well. If it gets stuck, the first talk starts with half the room empty. This guide explains what registration (check-in) staff do, what profile is wanted and how the work is organised so opening doesn't become a bottleneck.
+## What do conference registration staff do?
+
+Registration (check-in) staff find each attendee on the list or scan their QR code, hand over the badge and the welcome material and solve exceptions such as people who aren't registered, usually split between check-in points and a separate desk for problems. A desk that keeps the queue moving gets the first talk started with the room full.
+
+At a conference, guests meet the registration desk before anything else. This guide explains what registration (check-in) staff do, what profile is wanted and how the work is organised so opening doesn't become a bottleneck.
 
 ## What registration staff do
 

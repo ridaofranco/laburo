@@ -22,7 +22,11 @@ faqs:
     a: "From your account you create a quote request: you describe what you need, add the breakdown questions and, if you want, the items to be quoted separately. You paste the suppliers' emails, each one gets a link to quote, and the quotes end up in a table for you to compare and choose. LABURO operates in Argentina and the app is only in Spanish."
 ---
 
-Requesting quotes looks like the easy part of putting an event together. You send a message, you wait, and you pick the cheapest. In practice, half the replies that come back aren't prices: they're questions. "For how many people?", "what time can we get in to set up?", "is the stage yours?". And when you finally have three numbers, they can't be compared, because each supplier quoted something different.
+## How do you request quotes from event suppliers?
+
+Send every supplier the same written brief with the date, venue, number of guests, setup and event times and exactly what you need, and ask each one for a broken-down price, how long it is valid and the payment method. That way you get prices instead of questions back, and you can compare quotes that cover the same thing.
+
+When the brief is vague, many replies come back as questions ("for how many people?", "what time can we set up?") and the three numbers you finally get can't be compared.
 
 This guide is about avoiding both: requests that trigger questions back, and quotes that arrive impossible to compare.
 
@@ -56,7 +60,7 @@ When what you're asking for has parts (each meal, each day, each service), ask f
 1. You compare line against line, and see who is cheaper **at what**.
 2. A supplier who only does one part can quote that part, instead of not replying.
 
-Watch out for one trap: the lowest total isn't always the cheapest. If a quote leaves out one of the lines, its total covers less work. Always compare against a quote that covers everything you asked for.
+Be careful with the lowest total, because it may leave out things the others include. If a quote leaves out one of the lines, its total covers less work. Always compare against a quote that covers everything you asked for.
 
 ## Compare in the same currency
 

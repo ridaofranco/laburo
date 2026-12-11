@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. Once your profile is set up with the roles you can do, the areas where you want to work and your availability, you can see available jobs from your account and apply, and you may get offers that you accept from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
-Summer moves event work to wherever people are on holiday: brand activations, parties, concerts, beach clubs, weddings. In Argentina that means the Atlantic coast resorts during the December to February season. The dates are there, but teams are put together earlier, and whoever turns up in January asking usually finds the places taken. This guide is so you reach the season with everything sorted: profile, availability, paperwork and where you'll sleep.
+## How do you get summer event work on the Argentine coast?
+
+Update your profile before December with your arrival and return dates, mark that you're available to travel and at weekends, get your food handler card if you'll work in hospitality, and sort out where you'll sleep before you go. Teams for the December to February season on the Atlantic coast are put together early, so people who ask in January usually find the places taken.
+
+The work is brand activations, parties, concerts, beach clubs and weddings. This guide is so you reach the season with everything sorted: profile, availability, paperwork and where you'll sleep.
 
 You won't find here how many people get hired or how much is paid on the coast: there is no serious source that says so and we are not going to make it up. What you can control is what depends on you.
 
@@ -31,7 +35,7 @@ You won't find here how many people get hired or how much is paid on the coast: 
 Moving to the coast for two months is not the same as taking one-off dates and travelling. Before you fill anything in, be clear on:
 
 - **Whether you'll stay or go back and forth.** It changes which offers work for you and which don't.
-- **From when to when.** A specific arrival date and return date are worth more than "all summer".
+- **From when to when.** Give a specific arrival date and return date; "all summer" is too vague for a producer.
 - **Which roles you can do.** Promo staff, hospitality, setup, access: each asks for different things. If you have no experience, start with entry-level roles, as explained in [event jobs with no experience](/en/blog/event-jobs-with-no-experience).
 
 ## Your profile, ready before December

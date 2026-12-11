@@ -22,7 +22,11 @@ faqs:
     a: "Say so in the first line and offer the nearest free date or the other slot on the same day, if you have one. Many end-of-year parties can move a few days; if you reply quickly with a concrete alternative, the enquiry stays alive."
 ---
 
-November and December are the months when requests pile up most for a venue: company end-of-year parties, graduation parties and celebrations for groups who want to close the year together. The difference between an orderly season and a season of problems lies in what you do beforehand: how you build the calendar, how you handle the hours and what you put in writing. This guide doesn't give demand figures (every venue knows its own); it gives a method.
+## How should an event venue prepare for the end-of-year season?
+
+Before November, set up one calendar with clear booking statuses, decide your time slots and whether a double slot really fits, write the hours, deposit and cancellation terms into every booking, and update your listing with capacity by layout. In Argentina, November and December bring company end-of-year parties, graduations and group celebrations on the same weekends, and venues that prepare beforehand avoid double bookings and arguments.
+
+This guide doesn't give demand figures, since each venue knows its own; it explains how to organise the season.
 
 In Argentina, where LABURO operates, this is the busiest stretch of the year for events, right before summer.
 
@@ -83,7 +87,7 @@ You update all of that from your dashboard, using the link you receive by email.
 
 ## To wrap up
 
-The end-of-year season is won in October and November: an orderly calendar, written hours, double slots only when they fit with room to spare, and a listing that tells the truth. On LABURO, listing a venue is free and enquiries reach your email.
+Most of this work is done in October and early November, before the first requests arrive. On LABURO, listing a venue is free and enquiries reach your email.
 
 ## Do you run an event venue in Argentina?
 

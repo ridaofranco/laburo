@@ -22,7 +22,11 @@ faqs:
     a: "Yes. The role catalogue includes Logistics coordinator, Guest coordinator and Volunteer coordinator, as well as Field producer and Stage manager. You add them to your event's headcount and post the search so people from the pool who do that work can apply. Each person gets the offer with the pay, hours and conditions, just like any other position."
 ---
 
-There comes a point when the event no longer fits in your head. You're with the client, the stage is calling you, a bar has run out of ice and someone on the door asks if they can go and eat. If all of that goes through you, the team is left with nobody in charge just when it needs someone most. That's what a staff coordinator is for. This guide explains what they do, the signs your event needs one and how to set up the chain of command so it works.
+## When do you need an event staff coordinator?
+
+You need one when, during the event, you'll be busy with the client, the stage or the tech desk and nobody else will be watching the team, or when the staff is large or spread across several areas. The coordinator handles call times, posts, breaks and replacements and is the only person who talks to production about staff matters.
+
+If every question from the door and the bar goes through the producer, the team is left with nobody in charge at the busiest moment. This guide explains what they do, the signs your event needs one and how to set up the chain of command so it works.
 
 ## What a staff coordinator does
 
@@ -49,7 +53,7 @@ There's no headcount above which it becomes compulsory. What there are, are clea
 5. **The event is long.** More hours mean breaks, meals and tiredness that someone has to manage. The logic is in [shift planning for long events](/en/blog/shift-planning-for-long-events).
 6. **This happened to you at your last event:** empty positions without anyone noticing, everyone going to eat at the same time, questions reaching you ten at a time.
 
-If you recognise two or three of these, the coordinator isn't an extra cost: it's what stops you paying a team that's only half working.
+If you recognise two or three of these, a coordinator will probably pay for themselves, because a team without one wastes a lot of paid time.
 
 ## How to set up the chain of command
 

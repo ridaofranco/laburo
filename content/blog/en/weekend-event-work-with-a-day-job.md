@@ -22,7 +22,11 @@ faqs:
     a: "It depends on how you are hired at each event. If you are asked for an invoice, the name and requirements of the tax registration depend on your country, and if you already have a salaried job it has to be looked at together with what you already have, so check with an accountant. In Argentina the usual scheme is the monotributo, which we explain in a separate guide."
 ---
 
-You have a Monday to Friday job and want to earn extra money, gain experience or simply do something different. Events lend themselves to that: many fall on Friday night, Saturday or Sunday. The challenge isn't getting dates but organising yourself so the event doesn't eat into your week or your rest. This guide is for anyone who wants to work at events at weekends without giving up their other job: which dates to take, how to look after yourself and how to mark your availability on LABURO.
+## Can you work at events at weekends with a day job?
+
+Yes: many events fall on Friday night, Saturday or Sunday, so you mark weekends as your availability, choose dates that leave you rest before Monday and check the real length of each shift before accepting. Teardowns that end in the early hours are the ones that most often clash with a Monday morning.
+
+This guide is for anyone who wants to work at events at weekends without giving up their other job: which dates to take, how to look after yourself and how to mark your availability on LABURO.
 
 ## Why weekends work
 

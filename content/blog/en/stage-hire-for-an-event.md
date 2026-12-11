@@ -22,9 +22,13 @@ faqs:
     a: "The questions to ask a stage supplier are much the same everywhere, so most of this guide travels. Permits and paperwork depend on each country and city. LABURO itself operates in Argentina, so its supplier directory and staffing are for events there."
 ---
 
-At an event with a stage, everyone looks at the same spot. If the riser wobbles, if the speaker can't be seen from the back or if the roof isn't up before the rain, it shows straight away. This guide is for production companies, businesses and organisers who need to hire a stage or a riser: what to ask for, what information to give and what to check before choosing a supplier.
+## What do you need to know to hire a stage for an event?
 
-## Riser or stage: what you really need
+Decide whether a low riser is enough or you need a full stage with a roof, then give the supplier the venue, the surface, the size, the height, what goes on it (people, instruments, screens) and the setup and teardown times, and check access steps, edges and who in their crew does what. If the riser wobbles or the speaker can't be seen from the back, everyone notices straight away.
+
+This guide is for production companies, businesses and organisers who need to hire a stage or a riser: what to ask for, what information to give and what to check before choosing a supplier.
+
+## Riser or stage
 
 Not every event needs the same thing.
 
@@ -61,7 +65,7 @@ With two or three quotes in hand, ask about what is usually not written down:
 
 ## Getting on and off the stage safely
 
-What people forget most is not the stage itself: it is how you get on and off it.
+What people forget most is how speakers and artists get on and off the stage.
 
 - **Solid steps with a handrail**, placed where they don't clash with the audience or the cables.
 - **A ramp** if someone in a wheelchair needs to go up or if heavy gear goes up on a trolley.

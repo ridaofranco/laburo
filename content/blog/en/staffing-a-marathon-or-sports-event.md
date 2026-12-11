@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If your race or tournament is in Argentina, write to us on WhatsApp with the roles you need. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours, accepts it from their phone and is confirmed for that date."
 ---
 
-A marathon, a road race or a tournament has something a party doesn't: the event happens in several places at once and each place has its own pressure point. Kit pickup peaks the day before, bag drop an hour before the start, the finish when the bulk of the runners come in. This guide sorts out the posts, how to calculate them and what to decide before calling people in.
+## What staff does a marathon or sports event need?
+
+A race needs people at kit pickup, registration, bag drop, the start, water stations, every road crossing on the course and the finish, each sized for its own peak: kit pickup the day before, bag drop an hour before the start and the finish when most runners come in. Course posts are counted by points that need someone, and the rest by the measured pace of each desk.
+
+This guide sorts out the posts, how to calculate them and what to decide before calling people in.
 
 ## The team's blocks
 
@@ -48,7 +52,7 @@ The question isn't "how many participants do I have" but **how many reach each p
 3. **Divide.** People per minute at the peak, divided by those one post serves per minute: that gives how many posts must be open at once for the queue not to grow.
 4. **Add restocking and relief.** A post that serves people needs someone to bring it material, and long shifts need reliefs. How to set them up is in [shift planning for long events](/en/blog/shift-planning-for-long-events).
 
-On the course the calculation is different: it's by points, not by pace. You count crossings, diversions and water stations on the map and assign people to each, plus someone mobile to cover gaps.
+On the course you count the points that need someone, since pace doesn't apply there. You count crossings, diversions and water stations on the map and assign people to each, plus someone mobile to cover gaps.
 
 ## The race bag drop
 

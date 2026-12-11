@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. Once your profile is set up with your roles, areas and availability, you can see available jobs from your account and apply, and when an event needs your role in your area you may get an offer to accept from your phone. To find out how to join, write to us on WhatsApp."
 ---
 
-December is the month when event work moves the most. In Argentina it is the end of the year and the start of summer at the same time: company year end parties, weddings, birthdays, end of season events, brand events before the holidays. There are dates for anyone who wants them, but they get handed out fast and go to the people who are ready first. This guide is so you reach 1 December with everything sorted and get through the month without burning out.
+## How do you get event work in December?
+
+Update your profile in November with your real availability, the areas you can work in and the roles you do, answer offers quickly and don't accept more dates than you can handle. In Argentina December brings company year-end parties, weddings and brand events at the start of summer, and the dates go to the people who are ready first.
+
+This guide helps you reach 1 December with everything sorted and get through the month without burning out.
 
 You won't find here how many events there are or how much they pay: there is no serious source that says so and we are not going to make it up. What is in your hands is how you prepare.
 
@@ -48,7 +52,7 @@ What to write and what not to, with examples, is in [what to include in your eve
 
 ## Keep your own calendar
 
-In December the most common mistake is not running out of dates: it is accepting too many. Before you say yes:
+In December the most common mistake is accepting too many dates. Before you say yes:
 
 - **Write down every date you accept** with arrival time, finish time and address.
 - **Check how long it takes** to get from one place to the other if you have two things on the same day.

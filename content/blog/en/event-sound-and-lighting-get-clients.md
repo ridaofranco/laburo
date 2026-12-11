@@ -22,7 +22,11 @@ faqs:
     a: "No, listing your service is free. LABURO operates in Argentina and the app is only in Spanish; if your business is in Argentina, write to us on WhatsApp and we'll tell you how to list your services with category, provinces and details and set up your enquiry form. Quote requests reach you by email."
 ---
 
-A sound or lighting company lives on being called before the next one. And when an organiser looks for sound, they're not looking for equipment: they're looking for everything to sound right without having to understand equipment. This guide is about making your listing and the way you quote solve that for them.
+## How does an event sound and lighting company win more clients?
+
+Show real jobs with the size of event each rig covers, ask the venue, number of guests, hours and available power before quoting, and write down what the price includes (operator, setup, generator, desk and microphones). Most organisers don't know equipment and want to be sure everything will sound and look right, so a listing and a quote that answer that in plain words get chosen more often.
+
+This guide is for sound and lighting companies in Argentina and covers the listing, the questions before quoting and the terms.
 
 ## What to show: what you can handle, not just what you own
 
@@ -51,9 +55,9 @@ Don't add many more: every extra question means more people abandoning the form 
 
 On the other side, organisers tend to follow the logic of [how to request quotes from event suppliers](/en/blog/how-to-request-quotes-from-event-suppliers): they want to compare like with like. If your quote makes clear what's included, it compares better than one that only has a total.
 
-## Clear terms: what's written isn't argued about
+## Clear terms in writing
 
-Most problems with a technical supplier aren't about quality: they're about things nobody wrote down. In your quote, make clear:
+In our experience, most problems with technical suppliers come from things nobody wrote down, more than from the quality of the work. In your quote, make clear:
 
 - **What's included.** Equipment, number of technicians, setup and teardown, transport.
 - **The hours.** How many the price covers and what overtime costs. Events run over; don't let that become an argument in the early hours.

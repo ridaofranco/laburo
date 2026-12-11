@@ -17,12 +17,16 @@ faqs:
   - q: "What information does the inquiry include?"
     a: "If you haven't built your own form, it includes the type of event, the day, the hours, the number of people, how they picture the event and, if they chose to add it, an approximate budget. Hours and budget are optional, so sometimes you'll have to ask for them."
   - q: "Should I offer a tour of the venue?"
-    a: "Yes, when the date is free and the capacity works. Offer two or three specific times instead of \"whenever you like\", and if possible, one at a similar time of day to the event, so they see the light and access as they'll be on the day."
+    a: "Yes, when the date is free and the capacity works. Offer two or three specific times and, if possible, one at a similar time of day to the event, so they see the light and access as they'll be on the day."
   - q: "How do I explain the deposit and booking deadlines without losing the client?"
-    a: "Put it in writing and in order: until when you hold the date with no commitment, how much the deposit is and when it's paid, what happens if they cancel and when the balance is due. The clearer it is from the first email, the fewer arguments later."
+    a: "Put it in writing and in order: until when you hold the date with no commitment, how much the deposit is and when it's paid, what happens if they cancel and when the balance is due. If it's clear from the first email, there's little to argue about later."
 ---
 
-A venue inquiry is someone who has already looked at your listing, seen your photos and decided to write to you. What happens in your reply decides whether that person comes to see the venue or moves on to the next one on the list. This guide goes in order: what to answer first, what to ask back, how to offer the tour, how to state deadlines and the deposit, and how to follow up.
+## How should you answer an event venue inquiry?
+
+In the first reply, say whether the date is free, whether the venue works for that number of people in the layout they described and what the hire includes, and offer two or three specific times for a tour. Those three answers decide whether the person keeps going with you or writes to the next venue; the rest can wait for a second message.
+
+Whoever writes has already seen your listing and photos. This guide goes in order: what to answer first, what to ask back, how to offer the tour, how to state deadlines and the deposit, and how to follow up.
 
 ## How the inquiry reaches you on LABURO
 
@@ -45,7 +49,7 @@ If you're always missing the same detail (whether they need a kitchen, whether t
 People who inquire usually write to several venues on the same day. The first lines of your email have to answer three things, in this order:
 
 1. **Whether the date is free.** If it isn't, say so in the first sentence and offer the nearest free date, or the other slot on that same day if you have one.
-2. **Whether the venue works for that number in that layout.** 120 people seated at tables is not the same as 120 at a standing cocktail with a bar. Say which layout gives you the number they asked for. If it doesn't, say that too: it's better to lose the inquiry today than to have an overcrowded venue on the day. The full capacity logic is in [choosing an event venue by capacity](/en/blog/choosing-an-event-venue-by-capacity).
+2. **Whether the venue works for that number in that layout.** 120 people seated at tables is not the same as 120 at a standing cocktail with a bar. Say which layout gives you the number they asked for. If it doesn't, say so too, even if you lose the inquiry, because an overcrowded venue causes far bigger problems on the day. The full capacity logic is in [choosing an event venue by capacity](/en/blog/choosing-an-event-venue-by-capacity).
 3. **What's included and what isn't.** Furniture, sound, kitchen, cleaning staff, parking, setup times. If the client has to bring something or hire it separately, put it here and not in the contract.
 
 After that comes the price, if you can already give it, or what you still need to know to give it. For the proposal itself (line items, terms, validity) read [how to reply to an event quote request](/en/blog/how-to-reply-to-an-event-quote-request).
@@ -64,7 +68,7 @@ Put all your questions in a single message, numbered. Five questions in one emai
 
 ## How to offer the tour
 
-If the date is free and the capacity works, the next step is for them to see the venue. Offer **two or three specific times** ("Tuesday 6 pm, Thursday 11 am or Saturday 10 am"), not "drop by whenever you like". If you can, make one of them similar to the time of the event: seeing a venue in the morning with daylight is not the same as at night.
+If the date is free and the capacity works, the next step is for them to see the venue. Offer **two or three specific times** ("Tuesday 6 pm, Thursday 11 am or Saturday 10 am"). If you can, make one of them similar to the time of the event: seeing a venue in the morning with daylight is not the same as at night.
 
 For the tour, have ready what people usually ask about: the floor plan or measurements, where the bar goes, where suppliers come in, where the toilets and the emergency exit are, where to park. If your venue is in Buenos Aires City, they may also ask about your permit: what's worth knowing is in [event venue permits in Buenos Aires City](/en/blog/event-venue-permit-in-buenos-aires-city). How to run the visit itself is in [how to prepare an event venue tour](/en/blog/how-to-prepare-an-event-venue-tour).
 
@@ -82,7 +86,7 @@ The terms are yours. What matters is that they're written down, with dates rathe
 
 ## The follow-up
 
-If you sent the price and didn't hear back, a follow-up message isn't a nuisance: very often the person is waiting for an answer from their boss, their family or another venue. Keep it short and with something new: "I'm still holding the date until Friday; after that I'll release it". If there's no reply, a second message a few days later is enough. Anything more stops being follow-up.
+If you sent the price and didn't hear back, a follow-up message is fine, since the person is often waiting for an answer from their boss, their family or another venue. Keep it short and with something new: "I'm still holding the date until Friday; after that I'll release it". If there's no reply, a second message a few days later is enough. Anything more stops being follow-up.
 
 If they say no, ask why in a single line: price, date, capacity or location. That answer tells you what to change on your listing. And check from time to time that your listing says what you answer in your emails: [how to write an event venue listing](/en/blog/how-to-write-an-event-venue-listing) has the step by step.
 

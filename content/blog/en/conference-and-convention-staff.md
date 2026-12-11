@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If your conference is in Argentina, write to us on WhatsApp with the headcount by role: Registration staff, Receptionist, Usher, Runner, Translator or interpreter, technical and hospitality roles are all in the catalogue. The search is posted, people from the pool apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours, and the board shows how many spots are covered."
 ---
 
-A conference or convention isn't one big event: it's several small events happening at once, in different rooms, with the same audience moving between them every forty minutes. That's why the staff isn't put together like a party's. This guide covers the positions you need, how they're deployed by moment and by room, and the mistakes that keep repeating.
+## What staff does a conference or convention need?
+
+A conference usually needs registration staff, room assistants for each session room, staff for the plenary, interpreters if there are several languages, coffee break service and runners, and the team is moved between those posts as the day goes on. Registration needs the most people at opening, while room assistants are needed every time sessions change.
+
+A conference works like several small events at once, in different rooms, with the audience moving between them every forty minutes. This guide covers the positions you need, how they're deployed by moment and by room, and the mistakes that keep repeating.
 
 ## The moments of the day, not the total attendance
 

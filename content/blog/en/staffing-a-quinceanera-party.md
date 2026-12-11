@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with the pay, hours and conditions, accepts it with one tap from their phone and is confirmed. On the day, staff clock in and out from their phone; to find out how to get started, write to us on WhatsApp."
 ---
 
-A quinceañera party (in Argentina, the "fiesta de 15" that marks a girl's fifteenth birthday) is set up much like a wedding, but it has one difference that changes almost everything: most of the guests are minors. That shapes how the door is controlled, what the bar serves and, above all, how guests leave at the end. This guide goes through each role and what to agree with the venue and the family before the date.
+## What staff does a quinceañera party need?
+
+A quinceañera party (in Argentina, the "fiesta de 15" for a girl's fifteenth birthday) needs a door team working from the guest list, waiters, an alcohol-free bar for the minors, a cloakroom, a coordinator and a controlled exit where each minor leaves with an authorised adult. It is set up much like a wedding, except that most guests are under 18.
+
+This guide goes through each role and what to agree with the venue and the family before the date.
 
 ## First: what the venue brings and what the family provides
 

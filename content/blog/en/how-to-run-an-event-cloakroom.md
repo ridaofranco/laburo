@@ -15,14 +15,18 @@ faqs:
   - q: "How many staff do I need in the cloakroom?"
     a: "It depends on how many people want to collect their things at the exit rush and how many hand-backs per minute each counter point manages with your setup. You measure that pace by timing real hand-backs at a trial run or a previous event. With the pace and the peak you calculate how many points need to work at once so the queue doesn't exceed the wait you're aiming for."
   - q: "Why is the exit rush harder than the arrival rush?"
-    a: "Because people arrive in waves but leave almost all together, when the show ends or the music stops. Also, finding one coat among hundreds takes longer than hanging it. If the cloakroom is sized only for arrivals, the exit queue is the last image people take away from the event."
+    a: "Because people arrive in waves but leave almost all together, when the show ends or the music stops. Also, finding one coat among hundreds takes longer than hanging it. If the cloakroom is sized only for arrivals, guests end the night in a long queue."
   - q: "What items are not accepted in a cloakroom?"
     a: "The usual rule is not to accept valuables: cash, documents, phones, laptops, jewellery or loose keys. The event organiser decides, and it has to be written on a visible sign before the guest reaches the counter, so nobody argues in the queue."
   - q: "How do I hire cloakroom staff with LABURO?"
     a: "LABURO operates in Argentina and the platform is in Spanish. You load the cloakroom positions your event needs and post the search: people from the pool in your area apply and you choose who to hire. Each person receives the offer with pay and hours, accepts it with one click from their phone and is confirmed for that event. Write to us on WhatsApp to find out how to get started."
 ---
 
-The cloakroom looks like the simplest position at an event until, at the end of the night, everyone wants their coat at the same time. This guide explains how to organise it, how to calculate how many people you need and what to do when something goes missing. At the end there's a section for people who do this job.
+## How do you run an event cloakroom, and how many staff does it need?
+
+Each item goes to a numbered spot and the guest gets a ticket with the same number; the number of staff comes from how many people collect their things at the exit rush and how many hand-backs per minute one counter point manages, which you time at a trial or a previous event. Size it for the exit, because people arrive in waves and leave almost all together.
+
+This guide explains how to organise the counter, how to do the calculation, which items not to accept and what to do when something goes missing. At the end there's a section for people who do this job.
 
 ## How a cloakroom works
 
@@ -75,7 +79,7 @@ It's best to decide the procedure in advance:
 
 - **Sizing for arrivals.** The team that's enough to hang coats isn't enough to hand them back.
 - **Tickets that don't stay attached to the item, or rails with no numbered blocks.** Every hand-back becomes a search.
-- **Not saying what isn't accepted.** The argument at the counter costs more than the sign.
+- **Not saying what isn't accepted.** A sign is much cheaper than an argument at the counter.
 - **Closing the cloakroom with the rest of the staff.** It has to stay open until the last guest leaves.
 
 ## If you work in a cloakroom

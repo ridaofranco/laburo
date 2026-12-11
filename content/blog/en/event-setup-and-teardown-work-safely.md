@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is in Spanish. In your profile you mark the positions you can do, such as Setup and teardown, Loading and unloading, Stagehand or Rigger, and you state your province, whether you have your own transport and how much notice you need to take a job. Then offers reach you and you can also apply to available jobs. Write to us on WhatsApp to know how to join."
 ---
 
-Setup is the part of the event nobody sees: trucks unloaded in the early hours, stage platforms going up, miles of cable, and all of it again in reverse when the last light goes off. It's one of the most common ways into event work, and also the one that asks most of your body. This guide explains what the job demands and how to look after yourself, with what Argentine rules say. At the end there's a section for people who hire.
+## What does event setup and teardown work involve, and how do you stay safe?
+
+Setup and teardown mean unloading trucks, building stages and structures and running cable before the event, then doing it all in reverse afterwards, often at night and with heavy loads. To look after yourself, keep loads close to your body, don't twist while carrying, use trolleys and lift anything heavy or unstable with two people, which is also what Argentina's rules on manual handling consider safe.
+
+It's one of the most common ways into event work and the one that asks most of your body. This guide explains what the job demands and how to look after yourself, with what Argentine rules say. At the end there's a section for people who hire.
 
 ## What the job demands
 
@@ -44,7 +48,7 @@ Setup is the part of the event nobody sees: trucks unloaded in the early hours, 
 - **For some combinations there's no safe limit.** In certain cases of repeated lifting, the rule says outright that no safe limit is known.
 - **If the values are exceeded, action is needed.** The resolution requires control measures when the limits are exceeded.
 
-In day-to-day terms: **keep the load close to your body, don't twist with the weight on you, use trolleys and hand trucks when available, and anything heavy or unstable is lifted by two people.** Asking for help doesn't make you look bad: it's what the rule considers safe.
+In day-to-day terms: **keep the load close to your body, don't twist with the weight on you, use trolleys and hand trucks when available, and anything heavy or unstable is lifted by two people.** Asking for help is what the rule considers safe, and nobody on a good crew will think less of you for it.
 
 ## Night work and rest
 
@@ -77,7 +81,7 @@ If it's your first event, [first day working at an event](/en/blog/first-day-wor
 ## If you hire setup crews
 
 - **Write down the real hours**, including teardown, and don't chain build, event and teardown on the same people without rest.
-- **Size the crew by the loads**, not just by the time: heavy items take two.
+- **Size the crew by the loads as well as the time**, since heavy items take two people.
 - **Provide trolleys, hand trucks and ladders** in good condition, and define who does tasks at height.
 - **Assign a setup lead** who decides the order and stops things when something isn't safe.
 

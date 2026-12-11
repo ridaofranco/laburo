@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If your event is in Argentina, write to us on WhatsApp with the roles you need (Entertainer, Receptionist, Host, Cleaning staff). The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives the offer with pay and hours, accepts it with one click and is confirmed for that event."
 ---
 
-A large kids' event (a birthday party with lots of guests, a family day for a brand, a school or club end-of-year party) has one rule that organises everything else: **every child who comes in has to leave with the right person.** Entertainment, food and decoration matter, but the staff are built around that rule. This guide covers the roles, what to decide beforehand and how to choose the people.
+## How do you staff a large kids' event?
+
+Build the team around one rule, **every child who comes in has to leave with the right person**: a reception that checks who brings and who collects each child against a list, entertainers, someone watching toilets and exits, food service and a safe space. Write the pickup rule into the offer for each post so it isn't argued at the door.
+
+This applies to birthday parties with lots of guests, brand family days and school or club end-of-year parties. This guide covers the roles, what to decide beforehand and how to choose the people.
 
 If the event is a quinceañera party, the guests are teenagers and the set-up is different: it's in [staffing a quinceañera party](/en/blog/staffing-a-quinceanera-party).
 
@@ -55,7 +59,7 @@ What the entertainment team needs to know: ages, number of children, duration, a
 
 ## A safe space
 
-This isn't about private security but about looking at the venue through a child's eyes:
+You don't need private security for this; look at the venue through a child's eyes:
 
 - **A walk-through beforehand** with the venue: stairs, pools, doors onto the street, cables, glass, tables with sharp edges.
 - **Areas closed off** or staffed by someone from the team: kitchen, storeroom, supplier exit, pool.
@@ -92,7 +96,7 @@ If the organiser has its own requirements (a clearance, a certificate, a trainin
 
 - **Not deciding whether adults stay** until the day of the event.
 - **Reception that also hands out food or entertains.** When pickup comes, nobody is watching the list.
-- **Handing over a child "because they knew them".** The rule is the list, always.
+- **Handing over a child "because they knew them".** Children are only handed to the people on the list.
 - **Closing the staff shift with the last game.** Pickup is the end of the job, and reception is the last post to leave.
 
 For the maths by role and by pace, the full logic is in [how many staff do you need for an event](/en/blog/how-many-staff-for-an-event).

@@ -13,7 +13,7 @@ faqs:
   - q: "What staff does a wedding need?"
     a: "The usual line-up is guest reception, waiters, bar, cloakroom, a coordinator and cleaning. Before hiring, find out which roles the venue already provides and which ones the caterer does, because many venues include waiters or cleaning and you end up paying twice."
   - q: "How many waiters do I need for a wedding?"
-    a: "There's no fixed number that works for everyone: it depends on whether service is plated or from food stations, how many tables there are and how far they are from the kitchen. What works is measuring how long a waiter takes to serve their section in a trial or at a similar event, and working out how many sections have to go out at once for the food to reach every table hot."
+    a: "No fixed number works for every wedding, because it depends on whether service is plated or from food stations, how many tables there are and how far they are from the kitchen. What works is measuring how long a waiter takes to serve their section in a trial or at a similar event, and working out how many sections have to go out at once for the food to reach every table hot."
   - q: "How are reliefs organised at a long wedding?"
     a: "Breaks are spread over the quieter moments, such as the dancing, and never during arrival, dinner or the toast. If the staff's working day is longer than one person can handle well, you set up a second shift for the close instead of stretching the first."
   - q: "What should I ask the venue and the caterer before hiring staff?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If the wedding is in Argentina, write to us on WhatsApp with the roles you're missing. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with the pay, hours and conditions, which they accept with one click and are then confirmed for that event."
 ---
 
-A wedding is a long event, with clearly marked moments (arrival, dinner, toast, dancing, departure) and several suppliers who already bring their own people. That's why the most common mistake isn't being short of staff, but having too many in one place and too few in another. This guide covers the roles, how to work out each one and what to ask beforehand so you don't pay twice for the same thing.
+## How many staff does a wedding need?
+
+A wedding usually needs guest reception, waiters, bar staff, a cloakroom, a coordinator and cleaning, and the number for each role comes from the service style, the number of tables and the moments of the night, minus whatever the venue and the caterer already provide. The waiter count is worked out from how long one waiter takes to serve a section, so the food reaches every table hot.
+
+Weddings have clearly marked moments (arrival, dinner, toast, dancing, departure) and several suppliers who bring their own people, so the usual mistake is having too many people in one place and too few in another. This guide covers the roles, how to work out each one and what to ask beforehand so you don't pay twice for the same thing.
 
 ## First: what the venue provides and what the caterer provides
 
@@ -59,7 +63,7 @@ If the caterer doesn't provide the bar, it has to be sized for the peak, which a
 
 ### Cloakroom
 
-In winter it's essential, and in summer a small point for bags is sometimes enough. It's sized for departure, not arrival: at the end of the party everyone wants their coat at the same time. The step by step is in [how to run an event cloakroom](/en/blog/how-to-run-an-event-cloakroom).
+In winter it's essential, and in summer a small point for bags is sometimes enough. It's sized for departure, because at the end of the party everyone wants their coat at the same time. The step by step is in [how to run an event cloakroom](/en/blog/how-to-run-an-event-cloakroom).
 
 ### Coordination
 

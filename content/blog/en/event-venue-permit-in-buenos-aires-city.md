@@ -22,7 +22,11 @@ faqs:
     a: "Which activity it's authorised for, whether the permit covers your event's format (for example, with music or dancing), what capacity appears on it and whether they can send you the paperwork in writing. If your event will exceed one thousand people, also ask who files the mass event permit."
 ---
 
-When a company or a production company is about to hold an event at a venue in Buenos Aires City, sooner or later the question comes up: is the venue authorised for this? This guide explains what a venue permit is according to the City's official sources, what tools exist to check it and what to ask the venue. If you run a venue, it tells you what you'll be asked for so you can have it ready.
+## How do you check that an event venue in Buenos Aires City has a permit?
+
+Ask the venue for its permit paperwork and check that it authorises the activity you plan to hold (for example, music or dancing) and the capacity you need; the City's Government Control Agency (AGC) also has an online permits assistant and a Digital Book where the authorised activity can be checked. If the event will have more than one thousand people, a separate mass event permit has to be filed at least 20 calendar days ahead.
+
+This guide explains what a venue permit is according to the City's official sources, which tools exist to check it and what to ask the venue. If you run a venue, it tells you what clients will ask for so you can have it ready.
 
 One clarification before going on: **you won't find technical requirements or capacity per square metre here.** They depend on the type of business, the zone and the case, and for your venue what counts is what the Government Control Agency (AGC) or a licensed professional says. What follows is what the City's official pages published when we consulted them on 30/10/2026. Outside Buenos Aires City, the name and requirements of a venue permit depend on your country or city.
 
@@ -30,7 +34,7 @@ One clarification before going on: **you won't find technical requirements or ca
 
 The Buenos Aires City Government's permits page says that **every commercial activity must have an "Economic Activity Authorisation" before it starts operating**, and that complying helps avoid penalties such as fines or a ban on the activity. The agency in charge is the AGC.
 
-For anyone hiring a venue, that becomes a concrete question: it's not enough for the venue to "have a permit", it has to be authorised **for the activity you're going to hold**. A space can be authorised for one type of business and not another.
+For anyone hiring a venue, the question is whether it is authorised **for the activity you're going to hold**, since a venue can have a permit for something else. A space can be authorised for one type of business and not another.
 
 ## How to know which permit applies
 
@@ -49,7 +53,7 @@ There are two official routes:
 - **Request for the permit history of commercial premises.** It's a free procedure, done online on the TAD platform, which requires a level 3 miBA user account (the City's digital ID). You enter the address with its street numbers, floor or unit, and the period when the permit was granted. The page doesn't say how long a reply takes, so don't leave it for the week of the event.
 - **The AGC's Digital Book.** The Agency describes it as a tool to see information on the authorised economic activity and on inspections. Access requires an Argentine tax ID password at level 2 or 3, so in practice it's the owner of the premises who checks it.
 
-That's why the simplest thing is almost always **to ask the venue for the paperwork**. A venue that has it in order sends it without any problem.
+That's why the quickest step is usually **to ask the venue for the paperwork**. A venue that has it in order sends it without any problem.
 
 ## If the event exceeds one thousand people
 
