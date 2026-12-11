@@ -13,7 +13,7 @@ faqs:
   - q: "Quels postes de personnel faut-il pour un concert ou un spectacle live ?"
     a: "On retrouve presque toujours la porte et le contrôle des billets, la salle et les couloirs, le bar, les loges et l'assistance de production, les runners et le chargement et déchargement avec la technique. La liste exacte vient du plan de la salle : chaque porte, chaque bar et chaque secteur est un poste que quelqu'un doit tenir pendant l'ouverture."
   - q: "Quels sont les moments les plus difficiles d'un spectacle pour le personnel ?"
-    a: "Les deux pics : l'entrée, quand tout le public veut entrer avant le début du spectacle, et la sortie, quand presque tout le monde part ensemble à la fin. Entre les deux, le bar a ses propres pics pendant les entractes. L'équipe se dimensionne sur ces moments, pas sur la moyenne de la soirée."
+    a: "Les deux pics : l'entrée, quand tout le public veut entrer avant le début du spectacle, et la sortie, quand presque tout le monde part ensemble à la fin. Entre les deux, le bar a ses propres pics pendant les entractes. L'équipe se dimensionne sur ces moments plutôt que sur la moyenne de la soirée."
   - q: "Comment calculer le personnel à la porte d'un spectacle ?"
     a: "Mesurez la cadence réelle : combien de personnes par minute passe un poste de contrôle avec votre installation, chronométré lors d'un essai ou d'un spectacle précédent. Définissez ensuite en combien de minutes le public doit entrer et divisez. Il n'y a pas de chiffre fixe valable pour toutes les salles, car cela dépend du type de billet, de la fouille et de l'expérience de l'équipe."
   - q: "Pourquoi faut-il un point de rencontre pour le personnel ?"
@@ -21,6 +21,10 @@ faqs:
   - q: "Comment convoquer du personnel pour un concert sur LABURO ?"
     a: "Vous créez gratuitement un compte producteur, enregistrez le spectacle avec l'effectif par poste et publiez la recherche de ce qui vous manque : les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec rémunération et horaires et l'accepte depuis son téléphone. Le jour du spectacle, le personnel confirmé pointe son arrivée et son départ depuis son téléphone."
 ---
+
+## De quel personnel a-t-on besoin pour un concert ou un spectacle ?
+
+Il faut presque toujours des personnes à la porte et au contrôle des billets, en salle et dans les couloirs, au bar, aux loges et à la production, des runners et une équipe de chargement qui travaille avec la technique. Le nombre se calcule sur les deux pics de la soirée, l'entrée et la sortie, avec une cadence mesurée à la porte et au bar.
 
 Un concert ou un spectacle live concentre beaucoup en peu d'heures : le public arrive presque ensemble, le groupe a un horaire qui ne bouge pas et la technique a besoin de place pour charger et décharger sans que personne ne se croise. Ce guide passe en revue les postes presque toujours nécessaires, leur calcul selon une cadence mesurée et l'organisation de la communication pour que l'équipe ne se perde pas dans la salle. Si votre événement est de jour et en plein air, [le personnel d'un festival en plein air](/fr/blog/personnel-festival-plein-air) vous sera aussi utile.
 
@@ -42,7 +46,7 @@ Un spectacle a deux moments qui définissent toute l'organisation.
 1. **L'entrée.** Le public arrive concentré dans la dernière heure avant le spectacle. Si la porte ne suffit pas, la file continue dehors alors que le groupe a déjà commencé, et c'est la première plainte de la soirée. Ouvrir les portes à temps et séparer les files par type de billet répartit le pic.
 2. **La sortie.** À la fin, presque tout le monde part ensemble. Les couloirs, le vestiaire s'il y en a un et les portes doivent être tenus jusqu'à la sortie de la dernière personne. S'il y a un vestiaire, il se dimensionne sur la sortie : c'est expliqué dans [le vestiaire d'un événement](/fr/blog/vestiaire-evenement-organisation).
 
-L'erreur la plus courante est de penser l'équipe pour la moyenne de la soirée. La moyenne n'existe pas : il y a des pics et des temps morts.
+L'erreur la plus courante est de penser l'équipe pour la moyenne de la soirée, alors qu'un spectacle alterne des pics et des temps morts.
 
 ## Comment calculer selon une cadence mesurée
 
@@ -72,8 +76,8 @@ La vente et le contrôle des billets peuvent se faire avec [ENTRÁ](https://www.
 ## Comment on procède sur LABURO
 
 1. **Vous créez gratuitement un compte producteur** et enregistrez le spectacle avec l'effectif par poste : contrôle d'accès, salle, barmans, production, runners, chargement et déchargement.
-2. **Vous publiez la recherche** et les personnes d'un vivier de plus de 1 200 fiches postulent.
-3. **Chaque personne reçoit l'offre avec rémunération et horaires.** Qu'elle indique l'heure d'arrivée, l'heure de fin estimée et le point de rencontre.
+2. **Vous publiez la recherche**, les personnes d'un vivier de plus de 1 200 fiches postulent et vous choisissez qui engager.
+3. **Chaque personne retenue reçoit l'offre avec rémunération et horaires.** Indiquez-y l'heure d'arrivée, l'heure de fin estimée et le point de rencontre.
 4. **La personne l'accepte depuis son téléphone** et est confirmée.
 5. **Le jour du spectacle, le personnel confirmé pointe son arrivée et son départ** depuis son téléphone, et vous voyez qui est déjà arrivé.
 

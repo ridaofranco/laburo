@@ -1,6 +1,6 @@
 ---
 title: "Location de vaisselle et de nappes pour un événement : que demander"
-seoTitle: "Location de Vaisselle et Nappes pour un Événement | LABURO"
+seoTitle: "Location de vaisselle et nappes pour un événement | LABURO"
 description: "Ce qu'il faut dire au loueur de vaisselle et de linge : menu, quantités, réserve, lavage, casse, livraison et reprise."
 slug: "location-vaisselle-et-nappes-evenement"
 traduccionDe: "vajilla-y-manteleria-para-un-evento-que-pedir"
@@ -22,11 +22,15 @@ faqs:
     a: "L'annuaire de prestataires de LABURO permet de filtrer par la catégorie vaisselle et linge de table, de voir la fiche de chaque prestataire et de lui demander un devis avec le formulaire de sa page. Si vous avez aussi besoin de serveurs ou d'aides de cuisine pour un événement en Argentine, vous publiez la recherche sur LABURO et les personnes du vivier postulent."
 ---
 
-La vaisselle et le linge de table passent inaperçus quand tout va bien et se remarquent beaucoup quand ils manquent. Si les verres propres viennent à manquer au milieu du cocktail, si les nappes n'arrivent pas au sol sur des tables visibles de tous les côtés ou si le dessert arrive sans petites cuillères, les invités le voient même s'ils ne savent pas pourquoi. Ce guide s'adresse aux agences, entreprises et organisateurs qui doivent louer de la vaisselle, de la verrerie et des nappes pour un événement : quelles informations donner, quoi demander et à quoi faire attention en comparant les devis.
+## Que demander au loueur de vaisselle et de nappes ?
 
-## Commencez par le menu, pas par la liste des pièces
+Envoyez-lui le menu plat par plat avec les boissons, le nombre d'invités, le type de service, les tables avec leurs dimensions et les horaires de livraison et de reprise, puis demandez-lui les quantités qu'il recommande, réserve comprise. Faites aussi préciser par écrit comment la vaisselle se rend, comment le lavage et la casse sont facturés et si son équipe habille les tables ou se contente de livrer.
 
-L'erreur la plus courante est de demander « de la vaisselle pour 150 personnes ». Le loueur doit alors deviner, et chacun devine différemment. Ce qui définit les besoins, c'est le menu et le type de service.
+Quand les verres propres manquent au milieu du cocktail ou que le dessert arrive sans petites cuillères, les invités le remarquent. Ce guide s'adresse aux agences, entreprises et organisateurs qui doivent louer de la vaisselle, de la verrerie et des nappes pour un événement : quelles informations donner, quoi demander et à quoi faire attention en comparant les devis.
+
+## Commencer par le menu
+
+Quand on demande « de la vaisselle pour 150 personnes », chaque loueur imagine un service différent et les devis ne se comparent pas. Les besoins dépendent du menu et du type de service.
 
 Lors d'un dîner servi à table, chaque invité a son assiette d'entrée, son assiette de plat, son assiette à dessert, ses couverts pour chaque plat et ses verres à eau et à vin. Lors d'un cocktail, il n'y a pas de grandes assiettes, mais on utilise des petites assiettes, des serviettes et beaucoup de verres, car les gens circulent et laissent leur verre n'importe où. Pour un buffet, en plus de ce qu'utilisent les invités, il faut des plats de service, des saladiers, des pinces et des louches pour chaque préparation.
 
@@ -57,7 +61,7 @@ Demandez aussi comment tout doit être rendu. Certains loueurs reprennent la vai
 
 Il y a toujours quelque chose qui se casse ou disparaît lors d'un événement. Ce qu'il faut savoir avant de réserver, c'est comment c'est facturé : le prix de remplacement de chaque pièce, s'il y a une caution et comment se fait le comptage à la reprise.
 
-Le plus sain est que le comptage se fasse en présence d'une personne de votre équipe, à la livraison comme à la reprise. Si le loueur dépose les caisses à huit heures du matin et que personne ne compte, ce sera ensuite son chiffre contre votre mémoire.
+Le plus sain est que le comptage se fasse en présence d'une personne de votre équipe, à la livraison comme à la reprise. Si le loueur dépose les caisses à huit heures du matin et que personne ne compte, vous n'aurez ensuite que son comptage pour discuter.
 
 ## Livraison, reprise et mise en place
 
@@ -67,7 +71,7 @@ Demandez aussi si le loueur se contente de livrer ou si son équipe habille les 
 
 ## Ce qu'il faut regarder en comparant les devis
 
-Deux devis aux prix très différents n'incluent presque jamais la même chose. Avant de choisir, vérifiez s'ils chiffrent le même nombre de pièces, s'ils incluent le transport aller et retour, si le lavage est compris ou en plus et combien coûte chaque pièce cassée. Demandez aussi une photo ou un échantillon des modèles d'assiettes et de verres, surtout si l'événement a une esthétique soignée, car un verre en cristal fin et un verre pour usage intensif ne sont pas la même chose.
+Deux devis aux prix très différents n'incluent presque jamais la même chose. Avant de choisir, vérifiez s'ils chiffrent le même nombre de pièces, s'ils incluent le transport aller et retour, si le lavage est compris ou en plus et combien coûte chaque pièce cassée. Demandez aussi une photo ou un échantillon des modèles d'assiettes et de verres, surtout si l'événement a une esthétique soignée, car un verre en cristal fin et un verre pour usage intensif ne donnent pas le même rendu sur une table.
 
 Si un élément de la demande compte pour vous, comme des nappes d'une couleur précise ou un modèle de verre particulier, dites-le dès le départ pour que tout le monde chiffre la même chose.
 

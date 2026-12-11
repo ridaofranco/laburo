@@ -22,15 +22,19 @@ faqs:
     a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec le poste d'agent de nettoyage. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte en un clic depuis son téléphone. Si vous cherchez une entreprise de nettoyage ou de toilettes chimiques, l'annuaire des services permet de filtrer les prestataires par catégorie et province."
 ---
 
-Le nettoyage est le poste que personne ne regarde quand il fonctionne et que tout le monde remarque quand il échoue : des toilettes sans papier à l'heure du toast, un bar collant, un sac éventré dans le couloir. Ce guide s'adresse à ceux qui recrutent et à ceux qui font ce travail : ce qui se passe avant, pendant et après, quels sont les points critiques et comment calculer l'équipe sans inventer de règle.
+## Combien de personnel de nettoyage faut-il pour un événement ?
+
+On le calcule à partir des points à entretenir, du temps que met une personne à faire la tournée complète de sa zone et de la fréquence à laquelle elle doit repasser pendant les pics. Les toilettes, la restauration, les bars et les points de déchets demandent le plus de passages, et il faut ajouter une personne pour le réassort, plus les équipes du montage et de la fermeture.
+
+Ce guide s'adresse à ceux qui recrutent et à ceux qui font ce travail : ce qui se passe avant, pendant et après l'événement, quels sont les points critiques et comment faire le calcul avec vos propres mesures.
 
 ## Avant l'événement
 
-Le nettoyage commence au montage, pas quand le public entre.
+Le nettoyage commence dès le montage.
 
 - **Parcourez le lieu avec le plan.** Repérez les toilettes, les bars, la zone de restauration, l'entrée, les loges, les coulisses et les points de collecte des déchets. Cela définit les tournées.
-- **Demandez à la salle ce qui est inclus.** Certaines salles rendent l'espace propre et demandent qu'on le rende de même ; d'autres ont leur propre personnel pour certaines zones. Que ce soit écrit, qui fait quoi.
-- **Convenez avec le traiteur de qui nettoie quoi.** La vaisselle, les tables de buffet, la cuisine et les déchets de restauration relèvent souvent de lui, mais pas toujours. Ce qui n'est pas convenu reste entre deux.
+- **Demandez à la salle ce qui est inclus.** Certaines salles rendent l'espace propre et demandent qu'on le rende de même ; d'autres ont leur propre personnel pour certaines zones. Faites écrire qui fait quoi.
+- **Convenez avec le traiteur de qui nettoie quoi.** La vaisselle, les tables de buffet, la cuisine et les déchets de restauration relèvent souvent de lui, mais pas toujours. Ce qui n'a pas été convenu finit souvent par n'être fait par personne.
 - **Préparez la réserve de fournitures :** papier, savon, sacs de chaque taille, gants, chiffons, raclettes, chariot. Près des toilettes, avec quelqu'un chargé du réassort.
 - **Un nettoyage fin après le montage.** L'installation laisse poussière, ruban adhésif, carton et colliers de serrage. Ce passage se fait une fois le montage terminé et avant l'ouverture des portes.
 
@@ -45,12 +49,12 @@ Le travail se fait en **tournées** : chaque personne a une zone et un circuit q
 
 Deux règles qui organisent tout :
 
-1. **On change les sacs avant qu'ils soient pleins,** pas quand ils débordent.
-2. **Un liquide renversé se signale tout de suite** et se nettoie dès que possible. C'est une question de sécurité, pas d'esthétique.
+1. **On change les sacs avant qu'ils soient pleins.**
+2. **Un liquide renversé se signale tout de suite** et se nettoie dès que possible. Quelqu'un peut glisser.
 
 ## Déchets et tri
 
-Les déchets se gèrent avec des **points fixes et signalés**, pas avec des poubelles isolées.
+Les déchets se gèrent avec des **points fixes et signalés** plutôt qu'avec des poubelles isolées.
 
 - **Placez-les là où les déchets sont produits :** bars, restauration, entrée et coulisses.
 - **Un conteneur par type,** avec une affiche claire, si l'événement trie.

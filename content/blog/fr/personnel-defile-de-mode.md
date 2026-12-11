@@ -13,20 +13,24 @@ faqs:
   - q: "Quels postes de personnel faut-il pour un défilé de mode ?"
     a: "Il y a presque toujours deux mondes : les coulisses (assistance de production, runners, machinistes et quelqu'un qui organise les sorties) et l'avant (accréditation, contrôle d'accès, vestiaire, hôtesses et placement des invités). Habilleurs, coiffeurs et maquilleurs viennent généralement de l'équipe créative de la marque ou du créateur. Le personnel opérationnel est celui qui fait que tout cela se passe à l'heure."
   - q: "Combien de personnel prévoir pour un défilé ?"
-    a: "On calcule par poste et par cadence, pas sur le nombre total d'invités. À l'avant, c'est le nombre de personnes qui arrivent dans la demi-heure avant le passage qui compte ; en coulisses, le nombre de sorties et de changements et l'espace disponible pour bouger. Vous définissez ainsi combien de personnes par poste et ajoutez des relèves si la journée est longue."
+    a: "On calcule par poste et par cadence plutôt que sur le nombre total d'invités. À l'avant, c'est le nombre de personnes qui arrivent dans la demi-heure avant le passage qui compte ; en coulisses, le nombre de sorties et de changements et l'espace disponible pour bouger. Vous définissez ainsi combien de personnes par poste et ajoutez des relèves si la journée est longue."
   - q: "Comment gérer les longues répétitions d'un défilé ?"
     a: "Découpez la journée en blocs : montage, répétition technique, répétition avec les mannequins, ouverture des portes, passage et démontage. Tous les postes n'ont pas à être là dès le premier bloc : les coulisses arrivent tôt et l'avant peut arriver quelques heures avant l'ouverture. L'important est que l'horaire complet de chaque personne soit écrit dans l'offre avant qu'elle accepte."
   - q: "Quel profil chercher pour l'accréditation et l'accueil d'un défilé ?"
-    a: "Des gens soignés, rapides avec la liste et capables de dire non avec amabilité, car lors d'un défilé il y a toujours quelqu'un qui n'y figure pas. Ils doivent connaître les placements, savoir qui appeler en cas de problème avec un invité et ne pas perdre le rythme quand tout le monde arrive en même temps. La présentation compte, mais le discernement compte plus."
+    a: "Des gens soignés, rapides avec la liste et capables de dire non avec amabilité, car lors d'un défilé il y a toujours quelqu'un qui n'y figure pas. Ils doivent connaître les placements, savoir qui appeler en cas de problème avec un invité et ne pas perdre le rythme quand tout le monde arrive en même temps."
   - q: "Comment constituer le personnel d'un défilé avec LABURO ?"
     a: "Vous créez gratuitement un compte producteur, agence ou marque et enregistrez l'événement avec les postes nécessaires (par exemple hôte d'accréditation, vestiaire, hôtesse, runner ou assistant de production). La recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone."
 ---
 
-Un défilé, c'est vingt minutes de podium et douze heures de travail. Ce que voit le public, ce sont des looks qui sortent à l'heure, une entrée sans file et un lieu ordonné. Ce qu'il ne voit pas, ce sont les gens qui tiennent tout cela depuis le matin : en coulisses, à la porte et parmi les invités. Ce guide s'adresse aux producteurs, agences et marques qui doivent constituer le personnel opérationnel d'un défilé ou d'un événement de mode.
+## Quel personnel faut-il pour un défilé de mode ?
 
-## Deux mondes : les coulisses et l'avant
+Il faut une équipe en coulisses (assistance de production, runners, machinistes et quelqu'un qui donne les tops des sorties) et une équipe à l'avant (accréditation, contrôle d'accès, vestiaire, hôtesses et placement des invités). L'avant se dimensionne sur les personnes qui arrivent dans la demi-heure avant le passage, les coulisses sur le nombre de sorties et de changements, et chaque offre doit indiquer l'horaire complet de la journée, répétitions comprises.
 
-Mieux vaut penser l'équipe en deux parties qui se croisent à peine.
+Le passage lui-même est court, mais une partie de l'équipe travaille depuis le montage du matin. Ce guide s'adresse aux producteurs, agences et marques qui doivent constituer le personnel opérationnel d'un défilé ou d'un événement de mode.
+
+## Les coulisses et l'avant
+
+L'équipe se divise en deux parties qui se croisent peu.
 
 **Les coulisses.** C'est l'endroit le plus exigu et le plus exigeant de l'événement. Y travaillent l'équipe créative (habilleurs, coiffeurs, maquilleurs, qui viennent en général de la marque ou du créateur) et le personnel opérationnel qui la soutient :
 
@@ -44,10 +48,10 @@ Mieux vaut penser l'équipe en deux parties qui se croisent à peine.
 
 ## Comment dimensionner l'équipe
 
-L'effectif vient de la cadence de chaque poste, pas du total des invités. Trois questions par secteur :
+L'effectif se calcule avec la cadence de chaque poste. Posez-vous trois questions par secteur :
 
 1. **À l'avant : combien de personnes arrivent dans la demi-heure avant le passage ?** Presque tout le monde arrive ensemble. Ce pic définit combien de postes d'accréditation et combien de personnes au vestiaire.
-2. **En coulisses : combien de sorties et de changements ?** Plus de looks et plus de changements rapides demandent plus de bras, à condition que l'espace le permette. Des coulisses pleines de gens sans tâche, cela bloque aussi.
+2. **En coulisses : combien de sorties et de changements ?** Plus de looks et plus de changements rapides demandent plus de bras, à condition que l'espace le permette. Trop de monde sans tâche précise en coulisses gêne aussi le travail.
 3. **Combien d'heures dure chaque bloc ?** Pour prévoir relèves et pauses.
 
 **Exemple avec des chiffres supposés** (seulement pour montrer le calcul) : vous voulez accréditer 300 invités dans les 30 minutes avant le passage, et une personne avec liste et scanner accrédite environ 2 personnes par minute. Cela donne 5 postes d'accréditation au pic, plus une personne au contrôle d'accès qui règle les cas absents de la liste. Après le passage, une partie de cette équipe peut passer au vestiaire ou à la sortie. En mesurant la cadence réelle à la répétition générale, vous ajustez.
@@ -56,7 +60,7 @@ La logique générale est dans [combien de personnel pour un événement](/fr/bl
 
 ## Les longues répétitions
 
-Ce qu'on sous-estime le plus dans un défilé, c'est la journée. Elle suit souvent cet ordre :
+Dans un défilé, on sous-estime souvent la longueur de la journée, qui suit souvent cet ordre :
 
 - **Montage** du podium, des lumières, du son et des coulisses.
 - **Répétition technique** (lumières, musique, sorties sans mannequins).
@@ -65,9 +69,9 @@ Ce qu'on sous-estime le plus dans un défilé, c'est la journée. Elle suit souv
 - **Passage.**
 - **Cocktail ou sortie** et **démontage**.
 
-Tout le monde n'a pas à être là dès le premier bloc. Les coulisses opérationnelles arrivent avec le montage ou la répétition ; l'avant peut arriver quelques heures avant l'ouverture, avec le temps de découvrir le lieu, la liste et les placements. Vous ne payez pas d'heures d'attente et personne n'arrive fatigué au moment qui compte.
+Tout le monde n'a pas à être là dès le premier bloc. Les coulisses opérationnelles arrivent avec le montage ou la répétition ; l'avant peut arriver quelques heures avant l'ouverture, avec le temps de découvrir le lieu, la liste et les placements. Cela évite de payer des heures d'attente, et l'équipe d'accueil arrive reposée à l'ouverture.
 
-Trois règles qui évitent les problèmes :
+Il vaut mieux prévoir aussi :
 
 - **L'horaire complet, écrit dans l'offre**, avec l'heure d'arrivée réelle et une heure de sortie estimée. Dans la mode, les répétitions prennent du retard : dites dès le départ ce qui se passe si la journée s'étire.
 - **Repas et pause prévus** pour ceux qui sont là depuis le matin. En coulisses, personne n'a le temps d'aller acheter quoi que ce soit.
@@ -80,7 +84,7 @@ Si l'événement dure plusieurs jours (une semaine de la mode ou un salon avec d
 - **La discrétion en coulisses.** Il y a des gens qui se changent, des vêtements coûteux et beaucoup de tension. On demande du calme, du silence et aucune photo.
 - **Le discernement à la porte.** Il y a toujours quelqu'un qui n'est pas sur la liste. Dire non sans faire de scène fait partie du travail.
 - **Une présentation en accord avec la marque.** La tenue du personnel d'avant est définie par la marque et doit figurer dans la convocation. Des idées dans [la tenue du personnel événementiel](/fr/blog/tenue-personnel-evenementiel).
-- **La ponctualité.** Un défilé n'attend pas.
+- **La ponctualité**, parce que l'horaire du passage ne bouge pas.
 
 Pour l'accueil, le profil est développé dans [l'hôtesse d'accueil en événement d'entreprise](/fr/blog/hotesse-accueil-evenement-entreprise).
 

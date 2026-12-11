@@ -13,20 +13,24 @@ faqs:
   - q: "Quand faire appel à des food trucks pour un événement ?"
     a: "Quand l'événement a lieu en plein air ou sur un grand site, quand le public circule au lieu d'être assis à table et quand vous voulez de la variété sans installer de cuisine. Pour un dîner servi avec placement, ou pour une salle sans endroit où garer un véhicule, un traiteur classique convient souvent mieux."
   - q: "Combien de food trucks faut-il pour mon événement ?"
-    a: "Cela dépend du nombre de personnes qui mangent pendant le créneau le plus chargé et du nombre de plats par heure que sert chaque truck avec son menu. Cette seconde donnée, demandez-la à chaque prestataire au moment du devis. Avec les deux chiffres, vous savez combien de trucks il faut pour que la file ne mange pas la soirée."
+    a: "Cela dépend du nombre de personnes qui mangent pendant le créneau le plus chargé et du nombre de plats par heure que sert chaque truck avec son menu. Cette seconde donnée, demandez-la à chaque prestataire au moment du devis. Avec les deux chiffres, vous savez combien de trucks il faut pour que personne n'attende trop longtemps."
   - q: "Quels papiers demander à un food truck ?"
     a: "L'autorisation municipale en cours de validité, le carnet de manipulateur d'aliments de toutes les personnes qui travaillent à l'intérieur, des extincteurs à jour et l'assurance. Dans la ville de Buenos Aires, la loi 5.707 exige une autorisation générale délivrée par l'Agence gouvernementale de contrôle, valable un an. Ailleurs, les exigences dépendent de votre ville."
   - q: "De quoi un food truck a-t-il besoin sur le lieu de l'événement ?"
     a: "Un accès par lequel le véhicule peut entrer, un sol ferme et plat, de l'énergie (branchement électrique du lieu ou groupe électrogène propre, et qui le fournit), de l'eau, un endroit où vider les eaux usées et les déchets, et un horaire d'installation avant l'arrivée du public."
   - q: "Comment trouver des food trucks et constituer le personnel de l'événement sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement. Les food trucks et les traiteurs se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire. Pour le personnel (runners, nettoyage, contrôle d'accès), vous publiez la recherche et les personnes du vivier, qui compte plus de 1 200 candidats, postulent."
+    a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement. Les food trucks et les traiteurs se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire. Pour le personnel (runners, nettoyage, contrôle d'accès), vous publiez la recherche, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et vous choisissez qui engager."
 ---
 
-Un food truck règle la restauration d'un événement sans installer de cuisine, anime l'espace et plaît en général. Mais il apporte des choses qu'un traiteur n'apporte pas : un véhicule qui doit entrer, de l'énergie, de l'eau, des déchets et une file qui se forme toute seule si le calcul est mauvais. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui pensent en ajouter un ou plusieurs : quand c'est utile, combien en prévoir, quels papiers demander, quoi convenir avec le lieu et comment demander un devis.
+## Comment choisir les food trucks d'un événement ?
 
-## Quand c'est utile et quand ce ne l'est pas
+On calcule combien il en faut à partir du nombre de personnes qui mangent pendant le créneau le plus chargé et du nombre de plats par heure que chaque truck sert avec son menu. Avant de confirmer, on demande l'autorisation municipale, les carnets de manipulateur d'aliments, les extincteurs et l'assurance, et on vérifie avec le lieu l'accès du véhicule, l'énergie, l'eau et les déchets.
 
-C'est utile quand :
+Un food truck permet de servir à manger sans installer de cuisine, mais c'est un véhicule qui doit entrer sur le site, qui a besoin d'énergie et d'eau, et devant lequel une file se forme vite si le nombre de trucks est mal calculé. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui pensent en ajouter un ou plusieurs : quand c'est utile, combien en prévoir, quels papiers demander, quoi convenir avec le lieu et comment demander un devis.
+
+## Quand faire appel à des food trucks
+
+Ils sont utiles quand :
 
 - **L'événement est en plein air** ou sur un site avec de la place pour garer les véhicules.
 - **Le public circule** : une soirée d'entreprise dans un parc, un salon, un festival, l'after d'un mariage.
@@ -41,11 +45,11 @@ Mieux vaut y réfléchir à deux fois quand :
 
 ## Combien de food trucks prévoir
 
-Comme pour le bar ou le voiturier, ce n'est pas le total des invités qui compte mais **combien mangent en même temps**. Il vous faut trois données :
+Comme pour le bar ou le voiturier, le chiffre qui compte est **combien de personnes mangent en même temps**, plus que le total des invités. Il vous faut trois données :
 
 1. **Combien de personnes mangent.** Pas toujours toute la liste : lors d'un événement avec un cocktail préalable, une partie du public arrive déjà rassasiée.
 2. **Le créneau le plus chargé.** L'heure où se concentre la majorité des commandes. Pour une soirée, souvent juste à l'ouverture ; pour un festival, entre deux concerts.
-3. **Combien de plats par heure sert chaque truck.** Cela dépend du menu : un plat préparé à la minute n'est pas un plat prêt à servir. Le prestataire a cette donnée ; demandez-la par écrit au moment du devis.
+3. **Combien de plats par heure sert chaque truck.** Cela dépend du menu : un plat préparé à la minute sort plus lentement qu'un plat déjà prêt. Le prestataire a cette donnée ; demandez-la par écrit au moment du devis.
 
 **Exemple avec des chiffres supposés** (seulement pour montrer le calcul, ce ne sont pas des données réelles) : si vous estimez que 300 personnes mangent pendant la première heure et que chaque truck sert 100 plats par heure avec son menu, il vous faut 3 trucks pour que personne n'attende plus que raisonnable. Si chacun a une proposition différente, le public ne se répartit pas également : la plus longue file sera devant le plus demandé, il vaut donc mieux que le menu le plus vendu soit dans deux trucks ou qu'il y ait plus de monde à l'intérieur.
 
@@ -84,9 +88,9 @@ Un food truck est un véhicule : avant de conclure quoi que ce soit, regardez le
 
 Si vous ajoutez plusieurs trucks, faites un plan simple avec l'emplacement de chacun, sa file et l'emplacement des poubelles. Le nettoyage de cette zone est un poste à part entière : voyez [le personnel de nettoyage d'un événement](/fr/blog/personnel-de-nettoyage-evenement). Pour les grands événements avec beaucoup de stands, lisez [le personnel d'un salon gastronomique](/fr/blog/personnel-salon-gastronomique).
 
-## La formule : prix fermé ou vente au public
+## Prix fermé ou vente au public
 
-Il y a deux façons de travailler avec un food truck, et elles changent tout :
+Il y a deux façons de travailler avec un food truck, et chacune demande de convenir de choses différentes :
 
 - **Prix fermé.** Vous payez, par personne ou pour un nombre de plats, et l'invité mange sans payer. C'est l'usage pour les mariages et les événements d'entreprise. Convenez du nombre de plats par personne, de ce qui se passe s'il en reste ou s'il en manque, et de la façon dont le truck contrôle ce qu'il sert (jetons, bracelets, liste).
 - **Vente au public.** L'invité paie ce qu'il mange et le truck encaisse directement. C'est l'usage pour les salons et festivals. On convient alors souvent d'une redevance ou d'un pourcentage des ventes pour l'organisation, et il vaut mieux avoir par écrit les prix pratiqués et les moyens de paiement acceptés.

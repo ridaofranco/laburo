@@ -22,24 +22,28 @@ faqs:
     a: "Vous créez gratuitement un compte producteur ou marque et enregistrez l'opération avec le poste sampling et dégustation (ou animateur commercial et ambassadeur de marque, selon le cas). Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cette date."
 ---
 
-Une opération de sampling paraît simple : quelqu'un avec un plateau et un sourire. En pratique, c'est une opération avec du stock, une cadence, un message et un rapport. Si l'équipe est bien constituée, la marque sait en fin de journée combien d'unités sont parties, où et ce qu'a dit le public. Si elle est mal constituée, il reste des cartons à un point, il en manque à un autre et personne ne sait ce qui s'est passé. Ce guide s'adresse aux agences et aux marques qui doivent monter cette équipe.
+## Comment constituer une équipe de sampling ou de dégustation ?
+
+On part de la cadence : combien de personnes passent au point à l'heure la plus fréquentée, combien de distributions une personne fait par heure avec votre produit et combien d'heures dure l'opération. Avec ces données, vous savez combien de personnes mettre à chaque point ; il reste à ajouter les relèves, quelqu'un qui coordonne et réassortit, et à vérifier le carnet de manipulateur d'aliments si l'équipe distribue de la nourriture ou des boissons.
+
+L'équipe gère du stock, transmet le message de la marque et remet un rapport en fin de journée, pour que la marque sache combien d'unités sont parties, à quel point et ce qu'a dit le public. Ce guide s'adresse aux agences et aux marques qui doivent monter cette équipe.
 
 ## Ce que fait l'équipe
 
-Trois tâches, par ordre d'importance :
+L'équipe a trois tâches, de la plus importante à la moins importante :
 
 - **Proposer le produit.** S'approcher, inviter à goûter, remettre l'échantillon dans la dose définie par la marque. Sans poursuivre personne et sans donner plus que prévu.
 - **Transmettre le message.** Une ou deux phrases choisies par la marque (ce que c'est, ce qui le distingue, où on le trouve). L'équipe n'improvise pas d'avantages et ne promet rien qui ne soit pas dans le brief.
-- **Enregistrer ce qui est distribué.** Unités au début, réassorts, unités à la fin et pertes. C'est la donnée que la marque utilisera pour mesurer l'opération, et si elle n'est pas notée sur le moment, on l'invente ensuite.
+- **Enregistrer ce qui est distribué.** Unités au début, réassorts, unités à la fin et pertes. C'est la donnée que la marque utilisera pour mesurer l'opération, et si elle n'est pas notée sur le moment, on finit par l'estimer de mémoire.
 
 Autour de cela : garder le stand propre, respecter la chaîne du froid si le produit l'exige, réassortir avant d'arriver à zéro et prévenir la coordination quand quelque chose sort du plan.
 
 ## Combien de personnes prévoir
 
-Le calcul part de la cadence, pas d'un pic imaginé. Il vous faut trois données par point :
+Le calcul part de la cadence réelle. Il vous faut trois données par point :
 
 1. **Combien de personnes passent** à l'heure la plus fréquentée (le lieu vous le dit, ou une visite préalable, ou l'expérience d'opérations précédentes à ce point).
-2. **Combien de distributions par heure fait une personne** avec votre produit. Remettre un sachet n'est pas servir une dose, expliquer et nettoyer.
+2. **Combien de distributions par heure fait une personne** avec votre produit. Remettre un sachet prend beaucoup moins de temps que servir une dose, l'expliquer et nettoyer.
 3. **Combien d'heures dure l'opération**, pour prévoir les relèves et les pauses.
 
 **Exemple avec des chiffres supposés** (seulement pour montrer le calcul, ce ne sont pas des données réelles) : un point dans un supermarché où, à la meilleure heure, vous voulez distribuer 120 échantillons, et une personne qui sert et explique en fait environ 60 par heure. Cela donne 2 personnes au point à cette heure-là. Si l'opération dure 8 heures, ajoutez au moins une personne de relève pour couvrir les pauses sans fermer le stand. Avec 3 points comme celui-ci, plus une personne qui coordonne et réassortit entre les points, l'équipe compte 10 personnes. En mesurant la cadence réelle le premier jour, vous ajustez les dates suivantes.

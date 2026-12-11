@@ -22,11 +22,15 @@ faqs:
     a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec les postes (animateur, réceptionniste, hôte, agent de nettoyage). Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
-Un grand événement pour enfants (un anniversaire avec beaucoup de monde, une journée de marque pour les familles, une fête de fin d'année d'école ou de club) a une règle qui organise tout le reste : **chaque enfant qui entre doit repartir avec la bonne personne.** L'animation, le repas et la décoration comptent, mais le personnel se constitue autour de cette règle. Ce guide passe en revue les postes, ce qu'il faut décider avant et comment choisir les personnes.
+## De quel personnel a besoin un événement pour enfants ?
+
+Il faut un accueil avec une liste qui contrôle à qui chaque enfant est remis à la sortie, l'animation, une personne qui surveille l'espace et les toilettes, et l'équipe du repas ; sur un grand événement, on ajoute une coordination. Le nombre de personnes dépend du nombre d'enfants, de leur âge et surtout du fait que les adultes restent sur place ou partent.
+
+Un grand événement pour enfants (un anniversaire avec beaucoup de monde, une journée de marque pour les familles, une fête de fin d'année d'école ou de club) s'organise autour d'une règle : **chaque enfant qui entre doit repartir avec la bonne personne.** Ce guide passe en revue les postes, ce qu'il faut décider avant et comment choisir les personnes.
 
 Si l'événement est une fête des 15 ans (une tradition argentine), les invités sont des adolescents et l'organisation est différente : elle est dans [le personnel d'une fête des 15 ans](/fr/blog/personnel-fete-des-15-ans).
 
-## D'abord : les adultes restent-ils ou partent-ils ?
+## Les adultes restent-ils ou partent-ils ?
 
 Avant de compter les personnes, définissez avec l'organisateur l'une de ces deux options :
 
@@ -55,11 +59,11 @@ Ce qu'il faut transmettre à l'animation : âges, nombre d'enfants, durée, espa
 
 ## La sécurité de l'espace
 
-Il ne s'agit pas ici de sécurité privée, mais de regarder le lieu avec des yeux d'enfant :
+Ici, il s'agit de regarder le lieu en pensant à ce qu'un enfant peut atteindre :
 
 - **Une visite préalable** avec la salle : escaliers, piscines, portes donnant sur la rue, câbles, vitres, tables aux angles vifs.
 - **Des zones fermées** ou tenues par quelqu'un de l'équipe : cuisine, réserve, sortie des prestataires, piscine.
-- **Une personne qui surveille l'espace** et qui n'anime pas ni ne sert. Son travail est de compter les têtes, de voir qui est allé où et de prévenir.
+- **Une personne qui surveille l'espace** et qui n'a ni animation ni service à sa charge. Son travail est de compter les têtes, de voir qui est allé où et de prévenir.
 - **Que faire si un enfant est introuvable.** On le décide avant : qui prévient, qui ferme la porte de sortie et qui parcourt chaque zone.
 
 Si l'événement est en plein air ou dans un domaine, il y a plus à vérifier dans [domaine avec piscine en été](/fr/blog/domaine-avec-piscine-evenement-ete).
@@ -69,7 +73,7 @@ Si l'événement est en plein air ou dans un domaine, il y a plus à vérifier d
 Lors d'un événement pour enfants, les toilettes sont très utilisées, et avec de l'aide. Définissez :
 
 - **Qui accompagne** les plus petits, si les adultes ne sont pas là. Le plus propre est que deux personnes de l'équipe accompagnent, ou que l'enfant y aille avec un autre enfant et que quelqu'un de l'équipe attende à la porte.
-- **Le nettoyage et le réassort** pendant tout l'événement, pas seulement à la fin. Le détail est dans [le personnel de nettoyage d'un événement](/fr/blog/personnel-de-nettoyage-evenement).
+- **Le nettoyage et le réassort** pendant tout l'événement. Le détail est dans [le personnel de nettoyage d'un événement](/fr/blog/personnel-de-nettoyage-evenement).
 
 ## Repas et boissons
 
@@ -92,8 +96,8 @@ Si l'organisation a ses propres exigences (une attestation, un certificat, une f
 
 - **Ne pas définir si les adultes restent** avant le jour de l'événement.
 - **Un accueil qui distribue aussi le repas ou anime.** Au moment de la sortie, personne ne regarde la liste.
-- **Remettre un enfant « parce qu'on le connaissait ».** La règle, c'est la liste, toujours.
-- **Libérer le personnel après le dernier jeu.** La sortie est la fin du travail, et l'accueil est le dernier poste à partir.
+- **Remettre un enfant « parce qu'on le connaissait ».** Seule la liste compte pour remettre un enfant.
+- **Libérer le personnel après le dernier jeu.** Le travail se termine quand le dernier enfant est parti, et l'accueil est le dernier poste à quitter le lieu.
 
 Pour le calcul par poste et par cadence, la logique complète est dans [combien de personnel pour un événement](/fr/blog/combien-de-personnel-pour-un-evenement).
 

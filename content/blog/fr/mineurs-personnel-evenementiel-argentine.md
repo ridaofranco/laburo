@@ -1,6 +1,6 @@
 ---
 title: "Mineurs dans le personnel d'un événement : ce que dit la loi"
-seoTitle: "Mineurs dans le Personnel Événementiel | LABURO"
+seoTitle: "Mineurs dans le personnel événementiel | LABURO"
 description: "Travailler à 16 ou 17 ans sur un événement en Argentine : accord des parents, journée de 6 heures, rien entre 20 h et 6 h et les documents exigés."
 slug: "mineurs-personnel-evenementiel-argentine"
 traduccionDe: "menores-de-18-en-el-staff-de-un-evento"
@@ -22,13 +22,15 @@ faqs:
     a: "Oui. Le droit du travail local s'applique au personnel recruté pour votre événement en Argentine, quel que soit le pays de la marque ou de l'agence. Votre partenaire de production local doit vérifier âges et horaires en constituant l'équipe."
 ---
 
-Oui, en Argentine, les jeunes de 16 et 17 ans peuvent travailler dans l'événementiel. Le problème, ce sont les horaires : la loi interdit à un mineur de travailler entre 20 h et 6 h, et c'est justement là que se déroulent la plupart des événements. En plus, la journée ne peut pas dépasser 6 heures, il n'y a pas d'heures supplémentaires et il faut l'autorisation des parents, un certificat de scolarité et un certificat médical. Une soirée, un mariage ou un concert, c'est donc non. Ce qui reste, ce sont des missions de jour, comme une activation l'après-midi, un salon ou un événement sportif le matin.
+## Un mineur peut-il travailler sur un événement en Argentine ?
+
+Oui, en Argentine, les jeunes de 16 et 17 ans peuvent travailler dans l'événementiel. Le problème, ce sont les horaires : la loi interdit à un mineur de travailler entre 20 h et 6 h, et c'est justement là que se déroulent la plupart des événements. En plus, la journée ne peut pas dépasser 6 heures, il n'y a pas d'heures supplémentaires et il faut l'autorisation des parents, un certificat de scolarité et un certificat médical. Une soirée, un mariage ou un concert sont donc exclus, et il reste les missions de jour, comme une activation l'après-midi, un salon ou un événement sportif le matin.
 
 Si vous êtes une agence ou une marque étrangère qui organise un événement en Argentine, cela vous concerne aussi : le droit du travail local s'applique aux personnes recrutées pour votre événement, où que soit basée votre entreprise.
 
 ## L'âge minimum
 
-La [loi 26.390](https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141792/norma.htm) a relevé l'âge minimum d'admission à l'emploi à 16 ans et interdit le travail des moins de 16 ans sous toutes ses formes. Pas d'exception, donc, pour « juste un soir ». De 16 à 17 ans inclus, la loi parle de travail adolescent et l'autorise avec des restrictions.
+La [loi 26.390](https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141792/norma.htm) a relevé l'âge minimum d'admission à l'emploi à 16 ans et interdit le travail des moins de 16 ans sous toutes ses formes. Il n'y a pas d'exception pour une seule soirée. De 16 à 17 ans inclus, la loi parle de travail adolescent et l'autorise avec des restrictions.
 
 La [page du gouvernement argentin sur le travail des enfants et des adolescents](https://www.argentina.gob.ar/trabajo/orientacion/trabajo-infantil) dit la même chose : le travail adolescent est autorisé avec des protections particulières, et ce qui est totalement interdit, c'est le travail dangereux, pénible ou insalubre.
 
@@ -48,17 +50,17 @@ Sur un événement, c'est presque toujours la fin qui s'étire. Le client demand
 
 Selon le gouvernement, pour qu'un adolescent travaille, il faut l'autorisation de ses parents, responsables ou tuteurs. Elle est présumée s'il vit de façon indépendante, et l'autorité du travail de la province ou de la Ville peut la viser. Il faut aussi un certificat de scolarité, que l'employeur doit demander à l'embauche (le travail ne doit pas empêcher la scolarité), un certificat médical d'aptitude au poste et une déclaration, comme pour tout travailleur.
 
-C'est l'employeur qui demande et conserve ces documents, pas le jeune. Pour le reste des papiers du personnel temporaire, voir [documents pour recruter du personnel extra](/fr/blog/documents-recruter-personnel-extra).
+C'est l'employeur qui demande ces documents et qui les conserve. Pour le reste des papiers du personnel temporaire, voir [documents pour recruter du personnel extra](/fr/blog/documents-recruter-personnel-extra).
 
 ## Quels postes ont du sens
 
-Même de jour, tous les postes ne conviennent pas. Les travaux dangereux sont exclus : montage en hauteur, port de charges lourdes, matériel avec lequel on peut se blesser. Et le bar n'a pas de sens s'il y a de l'alcool.
+Même de jour, tous les postes ne conviennent pas. Les travaux dangereux sont exclus : montage en hauteur, port de charges lourdes, matériel avec lequel on peut se blesser. Le bar non plus, s'il y a de l'alcool.
 
 Ce qui convient le mieux sur un événement de jour, c'est l'accréditation et l'accueil, la distribution de matériel lors d'une activation, un renfort sur un salon ou un congrès le matin, ou l'orientation du public sur un événement sportif. Toujours avec un adulte responsable et l'heure de fin écrite dans l'offre.
 
 ## Si vous constituez l'équipe
 
-Demandez la date de naissance au moment de recruter, ne la supposez pas. Si quelqu'un a moins de 18 ans, vérifiez d'abord si l'événement a une plage de jour qui lui convient. Sinon, dites non et expliquez pourquoi. Et si un adolescent fait déjà partie de l'équipe, notez son heure de fin pour que personne ne le retienne. Pour les étudiants qui veulent concilier avec les cours, il y a [travailler dans l'événementiel étudiant](/fr/blog/travailler-evenementiel-etudiant).
+Demandez la date de naissance au moment de recruter. Si quelqu'un a moins de 18 ans, vérifiez d'abord si l'événement a une plage de jour qui lui convient. Sinon, dites non et expliquez pourquoi. Et si un adolescent fait déjà partie de l'équipe, notez son heure de fin pour que personne ne le retienne. Pour les étudiants qui veulent concilier avec les cours, il y a [travailler dans l'événementiel étudiant](/fr/blog/travailler-evenementiel-etudiant).
 
 ## Sources
 

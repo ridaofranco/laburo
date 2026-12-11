@@ -22,7 +22,11 @@ faqs:
     a: "Vous créez gratuitement un compte et enregistrez l'activation avec les postes (animateur commercial, sampling et dégustation, montage et démontage). Vous publiez la recherche, les personnes du vivier de votre ville postulent et vous choisissez qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et l'horaire de sa vacation, l'accepte en un clic depuis son téléphone et est confirmée."
 ---
 
-Une activation en centre commercial semble facile à produire : le public est déjà là, il y a de la lumière, un toit et de la sécurité. Mais le centre a ses propres horaires et ses propres règles, et l'équipe travaille de longues journées debout dans une allée. Ce guide passe en revue le personnel nécessaire, le montage du stand et l'organisation des vacations pour que le dernier jour ressemble au premier.
+## De quel personnel a-t-on besoin pour une activation en centre commercial ?
+
+En général, d'animatrices ou d'animateurs qui accueillent le public, de personnes au sampling si l'on distribue un produit et d'une équipe de montage qui installe et démonte le stand en dehors des heures d'ouverture. Sur plusieurs jours, on ajoute quelqu'un qui coordonne les vacations et parle avec la direction du centre, à qui il faut demander le règlement par écrit avant le premier jour.
+
+Le centre a ses propres horaires et ses propres règles, et l'équipe y travaille de longues journées debout dans une allée. Ce guide passe en revue le personnel, le montage du stand et l'organisation des vacations quand l'activation dure plusieurs jours.
 
 ## L'équipe nécessaire
 
@@ -40,7 +44,7 @@ Le nombre de personnes dépend de la taille de l'espace, du passage dans l'allé
 
 Dans la plupart des centres commerciaux, le chargement et le déchargement ne se font pas avec le public à l'intérieur. On entre par un accès de service, à un horaire fixé par le centre, et souvent avec un monte-charge partagé entre plusieurs boutiques. Cela a des conséquences pour l'équipe de montage :
 
-- **C'est le centre qui fixe l'horaire, pas vous.** Avant de convoquer, demandez par écrit le jour et le créneau de chargement, l'accès correspondant et s'il faut réserver le monte-charge.
+- **L'horaire, c'est le centre qui le fixe.** Avant de convoquer, demandez par écrit le jour et le créneau de chargement, l'accès correspondant et s'il faut réserver le monte-charge.
 - **La liste des entrants.** Beaucoup de centres demandent à l'avance les noms et pièces d'identité de ceux qui entreront par le service. Si quelqu'un n'est pas sur la liste, il n'entre pas, même si le stand est à moitié monté.
 - **Un horaire de petit matin ou de soirée.** Proposez-le comme tel, avec heure de début et de fin, et pensez au retour de chacun.
 - **Le démontage aussi se fait hors horaires.** Si l'activation se termine un dimanche à la fermeture, le démontage peut avoir lieu le soir même ou au petit matin suivant. Que ce soit dans l'offre dès le départ.
@@ -58,17 +62,17 @@ Chaque centre a son règlement pour les activations, et il n'y en a pas deux par
 - **Le son.** Si la musique ou le micro sont permis et à quel volume.
 - **Tenue et conduite.** Certains centres ont des consignes pour le personnel qui travaille dans leurs allées.
 
-La règle pratique est unique : **demandez le règlement par écrit** à la direction du centre, gardez-le et transmettez-le à l'équipe avant la première vacation. Discuter une règle dans l'allée, sous les yeux de la marque, est le pire qui puisse arriver à une activation.
+En pratique, **demandez le règlement par écrit** à la direction du centre, gardez-le et transmettez-le à l'équipe avant la première vacation, pour ne pas avoir à discuter une règle dans l'allée devant la marque.
 
 ## De longues vacations avec relèves
 
-Un centre commercial ouvre de nombreuses heures d'affilée, tous les jours. Personne ne peut tenir de l'ouverture à la fermeture avec la même énergie, et l'activation s'en ressent quand l'équipe est fatiguée. C'est pourquoi :
+Un centre commercial ouvre de nombreuses heures d'affilée, tous les jours. Une même personne ne tient pas de l'ouverture à la fermeture avec la même énergie, et la fatigue se voit sur le stand. Il vaut donc mieux :
 
-1. **Découpez la journée en vacations** et couvrez chaque poste du stand avec un planning, pas avec des noms isolés.
+1. **Découpez la journée en vacations** et couvrez chaque poste du stand avec un planning.
 2. **Faites chevaucher les relèves.** Celui qui arrive est là quelques minutes avant, reçoit le matériel, le stock de produit et les nouvelles de la vacation précédente.
 3. **Écrivez les pauses** pour que le stand ne reste jamais sans personne et que chacun sache quand vient son tour.
 4. **Pensez au week-end.** Samedi et dimanche ont souvent plus de passage : c'est là que l'équipe complète manque le plus.
-5. **Que l'horaire accompagne l'offre.** Chaque personne doit connaître son créneau exact avant d'accepter.
+5. **Mettez l'horaire dans l'offre.** Chaque personne doit connaître son créneau exact avant d'accepter.
 
 La marche à suivre du planning est dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long). Si l'activation ressemble plutôt à un stand d'exposition, lisez aussi [le personnel d'un stand sur un salon](/fr/blog/personnel-stand-salon-professionnel).
 
@@ -77,7 +81,7 @@ La marche à suivre du planning est dans [le planning des équipes sur un évén
 - **Convoquer l'équipe de montage sans l'horaire de chargement confirmé.** Si le centre change le créneau, les gens ont déjà un autre engagement.
 - **Ne pas envoyer la liste d'entrée à temps.** Celui qui n'y figure pas ne passe pas.
 - **Des vacations d'une journée entière.** La dernière partie de la journée paraît molle, justement quand il y a le plus de monde.
-- **Des règles dites à l'oral.** Ce qui n'est pas écrit se discute sur le stand.
+- **Des règles transmises à l'oral**, qui finissent discutées sur le stand.
 - **Pas une seule personne de contact avec le centre.** Si tout le monde parle à la direction, personne ne sait ce qui a été convenu.
 
 ## Comment on le couvre sur LABURO

@@ -13,7 +13,7 @@ faqs:
   - q: "Quand ai-je besoin d'un groupe électrogène pour un événement ?"
     a: "Quand le lieu n'a pas de réseau électrique, quand celui qu'il a ne suffit pas pour ce que vous allez brancher, ou quand une coupure arrêterait l'événement et que vous ne pouvez pas vous le permettre. Sur les sites en plein air, places, champs et plages, c'est souvent la seule source. Dans les salles avec leur propre réseau, il sert de secours pour le critique."
   - q: "Comment savoir quelle puissance de groupe demander ?"
-    a: "Ne la devinez pas : faites la liste de tout ce qui sera branché (son, lumière, écrans, traiteur, bars, tentes, éclairage de circulation) avec la puissance indiquée sur chaque équipement ou fournie par chaque prestataire technique, et à quel horaire il fonctionne. Donnez cette liste au loueur du groupe, qui calcule l'équipement et la marge. Les équipements à moteur ou à fort démarrage, comme les réfrigérateurs et chambres froides, demandent plus de puissance au démarrage qu'en marche : signalez-le."
+    a: "Faites la liste de tout ce qui sera branché (son, lumière, écrans, traiteur, bars, tentes, éclairage de circulation) avec la puissance indiquée sur chaque équipement ou fournie par chaque prestataire technique, et à quel horaire il fonctionne. Donnez cette liste au loueur du groupe, qui calcule l'équipement et la marge. Les équipements à moteur ou à fort démarrage, comme les réfrigérateurs et chambres froides, demandent plus de puissance au démarrage qu'en marche : signalez-le."
   - q: "Où placer le groupe électrogène sur un événement ?"
     a: "En plein air, loin du public, des tentes, des loges et de toute prise d'air, avec l'échappement orienté là où il n'y a personne. Les groupes à essence ou à gazole peuvent produire du monoxyde de carbone, comme le rappelle le ministère de la Santé de la province argentine de Río Negro : donc jamais dans une tente ou un espace fermé. Ajoutez des barrières autour et un extincteur à proximité."
   - q: "Qui exploite le groupe électrogène pendant l'événement ?"
@@ -22,11 +22,15 @@ faqs:
     a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement avec les postes nécessaires (par exemple nettoyage ou électricien) ; la recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone. Les prestataires (toilettes chimiques, groupes électrogènes) se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire."
 ---
 
-Un groupe électrogène qui s'arrête en plein spectacle plonge la scène dans le noir, coupe le son et arrête les bars en même temps. Ce n'est presque jamais la faute de la machine : c'est un calcul de puissance fait à l'œil, un réservoir qui ne suffisait pas ou une multiprise de trop sur le tableau. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui vont louer un groupe électrogène : quand il en faut un, comment transmettre au loueur ce dont vous avez besoin, où le placer et qui s'en occupe pendant l'événement.
+## Comment savoir quelle puissance de groupe électrogène demander ?
+
+Faites la liste de tout ce qui sera branché, avec la puissance de chaque appareil et l'horaire où il fonctionne, et donnez-la au loueur, qui calcule l'équipement et la marge. Signalez les appareils qui démarrent avec un pic, comme les réfrigérateurs, et ce qui ne peut jamais s'éteindre, pour le mettre sur un circuit séparé ou sur un groupe de secours.
+
+Quand un groupe s'arrête en plein spectacle, la cause est le plus souvent un calcul de puissance fait à l'œil, un réservoir trop petit ou trop d'appareils sur le même tableau. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui vont louer un groupe électrogène : quand il en faut un, comment transmettre au loueur ce dont vous avez besoin, où le placer et qui s'en occupe pendant l'événement.
 
 ## Quand il en faut un
 
-Trois situations :
+On en a besoin dans trois situations :
 
 - **Il n'y a pas de réseau.** Sites en plein air, champs, plages, places, parkings. Le groupe est la seule source.
 - **Le réseau ne suffit pas.** Le lieu a l'électricité, mais le tableau ne supporte pas son, lumière, écrans et traiteur ensemble. Demandez au lieu quelle puissance est disponible et sur quel tableau, par écrit.
@@ -36,7 +40,7 @@ Si vous hésitez entre réseau et groupe, demandez l'information au lieu avant d
 
 ## Comment transmettre la puissance au loueur
 
-L'erreur la plus courante est de demander « un gros groupe ». Le loueur a besoin d'une liste. Construisez-la ainsi :
+Le loueur a besoin de la liste des consommations ; une demande du type « un gros groupe » ne lui permet pas de calculer. Construisez la liste ainsi :
 
 1. **Tout ce qui se branche.** Son, lumière, écrans ou LED, vidéo, traiteur (réfrigérateurs, machines à café, planchas, fours électriques), bars, tentes avec éclairage ou climatisation, éclairage de circulation et des toilettes, recharge d'appareils, bureau de production.
 2. **La puissance de chaque élément.** Celle de la plaque de l'appareil ou de son manuel, ou celle fournie par chaque prestataire technique. Demandez aux prestataires son, lumière et écrans leur consommation totale par écrit : cela fait partie de leur travail.
@@ -44,7 +48,7 @@ L'erreur la plus courante est de demander « un gros groupe ». Le loueur a beso
 4. **Ce qui démarre avec un pic.** Réfrigérateurs, chambres froides, pompes et appareils à moteur demandent plus au démarrage qu'en marche. Signalez-les dans la liste.
 5. **Ce qui est critique.** Ce qui ne peut jamais s'éteindre, pour le séparer sur son propre circuit ou sur un équipement de secours.
 
-Avec cette liste, le loueur calcule l'équipement et la marge appropriée. Ne fixez pas de chiffre vous-même : donnez les consommations et qu'il vous renvoie la proposition avec le calcul. Si le son et la lumière sont fournis par un autre prestataire, coordonnez-vous avec lui ; le fonctionnement de ce métier est décrit dans [son et lumière pour événements](/fr/blog/son-et-lumiere-evenementiel-trouver-clients).
+Avec cette liste, le loueur calcule l'équipement et la marge appropriée. Il vaut mieux ne pas fixer le chiffre vous-même : donnez les consommations et demandez-lui de vous renvoyer la proposition avec le calcul. Si le son et la lumière sont fournis par un autre prestataire, coordonnez-vous avec lui ; le fonctionnement de ce métier est décrit dans [son et lumière pour événements](/fr/blog/son-et-lumiere-evenementiel-trouver-clients).
 
 ## Le secours
 

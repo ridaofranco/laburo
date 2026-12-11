@@ -13,7 +13,7 @@ faqs:
   - q: "Vaut-il mieux recruter du personnel local ou emmener des gens pour un événement sur la côte ?"
     a: "Cela dépend du poste. Les gens du coin connaissent la ville, n'ont pas besoin de logement et règlent vite un remplacement, mais en saison ils sont souvent occupés. Les gens qui voyagent vous apportent des postes introuvables sur place ou des personnes de confiance, en échange de régler logement, transport et repas. Souvent, la meilleure réponse est un mélange."
   - q: "Que faut-il préciser en convoquant du personnel qui voyage ?"
-    a: "Tout ce qui n'est pas la rémunération de la vacation : s'il y a un logement et où, comment se fait le trajet aller et retour, s'il y a des frais et pour quoi, qui paie les repas et quels jours sont inclus. Cela doit être écrit dans l'offre avant que la personne accepte, pas discuté après."
+    a: "Tout ce qui n'est pas la rémunération de la vacation : s'il y a un logement et où, comment se fait le trajet aller et retour, s'il y a des frais et pour quoi, qui paie les repas et quels jours sont inclus. Tout cela doit être écrit dans l'offre avant que la personne accepte."
   - q: "Comment organiser les vacations du personnel sous la chaleur ?"
     a: "En faisant tourner les postes les plus exposés au soleil avec d'autres à l'ombre, avec de l'eau pour l'équipe toute la journée et des pauses planifiées. Le ministère argentin de la Santé recommande d'éviter l'exposition directe au soleil entre 10 h et 16 h et de porter des vêtements amples, légers et de couleur claire."
   - q: "Combien de temps à l'avance réserver le personnel pour un événement d'été ?"
@@ -22,11 +22,15 @@ faqs:
     a: "Vous créez gratuitement votre compte producteur et enregistrez l'événement avec les postes. Vous publiez la recherche et les personnes déjà sur la côte postulent, ainsi que celles qui ont indiqué pouvoir voyager, et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération, les horaires et ce qui est inclus, et l'accepte depuis son téléphone."
 ---
 
-Un événement d'été sur la côte a tout ce qu'a n'importe quel événement, plus trois complications : la ville est pleine, les gens qui savent travailler ont déjà leur saison engagée et la météo décide plus que dans n'importe quelle salle. Ce guide s'adresse à ceux qui recrutent : comment constituer l'équipe, quoi régler si les gens voyagent et quoi décider à l'avance. (En Argentine, l'été va de décembre à février, et la « côte » désigne surtout les stations balnéaires de l'Atlantique, dans la province de Buenos Aires.) Si vous êtes du côté du personnel et voulez travailler sur la côte, le guide pour vous est [travailler dans l'événementiel l'été au bord de la mer](/fr/blog/travailler-evenementiel-ete-bord-de-mer).
+## Comment constituer le personnel d'un événement d'été au bord de la mer ?
 
-## Une ville en saison n'est pas votre ville
+Décidez poste par poste qui vient de la ville et qui voyage, écrivez dans l'offre le logement, les trajets, les frais et les jours de voyage, et confirmez tôt les postes clés, parce qu'en saison les gens expérimentés sont engagés pour tout l'été. Il faut aussi organiser les vacations en fonction de la chaleur et écrire un plan pluie.
 
-La première chose est d'accepter que vous n'allez pas recruter comme dans une grande ville en mois calme :
+Sur la côte en été, la ville est pleine, beaucoup de gens du métier ont déjà leur saison engagée et la météo pèse plus que dans une salle. Ce guide s'adresse à ceux qui recrutent : comment constituer l'équipe, quoi régler si les gens voyagent et quoi décider à l'avance. (En Argentine, l'été va de décembre à février, et la « côte » désigne surtout les stations balnéaires de l'Atlantique, dans la province de Buenos Aires.) Si vous êtes du côté du personnel et voulez travailler sur la côte, le guide pour vous est [travailler dans l'événementiel l'été au bord de la mer](/fr/blog/travailler-evenementiel-ete-bord-de-mer).
+
+## Recruter dans une ville en saison
+
+On ne recrute pas sur la côte en janvier comme dans une grande ville pendant un mois calme :
 
 - **L'offre de personnel est occupée.** Bars, établissements de plage, hôtels et autres événements cherchent les mêmes profils les mêmes semaines.
 - **Tout prend plus de temps.** Transports, prestataires et logement se règlent plus longtemps à l'avance.
@@ -34,7 +38,7 @@ La première chose est d'accepter que vous n'allez pas recruter comme dans une g
 
 ## Gens du coin ou gens qui voyagent
 
-Ce n'est pas l'un ou l'autre. Le plus utile est de décider poste par poste.
+Le plus utile est de décider poste par poste.
 
 **Les gens du coin**
 - Ils connaissent la ville, les accès et les horaires du lieu.
@@ -49,9 +53,9 @@ Ce n'est pas l'un ou l'autre. Le plus utile est de décider poste par poste.
 
 Un mélange qui fonctionne souvent : la coordination et les postes clés voyagent, et le reste de l'équipe est constitué avec des gens déjà sur place.
 
-## Logement, transports et frais : dits clairement
+## Logement, transports et frais
 
-Ce qui crée des problèmes sur un événement avec du personnel qui voyage, ce n'est presque jamais la rémunération de la vacation. C'est tout le reste. Avant d'envoyer l'offre, écrivez :
+Avec du personnel qui voyage, les malentendus portent surtout sur le logement, les trajets et les frais. Avant d'envoyer l'offre, écrivez :
 
 - **Le logement.** S'il est fourni par la production, où, de quelle nuit à quel matin et s'il est partagé.
 - **Le trajet.** Comment on se rend dans la ville et comment on en revient, qui achète le billet et pour quelle date.
@@ -102,7 +106,7 @@ LABURO dispose d'un vivier de plus de 1 200 fiches, et pour constituer l'équipe
 3. **Disponible le week-end** et **véhicule personnel**, si l'événement a lieu le week-end ou si le site est loin.
 4. **Le poste**, avec le catalogue de métiers.
 
-Vous enregistrez l'événement avec les postes et transmettez la demande. Chaque personne reçoit l'offre avec la rémunération, les horaires et ce qui est inclus, et l'accepte depuis son téléphone.
+Vous enregistrez l'événement avec les postes, publiez la recherche et choisissez parmi les personnes qui postulent. Chaque personne retenue reçoit l'offre avec la rémunération, les horaires et ce qui est inclus, et l'accepte depuis son téléphone.
 
 ## Sources
 
