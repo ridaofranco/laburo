@@ -1,7 +1,7 @@
 ---
 title: "What working at events is really like, and how you get paid"
 seoTitle: "What Event Work Is Like and How You Get Paid | LABURO"
-description: "What temporary event work is really like, how you join the pool, how offers arrive and when you get paid. Straight answers, no empty promises."
+description: "What temporary event work in Argentina is like, how you join the LABURO pool, how offers arrive and when you get paid for each job."
 slug: "what-event-work-is-like-and-pay"
 traduccionDe: "como-es-trabajar-en-eventos-y-como-se-cobra"
 kicker: "Guide"
@@ -15,26 +15,30 @@ faqs:
   - q: "How do I find event work?"
     a: "By adding your profile to the pool: you fill in LABURO's public form with your details, upload your CV, choose the trades you can do and state your availability and area. From then on, when an event needs your role in your area and time slot, you get an offer by email. Being in the pool costs nothing. LABURO operates in Argentina and the app is only in Spanish, so write to us on WhatsApp to know how to join."
   - q: "Do I need to create an account or a password to accept a job?"
-    a: "No. The offer arrives by email with its own link: you open it, see the role, dates, hours and pay, and accept or decline right there. The link expires, so it's best to answer quickly: an expired offer can no longer be accepted."
+    a: "No. The offer arrives by email with its own link: you open it, see the role, dates, hours and pay, and accept or decline right there. The link expires, so answer quickly, because an expired offer can no longer be accepted."
   - q: "Is event work a permanent job?"
-    a: "No. It's temporary work: you're hired per event, with set dates and hours. Being in the pool doesn't guarantee you'll be called, and accepting an event doesn't make you part of a permanent team: you're confirmed for that event. What does work is that the people who deliver are the ones who get called again."
+    a: "No. It's temporary work: you're hired per event, with set dates and hours. Being in the pool doesn't guarantee you'll be called, and accepting an event confirms you for that event only. People who do the job well are the ones who get called again."
 ---
 
-If you're thinking about working at events, this is what's worth knowing first: what the work is really like, how you get in, how offers arrive and (the question everyone asks and few answer clearly) **when you get paid**.
+## What is working at events like, and when do you get paid?
 
-## What the work is like, without the gloss
+Event work is temporary: you are hired for each event, with set dates and hours that are often nights and weekends, and in most roles you spend the shift on your feet. On LABURO the amount is written in the offer before you accept, and payment is arranged with SOMOS DER within 10 working days of the job.
 
-Event work is **temporary**. It isn't a permanent job with office hours: you're hired per event, with set dates and hours.
+Below is how you join the pool, how offers arrive, what happens on the day and what we can't promise.
+
+## What the work is like
+
+Event work is **temporary**. You're hired per event, with set dates and hours, and there are no office hours.
 
 Some things worth being clear about from the start:
 
-- **The hours are the event's hours**, not yours. Very often that means weekends, public holidays and nights.
+- **The hours are the event's hours**. Very often that means weekends, public holidays and nights.
 - **Shifts can be long**, and in most roles you're on your feet.
 - **Setup and teardown are real.** A good part of the work happens before the public arrives and after they leave, sometimes in the early hours.
 - **Demand isn't steady.** There are weeks with several events and weeks with none.
-- **Punctuality is almost everything.** At an event there's no margin: if the doors open at 8 pm, someone has to be there at 8 pm.
+- **Punctuality matters a lot.** If the doors open at 8 pm, the team has to be in place before then.
 
-None of this is meant to put you off. It's so you can decide with the real picture: plenty of people make this their main income and it works for them, but it works because they know what it's like.
+We say this so you can decide knowing what it's like. Plenty of people make this their main income, and the ones who last are those who knew what to expect.
 
 ## How you join the pool
 
@@ -47,33 +51,29 @@ On LABURO you join by filling in the **public form**. It takes a few minutes:
 
 **Adding your profile is free.** Being in the pool costs nothing.
 
-A practical tip: vague profiles don't get chosen. "I have hospitality experience" loses to "two seasons on the bar at events of 500 to 2,000 people". You don't need to make anything up, just write what you've done precisely. More on that in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
+A practical tip: producers pick specific profiles. "Two seasons on the bar at events of 500 to 2,000 people" says far more than "I have hospitality experience". You don't need to make anything up, just write what you've done precisely. More on that in [what to include in your event staff profile](/en/blog/event-staff-profile-what-to-include).
 
 ## How work arrives
 
 When an event needs your role, in your area and in your availability slot, **you get an offer by email**.
 
-That offer includes, before you accept: **the role, the dates, the hours and how much it pays**. There's nothing to find out afterwards or negotiate on WhatsApp: it's all written there.
+That offer includes, before you accept: **the role, the dates, the hours and how much it pays**. Everything is written there, so there's nothing left to sort out afterwards on WhatsApp.
 
 To respond **you don't need to create an account or a password**. The email has its own link: you open it, check the conditions and accept or decline right there. If you accept, you're confirmed for that event and it's recorded.
 
-**The link expires.** It's best to answer quickly: an expired offer can no longer be accepted, and the place is offered to someone else. Declining doesn't count against you; not answering is what makes offers stop coming.
+**The link expires**, so answer quickly: an expired offer can no longer be accepted and the place goes to someone else. Declining doesn't count against you, but if you never answer, producers stop sending you offers.
 
 ## On the day of the event
 
-You arrive at the call time. At events where it's enabled, **you clock in and out from the staff dashboard**: that way your real hours are recorded, without depending on anyone's memory. That's what later backs up your payment. For the rest of the day, read [your first day working at an event](/en/blog/first-day-working-at-an-event).
+You arrive at the call time. At events where it's enabled, **you clock in and out from the staff dashboard**: that way your real hours are recorded, without depending on anyone's memory. Those hours are what your payment is based on. For the rest of the day, read [your first day working at an event](/en/blog/first-day-working-at-an-event).
 
 ## How you get paid
 
-The direct question, with the direct answer:
+**Payment is arranged with SOMOS DER within 10 working days of the job being done.** That's the policy, and you'll see it written in the offer before accepting. The amount is in the offer too, and it isn't changed afterwards.
 
-> **Payment is arranged with SOMOS DER within 10 working days of the job being done.**
+If something doesn't match (the hours you clocked, the amount, the dates), you raise it with the recorded information in front of both sides.
 
-That's what the policy says, and it's the same thing you'll see written in the offer before accepting. The amount is in the offer too: it isn't decided afterwards or adjusted on the fly.
-
-If something doesn't match (the hours you clocked, the amount, the dates), it gets raised with the information in plain view, which is exactly what having everything recorded is for.
-
-## What we won't promise you
+## What we can't promise
 
 We'd rather say it up front:
 
@@ -81,9 +81,9 @@ We'd rather say it up front:
 - **It isn't a permanent job.** When you accept an offer, you're confirmed **for that event**.
 - **There's no guaranteed number of events** per month.
 
-What is true, and it's the only thing you really control: **the people who arrive on time, do their job well and give notice when they can't make it are the ones who get called again.** In a trade where most problems come from people who don't show up, being reliable is the best card you have.
+What you can control is how you work: **the people who arrive on time, do the job well and give notice when they can't make it are the ones who get called again**. Many of the problems producers have come from people who don't show up, so being reliable counts for a lot.
 
-On the other side of these jobs there's a real production company: [SOMOS DER](https://somosder.com), which produces events in Buenos Aires and builds its crews with LABURO. The payment terms and methods in this guide are the ones it actually uses, not a market average.
+On the other side of these jobs there's a real production company: [SOMOS DER](https://somosder.com), which produces events in Buenos Aires and builds its crews with LABURO. The payment terms in this guide are the ones it actually uses.
 
 ## Looking for event work in Argentina?
 

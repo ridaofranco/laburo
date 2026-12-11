@@ -19,27 +19,29 @@ faqs:
   - q: "Where do I see the dress code in LABURO?"
     a: "In the offer you receive, in the conditions field. That's where the production company writes what's particular to that event: clothing, footwear or anything you need to bring. If it says nothing about clothes, ask before accepting."
   - q: "What do I do if I don't have the clothes they ask for?"
-    a: "Say so before accepting, not on the day of the event. Sometimes it can be solved (the production company lends you an item or accepts a similar alternative) and sometimes it can't. What you shouldn't do is accept and turn up in something else: it's one of the most avoidable reasons for not being called again."
+    a: "Say so before accepting, rather than on the day of the event. Sometimes it can be solved (the production company lends you an item or accepts a similar alternative) and sometimes it can't. Accepting and then turning up in something else is one of the easiest ways to stop being called."
 ---
 
-At an event, what the staff wear isn't a detail. It tells guests who to ask, it keeps the technical crew invisible on stage and it's what a brand pays for when it sets up an activation. That's why almost every offer says something about clothing, and why it's one of the things most worth clarifying before you say yes.
+## What do event staff have to wear?
 
-This guide goes through what you can be asked for, what to have ready and what to ask.
+Most event jobs ask for one of three things: all black (for technical crew, backstage and often floor service), a brand uniform that the brand or production company hands out, or formal floor attire such as a white or black shirt, dark trousers and closed shoes. The details for each event are in the offer, and anything that isn't clear (jeans, trainers, who provides the uniform) is worth asking before you accept.
+
+Clothing helps guests know who to ask, keeps the technical crew out of sight and, at activations, is part of what the brand is paying for. Below is what each code usually means, what footwear to bring and what to ask.
 
 ## All black
 
-It's the most common code. It means **everything visible is black**: T-shirt or shirt, trousers, socks and shoes. No prints, no logos, no shiny details.
+It's the most common code and it means **everything visible is black**: T-shirt or shirt, trousers, socks and shoes, with no prints, logos or shiny details.
 
-It's mostly requested for roles that need to go unnoticed: technical crew, backstage, setup during the event, and in many cases floor and bar staff. The idea is that guests see the event, not the team.
+It's mostly requested for roles that need to go unnoticed: technical crew, backstage, setup during the event, and in many cases floor and bar staff. The idea is that guests notice the event and not the team.
 
 Typical questions worth asking beforehand:
 
-- **T-shirt or shirt?** A corporate event is not the same as a concert.
-- **Are black jeans ok?** Sometimes yes, sometimes no.
-- **Black trainers or shoes?** It depends on the event.
+- **T-shirt or shirt?** A corporate event usually asks for more than a concert.
+- **Are black jeans OK?** It depends on the event.
+- **Black trainers or shoes?** Also depends on the event.
 - **Long sleeves?** Some venues ask for them even when it's hot.
 
-A tip: if you work regularly, keep a full black outfit just for events, in good condition and not faded. It saves you the "what do I wear?" question every time.
+A tip: if you work regularly, keep a full black outfit just for events, in good condition and not faded. That way you don't have to sort out clothes every time.
 
 ## Brand uniform
 
@@ -61,14 +63,14 @@ Ask whether the apron or waistcoat is provided by the venue or whether you bring
 
 ## Footwear
 
-Footwear is the most underestimated item and the one people suffer most. You'll be standing or walking for many hours.
+Footwear is the item people tend to underestimate, and you'll be standing or walking for many hours.
 
 - **In setup and technical roles** you may be asked for safety boots. If so, ask whether they're provided or you bring them. More on that in [event setup and teardown: how to work safely](/en/blog/event-setup-and-teardown-work-safely).
 - **On the floor and at reception** closed, smart shoes are usually requested.
 - **If you're asked to wear heels,** ask for how many hours, whether there's a moment to change and where to leave the other pair.
-- **Outdoors** (grass, sand, boards), stable footwear is worth more than pretty footwear.
+- **Outdoors** (grass, sand, boards), choose stable footwear.
 
-Try your shoes beforehand. Breaking in new shoes on a ten-hour shift is a bad idea.
+Try your shoes beforehand, because breaking in new shoes on a ten-hour shift hurts.
 
 ## Grooming
 
@@ -80,7 +82,7 @@ Beyond clothes, whoever hires you looks at how you arrive:
 - **Minimal accessories.** In technical or setup roles, nothing that can catch.
 - **Credential or ID** visible if you're given one.
 
-Grooming isn't about looks: it's about being tidy. What matters is that it's clear you came ready to work.
+Nobody expects you to look like a model; they expect you to arrive tidy and ready to work.
 
 ## What to ask before accepting
 
@@ -96,7 +98,7 @@ If they ask for something you don't have, say so right then. Sometimes an altern
 
 ## In LABURO
 
-Every offer you receive in LABURO includes the pay, date, venue, hours and a **conditions** field: that's where the production company can write the dress code, the footwear and anything you need to bring. Read it the night before, not on the bus, as [first day working at an event](/en/blog/first-day-working-at-an-event) says. And if it says nothing about clothes, ask before accepting: it's a question that shows you're a professional.
+Every offer you receive in LABURO includes the pay, date, venue, hours and a **conditions** field: that's where the production company can write the dress code, the footwear and anything you need to bring. Read it the night before, as [first day working at an event](/en/blog/first-day-working-at-an-event) suggests. If it says nothing about clothes, ask before accepting; producers appreciate the question.
 
 ## Looking for event work in Argentina?
 
