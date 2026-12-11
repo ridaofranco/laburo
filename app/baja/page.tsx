@@ -140,8 +140,8 @@ export default async function BajaPage({
           ¿Querés que no te contemplemos más?
         </h1>
         <p className="text-body text-fg-muted">
-          Si confirmás, dejás de recibir nuestros mails y tu perfil no vuelve a
-          aparecer cuando armamos el equipo de un evento. No perdemos tu ficha,
+          Si confirmás, dejás de recibir nuestros mails y las productoras dejan
+          de ver tu perfil cuando publican una búsqueda. No perdemos tu ficha,
           así que si algún día querés volver no tenés que cargar todo de nuevo.
         </p>
 
