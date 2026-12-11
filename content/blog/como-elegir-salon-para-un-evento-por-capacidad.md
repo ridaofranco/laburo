@@ -22,9 +22,9 @@ faqs:
     a: "No. El precio y la disponibilidad te los pasa cada salón por mail, después de leer tu consulta, porque dependen de la fecha y de cuántos sean. En la ficha ves la capacidad, la zona, para qué se alquila y qué servicios tiene."
 ---
 
-"¿Entramos?" es la primera pregunta cuando se busca salón, y casi siempre se contesta mal. Se mira un número en una ficha, se compara con la lista de invitados, y listo. El problema es que ese número no dice para qué formato es, ni cuánto lugar queda para todo lo que no son personas: la barra, el escenario, la mesa de catering, la cabina de sonido.
+## ¿Cómo se elige un salón según la cantidad de personas?
 
-Esta guía va por partes: cómo pensar la capacidad según el formato, qué preguntarle al salón antes de reservar, y cómo buscar por cantidad de personas en LABURO.
+Preguntándole al salón cuánta gente entra en tu formato (de pie, banquete o auditorio) y con tu armado, después de restar lo que ocupan la barra, el escenario, el catering y la cabina de sonido, y confirmando que esa cantidad esté dentro de la capacidad habilitada. El número de la ficha solo no alcanza, porque no dice para qué formato es. Abajo va qué preguntar antes de reservar y cómo buscar por capacidad en LABURO.
 
 ## Primero, el formato
 
@@ -34,9 +34,9 @@ El mismo espacio entra muy distinta cantidad de gente según cómo la acomodes. 
 - **Banquete (mesas redondas o imperiales).** Las mesas y las sillas ocupan mucho, y además hay que dejar pasillos para el servicio. Entra bastante menos gente que de pie.
 - **Auditorio (filas mirando a un escenario).** Para charlas, congresos o presentaciones. Entra más que en banquete, pero hay que restar el escenario, las pantallas y los pasillos.
 
-Por eso no alcanza con "entran 300". La pregunta correcta es: **¿cuántos entran en mi formato, con mi armado?** Un buen salón te lo contesta para cada formato, y muchas veces tiene planos o fotos de cada armado.
+Por eso, más que «entran 300», conviene preguntar **cuántos entran en mi formato, con mi armado**. Un buen salón te lo contesta para cada formato, y muchas veces tiene planos o fotos de cada armado.
 
-No te vamos a dar una fórmula de metros cuadrados por persona: depende del formato, del mobiliario, de lo que ocupen escenario y barras, y de lo que tenga habilitado ese lugar. El número que vale es el que te da el salón, y la habilitación es la que manda.
+Los metros cuadrados por persona cambian según el formato, el mobiliario, lo que ocupen escenario y barras y lo que tenga habilitado ese lugar, así que el número que vale es el que te da el salón dentro de su habilitación.
 
 ## Lo que ocupa lugar y no es gente
 
@@ -48,15 +48,15 @@ Antes de preguntar, hacé la lista de todo lo que va adentro además de los invi
 - Mesas de acreditación en la entrada.
 - Espacio para el staff: depósito, camarín, lugar donde dejar cosas.
 
-Con esa lista, el salón te puede decir si tu evento entra de verdad. Sin ella, te va a dar el número de su ficha.
+Con esa lista, el salón te puede decir si tu evento entra de verdad.
 
 ## Qué preguntarle al salón antes de reservar
 
-Estas preguntas evitan las sorpresas más comunes:
+Estas preguntas cubren las sorpresas más comunes:
 
-1. **¿Cuál es la capacidad habilitada?** Y para qué formato. Es un dato del lugar, no una estimación, y tu cantidad de personas tiene que entrar ahí.
-2. **¿Puedo entrar con catering y proveedores de afuera?** Algunos salones trabajan solo con los suyos o cobran un adicional si traés los tuyos. Cambia todo el presupuesto.
-3. **¿En qué horario se puede montar y hasta cuándo hay que desarmar?** Si el salón tiene otro evento antes o después, el montaje se achica. Y un montaje corto se paga en más gente trabajando al mismo tiempo.
+1. **¿Cuál es la capacidad habilitada?** Y para qué formato. Es un dato del lugar, y tu cantidad de personas tiene que entrar ahí.
+2. **¿Puedo entrar con catering y proveedores de afuera?** Algunos salones trabajan solo con los suyos o cobran un adicional si traés los tuyos. Eso cambia mucho el presupuesto.
+3. **¿En qué horario se puede montar y hasta cuándo hay que desarmar?** Si el salón tiene otro evento antes o después, el montaje se achica. Con un montaje corto hace falta más gente trabajando al mismo tiempo.
 4. **¿Hay estacionamiento? ¿Dónde se carga y descarga?** Para los invitados, y sobre todo para los proveedores que llegan con equipos.
 5. **¿Es accesible?** Ingreso sin escalones o con rampa, ascensor si es en altura, y baños adaptados.
 6. **¿Qué incluye el alquiler?** Mobiliario, vajilla, sonido, aire acondicionado, cocina equipada, generador. Lo que no incluye, lo tenés que contratar aparte.
@@ -73,9 +73,9 @@ Una tabla rápida para ordenar las respuestas cuando estás comparando varios:
 | Accesibilidad | | | |
 | Qué incluye | | | |
 
-## Más grande no siempre es mejor
+## Si el salón queda grande
 
-La tentación es reservar un salón más grande "por las dudas". Pero un lugar que te queda grande se ve vacío, cuesta más y te obliga a gastar en ambientación para llenarlo. La idea es que tu cantidad de personas entre cómoda en tu formato, con el espacio para lo que va adentro, no que sobre medio salón.
+Reservar un salón más grande «por las dudas» tiene costo: se ve vacío, sale más caro y pide más ambientación. Conviene que tu cantidad de personas entre cómoda en tu formato, con el espacio para lo que va adentro.
 
 Y pensá también en la gente que va a ir: a qué distancia queda de donde vive la mayoría y cómo vuelven a la hora en que termina el evento.
 

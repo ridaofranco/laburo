@@ -22,13 +22,15 @@ faqs:
     a: "Sí. Al publicarlo te llega por mail un link para entrar a tu panel, desde donde editás los datos, subís las fotos y ves las consultas. Si volvés a llenar el formulario de alta con el mismo mail, no se pisan los datos: para cambiar algo, entrá al panel."
 ---
 
-Quien busca salón para un evento no recorre veinte lugares: mira una lista, descarta rápido y consulta a dos o tres. Lo que decide si tu salón pasa ese primer filtro es cómo lo describiste. Esta nota es para dueños y encargados de salones, quintas y espacios para eventos que quieren que los encuentren las personas correctas, y que las consultas que les lleguen sean de eventos que de verdad entran.
+## ¿Cómo hay que describir un salón para que lo encuentren y lo consulten?
 
-## La capacidad, dicha con honestidad
+Con la capacidad real según el formato, la zona y los accesos bien cargados, fotos del espacio entero y armado, y escrito qué incluye el alquiler y qué va aparte. Quien busca salón mira una lista, descarta rápido y consulta a dos o tres, y lo que decide si pasás ese primer corte es cómo describiste el lugar. Esta nota es para dueños y encargados de salones, quintas y espacios para eventos.
+
+## La capacidad
 
 Es lo primero que te van a preguntar y lo primero con lo que te van a buscar. En LABURO la capacidad se carga con dos números: **máximo de personas** (obligatorio) y **mínimo de personas** (opcional). Si alguien busca un salón para 180, le mostramos los salones donde 180 está entre el mínimo y el máximo.
 
-El problema es que la capacidad de un salón no es un número solo: depende del formato. No entra la misma gente sentada a comer que de pie en un cóctel o en filas de sillas mirando un escenario. Para que la búsqueda trabaje a tu favor:
+La capacidad de un salón cambia según el formato: entra menos gente sentada a comer que de pie en un cóctel o en filas de sillas mirando un escenario. Para que la búsqueda trabaje a tu favor:
 
 - **En el máximo, poné lo que de verdad entra en tu formato más amplio**, el que ofrecés y podés sostener con tu habilitación, tus baños y tu salida. Inflarlo te trae consultas que después tenés que rechazar, y una visita en la que el cliente descubre que no entra.
 - **Si tenés un piso para alquilarlo, cargalo como mínimo.** Así no te llegan consultas de fiestas de 20 personas para un salón de 400.
@@ -41,7 +43,7 @@ Del otro lado, quien organiza el evento piensa así. Lo explicamos en [cómo ele
 
 La otra mitad de la búsqueda es dónde queda. La **provincia es obligatoria**: sin ella no aparecés en ninguna búsqueda por zona. Después están la **ciudad o localidad** y la **dirección**, que se muestran en tu ficha.
 
-Cargá las dos. Buena parte de la decisión es a qué distancia queda el salón de donde vive la gente que va a ir, y nadie consulta por un lugar que no sabe ubicar. Lo que no tiene campo propio, contalo en la descripción:
+Cargá las dos, porque buena parte de la decisión es a qué distancia queda el salón de donde vive la gente que va a ir. Lo que no tiene campo propio, contalo en la descripción:
 
 - Cómo se llega en transporte público y desde qué avenida o ruta.
 - Si hay lugar para que entren camiones de proveedores y por dónde se descarga.
@@ -51,7 +53,7 @@ Si tu salón es accesible en silla de ruedas o tiene baños para personas con di
 
 ## Fotos que sirven
 
-Las fotos se suben desde tu panel, después del alta: **hasta 8, y la primera es la portada**. Un salón sin fotos aparece en la lista solo con texto, y al lado de uno con fotos pierde.
+Las fotos se suben desde tu panel, después del alta: **hasta 8, y la primera es la portada**. Un salón sin fotos aparece en la lista solo con texto, al lado de otros que muestran el lugar.
 
 Lo que conviene mostrar:
 
@@ -70,7 +72,7 @@ El formulario tiene tres lugares para esto, y conviene usarlos todos:
 - **¿Se puede traer catering de afuera?** Sí, no o sin contestar. Es una de las primeras cosas que define si un cliente sigue o no, así que si sabés la respuesta, contestala.
 - **¿Tiene estacionamiento?** Lo mismo.
 
-Lo que se cobra aparte o tiene condiciones (horario de cierre, si el sonido es propio o se contrata, si la limpieza está incluida) va en la descripción, dicho claro. Una consulta que llega sabiendo qué incluye el precio es una consulta que avanza.
+Lo que se cobra aparte o tiene condiciones (horario de cierre, si el sonido es propio o se contrata, si la limpieza está incluida) va en la descripción, dicho claro, así la consulta llega sabiendo qué incluye el precio.
 
 ## Para qué se alquila y cómo te encuentran por palabra
 
@@ -78,15 +80,15 @@ En «Para qué se alquila» marcás los tipos de evento: casamiento, cumpleaños
 
 Esto importa porque la búsqueda por palabra de [/salones](/salones) mira el nombre, la línea que te describe, la descripción, la ciudad, los tipos de evento y lo que marcaste en «Qué tiene». Quien escribe «casamiento» o «quincho» te va a ver si lo cargaste.
 
-Por eso, dos campos de texto valen oro:
+Por eso hay dos campos de texto que conviene cuidar:
 
-- **«En una línea, qué es».** Es lo primero que se lee debajo del nombre en la lista. Algo concreto, como «Salón con parque y quincho», funciona mejor que un eslogan.
+- **«En una línea, qué es».** Es lo primero que se lee debajo del nombre en la lista. Conviene algo concreto, como «Salón con parque y quincho».
 - **«Contá cómo es».** Acá va todo lo que no tiene campo: la capacidad por formato, los accesos, lo que se cobra aparte, los horarios. Escribilo como se lo contarías a alguien por teléfono.
 
 En [publicar tu salón para eventos gratis](/para/publicar-salon-para-eventos) está el paso a paso del directorio y cómo te llegan las consultas.
 
 La misma descripción te sirve fuera de LABURO. Mucha gente busca salón en Google Maps: cómo armar esa ficha (categoría, fotos, horarios, servicios y preguntas) está en [el Perfil de Empresa de Google para un salón de eventos](https://hito.agency/blog/perfil-de-empresa-de-google-para-un-salon-de-eventos/), una nota de hito.agency.
 
-## Publicá tu salón
+## Para empezar
 
 Publicar es gratis y las consultas te llegan al mail. Tené a mano la capacidad, la dirección y lo que incluye el alquiler, y [cargá tu salón](/registrar-salon). Después entrá al panel y subí las fotos.
