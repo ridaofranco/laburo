@@ -17,31 +17,33 @@ faqs:
   - q: "Quelles chaussures pour travailler dans l'événementiel ?"
     a: "Celles qu'on vous demande et, dans ce cadre, les plus confortables possible : vous allez rester de longues heures debout ou à marcher. Au montage, on peut demander des chaussures de sécurité ; en salle ou à l'accueil, des chaussures fermées et soignées. Si on vous demande des talons, demandez pour combien d'heures et s'il y a un moment pour changer."
   - q: "Où voir la tenue demandée sur LABURO ?"
-    a: "Dans l'offre que vous recevez, dans le champ des conditions. C'est là que l'agence précise ce qui est propre à cet événement : tenue, chaussures ou ce que vous devez apporter. S'il n'y a rien sur la tenue, demandez avant d'accepter."
+    a: "Dans l'offre que vous recevez quand l'agence vous choisit parmi les personnes qui ont postulé, dans le champ des conditions. C'est là que l'agence précise ce qui est propre à cet événement : tenue, chaussures ou ce que vous devez apporter. S'il n'y a rien sur la tenue, demandez avant d'accepter."
   - q: "Que faire si je n'ai pas la tenue demandée ?"
-    a: "Dites-le avant d'accepter, pas le jour de l'événement. Parfois on trouve une solution (l'agence vous prête un vêtement ou accepte une alternative proche), parfois non. Ce qu'il ne faut pas faire, c'est accepter et arriver avec autre chose : c'est l'une des raisons les plus évitables pour ne pas être rappelé."
+    a: "Dites-le avant d'accepter, et non le jour de l'événement. Parfois l'agence vous prête un vêtement ou accepte une tenue proche, parfois elle préfère engager quelqu'un d'autre. Si vous acceptez et arrivez avec une autre tenue, l'agence s'en souviendra au moment de choisir pour l'événement suivant."
 ---
 
-Sur un événement, la tenue du personnel n'est pas un détail. C'est ce qui indique à l'invité à qui s'adresser, ce qui fait que la technique ne se voit pas sur scène et ce que la marque paie quand elle monte une activation. C'est pourquoi presque toutes les offres disent quelque chose sur la tenue, et pourquoi c'est l'un des points à clarifier avant de dire oui.
+## Quelle tenue porter pour travailler dans l'événementiel ?
 
-Ce guide passe en revue ce qu'on peut vous demander, ce qu'il faut avoir prêt et quoi demander.
+Celle qu'indique l'offre, et le plus souvent on demande une tenue tout en noir, l'uniforme de la marque ou une tenue de salle avec chemise, pantalon foncé et chaussures fermées. Si l'offre ne dit rien, demandez la couleur, le type de vêtement et les chaussures avant d'accepter, et demandez aussi ce qu'on vous fournit.
 
-## Tout en noir
+La tenue permet à l'invité de savoir à qui s'adresser, elle évite que la technique se voie sur scène et, dans une activation, elle fait partie de ce que la marque a commandé. Ce guide passe en revue les codes les plus fréquents, les chaussures, la présentation et les questions à poser avant de dire oui.
 
-C'est le code le plus courant. Il signifie que **tout ce qui est visible est noir** : t-shirt ou chemise, pantalon, chaussettes et chaussures. Sans imprimé, sans logo, sans détail brillant.
+## Que veut dire « tout en noir » ?
 
-On le demande surtout pour les postes qui doivent passer inaperçus : technique, coulisses, montage pendant l'événement, salle et bar dans bien des cas. L'idée est que l'invité voie l'événement, pas l'équipe.
+C'est le code le plus courant. Il signifie que tout ce qui est visible est noir, c'est-à-dire le t-shirt ou la chemise, le pantalon, les chaussettes et les chaussures, sans imprimé, sans logo et sans détail brillant.
+
+On le demande surtout pour les postes qui doivent passer inaperçus : technique, coulisses, montage pendant l'événement, salle et bar dans bien des cas. Le but est que l'équipe se remarque le moins possible.
 
 Les doutes typiques à lever avant :
 
-- **T-shirt ou chemise ?** Ce n'est pas pareil pour un événement d'entreprise et pour un concert.
+- **T-shirt ou chemise ?** Un événement d'entreprise et un concert ne demandent pas la même chose.
 - **Le jean noir est-il accepté ?** Parfois oui, parfois non.
 - **Baskets noires ou chaussures de ville ?** Cela dépend de l'événement.
 - **Manches longues ?** Certaines salles l'exigent même quand il fait chaud.
 
-Un conseil : si vous travaillez souvent, gardez une tenue noire complète réservée aux événements, en bon état et pas délavée. Cela vous évite de vous demander à chaque fois quoi mettre.
+Si vous travaillez souvent, gardez une tenue noire complète réservée aux événements, en bon état et pas délavée. Cela vous évite de vous demander à chaque fois quoi mettre.
 
-## L'uniforme de marque
+## Qui fournit l'uniforme de marque ?
 
 Dans les activations, le sampling, les stands et les événements d'entreprise, la marque veut souvent l'équipe dans ses vêtements : t-shirt, sweat, casquette ou gilet avec le logo. Ce qu'il faut clarifier :
 
@@ -53,24 +55,24 @@ Dans les activations, le sampling, les stands et les événements d'entreprise, 
 
 Si vous travaillez comme animatrice ou à l'accueil, [l'hôtesse d'accueil en événement d'entreprise](/fr/blog/hotesse-accueil-evenement-entreprise) explique ce qu'on demande d'autre pour ces postes.
 
-## Tenue formelle ou « de salle »
+## Que demande-t-on en tenue de salle ?
 
 Pour les mariages, les galas et certains événements d'entreprise, la salle a souvent son propre code : chemise (souvent blanche ou noire), pantalon foncé, tablier ou gilet, chaussures fermées. Dans la restauration événementielle, c'est fréquent ; voyez [travailler comme serveur dans l'événementiel](/fr/blog/serveur-evenementiel-travailler) pour le reste du poste.
 
 Demandez si le tablier ou le gilet est fourni par la salle ou si vous l'apportez.
 
-## Les chaussures
+## Quelles chaussures choisir ?
 
-Ce sont elles qu'on sous-estime le plus et dont on souffre le plus. Vous allez rester de longues heures debout ou à marcher.
+On les choisit souvent trop vite, alors que vous allez rester de longues heures debout ou à marcher.
 
 - **Au montage et à la technique**, on peut vous demander des chaussures de sécurité. Dans ce cas, demandez si on vous les fournit ou si vous les apportez. Plus d'informations dans [montage et démontage : comment se protéger](/fr/blog/montage-demontage-evenement-se-proteger).
 - **En salle et à l'accueil**, on demande souvent des chaussures fermées et soignées.
 - **Si on vous demande des talons,** demandez pour combien d'heures, s'il y a un moment pour changer et où laisser l'autre paire.
-- **En plein air** (herbe, sable, planches), une chaussure stable vaut mieux qu'une jolie.
+- **En plein air** (herbe, sable, planches), choisissez une chaussure stable.
 
-Essayez les chaussures avant. Étrenner des chaussures sur une journée de dix heures est une mauvaise idée.
+Ne portez pas pour la première fois une paire neuve sur une journée de dix heures : essayez-la avant.
 
-## La présentation
+## Que regarde-t-on dans la présentation ?
 
 En plus de la tenue, le recruteur regarde comment vous arrivez :
 
@@ -80,11 +82,11 @@ En plus de la tenue, le recruteur regarde comment vous arrivez :
 - **Un minimum d'accessoires.** Pour la technique ou le montage, rien qui puisse s'accrocher.
 - **Badge ou identification** visible si on vous en donne un.
 
-La présentation n'est pas une question de beauté : c'est du soin. Ce qui compte, c'est qu'on voie que vous êtes venu prêt à travailler.
+Le recruteur ne juge pas votre physique ; il regarde si vous arrivez soigné et prêt à travailler.
 
-## Quoi demander avant d'accepter
+## Que demander avant d'accepter ?
 
-La liste pour n'importe quelle offre :
+Pour n'importe quelle offre, posez ces questions :
 
 1. **Quelle tenue ?** Le plus concrètement possible : couleur, type de vêtement, chaussures.
 2. **Me fournit-on quelque chose ?** Uniforme, tablier, équipements de protection.
@@ -92,11 +94,11 @@ La liste pour n'importe quelle offre :
 4. **Y a-t-il un endroit pour se changer** et laisser ses affaires sur place ?
 5. **Cela change-t-il si l'événement est en plein air** ou s'il pleut ?
 
-Si on vous demande quelque chose que vous n'avez pas, dites-le à ce moment-là. Parfois on trouve une alternative, parfois non, mais il vaut bien mieux le savoir avant que d'arriver avec autre chose.
+Si on vous demande quelque chose que vous n'avez pas, dites-le à ce moment-là. Parfois on trouve une solution et parfois non, mais dans les deux cas l'agence préfère le savoir avant l'événement.
 
-## Sur LABURO
+## Où voir la tenue demandée sur LABURO ?
 
-Chaque offre que vous recevez sur LABURO comporte la rémunération, la date, le lieu, les horaires et un champ de **conditions** : l'agence peut y écrire la tenue, les chaussures et ce que vous devez apporter. Lisez-le la veille, pas dans le bus, comme le conseille [votre premier jour sur un événement](/fr/blog/premier-jour-travail-evenement). Et s'il n'y a rien sur la tenue, demandez avant d'accepter : c'est une question qui montre votre professionnalisme.
+Sur LABURO, vous postulez aux recherches publiées pour votre poste, et l'offre que vous recevez quand l'agence vous choisit comporte la rémunération, la date, le lieu, les horaires et un champ de **conditions** : l'agence peut y écrire la tenue, les chaussures et ce que vous devez apporter. Lisez-le la veille plutôt que sur le trajet, comme le conseille [votre premier jour sur un événement](/fr/blog/premier-jour-travail-evenement). S'il n'y a rien sur la tenue, demandez avant d'accepter ; l'agence le prend comme une question normale de quelqu'un qui prépare son travail.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
