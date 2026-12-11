@@ -11,22 +11,26 @@ order: 49
 lang: it
 faqs:
   - q: "Cosa fa un runner in un evento?"
-    a: "Fa le commissioni dell'evento: porta e riporta materiali, va a cercare quello che manca, rifornisce il catering dei camerini, accompagna artisti o relatori e dà una mano alla tecnica e allo stage manager. È la persona che risolve le piccole cose perché gli altri non si muovano dalla loro postazione. A seconda dell'evento, può lavorare più vicino alla produzione, al palco o al bar."
+    a: "Fa le commissioni dell'evento: porta e riporta materiali, va a cercare quello che manca, rifornisce il catering dei camerini, accompagna artisti o relatori e dà una mano alla tecnica e allo stage manager. Si occupa delle piccole cose, così gli altri possono restare alla loro postazione. A seconda dell'evento, può lavorare più vicino alla produzione, al palco o al bar."
   - q: "Serve esperienza per lavorare come runner?"
-    a: "In generale no: è uno dei ruoli da cui comincia più gente negli eventi. Quello che si chiede è muoversi in fretta, essere puntuali, avere il telefono carico e capire un'indicazione al primo colpo. Se hai già lavorato nel servizio al pubblico, nella ristorazione o nella logistica, aggiungilo al profilo."
+    a: "In generale no: è uno dei ruoli da cui comincia più gente negli eventi. Si chiede di muoversi in fretta, essere puntuali, avere il telefono carico e capire bene le indicazioni. Se hai già lavorato nel servizio al pubblico, nella ristorazione o nella logistica, aggiungilo al profilo."
   - q: "Cosa deve portare un runner a un evento?"
-    a: "Il telefono carico e un power bank, scarpe comode, i vestiti che ti chiedono e qualcosa per prendere appunti. Aiuta avere a portata di mano il programma della giornata e il contatto del tuo referente. Il resto (radio, badge, chiavi dei magazzini) te lo dà la produzione."
+    a: "Il telefono carico e un power bank, scarpe comode, i vestiti che ti chiedono e qualcosa per prendere appunti. Aiuta avere a portata di mano il programma della giornata e il contatto del tuo referente. Radio, badge e chiavi dei magazzini di solito te li dà la produzione."
   - q: "A quali ruoli può portare il lavoro da runner?"
     a: "Vedendo l'evento da dentro, la strada più comune è passare ad assistente di produzione e, col tempo, a produttore sul campo o stage manager. Chi resta vicino al palco di solito impara i cue e il linguaggio della tecnica, che sono la base dello stage manager."
   - q: "Come mi iscrivo come runner su LABURO?"
-    a: "Crei gratis il tuo profilo e segni Runner tra i tuoi ruoli (nel catalogo è dentro Bar y gastronomía). Se ti interessa il lato produzione, segna anche Asistente de producción o Montaje y desmontaje. Le offerte arrivano con compenso e orario prima di decidere. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei gratis il tuo profilo e segni Runner tra i tuoi ruoli (nel catalogo è dentro Bar y gastronomía). Se ti interessa il lato produzione, segna anche Asistente de producción o Montaje y desmontaje. Quando un'agenzia pubblica una ricerca per quel ruolo nella tua zona ti candidi, e se ti scelgono l'offerta ti arriva con compenso e orario prima di decidere. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-In quasi tutti gli eventi c'è qualcuno che non ha una postazione fissa e che, nonostante questo, è dappertutto: va a prendere la cassa rimasta in magazzino, porta l'acqua in camerino, porta un cavo sul palco, accompagna un relatore fino alla sala. Quella persona è il runner. Non è il ruolo più visibile, ma è tra quelli che insegnano di più, ed è per questo uno dei modi migliori per entrare nel settore.
+## Cosa fa un runner in un evento?
 
-## Cosa fa un runner
+Il runner fa le commissioni dell'evento: porta materiali da un posto all'altro, va a prendere quello che manca, rifornisce i camerini, accompagna artisti e relatori e dà una mano alla tecnica e allo stage manager. Non ha una postazione fissa, non chiede esperienza ed è uno dei ruoli da cui comincia più gente negli eventi.
 
-Il runner risolve le piccole cose perché gli altri non si muovano dal loro posto. I suoi compiti cambiano a seconda dell'evento, ma quasi sempre ci sono questi:
+In una giornata il runner va a prendere la cassa rimasta in magazzino, porta l'acqua in camerino, porta un cavo sul palco e accompagna un relatore fino alla sala. Così passa per tutte le aree e impara come funziona un evento.
+
+## I compiti del runner
+
+I compiti cambiano a seconda dell'evento, ma quasi sempre ci sono questi:
 
 - **Commissioni per la produzione:** comprare o andare a prendere quello che manca (nastro, pile, stampe, un adattatore), portare documenti da un settore all'altro, avvisare qualcosa di persona quando la radio non basta.
 - **Spostamento di materiali:** muovere casse, merchandising, badge, segnaletica o elementi di scenografia tra il magazzino, la sala e la zona di carico.
@@ -38,14 +42,14 @@ Ci sono eventi in cui il runner lavora a stretto contatto con la produzione e al
 
 ## Cosa ci si aspetta da un runner
 
-Il ruolo non chiede competenze tecniche, ma sì un modo di lavorare:
+Il ruolo non chiede competenze tecniche, ma un certo modo di lavorare:
 
-- **Muoversi in fretta e senza perdersi.** Una commissione che richiede il doppio del tempo blocca chi l'ha chiesta.
-- **Telefono carico tutto il giorno.** Ti scriveranno e ti chiameranno. Porta un power bank e il cavo.
-- **Conoscere il luogo.** Appena arrivi, fai un giro: ingressi, magazzino, camerini, palco, bagni, uscita di emergenza, zona di carico. Il runner che sa dove si trova ogni cosa vale il doppio.
+- **Muoversi in fretta e senza perdersi,** perché chi ti ha chiesto qualcosa di solito lo sta aspettando per continuare il suo lavoro.
+- **Telefono carico tutto il giorno,** visto che ti scriveranno e ti chiameranno. Porta un power bank e il cavo.
+- **Conoscere il luogo.** Appena arrivi, fai un giro per ingressi, magazzino, camerini, palco, bagni, uscita di emergenza e zona di carico, così poi trovi tutto in fretta.
 - **Capire al primo colpo e confermare.** Ripeti la richiesta in una frase («ti porto due acque al camerino 3») e avvisa quando è fatto.
-- **Discrezione nei camerini.** Vedi da vicino artisti, relatori e clienti. Non si fanno foto, non si chiede niente, non si racconta quello che succede dentro, né sul momento né dopo sui social.
-- **Saper dire «non lo so, chiedo».** Meglio una domanda che una commissione sbagliata.
+- **Discrezione nei camerini.** Vedi da vicino artisti, relatori e clienti, e lì non si fanno foto, non si chiedono autografi e non si racconta quello che succede dentro, nemmeno dopo sui social.
+- **Saper dire «non lo so, chiedo»,** che fa perdere meno tempo di una commissione sbagliata.
 
 ## Una giornata tipo, prima, durante e dopo
 
@@ -55,17 +59,15 @@ La convocazione del runner di solito è presto, con l'allestimento. Arrivi, ti p
 
 ### Durante
 
-Quando apre l'evento, il ritmo cambia: le richieste arrivano a gruppi e sono tutte per subito. Rifornisci i camerini, accompagni chi sale sul palco, porti quello che chiede la tecnica, cerchi qualcuno che non si trova. Aiuta avere il programma a portata di mano per anticipare: se sai che tra venti minuti sale un relatore, puoi già essere nel suo camerino.
+Quando apre l'evento il ritmo cambia, perché le richieste arrivano a gruppi e sono tutte urgenti. Rifornisci i camerini, accompagni chi sale sul palco, porti quello che chiede la tecnica, cerchi qualcuno che non si trova. Aiuta avere il programma a portata di mano per anticipare: se sai che tra venti minuti sale un relatore, puoi già essere nel suo camerino.
 
 ### Dopo
 
 Nello smontaggio, il runner torna a far parte della logistica: svuotare i camerini, raccogliere i materiali, restituire attrezzature e badge, caricare quello che torna in magazzino. Prima di andartene, avvisa il tuo referente che hai finito e passagli qualsiasi novità (qualcosa che è mancato, qualcosa che si è rotto, una richiesta rimasta in sospeso).
 
-## Perché è la porta d'ingresso migliore
+## Perché è un buon ruolo per cominciare
 
-Il runner vede l'evento intero. In una sola giornata passa dalla produzione al palco, dalla tecnica al catering e agli accessi, e conosce le persone di ogni area. Questo quasi nessun altro ruolo d'ingresso lo dà.
-
-In più, il runner che risponde bene si fa notare in fretta: è quello a cui la produzione dice «la prossima volta vieni tu». Se non hai mai lavorato negli eventi, in [lavorare negli eventi senza esperienza](/it/blog/lavorare-negli-eventi-senza-esperienza) trovi come preparare il primo profilo.
+In una sola giornata il runner passa dalla produzione al palco, dalla tecnica al catering e agli accessi, e conosce le persone di ogni area, cosa che succede in pochi altri ruoli d'ingresso. Se lavora bene, la produzione se ne accorge in fretta e spesso lo sceglie di nuovo per l'evento successivo. Se non hai mai lavorato negli eventi, in [lavorare negli eventi senza esperienza](/it/blog/lavorare-negli-eventi-senza-esperienza) trovi come preparare il primo profilo.
 
 ## A quali ruoli ti porta
 
@@ -76,9 +78,9 @@ In più, il runner che risponde bene si fa notare in fretta: è quello a cui la 
 
 Per una panoramica dei ruoli di quelle famiglie, guarda [i lavori negli eventi più richiesti](/it/blog/lavori-negli-eventi-piu-richiesti).
 
-## Come comparire come runner su LABURO
+## Come iscriversi come runner su LABURO
 
-Nel catalogo dei ruoli di LABURO, che è in spagnolo, Runner è dentro Bar y gastronomía. Se ti interessa anche il lato produzione, segna inoltre Asistente de producción, Montaje y desmontaje o Carga y descarga, che sono in Producción y logística. Così possono trovarti per uno qualsiasi di quei ruoli mentre accumuli esperienza.
+Nel catalogo dei ruoli di LABURO, che è in spagnolo, Runner è dentro Bar y gastronomía. Se ti interessa anche il lato produzione, segna inoltre Asistente de producción, Montaje y desmontaje o Carga y descarga, che sono in Producción y logística. Così puoi candidarti alle ricerche di uno qualsiasi di quei ruoli mentre accumuli esperienza.
 
 Nell'esperienza, racconta in concreto cosa hai fatto: che tipo di evento, di che dimensione e in che area eri. E indica bene la tua zona e la tua disponibilità. Come compilare ogni campo è spiegato in [il profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 

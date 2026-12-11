@@ -13,20 +13,24 @@ faqs:
   - q: "Cosa fa uno stage manager in un evento?"
     a: "È la persona che fa sì che quello che succede sul palco avvenga nell'ordine e nel momento previsti. Prepara o segue la scaletta, dà i cue alla tecnica (audio, luci, video), avvisa relatori e artisti quando entrano e risolve i cambiamenti dal vivo. Durante lo spettacolo è chi scandisce i tempi dal lato del palco."
   - q: "Come si distingue uno stage manager da un produttore?"
-    a: "Il produttore decide cosa si fa e con quali risorse: ingaggia, prepara il budget, parla con il cliente e definisce il programma. Lo stage manager esegue quel programma sul palco, minuto per minuto. Il produttore risponde dell'evento intero; lo stage manager, di quello che succede sopra e intorno al palco."
+    a: "Il produttore decide cosa si fa e con quali risorse: ingaggia, prepara il budget, parla con il cliente e definisce il programma. Lo stage manager esegue quel programma sul palco, minuto per minuto. Il produttore risponde dell'evento intero, mentre lo stage manager risponde di quello che succede sopra e intorno al palco."
   - q: "Che differenza c'è tra stage manager e coordinatore di sala?"
     a: "Dipende da ogni agenzia, e a volte è la stessa persona. Di solito il coordinatore di sala si occupa della sala e delle persone (staff, circolazione, settori) e lo stage manager del palco e di chi sale e quando. Negli eventi piccoli un solo ruolo copre le due cose."
   - q: "Come si diventa stage manager?"
-    a: "Quasi mai si entra direttamente. Le strade più comuni sono da assistente di produzione, da runner di palco o dalla tecnica (stagehand, backline, audio o luci). Quello che ti porta al ruolo è aver visto molti spettacoli da vicino, conoscere come lavora ogni area e dimostrare calma quando qualcosa cambia."
+    a: "Di solito ci si arriva da un altro ruolo: assistente di produzione, runner di palco o tecnica (stagehand, backline, audio o luci). Per arrivarci servono aver visto molti spettacoli da vicino, conoscere come lavora ogni area e dimostrare calma quando qualcosa cambia."
   - q: "Come mi candido come stage manager su LABURO?"
-    a: "Crei gratis il tuo profilo, segni Stage manager tra i tuoi ruoli (è in Producción y logística) insieme a quelli che fai già, e descrivi in quali eventi hai lavorato e con che ruolo. Se hai scalette o un portfolio, inserisci il link: è quello che guarda chi cerca questo profilo. LABURO opera in Argentina e l'app è in spagnolo."
+    a: "Crei gratis il tuo profilo, segni Stage manager tra i tuoi ruoli (è in Producción y logística) insieme a quelli che fai già, e descrivi in quali eventi hai lavorato e con che ruolo. Se hai scalette o un portfolio, inserisci il link, perché chi sceglie tra i candidati a questo ruolo li guarda. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-In un congresso, una serata di gala o un concerto, il pubblico vede un relatore che entra proprio quando finisce il video, una band che parte quando si abbassano le luci e una chiusura che arriva in orario. Dietro c'è una persona di lato al palco, con radio e scaletta, che ha detto «adesso» in ogni momento. Quella persona è lo stage manager. Questa guida spiega cosa fa, come si distingue da altri ruoli di produzione e come si arriva a farlo.
+## Cosa fa uno stage manager in un evento?
 
-## Cosa fa uno stage manager
+Lo stage manager fa in modo che quello che succede sul palco avvenga nell'ordine e nei tempi previsti: segue la scaletta, dà i cue via radio ad audio, luci e video, chiama relatori e artisti prima che entrino e risolve i cambiamenti dal vivo. Il programma lo decide la produzione, e lo stage manager lo esegue coordinando tutti quelli che lavorano sul palco.
 
-Lo stage manager è responsabile del fatto che quello che succede sul palco avvenga nell'ordine, nei tempi e nel modo pianificati. Non decide il programma, ma lo esegue, ed è chi coordina tutti quelli che toccano il palco: tecnica, relatori, artisti, presentatori e staff di palco.
+In un congresso, una serata di gala o un concerto, quando un relatore entra appena finisce il video o una band parte mentre si abbassano le luci, di solito c'è uno stage manager di lato al palco con la radio e la scaletta. In questa nota spieghiamo i suoi compiti, come si distingue da altri ruoli di produzione e come si arriva a farlo.
+
+## I compiti dello stage manager
+
+Lo stage manager coordina tutti quelli che lavorano sul palco: tecnica, relatori, artisti, presentatori e staff di palco.
 
 Il suo strumento centrale è la **scaletta** (si chiama anche rundown o copione tecnico): il documento che dice, blocco per blocco, cosa succede, chi è in scena, cosa suona, cosa si vede sullo schermo, che luce c'è e quanto dura ogni cosa.
 
@@ -39,11 +43,11 @@ Il suo strumento centrale è la **scaletta** (si chiama anche rundown o copione 
 
 ### Durante lo spettacolo o il congresso
 
-- **Chiamare ogni persona in tempo:** il relatore successivo deve essere di lato al palco prima che lo presentino, non mentre esce dal bagno.
+- **Chiamare ogni persona in tempo,** perché il relatore successivo deve essere già di lato al palco quando lo presentano.
 - **Dare i cue via radio:** avvisare audio, luci e video del momento esatto di ogni cambio («parte il video», «giù le luci di sala», «microfono due aperto»).
 - **Controllare i tempi:** se un relatore sfora, lo stage manager lo sa per primo e avvisa la produzione su quale blocco si accorcia o si sposta.
-- **Risolvere quello che cambia:** un video che non parte, un artista in ritardo, un relatore che chiede un'altra musica. Si decide in fretta e si avvisa tutti sullo stesso canale.
-- **Proteggere il palco:** che non salga chi non deve e che i cambi di scenografia avvengano con la luce adatta.
+- **Risolvere quello che cambia:** un video che non parte, un artista in ritardo, un relatore che chiede un'altra musica. Lo stage manager decide in fretta con la produzione e avvisa tutti sullo stesso canale.
+- **Controllare il palco,** così sale solo chi deve salire e i cambi di scenografia avvengono con la luce adatta.
 
 ### Dopo
 
@@ -52,11 +56,11 @@ Il suo strumento centrale è la **scaletta** (si chiama anche rundown o copione 
 
 ## La comunicazione via radio
 
-La radio è lo strumento di lavoro dello stage manager. In un evento grande di solito c'è più di un canale (tecnica, produzione, sicurezza), e saperla usare fa parte del mestiere:
+Lo stage manager lavora con la radio. In un evento grande di solito c'è più di un canale (tecnica, produzione, sicurezza), e bisogna saperla usare:
 
 - **Messaggi brevi e chiari:** prima a chi parli, poi cosa deve fare.
-- **Confermare quello che è stato chiesto:** il «ricevuto» evita che un cue si perda.
-- **Anticipare l'avviso:** «attenzione, tra un minuto parte il video» e poi «via». La tecnica ha bisogno di quel tempo per essere pronta.
+- **Confermare quello che è stato chiesto,** perché il «ricevuto» evita che un cue si perda.
+- **Anticipare l'avviso,** per esempio «attenzione, tra un minuto parte il video» e poi «via», così la tecnica ha il tempo di prepararsi.
 
 ## Come si distingue dal produttore e dal coordinatore di sala
 
@@ -72,32 +76,32 @@ Negli eventi piccoli queste funzioni si sommano, e lo stage manager può essere 
 
 ## Quali capacità si chiedono
 
-- **Calma sotto pressione.** Lo spettacolo non si ferma, e i cambiamenti si risolvono in pochi secondi.
+- **Calma sotto pressione,** perché durante lo spettacolo i cambiamenti si risolvono in pochi secondi.
 - **Organizzazione e lettura della scaletta,** con la capacità di rifarla sul momento se qualcosa si sposta.
-- **Conoscenza di base della tecnica:** non serve saper usare un mixer, ma sì capire cosa servono ad audio, luci e video per ogni cambio.
-- **Rapporto con relatori e artisti.** Bisogna dire a qualcuno che il suo tempo è finito o che deve aspettare, senza creare un conflitto.
+- **Conoscenza di base della tecnica.** Non serve saper usare un mixer, ma bisogna capire di cosa hanno bisogno audio, luci e video per ogni cambio.
+- **Rapporto con relatori e artisti,** a cui a volte bisogna dire che il loro tempo è finito o che devono aspettare.
 - **Lingue,** se l'evento ospita relatori o artisti stranieri.
 
 ## Come si diventa stage manager
 
-Quasi mai si entra direttamente: ci si arriva dopo aver visto molti spettacoli da vicino. Le strade più comuni:
+Di solito ci si arriva dopo aver lavorato a molti spettacoli da vicino. Le strade più comuni sono queste:
 
 1. **Da assistente di produzione.** Si impara a preparare cronoprogrammi, a trattare con i fornitori e a capire come si decide un programma. Il passo naturale è chiedere di stare di lato al palco.
 2. **Da runner di palco o assistente dello stage manager.** Accompagni i relatori, vai a cercare gli artisti, aggiorni la scaletta. Su quel ruolo c'è la guida su [cosa fa un runner negli eventi](/it/blog/cosa-fa-un-runner-negli-eventi).
-3. **Dalla tecnica.** Chi viene da stagehand, backline, audio o luci conosce già il palco e il linguaggio dei cue. Gli manca il rapporto con gli artisti e lo sguardo della produzione, ma parte avvantaggiato.
+3. **Dalla tecnica.** Chi viene da stagehand, backline, audio o luci conosce già il palco e il linguaggio dei cue. Deve ancora imparare il rapporto con gli artisti e il lavoro di produzione, ma conosce già il palco.
 
-In tutti i casi, quello che ti avvicina al ruolo è chiedere di stare alle prove, guardare come lavora lo stage manager di ogni evento e offrirti per i compiti di palco. In [i lavori negli eventi più richiesti](/it/blog/lavori-negli-eventi-piu-richiesti) trovi i ruoli d'ingresso di quelle tre famiglie, e in [da staff a coordinatore negli eventi](/it/blog/da-staff-a-coordinatore-eventi) l'altro grande salto di carriera.
+In tutti i casi aiuta chiedere di stare alle prove, guardare come lavora lo stage manager di ogni evento e offrirti per i compiti di palco. In [i lavori negli eventi più richiesti](/it/blog/lavori-negli-eventi-piu-richiesti) trovi i ruoli d'ingresso di quelle tre famiglie, e in [da staff a coordinatore negli eventi](/it/blog/da-staff-a-coordinatore-eventi) l'altro grande salto di carriera.
 
-## Come preparare il profilo perché ti chiamino
+## Come preparare il profilo
 
-Chi cerca uno stage manager non cerca chiunque: cerca qualcuno che è già stato su un palco. Il tuo profilo deve mostrarlo.
+Chi pubblica una ricerca per stage manager di solito sceglie qualcuno che ha già lavorato su un palco, quindi il tuo profilo deve mostrarlo.
 
-- **Segna Stage manager e anche i ruoli che fai già** (assistente di produzione, stagehand, backline). Così ti chiamano per quelli mentre accumuli esperienza nell'altro.
-- **Descrivi l'esperienza in modo concreto:** che tipo di evento (congresso, spettacolo, gala), che dimensione e cosa facevi tu. «Ho assistito lo stage manager in un congresso di due giorni con venti relatori» dice molto più di «esperienza in produzione».
+- **Segna Stage manager e anche i ruoli che fai già** (assistente di produzione, stagehand, backline). Così puoi candidarti anche a quelli mentre accumuli esperienza nell'altro.
+- **Descrivi l'esperienza in modo concreto:** che tipo di evento (congresso, spettacolo, gala), che dimensione e cosa facevi tu. «Ho assistito lo stage manager in un congresso di due giorni con venti relatori» spiega molto di più di «esperienza in produzione».
 - **Inserisci il link al tuo portfolio o a LinkedIn,** e se hai scalette che hai preparato (senza dati del cliente), mostrale.
-- **Indica bene zona e disponibilità,** che sono i filtri con cui ti trovano.
+- **Indica bene zona e disponibilità,** perché le ricerche si pubblicano per zona.
 
-La guida completa, campo per campo, è in [il profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi). E se vuoi essere convocato più spesso, guarda [come farsi chiamare spesso per gli eventi](/it/blog/farsi-chiamare-spesso-per-eventi).
+La guida completa, campo per campo, è in [il profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi). E se vuoi lavorare più spesso, guarda [come farsi chiamare spesso per gli eventi](/it/blog/farsi-chiamare-spesso-per-eventi).
 
 ## Fonti
 
