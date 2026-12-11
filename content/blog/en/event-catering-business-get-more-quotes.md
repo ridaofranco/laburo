@@ -11,22 +11,26 @@ order: 9
 lang: en
 faqs:
   - q: "What should a caterer show to get quote requests?"
-    a: "The service styles you offer (cocktail, banquet, coffee break, others), a sample menu for each, what the service includes and your minimum number of guests. With that, an organiser knows in two minutes whether you're right for them. Whatever isn't written down they'll ask anyway, and some won't even ask."
+    a: "The service styles you offer (cocktail, banquet, coffee break, others), a sample menu for each, what the service includes and your minimum number of guests. With that, an organiser can tell in two minutes whether you're right for them. Anything missing they'll have to ask about, and some will move on to another caterer instead."
   - q: "Is it worth publishing a sample menu if every event is different?"
-    a: "Yes, because it's the fastest way to show your style and your scale. Make clear it's a reference and that menus are tailored. Whoever is hiring isn't looking for the final menu on your listing: they want to know whether you cook what they have in mind for their event."
+    a: "Yes, because it's the fastest way to show your style and your scale. Make clear it's a reference and that menus are tailored. Whoever is hiring wants to know whether you cook what they have in mind for their event; the final menu comes later."
   - q: "What should a caterer say about what's included?"
-    a: "Whether crockery, linen, waiters, cooks, a dishwasher, kitchen equipment and drinks are included, or whether any of that is extra or provided by the venue. It's the difference that causes most confusion when comparing quotes: two prices per head may not be quoting the same thing."
+    a: "Whether crockery, linen, waiters, cooks, a dishwasher, kitchen equipment and drinks are included, or whether any of that is extra or provided by the venue. This causes most of the confusion when comparing quotes, because two prices per head may cover different things."
   - q: "Do catering staff need a food handler card?"
     a: "In Argentina, according to article 21 of the Argentine Food Code, anyone who is or may be in contact with food where it is produced, portioned, stored, transported or sold needs one. It is issued by the health authority and is valid throughout the country; ANMAT has the details. In other countries the name and requirements depend on your country or city."
   - q: "How do I list my catering business on LABURO?"
     a: "LABURO operates in Argentina and its app is only in Spanish. Suppliers register for free, add one service per style under the Catering category (or Bars and drinks, or Food trucks) and mark the provinces where they work in each one, with an optional starting price. If your business is in Argentina, write to us on WhatsApp and we will tell you how to get listed."
 ---
 
-A caterer competes on one very specific question: "How much is it per head?". The problem is that the question can't be answered without knowing the style, the numbers, what's included and the venue. This guide is about making your listing and your replies settle that from the start, so the people who ask you for a price are the ones you suit, and you close more of those who write to you. It doesn't give market prices: everyone knows their own.
+## How does a catering business get more event quote requests?
+
+List each service style separately (cocktail, banquet, coffee break) with a sample menu, say exactly what the price includes, state your minimum numbers and notice, and mark the provinces where you work. Most requests start with "how much per head?", and a caterer whose listing already answers style, numbers and inclusions gets requests from the right clients and closes more of them.
+
+This guide is for catering companies in Argentina. It doesn't give market prices; it covers how to present your service and how to answer each request.
 
 ## Your service styles, one by one
 
-Whoever organises an event thinks about the style first and the menu second. If your listing only says "event catering", they don't know whether you do what they're looking for. Split it up:
+Whoever organises an event usually thinks about the style first and the menu second. If your listing only says "event catering", they can't tell whether you do what they're looking for, so split it up:
 
 - **Cocktail.** Canapés passed around, food stations, guests standing. Say how many rounds or bites per person your base offer has and how long the service lasts.
 - **Banquet or table service.** Starter, main and dessert, with guests seated. Say how many courses and whether it's plated or served from platters at the table.
@@ -41,13 +45,13 @@ A sample menu for each style is the best showcase of your style and scale. It do
 
 What can't be missing:
 
-- **Special options.** Vegetarian, vegan, gluten free, other restrictions. Say which ones you do and whether they're cooked separately. If you can't guarantee something, say so: it's better to lose a booking than to have a problem with a guest.
+- **Special options.** Vegetarian, vegan, gluten free, other restrictions. Say which ones you do and whether they're cooked separately. If you can't guarantee something, say so, even if it costs you the booking, because a guest with an allergy can't take that risk.
 - **Children's menus**, if you offer them (birthday parties, weddings with families).
 - **Drinks:** whether they're included, extra or handled with a bar partner.
 
 ## What's included (and what isn't)
 
-This is the part that most confuses people comparing quotes. Two prices per head may be quoting different things. For each style, write down:
+This is the part that most confuses people comparing quotes, because two prices per head may cover different things. For each style, write down:
 
 - **Crockery and linen:** do you provide it, does the venue, or is it hired separately?
 - **Staff:** are waiters, cooks, a dishwasher or a service manager included? How many per number of guests in your base offer?
@@ -56,7 +60,7 @@ This is the part that most confuses people comparing quotes. Two prices per head
 - **Setup and cleaning** of your area.
 - **Transport**, and where you set off from.
 
-If you don't provide waiters, say so clearly: the client will have to find them separately, and if they know beforehand, they can organise it. If you do, explain how more are added when the event grows. Whoever builds that team can read [event waiter jobs](/en/blog/event-waiter-jobs) to see the role from the inside.
+If you don't provide waiters, say so clearly, so the client knows early that they have to book them separately. If you do, explain how more are added when the event grows. Whoever builds that team can read [event waiter jobs](/en/blog/event-waiter-jobs) to see the role from the inside.
 
 ## Minimum numbers and notice
 
@@ -71,17 +75,17 @@ Write it once, paste it into every reply and put it in the service details.
 
 In Argentina, according to **article 21 of the Argentine Food Code** and ANMAT (the national food and drug agency), anyone who is or may be in contact with food where it is produced, portioned, stored, transported or sold must have a food handler card. It is issued by the health authority of each jurisdiction and is **valid throughout the country**. Elsewhere, the name and requirements depend on your country or city.
 
-If your team's cards are up to date, say so on your listing: it's a question many companies ask before hiring. Everything about how to get it is in [food handler certificate for event work](/en/blog/food-handler-certificate-for-event-work).
+If your team's cards are up to date, say so on your listing, since many companies ask about it before hiring. Everything about how to get it is in [food handler certificate for event work](/en/blog/food-handler-certificate-for-event-work).
 
 ## How to show up on LABURO
 
 People searching the LABURO supplier directory filter by **category** (Catering), by **province** or by **keyword**. To show up:
 
 - **One service per style**, with the right category.
-- **The provinces marked in each service**, which is what the filter looks at (not your company's province).
+- **The provinces marked in each service**, which is what the filter looks at (your company's own province doesn't count).
 - **Your client's words** in the title or details: "coffee break", "cocktail", "finger food", "gluten free", "barbecue".
-- **A starting price, with a clear unit**, per head in most cases. It's optional and only a guide, and the listing makes clear that you send the real quote. It filters in your favour.
-- **Your Instagram and your website**, because the supplier listing has no photo gallery: that's where your dishes are seen.
+- **A starting price, with a clear unit**, per head in most cases. It's optional and only a guide, and the listing makes clear that you send the real quote. It means the people who write already know your range.
+- **Your Instagram and your website**, because the supplier listing has no photo gallery and that's where people see your dishes.
 
 The rest is in [the supplier profile that gets you quote requests](/en/blog/event-supplier-profile-get-quote-requests).
 
