@@ -15,42 +15,44 @@ faqs:
   - q: "How does clocking in and out work at an event?"
     a: "At events where it's enabled, you open your staff panel on your phone and record your arrival when you get there and your departure when you finish. For it to register you need to give the browser location permission: without location the clock-in can't be completed. If you're far from the venue you can still clock in, but the distance is recorded. Your hours are saved and you can see them later in your history, with the clocked hours for each event."
   - q: "What time do I have to arrive to work at an event?"
-    a: "At the call time stated in your offer, which is almost never the time the event opens: people are called earlier precisely so everything is ready when the audience arrives. Arriving at the call time, not a few minutes later, is what counts most towards being called again."
+    a: "At the call time stated in your offer, which is usually earlier than the time the event opens, so everything is ready when the audience arrives. Arriving on time counts a lot towards being called again."
   - q: "When do I get paid for my first event job?"
-    a: "In LABURO, payment is coordinated with SOMOS DER within 10 business days of the work being done. The amount was already written in the offer you accepted, so it isn't decided or adjusted after the event."
+    a: "In LABURO, payment is coordinated with SOMOS DER within 10 business days of the work being done. The amount was already written in the offer you accepted and isn't changed after the event."
 ---
 
-You've accepted your first offer. Now comes the part nobody tells you about: what the day is like, what time you really arrive, what to bring and how your hours get recorded.
+## What should you expect on your first day working at an event?
 
-This guide covers exactly that, in chronological order.
+You arrive at the call time in your offer, which is earlier than the event opens, with your ID, a charged phone and whatever the conditions field asks for, and at events where it's enabled you clock in and out from your phone. Expect long hours on your feet, ask early who your point of contact is, and on LABURO you're paid within 10 business days of the job.
+
+Below is the day in order: rereading the offer, the reminder, arrival, clocking in, the first questions to ask and payment.
 
 ## Before: reread the offer
 
 The offer you accepted already has almost everything you need to know: **the role, the event, when, where, the pay and the conditions**.
 
-That last field, conditions, is the one most often skipped and the one that prevents most problems. It's where the producer spells out what's particular to that event: clothing, whether you need to bring something, any detail that doesn't fit in the other fields. Read it the night before, not on the bus.
+People often skip the conditions field, and it's the one that prevents most problems. It's where the producer spells out what's particular to that event: clothing, whether you need to bring something, any detail that doesn't fit in the other fields. Read it the night before.
 
-If something isn't clear, ask beforehand. Asking the day before is normal; asking at the door, with the event starting, is too late for everyone.
+If something isn't clear, ask the day before, because at the door with the event starting it's too late to sort out.
 
-## The reminder: your safety net
+## The reminder
 
 The day before or on the day of the event you get a **reminder of your shift** by email, with the role, the event and the hours.
 
 That email says something important: if something has happened and you won't make it, let us know right away on WhatsApp.
 
-Take it seriously, because it's the difference between a problem and a disaster. **A warning hours ahead can be covered.** The same absence discovered with the doors open leaves an empty position and ruins someone else's event. Nobody will punish you for letting them know; what does keep you out of future calls is disappearing.
+Take it seriously. **If you warn them hours ahead, they can usually cover your place**, while an absence discovered with the doors open leaves a position empty. Nobody will hold it against you for letting them know; disappearing is what keeps people out of future calls.
 
-## Hours: call time is not opening time
+## Hours and call time
 
-The time in your offer is the **call time**, and it almost never matches the time the event opens. People are called earlier on purpose: for the briefing, for setup, so everything is running when the audience arrives.
+The time in your offer is the **call time**, which is usually earlier than the time the event opens. People are called earlier on purpose: for the briefing, for setup, so everything is running when the audience arrives.
 
 Three things worth being clear about on your first event:
 
-- **Arrive on time, not a few minutes later.** At events there's no margin: if the doors open at 8 p.m., someone has to be there at 8 p.m.
+- **Arrive on time.** If the doors open at 8 p.m., the team has to be in place before then.
 - **Shifts can be long** and in most roles you're on your feet the whole time.
 - **Setup and teardown exist.** If your role is setup or teardown, your work happens before the audience arrives or after it leaves, often in the early hours.
 
-And a practical tip that isn't LABURO's, it's the trade's: **sort out how you'll get home before you go.** A teardown that ends at 5 a.m. in an area with no transport is a problem if you only think about it at 5 a.m. More on that in [getting home after a late-night event](/en/blog/getting-home-after-a-late-night-event).
+Anyone who has worked events will tell you to **sort out how you'll get home before you go**, because a teardown that ends at 5 a.m. in an area with no transport is hard to solve at 5 a.m. More on that in [getting home after a late-night event](/en/blog/getting-home-after-a-late-night-event).
 
 ## What to bring
 
@@ -66,7 +68,7 @@ The full list is in [what to bring when working an event](/en/blog/what-to-bring
 
 In your staff panel you'll see your **next confirmed event**, your schedule of upcoming events and a **directions** link that opens the location on the map. You log in to the panel with your email and password, or with Google; if it's your first time or you don't remember it, you request a link by email to create it.
 
-If it's a place you don't know, look it up the night before. Event venues often have several entrances, and the staff entrance isn't the public one.
+If it's a place you don't know, look it up the night before. Event venues often have several entrances, and staff usually use a different one from the public.
 
 ## Clocking in and out
 
@@ -81,35 +83,29 @@ Two things worth knowing:
 - **Clock out.** It's as important as clocking in: it's what defines how many hours you worked.
 - **Your history stays visible.** Your panel builds up the jobs you've done, with clocked hours and total earnings.
 
-That record is what backs up your pay. If there's ever a difference, it's raised with the data in front of everyone instead of arguing from memory.
+Your pay is based on that record, and if there's ever a difference, both sides look at the same data.
 
 ## During: the three first-day questions
 
 As soon as you arrive, get these three answered and the day becomes much easier:
 
 1. **Who is my point of contact?** Who you ask and who you tell if something happens.
-2. **What exactly is my position?** Where you stand and what you do. "Support staff" isn't a role: ask them to define it.
+2. **What exactly is my position?** Where you stand and what you do. If they only say "support staff", ask them to be specific.
 3. **How do breaks and meals work?** When and with whom you swap.
 
-And a general rule for a first event: if you don't know something, ask early. At an event, a mistake corrected at 7 p.m. doesn't exist; the same mistake at 11 p.m., with the bar full, does.
+If you don't know something, ask early: a mistake corrected at 7 p.m. goes unnoticed, while the same mistake at 11 p.m. with the bar full causes trouble.
 
 ## After: when you get paid
 
-The direct question, with the direct answer:
-
-> **Payment is coordinated with SOMOS DER within 10 business days of the work being done.**
-
-The amount was already written in the offer you accepted, before you said yes. It isn't decided after the event or adjusted along the way.
+**Payment is coordinated with SOMOS DER within 10 business days of the work being done.** The amount was already written in the offer you accepted, and it isn't changed after the event.
 
 ## What gets you a second event
 
 Accepting an offer means **you're confirmed for that event**. It isn't a permanent job and there's no guaranteed number of events.
 
-But what you do control is everything that gets you called again, and it's simpler than it seems: **arrive on time, do your job well, clock in and out, and let people know as soon as you know you can't make it.**
+What gets you called again is within your control: **arrive on time, do your job well, clock in and out, and let people know as soon as you know you can't make it.** Many of the problems producers face come from people who don't turn up, so being reliable counts for a lot.
 
-In a trade where most problems come from people who don't turn up, being reliable is the best card you have.
-
-All of this happens at any serious production company. We write it from [SOMOS DER](https://somosder.com), which produces events and hires temporary staff every week, so it's what you'll find on the other side when your day comes.
+We write this from [SOMOS DER](https://somosder.com), which produces events and hires temporary staff every week.
 
 If you're starting from zero, also read [event jobs with no experience](/en/blog/event-jobs-with-no-experience).
 

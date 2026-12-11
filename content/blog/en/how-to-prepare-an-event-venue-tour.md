@@ -11,7 +11,7 @@ order: 21
 lang: en
 faqs:
   - q: "When is the right time to offer a venue tour?"
-    a: "When you already know the date is free and the venue works for that number of people in that layout. If you offer the tour before checking that, you both waste time. Suggest two or three specific times instead of \"whenever you like\"."
+    a: "When you already know the date is free and the venue works for that number of people in that layout. Otherwise you both waste an afternoon. Suggest two or three specific times."
   - q: "What should I have ready during an event venue tour?"
     a: "The floor plan or measurements, capacity for each layout (seated, cocktail, theatre), a written list of what the hire includes and what it doesn't, and the booking terms: deposit, deadlines and cancellation. If you have it printed or in a file ready to send, the person takes it away and compares it at home."
   - q: "In what order should a venue be shown on a tour?"
