@@ -22,7 +22,9 @@ faqs:
     a: "Sí, pero solo por los casos objetivos del artículo 11: actitudes violentas, evidente consumo o embriaguez que moleste o ponga en peligro a otros, armas o pirotecnia, símbolos racistas o xenófobos, conductas que dificulten el espectáculo, capacidad colmada, horario de cierre cumplido y menores de 18 cuando la ley lo exige. Nunca de forma discriminatoria o arbitraria."
 ---
 
-Si trabajás en la puerta de un evento, o si sos quien arma el equipo de accesos, hay una ley nacional que habla de vos: la **Ley 26.370**, reglamentada por el **Decreto 1824/2009**. Esta nota resume qué dicen las dos, sin agregar nada que no esté en el texto oficial.
+## ¿Qué le pide la Ley 26.370 al personal de puerta?
+
+La **Ley 26.370**, reglamentada por el **Decreto 1824/2009**, pide que quien hace control de admisión y permanencia en un evento sea mayor de 18, tenga dos años de residencia, secundario completo, certificado de antecedentes, aptitud psicológica, el curso habilitante y trabaje en relación de dependencia, con un carnet que se renueva cada año. También fija un controlador cada 80 personas presentes al mismo tiempo. Abajo va el resumen de las dos normas, sacado del texto oficial, para quien trabaja en la puerta y para quien arma el equipo de accesos.
 
 > **Aclaración:** esto es información general para orientarte. No es asesoramiento legal. Antes de habilitar personal o abrir un lugar, consultá la norma vigente en tu jurisdicción y, si hace falta, a un profesional.
 
@@ -99,7 +101,7 @@ Para los papeles generales, mirá [la documentación para contratar personal eve
 
 Tené el carnet vigente encima, la credencial visible en el pecho y aplicá las mismas reglas a todo el mundo.
 
-Si querés que te llamen para eventos, [sumate a LABURO](/sumate): es gratis.
+Si querés trabajar en eventos, [sumate a LABURO](/sumate): es gratis, cargás tu perfil y te postulás a las búsquedas que publican las productoras.
 
 ## Fuentes
 
