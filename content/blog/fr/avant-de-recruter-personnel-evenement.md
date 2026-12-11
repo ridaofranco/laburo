@@ -20,43 +20,47 @@ faqs:
     a: "Le prévoir avant : garder une marge sur l'effectif minimum, une courte liste de remplaçants par poste et une heure de convocation antérieure à celle du besoin réel, pour que le trou soit détecté à temps. Une absence signalée deux heures avant se remplace ; la même absence découverte portes ouvertes, non."
 ---
 
-Recruter du personnel ponctuel tourne presque toujours mal pour la même raison : on confirme des gens qui ne sont pas vraiment confirmés. Voici les six points à vérifier avant, et ce qui se passe en pratique quand on ne les vérifie pas.
+## Que vérifier avant de recruter du personnel pour un événement ?
+
+Vérifiez que le profil montre une expérience réelle, que la confirmation est écrite avec le poste, l'horaire, le lieu et la rémunération, que le trajet de la personne est possible, que le poste est bien défini, que vous avez prévu les absences et que vous saurez enregistrer qui était là. Quand le recrutement tourne mal, c'est presque toujours parce qu'on a compté comme confirmées des personnes qui ne l'étaient pas.
+
+Voici ces six points un par un, avec ce qui se passe en pratique quand on ne les vérifie pas.
 
 ## 1. Que le profil soit vérifiable
 
-Un nom et un téléphone sur un tableur ne sont pas un profil. Avant de confirmer quelqu'un, vous devriez pouvoir voir **ce qu'il a fait avant** : à quels postes il a travaillé, sur quel type d'événements, et son CV. Pas pour exiger un CV de multinationale d'un runner, mais pour savoir si la personne a déjà tenu un bar un samedi soir ou si c'est sa première fois.
+Un nom et un téléphone sur un tableur ne suffisent pas. Avant de confirmer quelqu'un, vous devriez pouvoir voir **ce qu'il a fait avant** : à quels postes il a travaillé, sur quel type d'événements, et son CV. Il ne s'agit pas d'exiger un CV détaillé d'un runner, mais de savoir si la personne a déjà tenu un bar un samedi soir ou si c'est sa première fois.
 
-**Ce qui tourne mal si vous ne le vérifiez pas :** vous confirmez par poste et découvrez le jour de l'événement que « barman » correspondait à deux vacations dans un petit bar. Ce n'est pas un problème de la personne, c'est une attente mal posée. Avec le profil sous les yeux, vous la placez là où elle est efficace.
+**Ce qui tourne mal si vous ne le vérifiez pas :** vous confirmez par poste et découvrez le jour de l'événement que « barman » correspondait à deux vacations dans un petit bar. Le problème vient de l'attente mal posée plus que de la personne, et avec le profil sous les yeux vous l'auriez placée à un poste où elle est efficace.
 
 ## 2. Que la confirmation soit écrite, avec les conditions
 
-Un « ok » dans un groupe WhatsApp n'est pas une confirmation. Une confirmation comporte, au minimum : **quel poste, quels jours, à quel horaire, où, combien c'est payé et quand**. Et une acceptation explicite de la personne.
+Un « ok » dans un groupe WhatsApp ne suffit pas. Une confirmation comporte, au minimum : **quel poste, quels jours, à quel horaire, où, combien c'est payé et quand**. Et une acceptation explicite de la personne.
 
-**Ce qui tourne mal si vous ne le vérifiez pas :** le jour de l'événement surgissent les discussions que personne ne veut avoir à la porte. « J'avais compris que je commençais à 20 h. » « On m'avait dit un autre montant. » Il n'y a pas de mauvaise foi : il y a vingt conversations différentes et aucune écrite dans le même format.
+**Ce qui tourne mal si vous ne le vérifiez pas :** le jour de l'événement surgissent les discussions que personne ne veut avoir à la porte. Quelqu'un avait compris qu'il commençait à 20 h, un autre se souvient d'un autre montant. Personne n'est de mauvaise foi, mais il y a eu vingt conversations différentes et aucune n'a été écrite dans le même format.
 
-Sur LABURO, chaque personne reçoit une offre avec la rémunération, les dates et les horaires, **l'accepte en un clic et est confirmée pour cet événement**. Et le producteur voit le vrai statut de chaque offre : envoyée, vue, acceptée, refusée ou expirée.
+Sur LABURO, vous publiez la recherche, les personnes du vivier postulent et vous choisissez. Chaque personne retenue reçoit une offre avec la rémunération, les dates et les horaires, **l'accepte en un clic et est confirmée pour cet événement**. Et le producteur voit le vrai statut de chaque offre : envoyée, vue, acceptée, refusée ou expirée.
 
 ## 3. La zone et le trajet réel
 
-Il ne suffit pas que la personne dise qu'elle peut. Regardez **d'où elle part et à quelle heure elle finit**. Un démontage qui se termine à 5 heures du matin dans une zone sans transports, ce n'est pas la même chose pour quelqu'un qui habite à dix rues et pour quelqu'un qui traverse toute la banlieue.
+En plus de demander à la personne si elle peut venir, regardez **d'où elle part et à quelle heure elle finit**. Un démontage qui se termine à 5 heures du matin dans une zone sans transports, ce n'est pas la même chose pour quelqu'un qui habite à dix rues et pour quelqu'un qui traverse toute la banlieue.
 
 **Ce qui tourne mal si vous ne le vérifiez pas :** ceux qui habitent loin partent avant la fin, ou ne confirment pas le retour. Le démontage manque de bras justement quand plus personne ne répond au téléphone.
 
 ## 4. Que le poste soit vraiment défini
 
-« Personnel de soutien » n'est pas un poste. Chaque personne doit savoir **ce qu'elle fait, à qui elle rend compte et où elle se tient**. La différence entre un barman et un commis de bar, entre un hôte d'accréditation et un opérateur de scan, est réelle et décide si le bar avance ou coince.
+« Personnel de soutien » ne dit pas ce que la personne doit faire. Chaque personne doit savoir **ce qu'elle fait, à qui elle rend compte et où elle se tient**. La différence entre un barman et un commis de bar, entre un hôte d'accréditation et un opérateur de scan, compte beaucoup quand le bar est plein.
 
-**Ce qui tourne mal si vous ne le vérifiez pas :** quinze personnes arrivent et toutes posent la même question. Le producteur passe la première heure de l'événement à coordonner le personnel au lieu de produire.
+**Ce qui tourne mal si vous ne le vérifiez pas :** quinze personnes arrivent et toutes posent la même question. Le producteur passe alors la première heure de l'événement à expliquer les postes au lieu de s'occuper de la production.
 
 ## 5. Ce qui se passe si quelqu'un ne vient pas
 
-Quelqu'un ne viendra pas. C'est une donnée, pas un accident. Ce qui distingue une opération sérieuse, c'est que c'est déjà prévu :
+Sur presque tous les événements, quelqu'un manque à l'appel, donc il vaut mieux l'avoir prévu :
 
 - **Une marge sur l'effectif minimum**, surtout sur les postes critiques (porte, caisse, bar).
 - **Une courte liste de remplaçants par poste**, avec des gens qui savent qu'on peut les appeler.
 - **Une convocation antérieure à l'heure du besoin réel**, pour que le trou soit détecté à temps.
 
-Une absence signalée deux heures avant se remplace. La même absence découverte portes ouvertes, non.
+Une absence signalée deux heures avant laisse le temps de trouver quelqu'un ; découverte portes ouvertes, elle vous laisse un poste vide.
 
 ## 6. Comment on enregistre qui était là
 
@@ -68,9 +72,9 @@ Sur LABURO, la présence s'enregistre par un pointage d'arrivée et de départ l
 
 ## Le problème de fond : le tableur et la chaîne WhatsApp
 
-Les six points ci-dessus échouent pour la même raison. L'information sur le personnel est éparpillée : un tableur déjà périmé, un groupe où l'on a confirmé des gens, des conversations individuelles où l'on a convenu de conditions différentes, et un e-mail avec la liste de la semaine dernière.
+Les six points ci-dessus échouent souvent pour la même raison. L'information sur le personnel est éparpillée : un tableur déjà périmé, un groupe où l'on a confirmé des gens, des conversations individuelles où l'on a convenu de conditions différentes, et un e-mail avec la liste de la semaine dernière.
 
-Personne ne ment. Simplement, **il n'y a pas une seule version de la vérité**, et le jour de l'événement cela se transforme en incertitude : vous ne savez pas combien de personnes vont arriver avant qu'elles arrivent.
+Personne ne ment, mais **il n'y a pas de liste unique et à jour**, et le jour de l'événement vous ne savez pas combien de personnes vont arriver avant qu'elles arrivent.
 
 ## Avant de confirmer, vérifiez ceci
 
@@ -81,7 +85,7 @@ Personne ne ment. Simplement, **il n'y a pas une seule version de la vérité**,
 - Ai-je des remplaçants identifiés pour les postes critiques ?
 - Comment vais-je enregistrer qui était là et combien de temps ?
 
-Ce filtre est celui qu'applique [SOMOS DER](https://somosder.com/fr/) avant de confirmer quelqu'un. Il vaut aussi si vous recrutez par vous-même : ce qui change le résultat, ce n'est pas le CV, ce sont des références vérifiables et une confirmation écrite.
+Ce filtre est celui qu'applique [SOMOS DER](https://somosder.com/fr/) avant de confirmer quelqu'un. Il vaut aussi si vous recrutez par vous-même, et ce qui pèse le plus, ce sont des références vérifiables et une confirmation écrite.
 
 ## Vous organisez un événement en Argentine ?
 
