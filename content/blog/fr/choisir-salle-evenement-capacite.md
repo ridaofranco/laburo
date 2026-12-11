@@ -22,7 +22,9 @@ faqs:
     a: "Non. Chaque salle vous envoie le prix et la disponibilité par e-mail, après avoir lu votre demande, car ils dépendent de la date et du nombre de personnes. Sur la fiche, vous voyez la capacité, la zone, les usages de la salle et ses équipements."
 ---
 
-« Est-ce qu'on tient ? » est la première question quand on cherche une salle, et on y répond presque toujours mal. On regarde un chiffre sur une fiche, on le compare à la liste des invités, et c'est réglé. Le problème, c'est que ce chiffre ne dit ni pour quel format il vaut, ni combien de place reste pour tout ce qui n'est pas des personnes : le bar, la scène, le buffet du traiteur, la régie son.
+## Comment choisir une salle selon sa capacité ?
+
+Demandez à la salle combien de personnes tiennent dans votre format (debout, banquet ou auditorium) avec votre aménagement, en tenant compte de la scène, des bars, du traiteur et de la régie, et vérifiez que ce chiffre entre dans la capacité autorisée du lieu. Le chiffre d'une fiche, comparé à la liste des invités, ne suffit pas, parce qu'il ne dit pas pour quel format il vaut.
 
 Ce guide avance par étapes : comment penser la capacité selon le format, quoi demander à la salle avant de réserver, et comment chercher par nombre de personnes sur LABURO.
 
@@ -34,7 +36,7 @@ Un même espace accueille un nombre très différent de personnes selon l'aména
 - **Banquet (tables rondes ou impériales).** Tables et chaises prennent beaucoup de place, et il faut en plus laisser des allées pour le service. On y fait tenir nettement moins de monde que debout.
 - **Auditorium (rangées face à une scène).** Pour les conférences, congrès ou présentations. On y tient plus qu'en banquet, mais il faut retirer la scène, les écrans et les allées.
 
-C'est pourquoi « on tient à 300 » ne suffit pas. La bonne question est : **combien de personnes tiennent dans mon format, avec mon aménagement ?** Une bonne salle vous répond pour chaque format, et a souvent des plans ou des photos de chaque configuration.
+C'est pourquoi « on tient à 300 » ne suffit pas, et il vaut mieux demander : **combien de personnes tiennent dans mon format, avec mon aménagement ?** Une bonne salle vous répond pour chaque format, et a souvent des plans ou des photos de chaque configuration.
 
 Nous ne vous donnerons pas de formule de mètres carrés par personne : cela dépend du format, du mobilier, de ce qu'occupent la scène et les bars, et de ce que ce lieu est autorisé à accueillir. Le chiffre qui compte est celui que donne la salle, et l'autorisation d'exploitation fait foi.
 
@@ -54,8 +56,8 @@ Avec cette liste, la salle peut vous dire si votre événement tient vraiment. S
 
 Ces questions évitent les mauvaises surprises les plus fréquentes :
 
-1. **Quelle est la capacité autorisée ?** Et pour quel format. C'est une donnée du lieu, pas une estimation, et votre nombre de personnes doit y entrer.
-2. **Puis-je venir avec un traiteur et des prestataires extérieurs ?** Certaines salles ne travaillent qu'avec les leurs ou facturent un supplément si vous venez avec les vôtres. Cela change tout le budget.
+1. **Quelle est la capacité autorisée ?** Et pour quel format. C'est une donnée officielle du lieu et votre nombre de personnes doit y entrer.
+2. **Puis-je venir avec un traiteur et des prestataires extérieurs ?** Certaines salles ne travaillent qu'avec les leurs ou facturent un supplément si vous venez avec les vôtres. Cela peut changer beaucoup le budget.
 3. **À quelle heure peut-on installer et jusqu'à quand faut-il démonter ?** Si la salle a un autre événement avant ou après, le montage se réduit. Et un montage court se paie avec plus de monde qui travaille en même temps.
 4. **Y a-t-il un parking ? Où se font le chargement et le déchargement ?** Pour les invités, et surtout pour les prestataires qui arrivent avec du matériel.
 5. **Le lieu est-il accessible ?** Entrée sans marche ou avec rampe, ascenseur s'il est en étage, et toilettes adaptées.
@@ -73,9 +75,9 @@ Un tableau rapide pour classer les réponses quand vous comparez plusieurs salle
 | Accessibilité | | | |
 | Ce qui est inclus | | | |
 
-## Plus grand n'est pas toujours mieux
+## La taille de la salle
 
-La tentation est de réserver une salle plus grande « au cas où ». Mais un lieu trop grand paraît vide, coûte plus cher et vous oblige à dépenser en décoration pour le remplir. L'idée est que votre nombre de personnes tienne confortablement dans votre format, avec la place pour ce qui va à l'intérieur, pas qu'il reste une demi-salle vide.
+On est souvent tenté de réserver une salle plus grande « au cas où », mais un lieu trop grand paraît vide, coûte plus cher et oblige à dépenser en décoration pour le remplir. Cherchez une salle où votre nombre de personnes tient confortablement dans votre format, avec la place pour ce qui va à l'intérieur.
 
 Pensez aussi aux invités : à quelle distance se trouve le lieu de chez la plupart d'entre eux, et comment ils rentrent à l'heure où l'événement se termine.
 

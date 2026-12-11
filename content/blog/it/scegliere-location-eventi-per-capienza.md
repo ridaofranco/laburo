@@ -22,7 +22,9 @@ faqs:
     a: "No. Prezzo e disponibilità te li manda ogni sala per email, dopo aver letto la tua richiesta, perché dipendono dalla data e da quanti siete. Nella scheda vedi la capienza, la zona, per cosa si affitta e quali servizi ha."
 ---
 
-«Ci stiamo?» è la prima domanda quando si cerca una location, e quasi sempre la risposta è sbagliata. Si guarda un numero su una scheda, lo si confronta con la lista degli invitati, e fine. Il problema è che quel numero non dice per quale formato vale, né quanto spazio resta per tutto ciò che non sono persone: il bar, il palco, il tavolo del catering, la postazione audio.
+## Come scegliere una location in base alla capienza?
+
+Chiedi alla location quante persone ci stanno nel tuo formato (in piedi, banchetto o platea) con il tuo allestimento, contando palco, bar, catering e postazione audio, e verifica che quel numero rientri nella capienza autorizzata del luogo. Il numero di una scheda confrontato con la lista degli invitati non basta, perché non dice per quale formato vale.
 
 Questa guida va per parti: come ragionare sulla capienza in base al formato, cosa chiedere alla location prima di prenotare e come cercare per numero di persone su LABURO.
 
@@ -34,7 +36,7 @@ Lo stesso spazio accoglie un numero di persone molto diverso a seconda di come l
 - **Banchetto (tavoli rotondi o imperiali).** Tavoli e sedie occupano molto, e in più bisogna lasciare corridoi per il servizio. Ci sta molta meno gente che in piedi.
 - **Platea (file rivolte verso un palco).** Per conferenze, congressi o presentazioni. Ci sta più gente che a banchetto, ma bisogna togliere palco, schermi e corridoi.
 
-Per questo non basta «ci stanno 300». La domanda giusta è: **quanti ci stanno nel mio formato, con il mio allestimento?** Una buona location te lo dice per ogni formato, e spesso ha piantine o foto di ogni allestimento.
+Per questo non basta «ci stanno 300», e conviene chiedere: **quanti ci stanno nel mio formato, con il mio allestimento?** Una buona location te lo dice per ogni formato, e spesso ha piantine o foto di ogni allestimento.
 
 Non ti daremo una formula di metri quadrati a persona: dipende dal formato, dagli arredi, da quanto occupano palco e bar, e da ciò per cui quel luogo è autorizzato. Il numero che vale è quello che ti dà la location, e l'autorizzazione è quella che comanda.
 
@@ -54,8 +56,8 @@ Con questa lista la location può dirti se il tuo evento ci sta davvero. Senza, 
 
 Queste domande evitano le sorprese più comuni:
 
-1. **Qual è la capienza autorizzata?** E per quale formato. È un dato del luogo, non una stima, e il tuo numero di persone deve starci dentro.
-2. **Posso entrare con catering e fornitori esterni?** Alcune location lavorano solo con i propri o fanno pagare un supplemento se porti i tuoi. Cambia tutto il budget.
+1. **Qual è la capienza autorizzata?** E per quale formato. È un dato ufficiale del luogo e il tuo numero di persone deve starci dentro.
+2. **Posso entrare con catering e fornitori esterni?** Alcune location lavorano solo con i propri o fanno pagare un supplemento se porti i tuoi. Può cambiare molto il budget.
 3. **In che orario si può allestire e fino a quando bisogna smontare?** Se la location ha un altro evento prima o dopo, l'allestimento si riduce. E un allestimento breve si paga con più persone che lavorano contemporaneamente.
 4. **C'è un parcheggio? Dove si carica e scarica?** Per gli invitati, e soprattutto per i fornitori che arrivano con le attrezzature.
 5. **È accessibile?** Ingresso senza gradini o con rampa, ascensore se è ai piani alti, e bagni adattati.
@@ -73,9 +75,9 @@ Una tabella veloce per ordinare le risposte quando ne confronti diverse:
 | Accessibilità | | | |
 | Cosa include | | | |
 
-## Più grande non è sempre meglio
+## La dimensione della location
 
-La tentazione è prenotare una location più grande «per sicurezza». Ma un luogo che ti sta grande sembra vuoto, costa di più e ti obbliga a spendere in allestimento per riempirlo. L'idea è che il tuo numero di persone stia comodo nel tuo formato, con lo spazio per quello che va dentro, non che avanzi mezza sala.
+Si è spesso tentati di prenotare una location più grande «per sicurezza», ma un luogo troppo grande sembra vuoto, costa di più e obbliga a spendere in allestimento per riempirlo. Cerca una location dove il tuo numero di persone stia comodo nel tuo formato, con lo spazio per quello che va dentro.
 
 E pensa anche alla gente che verrà: a che distanza si trova da dove vive la maggior parte e come tornano a casa all'ora in cui finisce l'evento.
 
