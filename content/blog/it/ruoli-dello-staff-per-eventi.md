@@ -20,15 +20,19 @@ faqs:
     a: "La maggior parte delle agenzie lavora con un piccolo nucleo stabile di coordinamento e aggiunge personale temporaneo per evento, perché la domanda di un evento è un picco: servono molte persone per poche ore. Quello che fa funzionare il modello non è trovare persone in fretta, è avere chi richiamare: profili che conosci già, con esperienza verificabile e conferma scritta."
 ---
 
-"Mi serve staff per un evento" è una frase che nessuno può preventivare. Prima bisogna rispondere a tre domande: **quali ruoli**, **quante persone per ruolo** e **in quale fascia oraria**. Questa guida è l'ordine in cui conviene ragionare.
+## Quali ruoli servono nello staff di un evento?
 
-## Parti dal percorso, non dalla lista
+Dipende da cosa succede sul posto: di solito servono accoglienza e accrediti, bar e ristorazione, produzione e montaggio, tecnica, pulizie e a volte salute, sicurezza e trasporti. Per capire quali ti riguardano, percorri l'evento dall'inizio alla fine e annota ogni punto in cui deve esserci una persona, poi conta quante persone servono per ruolo e in quale fascia oraria.
 
-L'errore più comune è partire da un modello di ruoli. Funziona il contrario: **percorri mentalmente l'evento** dall'inizio alla fine e annota dove deve esserci una persona.
+Questa guida segue quell'ordine: prima i ruoli, poi il numero di persone, poi i momenti dell'evento.
+
+## Parti dal percorso dell'ospite
+
+Molti partono da un modello di ruoli già fatto. Conviene invece **percorrere mentalmente l'evento** dall'inizio alla fine e annotare dove deve esserci una persona.
 
 L'ospite arriva. Chi convalida il suo ingresso? Entra. Chi gli dice dove andare? Lascia il cappotto. Chi lo prende? Va al bar. Chi lo serve, chi incassa, chi rifornisce? Va in bagno. Chi lo tiene pulito? Se ne va. Chi chiude?
 
-Da quel percorso esce la tua lista reale, e compaiono sempre due o tre ruoli che il modello non aveva.
+Da quel percorso esce la tua lista, e spesso compaiono due o tre ruoli che un modello non avrebbe previsto.
 
 ## Le famiglie di ruoli
 
@@ -56,43 +60,43 @@ Queste sono le categorie con cui lavoriamo su LABURO. Non tutte valgono per ogni
 
 **Altri profili.** Traduttore o interprete, coordinatore dei volontari, social media live, speaker.
 
-## Quanti: si conta per punti e per turni, non per invitati
+## Quante persone per ruolo
 
-Non esiste un rapporto universale tipo "una persona ogni X invitati". Esiste invece un calcolo che non sbaglia:
+Non esiste un rapporto universale tipo "una persona ogni X invitati". Si conta invece per punti di servizio e per turni:
 
 1. **Conta i punti di servizio.** Ogni luogo fisico da presidiare contemporaneamente: ogni porta, ogni bar, ogni cassa, ogni bagno, ogni accesso a un settore.
 2. **Conta quante persone servono a ogni punto** per funzionare senza code.
 3. **Moltiplica per i turni.** Se l'evento dura più di un turno umano ragionevole, quelle persone si moltiplicano. Nessuno rende alla nona ora come alla seconda.
 4. **Aggiungi i cambi** per pasti e pause. Se non li conti, escono dalla stessa squadra e restano postazioni vuote proprio nel picco.
-5. **Aggiungi un margine per le assenze.** Qualcuno non si presenterà. Succede sempre.
+5. **Aggiungi un margine per le assenze.** In quasi tutti gli eventi qualcuno manca.
 
 Il calcolo dettagliato, con quello dell'ingresso, è in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 
-## Ragiona per momenti, non come un blocco
+## Ragiona per momenti
 
-Lo staff di un evento non è un numero: sono curve diverse che si sovrappongono.
+Lo staff di un evento cambia secondo il momento della giornata, e i momenti si sovrappongono.
 
 - **Allestimento.** Carico e scarico, montaggio, tecnica, magazzino. Di solito il giorno prima o all'alba.
 - **Pre-apertura e apertura porte.** Il picco degli ingressi: accredito, scansione, sicurezza, guardaroba, reception.
 - **Durante.** Bar, ristorazione, accoglienza, pulizie, salute, regia tecnica.
 - **Chiusura e smontaggio.** Smontaggio, carico, pulizia finale.
 
-Ogni momento ha il suo organico e i suoi orari di convocazione. Una squadra ben organizzata non ha tutti sul posto dalla mattina.
+Ogni momento ha il suo organico e i suoi orari di convocazione, così non hai tutti sul posto dalla mattina.
 
-## I quattro che mancano sempre
+## I ruoli che si dimenticano più spesso
 
 - **Lo smontaggio.** Si mette a budget l'allestimento e si dimentica l'uscita, che per di più cade di notte, quando ci sono meno persone disponibili e tutto costa di più.
-- **I cambi.** Pasti e pause esistono. Se non sono nel numero, li assorbe la squadra.
-- **Qualcuno che coordini lo staff temporaneo.** Con quindici persone che non si conoscono serve un riferimento chiaro il giorno dell'evento. Senza, tutte le domande finiscono al produttore.
+- **I cambi.** Se nessuno dà il cambio durante pasti e pause, li assorbe la squadra e restano postazioni vuote.
+- **Qualcuno che coordini lo staff temporaneo.** Con quindici persone che non si conoscono serve un riferimento chiaro il giorno dell'evento. Altrimenti tutte le domande finiscono al produttore.
 - **Le pulizie durante l'evento**, non solo dopo.
 
-## Ingaggiare per evento non è "trovare persone in fretta"
+## Ingaggiare per evento
 
-La domanda di staff di un evento è un picco: servono molte persone per poche ore, e poi no. Per questo quasi tutte le agenzie lavorano con un piccolo nucleo stabile di coordinamento e aggiungono personale temporaneo per evento.
+La domanda di staff di un evento è un picco: servono molte persone per poche ore, e poi no. Per questo la maggior parte delle agenzie lavorano con un piccolo nucleo stabile di coordinamento e aggiungono personale temporaneo per evento.
 
-Quello che fa funzionare il modello non è la velocità. È **avere chi richiamare**: profili che conosci già, con esperienza verificabile, e una conferma scritta che ogni persona ci sarà. È esattamente il problema che risolve LABURO.
+Il modello funziona quando hai **persone da richiamare**: profili che conosci già, con esperienza verificabile, e una conferma scritta che ogni persona ci sarà. Su LABURO pubblichi una ricerca per ogni ruolo, le persone del pool si candidano e scegli tu chi ingaggiare.
 
-Questa ripartizione dei ruoli non viene da un manuale. È il modo in cui [SOMOS DER](https://somosder.com/it/), la casa di produzione che ha creato LABURO e lo usa per i propri eventi, costruisce le sue squadre. La famiglia ingressi e accredito, quella che più spesso resta corta, la gestiamo con [PASE](https://pase.somosder.ar).
+Questa ripartizione dei ruoli è quella con cui [SOMOS DER](https://somosder.com/it/), la casa di produzione che ha creato LABURO e lo usa per i propri eventi, costruisce le sue squadre. Per ingressi e accrediti usiamo [PASE](https://pase.somosder.ar), il nostro software di accredito.
 
 ## Organizzi un evento in Argentina?
 

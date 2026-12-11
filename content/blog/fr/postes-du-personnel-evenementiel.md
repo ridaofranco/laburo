@@ -20,15 +20,19 @@ faqs:
     a: "La plupart des agences travaillent avec un petit noyau stable de coordination et ajoutent des extras par événement, car la demande d'un événement est un pic : il faut beaucoup de monde pendant quelques heures. Ce qui fait marcher ce modèle, ce n'est pas de trouver du monde vite, c'est d'avoir des gens à rappeler : des profils que vous connaissez, avec une expérience vérifiable et une confirmation écrite."
 ---
 
-« J'ai besoin de personnel pour un événement » est une phrase qu'on ne peut pas chiffrer. Il faut d'abord répondre à trois questions : **quels postes**, **combien de personnes par poste** et **sur quel créneau**. Ce guide suit l'ordre dans lequel il vaut mieux y réfléchir.
+## Quels postes faut-il pour le personnel d'un événement ?
 
-## Partez du parcours, pas de la liste
+Cela dépend de ce qui se passe sur place : il faut en général de l'accueil et de l'accréditation, du bar et de la restauration, de la production et du montage, de la technique, du nettoyage et parfois de la santé, de la sécurité et du transport. Pour savoir lesquels vous concernent, parcourez l'événement du début à la fin et notez chaque endroit où une personne doit se trouver, puis comptez combien de personnes il faut par poste et sur quel créneau.
 
-L'erreur la plus courante est de partir d'un modèle de postes. Ce qui fonctionne, c'est l'inverse : **parcourez mentalement l'événement** du début à la fin et notez chaque endroit où une personne doit se trouver.
+Ce guide suit cet ordre : d'abord les postes, ensuite le nombre de personnes, puis les moments de l'événement.
+
+## Partez du parcours de l'invité
+
+Beaucoup partent d'un modèle de postes tout fait. Il vaut mieux **parcourir mentalement l'événement** du début à la fin et noter chaque endroit où une personne doit se trouver.
 
 L'invité arrive. Qui valide son entrée ? Il entre. Qui lui indique où aller ? Il dépose son manteau. Qui le prend ? Il va au bar. Qui le sert, qui encaisse, qui réassortit ? Il va aux toilettes. Qui les entretient ? Il repart. Qui ferme ?
 
-C'est de ce parcours que sort votre vraie liste, et il apparaît toujours deux ou trois postes que le modèle n'avait pas.
+C'est de ce parcours que sort votre liste, et il y apparaît souvent deux ou trois postes qu'un modèle n'aurait pas prévus.
 
 ## Les familles de postes
 
@@ -56,43 +60,43 @@ Voici les catégories avec lesquelles nous travaillons chez LABURO. Toutes ne s'
 
 **Autres profils.** Traducteur ou interprète, coordinateur de bénévoles, community manager en direct, speaker.
 
-## Combien : on compte par points et par rotations, pas par invités
+## Combien de personnes par poste
 
-Il n'existe pas de ratio universel du type « une personne pour X invités ». Ce qui existe, c'est un calcul qui ne trompe pas :
+Il n'existe pas de ratio universel du type « une personne pour X invités ». On compte plutôt par points de service et par rotations :
 
 1. **Comptez les points de service.** Chaque endroit physique à tenir en même temps : chaque porte, chaque bar, chaque caisse, chaque sanitaire, chaque accès à une zone.
 2. **Comptez combien de personnes chaque point demande** pour fonctionner sans file d'attente.
 3. **Multipliez par les rotations.** Si l'événement dure plus qu'une vacation raisonnable, ces personnes se multiplient. Personne n'a le même rendement à la neuvième heure qu'à la deuxième.
 4. **Ajoutez les relèves** pour les repas et les pauses. Sinon, elles sortent de la même équipe et des postes restent vides au moment du pic.
-5. **Ajoutez une marge pour les absences.** Quelqu'un ne viendra pas. Ça arrive toujours.
+5. **Ajoutez une marge pour les absences.** Sur presque tous les événements, quelqu'un manque à l'appel.
 
 Le calcul détaillé, avec celui de l'entrée, se trouve dans [combien de personnel pour un événement](/fr/blog/combien-de-personnel-pour-un-evenement).
 
-## Pensez en moments, pas en bloc
+## Pensez l'événement par moments
 
-Le personnel d'un événement n'est pas un chiffre : ce sont des courbes différentes qui se chevauchent.
+Le personnel d'un événement change selon le moment de la journée, et ces moments se chevauchent.
 
 - **Montage.** Chargement, installation, technique, magasin. Souvent la veille ou très tôt.
 - **Avant l'ouverture et ouverture des portes.** Le pic des accès : accréditation, scan, sécurité, vestiaire, réception.
 - **Pendant.** Bars, restauration, accueil, nettoyage, santé, régie technique.
 - **Fermeture et démontage.** Démontage, chargement, nettoyage final.
 
-Chaque moment a son effectif et ses heures de convocation. Une équipe bien montée n'a pas tout le monde sur place dès le matin.
+Chaque moment a son effectif et ses heures de convocation, ce qui évite d'avoir tout le monde sur place dès le matin.
 
-## Les quatre qui manquent toujours
+## Les postes qu'on oublie le plus souvent
 
 - **Le démontage.** On budgète le montage et on oublie la sortie, qui tombe en plus la nuit, quand il y a moins de monde disponible et que tout coûte plus cher.
-- **Les relèves.** Les repas et les pauses existent. S'ils ne sont pas dans le chiffre, c'est l'équipe qui les absorbe.
-- **Quelqu'un pour coordonner les extras.** Avec quinze personnes qui ne se connaissent pas, il faut un référent clair le jour J. Sans lui, toutes les questions finissent chez le producteur.
+- **Les relèves.** S'il n'y a personne pour relayer pendant les repas et les pauses, c'est l'équipe qui les absorbe et des postes restent vides.
+- **Quelqu'un pour coordonner les extras.** Avec quinze personnes qui ne se connaissent pas, il faut un référent clair le jour J. Sinon, toutes les questions finissent chez le producteur.
 - **Le nettoyage pendant l'événement**, pas seulement après.
 
-## Recruter par événement, ce n'est pas « trouver du monde vite »
+## Recruter par événement
 
-La demande de personnel d'un événement est un pic : il faut beaucoup de monde pendant quelques heures, puis plus du tout. C'est pour cela que presque toutes les agences travaillent avec un petit noyau stable de coordination et ajoutent des extras par événement.
+La demande de personnel d'un événement est un pic : il faut beaucoup de monde pendant quelques heures, puis plus du tout. C'est pour cela que la plupart des agences travaillent avec un petit noyau stable de coordination et ajoutent des extras par événement.
 
-Ce qui fait marcher ce modèle, ce n'est pas la vitesse. C'est **avoir des gens à rappeler** : des profils que vous connaissez déjà, avec une expérience vérifiable, et une confirmation écrite que chaque personne sera là. C'est exactement le problème que résout LABURO.
+Ce modèle fonctionne quand vous avez **des gens à rappeler** : des profils que vous connaissez déjà, avec une expérience vérifiable, et une confirmation écrite que chaque personne sera là. Sur LABURO, vous publiez une recherche par poste, les personnes du vivier postulent et vous choisissez qui engager.
 
-Cette répartition des postes ne sort pas d'un manuel. C'est la façon dont [SOMOS DER](https://somosder.com/fr/), l'agence qui a créé LABURO et l'utilise pour ses propres événements, monte ses équipes. La famille accueil et accréditation, celle qui manque le plus souvent de monde, nous la gérons avec [PASE](https://pase.somosder.ar).
+Cette répartition des postes est celle avec laquelle [SOMOS DER](https://somosder.com/fr/), l'agence qui a créé LABURO et l'utilise pour ses propres événements, monte ses équipes. Pour l'accueil et l'accréditation, nous utilisons [PASE](https://pase.somosder.ar), notre logiciel d'accréditation.
 
 ## Vous organisez un événement en Argentine ?
 
