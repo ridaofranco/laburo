@@ -22,7 +22,11 @@ faqs:
     a: "Vous créez gratuitement votre compte producteur ou entreprise et enregistrez le stand avec les postes (par exemple hôtesse, animateur commercial, réceptionniste ou montage et démontage). Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit une offre avec la rémunération, les horaires et les conditions, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
-Un stand sur un salon est un petit événement à l'intérieur d'un grand. Vous avez peu d'espace, de longues heures d'ouverture, un public qui passe en marchant et quelques secondes pour qu'il s'arrête. L'équipe que vous placez à l'intérieur décide si ces secondes deviennent une conversation, un contact ou rien du tout. Ce guide s'adresse aux marques et agences qui exposent : quels postes prévoir, comment calculer le nombre de personnes et comment tenir l'équipe quand le salon dure plusieurs jours.
+## Quel personnel faut-il pour un stand sur un salon ?
+
+Un stand a besoin en général d'une personne à l'accueil, d'une personne pour la démonstration du produit, de quelqu'un qui recueille les contacts quand il y a beaucoup de passage, d'une coordination et d'une équipe de montage et de démontage. Le nombre de personnes se calcule d'après l'horaire du salon et les points à tenir en même temps, avec les relèves pour les pauses, et pas d'après les mètres carrés.
+
+Ce guide s'adresse aux marques, aux pays et aux agences qui exposent : les postes un par un, le calcul de l'effectif et l'organisation de l'équipe quand le salon dure plusieurs jours.
 
 ## Les postes d'un stand
 
@@ -38,21 +42,21 @@ Si le salon reçoit un public étranger, ajoutez un traducteur ou interprète ou
 
 ## Comment calculer l'effectif
 
-L'erreur la plus fréquente est de penser « nous sommes un petit stand, deux personnes suffisent ». Le calcul ne vient pas des mètres carrés : il vient de l'horaire et des points d'accueil.
+On pense souvent qu'un petit stand se tient à deux. Le calcul se fait plutôt à partir de l'horaire et des points d'accueil que des mètres carrés.
 
 1. **Comptez les points qui doivent être tenus en même temps.** Comptoir, démonstration, collecte. Si le stand a deux façades ouvertes sur l'allée, il vous faut peut-être un accueil sur les deux.
-2. **Regardez l'horaire réel du salon.** Pas celui d'ouverture au public : l'horaire pendant lequel votre équipe doit être sur place, qui commence avant et finit après.
+2. **Regardez l'horaire réel du salon,** c'est-à-dire celui pendant lequel votre équipe doit être sur place, qui commence avant l'ouverture au public et finit après.
 3. **Découpez cet horaire en vacations** selon ce que supporte chaque poste.
-4. **Ajoutez les relèves.** Chaque pause laisse un point vide si personne ne le couvre. Les relèves font partie de l'effectif, ce n'est pas un extra.
+4. **Ajoutez les relèves.** Chaque pause laisse un point vide si personne ne le couvre. Les relèves se comptent dans l'effectif dès le départ.
 5. **Séparez le montage et le démontage** comme des blocs propres, avec leurs propres personnes et leur propre horaire.
 
 Le calcul complet, étape par étape, est dans [combien de personnel pour un événement](/fr/blog/combien-de-personnel-pour-un-evenement).
 
 ## Rotation et pauses sur un salon de plusieurs jours
 
-Un salon de trois ou quatre jours n'est pas une longue journée répétée. Le premier jour, il y a du stress et des ajustements, ceux du milieu peuvent être plus calmes et le dernier amène souvent plus de public avec une équipe plus fatiguée.
+Sur un salon de trois ou quatre jours, chaque journée est différente. Le premier jour, il y a du stress et des ajustements, ceux du milieu peuvent être plus calmes et le dernier amène souvent plus de public avec une équipe plus fatiguée.
 
-- **Construisez le planning par poste, pas par personne.** D'abord les points et leurs créneaux, ensuite les noms.
+- **Construisez le planning par poste.** D'abord les points et leurs créneaux, ensuite les noms.
 - **Faites chevaucher les relèves.** Celui qui arrive est là quelques minutes avant que l'autre parte en pause, pour que le stand ne reste jamais vide juste au moment où un visiteur s'approche.
 - **Écrivez les horaires dans l'offre,** avec l'heure de convocation et l'heure de sortie estimée, pour chaque jour.
 - **Gardez les mêmes personnes d'un jour à l'autre** quand vous le pouvez. Celui qui connaît déjà le produit et le stand est plus efficace le deuxième jour qu'un nouveau.
@@ -78,15 +82,15 @@ Chaque salon a son règlement pour les exposants, et mieux vaut ne pas supposer 
 
 ## Erreurs fréquentes
 
-- **Dimensionner par mètres et non par horaire.** Deux personnes peuvent tenir un petit stand, mais pas toute la journée sans relève.
+- **Dimensionner d'après la surface du stand.** Deux personnes peuvent tenir un petit stand, mais pas toute la journée sans relève.
 - **Réunir démonstration et collecte sur la même personne sur un stand très fréquenté.** Pendant qu'elle explique, la file de ceux qui voulaient juste laisser leurs coordonnées s'en va.
 - **Ne pas accréditer l'équipe à temps.** Le nom non enregistré à temps peut rester à la porte.
 - **Oublier le démontage.** Le soir de la clôture, tout le monde veut partir, et le stand se démonte avec moins de monde que nécessaire.
-- **Envoyer des gens qui ne connaissent pas le produit.** Un brief à la porte ne remplace pas une formation préalable.
+- **Envoyer des gens qui ne connaissent pas le produit.** Il faut une formation avant le salon, un brief rapide à la porte ne suffit pas.
 
 ## Comment constituer l'équipe sur LABURO
 
-Sur LABURO, vous enregistrez le stand avec les postes et publiez la recherche : les personnes d'un vivier de plus de 1 200 fiches postulent et vous choisissez qui engager, et il vaut mieux vérifier que personne n'est déjà affecté à un événement qui se chevauche, ce qui compte quand le salon coïncide avec d'autres dates de saison. Chaque personne reçoit une offre avec la rémunération, les horaires et les conditions (convocation, tenue, tâches) et l'accepte en un clic depuis son téléphone.
+Sur LABURO, vous enregistrez le stand avec les postes et publiez la recherche : les personnes d'un vivier de plus de 1 200 fiches postulent et vous choisissez qui engager, et il vaut mieux vérifier que personne n'est déjà affecté à un événement qui se chevauche, ce qui compte quand le salon coïncide avec d'autres dates de saison. Chaque personne retenue reçoit une offre avec la rémunération, les horaires et les conditions (convocation, tenue, tâches) et l'accepte en un clic depuis son téléphone.
 
 ## Sources
 

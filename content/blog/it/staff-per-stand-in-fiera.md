@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis il tuo account come società di produzione o azienda e carichi lo stand con i ruoli (per esempio Azafata / Edecán, Promotor/a, Recepcionista o Montaje y desmontaje). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve un'offerta con compenso, orari e condizioni, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
-Uno stand in fiera è un piccolo evento dentro uno grande. Hai poco spazio, tante ore di porte aperte, un pubblico che passa camminando e pochi secondi per farlo fermare. La squadra che metti dentro è ciò che decide se quei secondi diventano una conversazione, un contatto o niente. Questa guida è per brand e agenzie che espongono: quali ruoli servono, come calcolare quante persone e come reggere la squadra quando la fiera dura più giorni.
+## Che staff serve per uno stand in fiera?
+
+Di solito uno stand ha bisogno di una persona all'accoglienza, una per la dimostrazione del prodotto, qualcuno che raccolga i contatti quando c'è molto passaggio, un coordinamento e una squadra di montaggio e smontaggio. Il numero di persone si calcola in base all'orario della fiera e ai punti da coprire nello stesso momento, con i cambi per le pause, e non in base ai metri quadrati.
+
+Questa guida è per brand, paesi e agenzie che espongono: i ruoli uno per uno, il calcolo dell'organico e come organizzare la squadra quando la fiera dura più giorni.
 
 ## I ruoli di uno stand
 
@@ -38,21 +42,21 @@ Se la fiera riceve pubblico dall'estero, aggiungi Traductor/a / intérprete o ch
 
 ## Come calcolare l'organico
 
-L'errore più comune è pensare «siamo uno stand piccolo, bastano due persone». Il conto non viene dai metri quadrati: viene dall'orario e dai punti di servizio.
+Si pensa spesso che uno stand piccolo si regga in due. Il conto si fa più sull'orario e sui punti di servizio che sui metri quadrati.
 
 1. **Conta i punti che devono essere coperti contemporaneamente.** Banco, demo, raccolta contatti. Se lo stand ha due lati aperti sul corridoio, potrebbe servirti l'accoglienza su entrambi.
-2. **Guarda l'orario reale della fiera.** Non quello di apertura al pubblico: l'orario in cui la tua squadra deve essere dentro, che inizia prima e finisce dopo.
+2. **Guarda l'orario reale della fiera,** cioè quello in cui la tua squadra deve essere dentro, che inizia prima dell'apertura al pubblico e finisce dopo.
 3. **Dividi quell'orario in turni** in base a quanto regge ogni ruolo.
-4. **Aggiungi i cambi.** Ogni pausa lascia un punto vuoto se nessuno lo copre. I cambi sono organico, non un extra.
+4. **Aggiungi i cambi.** Ogni pausa lascia un punto vuoto se nessuno lo copre. I cambi si contano nell'organico fin dall'inizio.
 5. **Separa montaggio e smontaggio** come blocchi a sé, con le loro persone e il loro orario.
 
 Il calcolo completo, passo per passo, è in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 
 ## Cambi e pause nelle fiere di più giorni
 
-Una fiera di tre o quattro giorni non è una giornata lunga ripetuta. Il primo giorno ci sono nervosismo e aggiustamenti, quelli centrali possono essere più tranquilli e l'ultimo di solito porta più pubblico con una squadra più stanca.
+In una fiera di tre o quattro giorni ogni giornata è diversa. Il primo giorno ci sono nervosismo e aggiustamenti, quelli centrali possono essere più tranquilli e l'ultimo di solito porta più pubblico con una squadra più stanca.
 
-- **Prepara la griglia per postazione, non per persona.** Prima i punti e le loro fasce, poi i nomi.
+- **Prepara la griglia per postazione.** Prima i punti e le loro fasce, poi i nomi.
 - **Sovrapponi i cambi.** Chi entra arriva qualche minuto prima che esca chi va in pausa, così lo stand non resta mai vuoto proprio quando si avvicina un visitatore.
 - **Scrivi gli orari nell'offerta,** con ora di convocazione e ora stimata di uscita, per ogni giorno.
 - **Ripeti le persone tra un giorno e l'altro** quando puoi. Chi conosce già il prodotto e lo stand rende di più il secondo giorno di qualcuno di nuovo.
@@ -78,15 +82,15 @@ Ogni fiera ha il suo regolamento per gli espositori, e non conviene dare per sco
 
 ## Errori comuni
 
-- **Dimensionare per metri e non per orario.** Due persone possono seguire uno stand piccolo, ma non per tutto il giorno senza cambio.
+- **Dimensionare in base alla superficie dello stand.** Due persone possono seguire uno stand piccolo, ma non per tutto il giorno senza cambio.
 - **Riunire demo e raccolta contatti nella stessa persona in uno stand affollato.** Mentre spiega, la coda di chi voleva solo lasciare i suoi dati se ne va.
 - **Non accreditare la squadra in tempo.** Il nome che non è stato caricato in tempo può restare fuori dalla porta.
 - **Dimenticare lo smontaggio.** La sera della chiusura tutti vogliono andarsene, e lo stand si smonta con meno gente del necessario.
-- **Mandare persone che non conoscono il prodotto.** Un brief sulla porta non sostituisce una formazione preventiva.
+- **Mandare persone che non conoscono il prodotto.** Serve una formazione prima della fiera, un brief veloce sulla porta non basta.
 
 ## Come si forma la squadra con LABURO
 
-Su LABURO carichi lo stand con i ruoli e pubblichi la ricerca: le persone di un pool di più di 1.200 profili si candidano e scegli tu chi ingaggiare, ed è meglio verificare che nessuno sia già assegnato a un evento sovrapposto, cosa che conta quando la fiera coincide con altre date di stagione. Ogni persona riceve un'offerta con compenso, orari e condizioni (convocazione, abbigliamento, mansioni) e la accetta con un clic dal telefono.
+Su LABURO carichi lo stand con i ruoli e pubblichi la ricerca: le persone di un pool di più di 1.200 profili si candidano e scegli tu chi ingaggiare, ed è meglio verificare che nessuno sia già assegnato a un evento sovrapposto, cosa che conta quando la fiera coincide con altre date di stagione. Ogni persona scelta riceve un'offerta con compenso, orari e condizioni (convocazione, abbigliamento, mansioni) e la accetta con un clic dal telefono.
 
 ## Fonti
 
