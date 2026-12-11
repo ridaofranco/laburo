@@ -24,7 +24,7 @@ import { Faq } from "../../blog/faq";
 const URL = `${BLOG_ORIGIN}/en/event-staffing-argentina`;
 const URL_ES = `${BLOG_ORIGIN}/para/personal-para-eventos`;
 const TITULO = "Event staffing in Argentina";
-const META_TITULO = "Event Staffing in Argentina: Buenos Aires and Beyond | LABURO";
+const META_TITULO = "Event Staffing in Argentina: Buenos Aires and More | LABURO";
 const DESCRIPCION =
   "Event staffing in Argentina for trade fairs, conferences and brand activations: hostesses, promo staff, registration, bar and setup crews in Buenos Aires and other cities.";
 const WA = "Hi! I need event staffing in Argentina. Event: ___ City: ___ Dates: ___ Roles and headcount: ___";
@@ -32,11 +32,11 @@ const WA = "Hi! I need event staffing in Argentina. Event: ___ City: ___ Dates: 
 const FAQS = [
   {
     q: "How does event staffing in Argentina work with LABURO?",
-    a: "LABURO is the event staffing platform of SOMOS DER, an event production company based in Buenos Aires. The app is only in Spanish, so if you are organising from abroad you write to us on WhatsApp or by email with the city, the dates and the headcount by role. The LABURO team publishes the positions to the pool in that area, each person receives an offer with pay, hours and conditions, and accepts it from their phone.",
+    a: "LABURO is the event staffing platform of SOMOS DER, an event production company based in Buenos Aires. The app is only in Spanish, so if you are organising from abroad you write to us on WhatsApp or by email with the city, the dates and the headcount by role. We load that search in the app for you, the people in the pool who live in that area apply, and you choose who to hire. Each person you choose receives an offer with pay, hours and conditions and accepts it from their phone.",
   },
   {
     q: "Can I get English-speaking staff for a trade fair or conference in Buenos Aires?",
-    a: "Yes, you ask for it in the role. Hostesses, receptionists and registration staff who work conferences with international guests often speak English, and sometimes Portuguese. What we ask for is being able to give a clear direction and answer a question, not perfect English. For simultaneous interpreting you need professional interpreters, which is a separate profile.",
+    a: "Yes, you ask for it in the role. Hostesses, receptionists and registration staff who work conferences with international guests often speak English, and sometimes Portuguese. What matters is that they can give clear directions and answer a question; their English doesn't need to be perfect. For simultaneous interpreting you need professional interpreters, which is a separate profile.",
   },
   {
     q: "In which cities of Argentina is there event staff?",
@@ -106,7 +106,7 @@ export default function EventStaffingArgentina() {
       name: TITULO,
       description: DESCRIPCION,
       inLanguage: "en",
-      dateModified: "2026-11-27",
+      dateModified: "2026-12-11",
       isPartOf: { "@type": "WebSite", "@id": `${BLOG_ORIGIN}/#website`, url: BLOG_ORIGIN, name: "LABURO" },
       publisher: organizacion,
     },
@@ -170,8 +170,8 @@ export default function EventStaffingArgentina() {
           <div className="max-w-[760px] py-16 md:py-24">
             <h2 className={h2}>Event staffing roles we cover</h2>
             <p className={p}>
-              Staff is booked by role, not as &ldquo;staff&rdquo; in general. These are the roles in the LABURO
-              catalogue, grouped by the type of event that usually asks for them:
+              Staff is booked role by role. These are the roles in the LABURO catalogue, grouped by the type of
+              event that usually asks for them:
             </p>
             <div className="mt-8 border border-[#1a1a1a]">
               {ROLES.map(([tipo, roles, guia, href], i) => (
@@ -189,8 +189,8 @@ export default function EventStaffingArgentina() {
             <p className={p}>
               If your stand or your conference has international visitors, ask for languages in the role. People
               who work reception, registration and booths at international events in Buenos Aires often speak
-              English, and sometimes Portuguese. We ask for clear directions and good judgement, not perfect
-              English. Simultaneous interpreting is a different profile: see{" "}
+              English, and sometimes Portuguese. What matters is that they can give clear directions and answer a question; their English doesn&rsquo;t
+              need to be perfect. Simultaneous interpreting is a different profile: see{" "}
               <Link href="/en/blog/conference-interpreters-and-translators" className={a}>
                 interpreters and translators for a conference
               </Link>
@@ -202,14 +202,14 @@ export default function EventStaffingArgentina() {
               There are more than 1,200 profiles of people who work at events across the country, most of them in
               Buenos Aires (more than 170 in the City and more than 300 in the Province). Outside the metro area,
               the largest pools are in Posadas and Bariloche, followed by Catamarca, Bahía Blanca, Rosario and
-              Formosa. Figures from October 2026. Where the pool is small, we tell you before you plan around it.
+              Formosa. Figures from October 2026. If the pool in your city is small, we tell you so before you plan around it.
             </p>
 
             <h2 className={h2}>How to book event staff from abroad</h2>
             <ol className="list-decimal pl-6 mt-6 space-y-3 text-[17px] leading-[1.75] text-[#c8c8c8]">
               <li>Send the city, the venue if you have it, the dates and the headcount for each role.</li>
               <li>Add what each role needs: languages, dress code, hours, meals and how and when people get paid.</li>
-              <li>We publish each position to the people in that area and you see who applies.</li>
+              <li>We publish the search for you in the app, people from the pool in that area apply, and you see each profile.</li>
               <li>Each person you choose gets the offer with pay and hours and accepts it from their phone.</li>
             </ol>
             <p className={p}>
@@ -273,11 +273,11 @@ export default function EventStaffingArgentina() {
           <div className={`${WRAP} py-20 md:py-28`}>
             <span className="label-tech text-[11px] tracking-[0.3em] text-[#0047ff] block">LABURO · by SOMOS DER</span>
             <h2 className="font-[family-name:var(--font-syne)] font-bold uppercase tracking-tighter text-[clamp(32px,6vw,72px)] leading-none mt-4">
-              Your team in Argentina.
+              Staff for your event in Argentina
             </h2>
             <p className="text-[16px] md:text-[18px] leading-[1.7] text-[#8a8a8a] max-w-[560px] mt-8">
-              Send the city, the dates and the roles. We reply in English within one business day (Buenos
-              Aires time).
+              Send us the city, the dates and the roles you need, and we&rsquo;ll answer in English during
+              business hours in Buenos Aires, Monday to Friday.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-10">
               <a href={waLink(WA)} target="_blank" rel="noopener" className={BOTON} data-cta="wa-event-staffing-bottom">
