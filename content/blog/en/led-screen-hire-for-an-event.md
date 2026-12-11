@@ -22,11 +22,15 @@ faqs:
     a: "LABURO operates in Argentina and the platform is in Spanish. You load the event with the Video/LED technician role, the area and the hours, and post the search: people from the pool, which has more than 1,200 applicants, apply and you choose who to hire; each person you choose accepts the offer from their phone. Screen suppliers are listed in the services directory. Write to us on WhatsApp to find out how to get started."
 ---
 
-The screen is what the whole audience looks at at the same time. If it looks washed out in the sun, if the video stutters or if the speaker's presentation doesn't appear when they walk on stage, everyone sees the mistake. This guide is for production companies, businesses and organisers adding screens to a concert, a conference, a launch or a festival: when LED makes sense, what details to give the supplier, how it's rigged, where the power comes from and who operates it.
+## What do you need to hire an LED screen for an event?
+
+Give the supplier the venue, whether it's indoors or outdoors, the time and light, how far away the audience is, where the screen goes and what will be shown, so they can propose the size, resolution and rigging. You also need dedicated power for the screen, content made at its final resolution and someone at video control if the content changes during the event.
+
+This guide is for production companies, businesses and organisers adding screens to a concert, a conference, a launch or a festival. It covers when LED is better than a projector, what details to give the supplier, structure and anchoring, power, content and format, and who operates the screen.
 
 ## LED or projector
 
-Both work, for different things:
+Each one suits different conditions:
 
 | Situation | Usually best |
 |---|---|
@@ -40,10 +44,10 @@ An LED screen emits its own light and is built in modules, so it adapts to sizes
 
 ## What details to give the supplier
 
-Without these, the quote is guesswork:
+The supplier needs these details to quote properly:
 
-- **Indoors or outdoors.** And if outdoors, whether there's a roof or the screen is exposed.
-- **Time and light.** An evening event isn't the same as one at midday with the sun in front.
+- **Indoors or outdoors**, and if outdoors, whether there's a roof or the screen is exposed.
+- **Time and light.** An event at midday with the sun in front of the screen needs much more brightness than an evening event.
 - **Size of the venue.** Dimensions of the space and available height.
 - **Audience distance.** How far away the front row is and how far the back row is. This determines the right resolution (what the supplier calls pixel pitch): the closer people watch, the finer it has to be.
 - **Where the screen goes.** Flown from a structure, on a tower, standing on the floor, at the sides of the stage.
@@ -54,10 +58,10 @@ Ask for the quote to detail final size, resolution, rigging, power needed, techn
 
 ## Structure and anchoring
 
-An LED screen is heavy and catches the wind. So:
+An LED screen is heavy and catches the wind, so check these points:
 
 - **The supplier decides how it's mounted**: flown (with a structure and rigging points), on towers or on a ground-supported base.
-- **If it's flown from the venue**, the venue has to confirm how much weight its rigging points can take. Don't assume.
+- **If it's flown from the venue**, the venue has to confirm in writing how much weight its rigging points can take.
 - **Outdoors**, ask how it's ballasted or anchored and at what wind speed it has to be lowered or switched off.
 - **The area under and around it** stays clear during setup and teardown.
 
@@ -69,10 +73,10 @@ The screen needs stable, dedicated power. Ask the supplier for the **consumption
 
 ## Content and format
 
-The most common mistake is sending the content on the day and finding it doesn't fit:
+The most common mistake is sending the content on the day and finding it doesn't fit the screen. To avoid it:
 
 - **Ask the supplier for the final resolution and aspect ratio** of the assembled screen. A modular screen is rarely exactly 16:9.
-- **Design for that size.** Videos and graphics are made at the screen's resolution, not a TV's.
+- **Design for that size.** Videos and graphics are made at the screen's resolution, which is usually different from a TV's.
 - **File format**: ask which formats and codecs the video control plays.
 - **Speaker presentations**: collect them beforehand, in a single folder, with names and order.
 - **Content test**: run everything through the screen at rehearsal, in daylight if the event is in daylight.
@@ -80,7 +84,7 @@ The most common mistake is sending the content on the day and finding it doesn't
 
 ## Video operator and switcher
 
-If the content changes during the event, someone has to run it. The **video/LED technician** or **switcher operator** sits at control: plays the videos, switches between the presentation and the live camera, brings up graphics on time and follows the event's running order with coordination. The supplier's technician makes sure the screen works; the operator handles what's shown and when. Sometimes they're the same person, but at shows, conferences with many speakers or broadcast events, it's best to have two.
+If the content changes during the event, someone has to run it. The **video/LED technician** or **switcher operator** sits at control: plays the videos, switches between the presentation and the live camera, brings up graphics on time and follows the event's running order with coordination. The supplier's technician makes sure the screen works, and the operator handles what's shown and when. Sometimes one person does both, but at shows, conferences with many speakers or broadcast events it's better to have two.
 
 What that role involves in detail is in the guide on [event video, LED and switcher technicians](/en/blog/event-video-led-and-switcher-technician). If it's a show, read [concert and live show staffing](/en/blog/concert-and-live-show-staffing).
 
@@ -88,11 +92,11 @@ What that role involves in detail is in the guide on [event video, LED and switc
 
 - **Choosing a projector for an outdoor daytime event.**
 - **Asking for a size without giving the audience distance.**
-- **Not asking how much weight** the venue can take for flying.
-- **Plugging the screen** into a shared circuit.
-- **Content made in 16:9** for a screen that isn't.
-- **Nobody at control** when the speaker walks on.
+- **Not asking how much weight** the venue's rigging points can take.
+- **Plugging the screen into a shared circuit.**
+- **Making the content in 16:9** for a screen with a different aspect ratio.
+- **Leaving nobody at video control** when the speaker walks on.
 
-## Planning an event in Argentina?
+## Technical staff for an event in Argentina
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the technical roles you need [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20LED%20screen%20hire%20for%20an%20event%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the technical roles you need [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20LED%20screen%20hire%20for%20an%20event%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, including from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

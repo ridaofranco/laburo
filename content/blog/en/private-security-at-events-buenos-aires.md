@@ -22,18 +22,22 @@ faqs:
     a: "Yes. A February 2024 order from the Directorate General of Private Security says that providers hiring unarmed guards for large-scale events and nightclubs must first have them take the Private Guard Course specialising in Nightclubs and Large-Scale Events, run by the Higher Institute of Public Security (Instituto Superior de Seguridad Pública)."
 ---
 
-If you're putting on an event in Buenos Aires City (the Argentine capital, known locally as CABA) and you're adding security, putting someone at the door isn't enough. Private security is an activity regulated by the City, with licensed companies, registered staff and obligations for whoever hires them too. This guide summarises what the City's rules say, based on the official text, so you know what to ask for.
+## What do you need to hire private security for an event in Buenos Aires?
+
+In Buenos Aires City (the Argentine capital, known locally as CABA), private security has to be provided by a company licensed by the City government, with guards registered on its roll, under Book VI of Law 5688. Before hiring, you have to ask the company for the certificate proving its licence, and you must keep the contract in case the authority asks for it during an inspection.
+
+This guide summarises what the City's rules say, based on the official text: how private security differs from admission control, what the law requires of the company, the guard and you, how to check the licence and what to ask for in writing.
 
 **Note:** this is general information to help you find your way, not legal advice. For your specific case, check with the authority or a professional.
 
-## Private security is not the same as admission control
+## How private security differs from admission control
 
-At the door of an event, two things that are often confused tend to coexist:
+At the door of an event there are often two kinds of staff that people confuse:
 
 - **Private security:** surveillance, custody and protection of people and property. In the City it's provided by a company or person **licensed** by the City government, with **guards** registered on its roll.
 - **Admission and stay control:** the staff who decide who gets in and who stays at a show, regulated by Argentina's national Law 26,370 and its decree, with its own licence card. We explain it in [the guide to Law 26,370](/en/blog/argentina-law-26370-door-staff).
 
-And separately there's **access control and registration** (validating tickets, handing out wristbands or badges, directing people), which is neither of the two. Book VI itself says that Law 26,370 applies to anything it doesn't cover: the rules overlap, but they're not the same.
+And separately there's **access control and registration** (validating tickets, handing out wristbands or badges, directing people), which is neither of the two. Book VI itself says that Law 26,370 applies to anything it doesn't cover, so the two sets of rules overlap but remain separate.
 
 ## Which rules apply in the City
 
@@ -59,7 +63,7 @@ In addition, the company can't provide services in public spaces without express
 
 Each guard must be registered and meet requirements such as having completed secondary school, being of legal age, holding a certificate of physical and psychological fitness, having the qualifying technical training and having no convictions for intentional crimes. For large-scale events and nightclubs, a 2024 order requires providers to have them take a specialisation course at the Higher Institute of Public Security first.
 
-And the guard must **carry their badge**, show it when the authority asks and, in places open to the public, always wear it visibly. The badge shows at a minimum:
+The guard must also **carry their badge**, show it when the authority asks and, in places open to the public, always wear it visibly. The badge shows at a minimum:
 
 - the company name,
 - a photo,
@@ -71,7 +75,7 @@ The uniform must also visibly show their name and registration number.
 
 ### Of you, the one hiring
 
-This is what's most often overlooked: the law also places obligations on the **client**, meaning whoever hires. Before hiring, you must ask the company for a **certificate proving its licence**. And you must be able to show the **current contract** if the authority asks for it during an inspection.
+The law also places obligations on the **client**, meaning whoever hires, and this is often overlooked. Before hiring, you must ask the company for a **certificate proving its licence**. And you must be able to show the **current contract** if the authority asks for it during an inspection.
 
 ## How to check the company is licensed
 
@@ -92,14 +96,14 @@ Before closing the deal, ask by email or in the contract for:
 - **What the team does and doesn't do**: where each person stands, hours and who they answer to.
 - **The signed contract**, which you'll keep in case you're asked for it.
 
-In your request, separate security from access or registration. If the same person has to scan tickets and handle an incident, they'll do both badly.
+In your request, keep security separate from access or registration, because one person can't scan tickets and handle an incident at the same time.
 
 ## How it's covered on LABURO
 
-LABURO doesn't offer private security as its own staff: you hire security from a licensed provider. What you can do on LABURO:
+LABURO doesn't provide private security staff, so you hire security from a licensed provider. On LABURO you can:
 
 - **Find security suppliers** in the services directory, which has a Security category, and ask them for a quote directly. What you read above is what you need to ask each one for. To compare, see [how to request quotes from event suppliers](/en/blog/how-to-request-quotes-from-event-suppliers).
-- **Build the registration and access control team** (registration staff, ticket checking, wristbands and badges) with staff from the pool. The role is explained in [what conference registration staff do](/en/blog/conference-registration-staff-role).
+- **Post a search for the registration and access control team** (registration staff, ticket checking, wristbands and badges); people from the pool apply and you choose who to hire. The role is explained in [what conference registration staff do](/en/blog/conference-registration-staff-role).
 
 If you run a licensed security company in Argentina, you can list your service for free.
 
@@ -110,6 +114,6 @@ If you run a licensed security company in Argentina, you can list your service f
 - Order 142/DGSPCB/2026 (early registration of unarmed guards and public registers of licensed guards): https://boletinoficial.buenosaires.gob.ar/normativaba/norma/853370
 - Directorate General of Private Security and Asset Custody, Buenos Aires City Government: https://buenosaires.gob.ar/perfil_institucional/direccion-general-de-seguridad-privada-y-custodia-de-bienes
 
-## Planning an event in Argentina?
+## Registration and access staff in Argentina
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need (registration, access control and the rest of the team) [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20private%20security%20at%20events%20in%20Buenos%20Aires%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need (registration, access control and the rest of the team) [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20private%20security%20at%20events%20in%20Buenos%20Aires%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, including from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

@@ -22,7 +22,11 @@ faqs:
     a: "How much the deposit is, when it's paid, from when the date is confirmed, what happens if the client cancels depending on notice, when the balance is due and what's charged separately. In Argentina, if you hire to private individuals, Consumer Protection Law 24,240 requires you to state the terms of sale accurately, clearly and in detail; elsewhere, check your local consumer rules."
 ---
 
-When someone asks how much the venue costs, the answer can't be a number you make up on the spot. If you charge too little, the event costs you money; if you charge too much without explaining what's included, the inquiry goes to the next venue. This guide is for owners of event venues, country houses and event spaces: a method for setting your rate, what to include, how to vary it by date, what to put in writing and how to answer when someone asks for a price. There are no market prices here: you set the numbers from your own costs.
+## How much should you charge to hire out your event venue?
+
+Start from what it costs you to open the venue for one event, add the share of your monthly fixed costs that falls on each date, and put your profit on top. Then decide how you charge (per event, per hour or per head), write down what the price includes and adjust it for season, day of the week and time slot.
+
+This guide is for owners of event venues, country houses and event spaces. It covers how to work out your costs, the three ways of charging, what to include, how to vary the price by date, what to put in writing about the deposit and cancellation, how to handle price on your LABURO listing and how to answer a price request. There are no market prices here, because you set the numbers from your own costs.
 
 ## Start with your costs
 
@@ -41,17 +45,17 @@ The floor of your rate is what it costs you to open the venue for an event. Spli
 - **Insurance** for the venue.
 - Maintenance, fixed salaries, accountant.
 
-To know how much falls on each date, divide the month's fixed costs by the number of events you really do in a normal month, not your best one. Add that to the per-event cost and you have the minimum you need to charge so you don't lose money. Your profit goes on top.
+To know how much falls on each date, divide the month's fixed costs by the number of events you really hold in a normal month (use a normal month rather than your best one). Add that to the per-event cost and you have the minimum you need to charge so you don't lose money. Your profit goes on top.
 
 ## Choose how to charge
 
 There are three ways, and you can combine them:
 
 - **Per event.** One price for the date and a fixed time slot. It's the easiest to understand for weddings, quinceañeras or parties.
-- **Per hour.** Works for short uses: company meetings, training sessions, video productions. Set a minimum number of hours, because setting up and cleaning take the same for two hours as for six.
-- **Per head.** Works if you include services that grow with the number of guests (crockery, furniture, floor staff). Combine it with a **minimum number of people**: otherwise a small event costs you almost the same as a big one and you charge much less.
+- **Per hour.** Works for short uses: company meetings, training sessions, video productions. Set a minimum number of hours, because setting up and cleaning take as long for a two-hour booking as for a six-hour one.
+- **Per head.** Works if you include services that grow with the number of guests (crockery, furniture, floor staff). Combine it with a **minimum number of people**, because a small event costs you almost as much to open as a big one.
 
-Choose one main method and always use it the same way. Two clients comparing your quotes need to be able to understand them.
+Choose one main method and always use it the same way, so that clients can understand and compare your quotes.
 
 ## What's included and what isn't
 
@@ -73,16 +77,16 @@ Whatever isn't on the list is charged separately or provided by the client. If s
 
 With the base price set, decide beforehand how it changes:
 
-- **High and low season.** Mark on the calendar which months have the most demand in your area. If you have a country house with a pool, summer rules; if you work with companies, the end of the year. What's worth preparing for that season is in [event venues in the end-of-year season](/en/blog/event-venue-end-of-year-season).
-- **Day of the week.** Saturday night isn't worth the same as Tuesday lunchtime. A different rate for low-demand days helps you fill them.
+- **High and low season.** Mark on the calendar which months have the most demand in your area. If you have a country house with a pool, demand peaks in summer, and if you work with companies, at the end of the year. What's worth preparing for that season is in [event venues in the end-of-year season](/en/blog/event-venue-end-of-year-season).
+- **Day of the week.** Saturday night is usually in much higher demand than Tuesday lunchtime, and a different rate for low-demand days helps you fill them.
 - **Time slot.** If you hire out lunchtime and evening slots, each has its own price and finish time.
 - **Overtime.** A price per hour or part hour, stated beforehand, with a cut-off time that isn't exceeded because of the neighbours or your permit. If your venue is in Buenos Aires City, what the permit says is in [event venue permits in Buenos Aires City](/en/blog/event-venue-permit-in-buenos-aires-city).
 
-Build a rate card with all of this and keep it to hand. That way you quote in five minutes and always the same way.
+Build a rate card with all of this and keep it to hand, so you can quote quickly and always on the same basis.
 
 ## Deposit and cancellation, in writing
 
-How people book is part of the price. Put in writing, in the same email where you quote:
+The booking terms are part of the price. Put these in writing, in the same email where you quote:
 
 - **How much the deposit is**, when it's paid and from when the date is confirmed.
 - **What happens if the client cancels**, and whether it changes depending on notice.
@@ -96,7 +100,7 @@ In Argentina, if you hire out to private individuals for their party, that perso
 
 Your venue listing has no price field. What visitors do see is a note: you'll send price and availability by email, after reading the inquiry, because they depend on the date and on how many people there are.
 
-What helps you filter inquiries without putting a number:
+These fields help you filter inquiries without publishing a number:
 
 - **Maximum guests**, entered properly: it's the figure people search by.
 - **Minimum guests**, if you charge per head or don't hire out for small groups.
@@ -117,11 +121,11 @@ If you're missing a detail to quote (hours, numbers, whether they're bringing ca
 
 ## Common mistakes
 
-- **Quoting without knowing your costs** and discovering at the event that you lost money.
-- **A different price every time** for the same date and the same service.
-- **Not saying what's included** and arguing about it later.
-- **Charging per head with no minimum.**
-- **Overtime with no price** agreed beforehand.
+- **Quoting without knowing your costs** and finding out after the event that you lost money.
+- **Giving a different price each time** for the same date and the same service.
+- **Not saying what's included**, which leads to arguments later.
+- **Charging per head with no minimum number of guests.**
+- **Not agreeing the price of overtime** beforehand.
 
 ## Sources
 
