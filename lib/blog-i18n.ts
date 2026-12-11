@@ -59,7 +59,7 @@ export const TEXTOS: Record<IdiomaTraduccion, TextosBlog> = {
     seguirLeyendo: "Keep reading",
     enEspanol: "More guides in Spanish",
     enEspanolBajada: "The full LABURO blog, with more than 90 guides, is in Spanish.",
-    ctaTitulo: ["Real staff,", "for your event."],
+    ctaTitulo: ["Staff for your", "event in Argentina."],
     ctaTexto:
       "LABURO is the event staffing platform built by SOMOS DER, an event production company in Buenos Aires, Argentina. If you are planning an event in Argentina or want to know how it works, write to us.",
     ctaBoton: "Write to us on WhatsApp",
