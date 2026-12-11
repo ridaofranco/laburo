@@ -11,7 +11,7 @@ order: 48
 lang: fr
 faqs:
   - q: "Que fait un hôte d'accréditation dans un congrès ?"
-    a: "Il accueille chaque participant à l'entrée, vérifie son inscription, valide son accès et lui remet le badge de sa catégorie (participant, intervenant, sponsor, presse ou équipe). Il gère aussi les exceptions : les personnes qui n'apparaissent pas sur la liste, qui se sont inscrites avec un autre e-mail ou qui ont perdu leur badge. C'est la première personne de l'événement que voit chaque participant."
+    a: "Il accueille chaque participant à l'entrée, vérifie son inscription, valide son accès et lui remet le badge de sa catégorie (participant, intervenant, sponsor, presse ou équipe). Il gère aussi les exceptions : les personnes qui n'apparaissent pas sur la liste, qui se sont inscrites avec un autre e-mail ou qui ont perdu leur badge. C'est aussi la première personne de l'organisation que voit chaque participant."
   - q: "Quel profil demande-t-on pour travailler à l'accréditation ?"
     a: "Un contact à la fois aimable et ferme, une écriture lisible ou une bonne maîtrise du téléphone, de la rapidité pour trouver un nom dans une liste et du calme quand la file s'allonge. L'expérience en réception ou en accueil du public compte, et dans les congrès internationaux, savoir accueillir en anglais. La ponctualité est indispensable : l'hôte d'accréditation arrive avant tout le monde."
   - q: "Combien d'hôtes d'accréditation faut-il pour un congrès ?"
@@ -19,16 +19,20 @@ faqs:
   - q: "Comment organiser les postes d'accréditation au pic d'entrée ?"
     a: "En séparant les tâches : des postes de scan pour ceux qui ont leur QR code, un poste à part pour les exceptions et, s'il y a des badges imprimés, quelqu'un dédié à l'impression et à la remise. Les catégories spéciales (intervenants, presse, sponsors) gagnent à être accueillies à un comptoir propre pour ne pas attendre dans la file générale."
   - q: "Comment recruter des hôtes d'accréditation sur LABURO ?"
-    a: "Vous créez gratuitement un compte et enregistrez le congrès avec le nombre d'hôtes d'accréditation nécessaires. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
+    a: "Vous créez gratuitement un compte et enregistrez le congrès avec le nombre d'hôtes d'accréditation nécessaires. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne choisie reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement."
 ---
 
-Dans un congrès ou un événement d'entreprise, la première impression ne vient pas de la scène : elle vient de la table d'accréditation. Si la file avance, l'événement démarre bien. Si elle coince, la première conférence commence avec la moitié de la salle vide. Ce guide explique ce que fait un hôte ou une hôtesse d'accréditation, quel profil on recherche et comment organiser le travail pour que l'ouverture ne devienne pas un goulot d'étranglement.
+## Que fait un hôte d'accréditation dans un congrès ?
+
+Il vérifie que chaque personne qui arrive est inscrite, valide son accès et lui remet le badge de sa catégorie (participant, intervenant, sponsor, presse ou équipe). Il règle aussi les cas qui sortent de la liste, et son travail se répartit entre l'installation avant l'ouverture, le pic d'entrée et un poste réduit pour les retardataires.
+
+Si la file avance mal à l'ouverture, la première conférence commence avec une partie de la salle vide. Cette note explique les tâches, le profil recherché et la façon d'organiser les postes au pic d'entrée.
 
 ## Ce que fait un hôte d'accréditation
 
-L'hôte d'accréditation vérifie que la personne qui arrive est inscrite, valide son accès et lui remet le badge de sa catégorie. À la porte se côtoient participants avec QR code, intervenants pressés, sponsors qui entrent plus tôt pour monter leur stand, presse, invités de dernière minute et gens inscrits avec un autre e-mail.
+À la porte se côtoient participants avec QR code, intervenants pressés, sponsors qui entrent plus tôt pour monter leur stand, presse, invités de dernière minute et gens inscrits avec un autre e-mail.
 
-C'est pourquoi le travail se divise en trois temps.
+Le travail se divise donc en trois moments.
 
 ### Avant l'ouverture
 
@@ -54,8 +58,8 @@ C'est pourquoi le travail se divise en trois temps.
 
 ## Le profil recherché
 
-- **Un contact cordial et ferme.** L'hôte d'accréditation dit non plusieurs fois par journée sans provoquer de dispute.
-- **Rapidité et précision** pour trouver un nom, lire une pièce d'identité ou repérer une mauvaise catégorie.
+- **Un contact cordial et ferme.** L'hôte d'accréditation doit refuser l'entrée plusieurs fois par journée sans que cela tourne à la dispute.
+- **De la rapidité et de la précision** pour trouver un nom, lire une pièce d'identité ou repérer une mauvaise catégorie.
 - **La maîtrise du téléphone, de la tablette ou de l'ordinateur,** car presque tous les systèmes d'accréditation sont numériques.
 - **Le calme au pic.** La file met la pression, et l'erreur typique du pic est de se précipiter et de remettre le mauvais badge.
 - **Les langues,** si le congrès accueille des étrangers : l'anglais, et parfois le portugais.
@@ -64,10 +68,10 @@ Si vous voulez faire ce métier, l'expérience en réception, en accueil du publ
 
 ## Comment organiser les postes au pic d'entrée
 
-La plupart des participants d'un congrès arrivent dans l'heure qui précède la première conférence. C'est ce pic, et non le total des inscrits, qui définit le nombre de postes nécessaires. La clé est de séparer les tâches :
+La plupart des participants d'un congrès arrivent dans l'heure qui précède la première conférence. Le nombre de postes se calcule sur ce pic, et pas sur le total des inscrits. Ensuite, il faut séparer les tâches :
 
 1. **Des postes de scan** pour ceux qui ont leur QR code ou figurent sur la liste. C'est la file rapide.
-2. **Un poste d'exceptions :** celui qui ne s'est pas inscrit, qui a utilisé un autre e-mail, qui arrive sans batterie. Si ces cas sont traités dans la file rapide, ils la bloquent entièrement.
+2. **Un poste d'exceptions** pour la personne qui ne s'est pas inscrite, qui a utilisé un autre e-mail ou dont le téléphone n'a plus de batterie. Si ces cas sont traités dans la file rapide, ils la bloquent.
 3. **Un poste d'impression et de remise,** s'il y a des badges imprimés. L'imprimante a son propre rythme, et mieux vaut que ce ne soit pas la personne qui scanne qui s'en occupe.
 4. **Un comptoir pour les catégories spéciales** (intervenants, presse, sponsors), pour qu'elles n'attendent pas dans la file générale.
 5. **Une personne dans la file,** qui organise, demande avant le comptoir si le QR code est prêt et oriente les exceptions.
@@ -87,10 +91,10 @@ Le calcul complet, poste par poste, est dans [combien de personnel pour un évé
 - **Mélanger les exceptions avec la file rapide.** Un seul cas compliqué bloque tous ceux qui suivent.
 - **Ne pas faire d'essai.** Le problème de connexion ou d'imprimante apparaît juste à l'ouverture des portes.
 - **Convoquer à l'heure d'ouverture.** L'hôte d'accréditation doit avoir son poste installé avant l'arrivée du premier participant.
-- **Dimensionner sur les inscrits et non sur le pic.** Mille inscrits répartis sur la journée, ce n'est pas mille en une heure.
-- **Ne pas définir qui décide.** Face à un invité absent de la liste, l'hôte d'accréditation doit savoir qui consulter, pas improviser.
+- **Calculer sur les inscrits plutôt que sur le pic.** Mille inscrits qui arrivent tout au long de la journée demandent beaucoup moins de postes que mille personnes en une heure.
+- **Ne pas définir qui décide.** Face à un invité absent de la liste, l'hôte d'accréditation doit savoir qui consulter au lieu d'improviser.
 
-## L'outil compte aussi
+## Le système d'accréditation
 
 Avant d'ajouter du monde à la porte, regardez le système. [PASE](https://pase.somosder.ar) est l'outil d'accréditation par QR code du même écosystème que LABURO : chaque participant s'inscrit à l'avance par un lien selon sa catégorie et reçoit un QR code unique par e-mail. À la porte, on le scanne avec la caméra du téléphone ou avec un lecteur, le système indique si l'accès est valide, en double ou non autorisé, et l'on peut alors imprimer le badge. Il propose une recherche par nom pour ceux qui arrivent sans QR code et un rapport en direct du flux traité par chaque porte.
 
@@ -98,9 +102,7 @@ Avant d'ajouter du monde à la porte, regardez le système. [PASE](https://pase.
 
 Sur LABURO, hôte d'accréditation est l'un des postes du catalogue, dans la famille accueil et accréditation, avec le contrôle d'accès, l'opérateur de scan ou de billetterie, les bracelets et badges, la sécurité de porte et le vestiaire.
 
-1. **Vous enregistrez l'événement et publiez la recherche,** et les personnes d'un vivier de plus de 1 200 fiches postulent.
-2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** y compris l'heure de convocation, qui à l'accréditation précède l'ouverture.
-3. **La personne l'accepte en un clic** depuis son téléphone et est confirmée pour cet événement.
+Vous enregistrez l'événement et publiez la recherche, les personnes du vivier, qui compte plus de 1 200 fiches, postulent et c'est vous qui choisissez qui engager. Chaque personne choisie reçoit l'offre avec la rémunération et les horaires, y compris l'heure de convocation, qui à l'accréditation précède l'ouverture, et l'accepte depuis son téléphone.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 

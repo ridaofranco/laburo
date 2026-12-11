@@ -15,18 +15,22 @@ faqs:
   - q: "Que doit contenir à tout prix un brief pour animatrices ?"
     a: "La marque et le message clé en une ou deux phrases, l'objectif et l'indicateur de l'action, les horaires de convocation, d'ouverture, de pauses et de départ, la tenue et qui la fournit, le produit et les échantillons avec leur quantité, ce qui peut et ne peut pas être dit, le nom et le téléphone du coordinateur, la conduite à tenir en cas d'incident et le bilan de fin de journée. Le reste est facultatif."
   - q: "Quand envoyer le brief aux animatrices ?"
-    a: "Assez tôt pour qu'elles le lisent avant le jour J, pas à la porte. L'opérationnel (date, lieu, horaires, rémunération) doit figurer dans l'offre qu'elles acceptent, et la partie marque sur une feuille à part envoyée avant et revue lors d'un briefing avant l'ouverture. Expliquer la marque cinq minutes avant d'ouvrir garantit que chacune racontera une version différente."
+    a: "Assez tôt pour qu'elles le lisent avant le jour J, pas à la porte. L'opérationnel (date, lieu, horaires, rémunération) doit figurer dans l'offre qu'elles acceptent, et la partie marque sur une feuille à part envoyée avant et revue lors d'un briefing avant l'ouverture. Si la marque n'est expliquée que cinq minutes avant l'ouverture, chacune finit par la raconter à sa façon."
   - q: "Quelles sont les erreurs les plus courantes dans un brief d'activation ?"
     a: "Envoyer la présentation de la campagne au lieu d'un brief opérationnel, ne pas fixer d'indicateur, oublier les pauses, ne pas dire qui fournit la tenue, ne pas laisser de contact pour les incidents et ne pas expliquer la clôture de la journée. Autre erreur fréquente : ne pas préciser ce qu'on ne peut pas promettre, car ce que l'animatrice dit au nom de la marque peut finir par l'engager."
   - q: "Comment convoquer des animatrices pour une activation sur LABURO ?"
-    a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement avec l'effectif par poste (par exemple animatrices, sampling ou ambassadeur de marque) et vous publiez la recherche : les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne reçoit l'offre avec le montant, la date, le lieu et les conditions, et l'accepte en un clic depuis son téléphone."
+    a: "Vous créez gratuitement un compte producteur, vous enregistrez l'événement avec l'effectif par poste (par exemple animatrices, sampling ou ambassadeur de marque) et vous publiez la recherche : les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne choisie reçoit l'offre avec le montant, la date, le lieu et les conditions, et l'accepte depuis son téléphone."
 ---
 
-Pendant une activation de marque, l'animatrice est la marque. Ce qu'elle dit et la façon dont elle gère un imprévu dépendent de quelque chose qui se prépare avant : le brief. Ce guide s'adresse aux agences, marques et producteurs qui recrutent des animatrices : ce que doit contenir le brief, un modèle à copier et les erreurs les plus fréquentes.
+## Que doit contenir le brief des animatrices d'une activation de marque ?
 
-## Le brief n'est pas la présentation de la campagne
+Le brief doit contenir la marque et son message clé, l'objectif et ce qu'on mesure, les horaires avec les pauses, la tenue, le produit, ce qu'on peut dire ou non, le contact du coordinateur, la conduite en cas d'incident et la clôture de la journée. Il tient sur une ou deux pages, et la partie opérationnelle (date, lieu, horaires, rémunération) va dans l'offre que la personne accepte.
 
-La présentation de la campagne sert au client et à l'agence. L'animatrice a besoin d'autre chose : quoi faire, quand, avec quoi, quoi dire et qui appeler.
+Cette note s'adresse aux agences, marques et producteurs qui recrutent des animatrices. Elle reprend chaque point, propose un modèle à copier et liste les erreurs les plus fréquentes.
+
+## Le brief et la présentation de la campagne
+
+La présentation de la campagne sert au client et à l'agence. L'animatrice a besoin d'un document plus simple qui lui dise quoi faire, à quelle heure, avec quel matériel, ce qu'elle peut dire et qui appeler.
 
 Un bon brief tient sur une ou deux pages et se lit sur un téléphone. Il a deux parties :
 
@@ -41,7 +45,7 @@ Qui est la marque et ce que le public doit retenir, en une ou deux phrases : cel
 
 ### Objectif et indicateur de l'activation
 
-Pourquoi l'action existe (faire essayer, collecter des inscriptions, vendre, faire connaître) et comment on la mesure : échantillons distribués, inscriptions, ventes. Celle qui sait ce qui est mesuré sait où mettre son effort.
+Pourquoi l'action existe (faire essayer, collecter des inscriptions, vendre, faire connaître) et comment on la mesure : échantillons distribués, inscriptions, ventes. Quand l'animatrice sait ce qu'on compte, elle sait sur quoi concentrer son travail.
 
 ### Horaires et pauses
 
@@ -57,7 +61,7 @@ Quel produit est montré ou distribué, combien d'unités il y a, comment on ré
 
 ### Ce qu'on peut dire et ce qu'on ne peut pas dire
 
-Les phrases validées, les informations produit qu'on peut donner et, surtout, ce qu'on ne promet pas : prix, remises, cadeaux, délais ou avantages non confirmés. Ce n'est pas un détail : en Argentine, selon l'article 8 de la loi 24.240 sur la défense du consommateur, les précisions formulées dans la publicité et les autres moyens de diffusion engagent celui qui fait l'offre. Et une ligne pour ce que l'animatrice ne sait pas : « je me renseigne et je reviens vers vous », en précisant auprès de qui.
+Les phrases validées, les informations produit qu'on peut donner et, surtout, ce qu'on ne promet pas : prix, remises, cadeaux, délais ou avantages non confirmés. C'est important parce qu'en Argentine, selon l'article 8 de la loi 24.240 sur la défense du consommateur, les précisions formulées dans la publicité et les autres moyens de diffusion engagent celui qui fait l'offre. Et une ligne pour ce que l'animatrice ne sait pas : « je me renseigne et je reviens vers vous », en précisant auprès de qui.
 
 Si l'action collecte des données (nom, e-mail, téléphone), le brief doit dire quel texte on lit ou on montre à la personne avant de les saisir. En Argentine, la loi 25.326 sur la protection des données personnelles exige un consentement libre, exprès et informé, et d'informer avant de l'usage des données et de qui en est responsable.
 
@@ -96,9 +100,9 @@ Ce qu'on compte (échantillons restants, inscriptions, ventes), à qui on le rem
 ## Erreurs fréquentes
 
 - **Ne pas fixer d'indicateur.** Sans chiffre, chaque animatrice décide seule de ce qu'est un travail bien fait.
-- **Oublier les pauses.** Elles arrivent quand même, mais sans relève.
-- **« Tenue noire » comme seule consigne vestimentaire.**
-- **Ne pas écrire ce qu'on ne promet pas.** La phrase improvisée du samedi devient la réclamation du lundi.
+- **Oublier les pauses.** Les animatrices les prennent quand même, et personne ne couvre leur poste.
+- **Donner « tenue noire » comme seule consigne vestimentaire.**
+- **Ne pas écrire ce qu'on ne promet pas.** Une promesse improvisée pendant l'activation peut se transformer en réclamation de client quelques jours plus tard.
 - **Changer d'animatrice à chaque date.** Sur une opération de plusieurs dates, la même personne apprend le produit et le message ne change pas.
 
 Pour choisir à qui envoyer le brief, lisez [ce qu'il faut regarder avant de recruter du personnel](/fr/blog/avant-de-recruter-personnel-evenement). Pour voir l'autre côté, il y a [comment se présenter à un casting d'animatrices](/fr/blog/casting-animatrices-commerciales-conseils).
@@ -108,12 +112,12 @@ Pour choisir à qui envoyer le brief, lisez [ce qu'il faut regarder avant de rec
 Sur LABURO, animateur commercial, sampling et dégustation, hôtesse et ambassadeur de marque sont des postes distincts du catalogue, dans la famille accueil et expérience.
 
 1. **Vous enregistrez l'événement** avec la date, le lieu et l'effectif par poste. Le tableau de bord montre combien de places sont couvertes et combien manquent.
-2. **Vous publiez la recherche** et les personnes d'un vivier de plus de 1 200 fiches postulent.
-3. **Chaque personne reçoit l'offre** avec le montant, la date, le lieu et les conditions. Dans le champ des conditions va l'opérationnel du brief : horaires, pauses, tâches et tenue.
-4. **La personne l'accepte en un clic** depuis son téléphone, et reçoit un rappel avant sa vacation.
+2. **Vous publiez la recherche,** les personnes du vivier, qui compte plus de 1 200 fiches, postulent et vous choisissez qui engager.
+3. **Chaque personne choisie reçoit l'offre** avec le montant, la date, le lieu et les conditions. Dans le champ des conditions va l'opérationnel du brief : horaires, pauses, tâches et tenue.
+4. **La personne l'accepte** depuis son téléphone et reçoit un rappel avant sa vacation.
 5. **Ensuite,** vous marquez comme favorites celles qui ont assuré, avec une note privée, pour la prochaine date.
 
-La feuille de marque, envoyez-la à part, avant le jour J.
+La feuille de marque s'envoie à part, avant le jour de l'activation.
 
 ## Sources
 

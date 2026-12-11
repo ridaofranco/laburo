@@ -11,44 +11,48 @@ order: 104
 lang: fr
 faqs:
   - q: "Comment protéger le personnel d'un événement en plein air quand il fait très chaud ?"
-    a: "Avec trois choses qui se règlent avant l'événement : de l'eau disponible toute la journée, un endroit à l'ombre pour se reposer et des rotations pour ceux qui travaillent au soleil. Il est utile aussi de prévenir dans la convocation d'apporter une casquette et de la crème solaire, et de choisir une tenue légère et claire. Le ministère de la Santé argentin conseille d'éviter le soleil direct entre 10 h et 16 h."
+    a: "En prévoyant avant l'événement de l'eau disponible toute la journée, un endroit à l'ombre pour se reposer et des rotations pour ceux qui travaillent au soleil. Il est utile aussi de prévenir dans la convocation d'apporter une casquette et de la crème solaire, et de choisir une tenue légère et claire. Le ministère de la Santé argentin conseille d'éviter le soleil direct entre 10 h et 16 h."
   - q: "Quels sont les signes d'un coup de chaleur chez un membre du personnel ?"
     a: "Selon le ministère de la Santé argentin, l'épuisement dû à la chaleur vient d'abord : transpiration excessive, soif intense, crampes, fatigue, maux de tête, nausées ou vertiges. Le coup de chaleur est plus grave : peau rouge, chaude et sèche, température de 39 à 40 °C ou plus, respiration et pouls accélérés, confusion ou perte de connaissance. Ces signes demandent d'agir tout de suite."
   - q: "Que faire si quelqu'un de l'équipe fait un coup de chaleur pendant l'événement ?"
     a: "La consigne officielle est d'appeler immédiatement un service d'urgence ou d'emmener la personne sans attendre au centre de santé le plus proche. En attendant, l'installer dans un endroit frais et ventilé, lui retirer des vêtements, la rafraîchir en mouillant le corps avec de l'eau et lui donner à boire seulement si elle est consciente. Il ne faut pas donner d'antipyrétiques ni frotter la peau avec de l'alcool."
-  - q: "Le personnel peut il boire de l'alcool ou des boissons énergisantes pour tenir ?"
-    a: "Ce n'est pas une bonne idée. Le ministère de la Santé argentin conseille d'éviter l'alcool, qui déshydrate, ainsi que les boissons avec caféine ou très sucrées par forte chaleur. Dans la pratique, la règle de l'événement est simple : de l'eau potable pour toute l'équipe, à portée de main et sans avoir à la demander."
+  - q: "Le personnel peut-il boire de l'alcool ou des boissons énergisantes pour tenir ?"
+    a: "Ce n'est pas une bonne idée. Le ministère de la Santé argentin conseille d'éviter l'alcool, qui déshydrate, ainsi que les boissons avec caféine ou très sucrées par forte chaleur. Sur l'événement, il faut que l'équipe ait de l'eau potable à portée de main sans avoir à la demander."
   - q: "Comment prévenir le personnel à l'avance que le poste est au soleil ?"
-    a: "Indiquez le dans le détail de la mission avant que quelqu'un accepte : les heures d'exposition, ce qu'il faut apporter (casquette, crème solaire, gourde, vêtements clairs) et où l'on se repose. Quand les gens savent à l'avance qu'ils travailleront dehors et à quelle heure, ils arrivent préparés et il y a moins de désistements le jour même."
+    a: "Indiquez-le dans le détail de la mission avant que quelqu'un accepte : les heures d'exposition, ce qu'il faut apporter (casquette, crème solaire, gourde, vêtements clairs) et où l'on se repose. Quand les gens savent à l'avance qu'ils travailleront dehors et à quelle heure, ils arrivent préparés et il y a moins de désistements le jour même."
 ---
 
-Sur un événement en plein air en été, la chaleur est un risque professionnel pour le personnel, pas un détail. Les équipes d'accueil et de contrôle, des bars, du parking ou du montage passent des heures au soleil, bougent beaucoup et ne peuvent souvent pas quitter leur poste. Ce guide s'adresse à ceux qui constituent l'équipe : ce qu'il faut prévoir, comment organiser la journée et que faire si quelqu'un fait un malaise, à partir des recommandations officielles du ministère de la Santé argentin.
+## Comment protéger le personnel d'un événement en plein air quand il fait chaud ?
 
-## Pourquoi la chaleur est une question d'organisation
+Il faut prévoir avant l'événement de l'eau potable dans chaque zone, un espace de repos à l'ombre et des rotations pour ceux qui travaillent au soleil, avec une tenue légère et claire. Le jour même, une personne fait le tour des postes, organise les relèves et sait quoi faire si quelqu'un fait un malaise.
 
-Le ministère de la Santé place les personnes exposées à la chaleur dans leur environnement de travail parmi les groupes qui doivent prendre des précautions en cas d'alerte chaleur. Sur un événement, c'est presque toute l'équipe en extérieur. Le problème est rarement que quelqu'un ne fait pas attention : c'est qu'il n'a pas où boire, pas d'ombre à proximité ou personne pour le relever.
+Les équipes d'accueil et de contrôle, des bars, du parking ou du montage passent des heures au soleil et ne peuvent souvent pas quitter leur poste. Cette note s'adresse à ceux qui constituent l'équipe et s'appuie sur les recommandations officielles du ministère de la Santé argentin.
 
-C'est pourquoi la chaleur se gère dès la planification, comme la pluie. Si vous avez déjà un [plan pluie pour le personnel](/fr/blog/plan-pluie-personnel-evenement-plein-air), celui de la chaleur lui ressemble beaucoup : suivre la météo, prévoir les moyens et décider qui prévient qui.
+## Pourquoi la chaleur se prévoit dans l'organisation
+
+Le ministère de la Santé place les personnes exposées à la chaleur dans leur environnement de travail parmi les groupes qui doivent prendre des précautions en cas d'alerte chaleur. Sur un événement, cela concerne presque toute l'équipe en extérieur. Quand quelqu'un se sent mal, c'est le plus souvent parce qu'il n'avait pas d'eau, pas d'ombre à proximité ou personne pour le relever.
+
+La chaleur se prépare donc dès la planification, comme la pluie. Si vous avez déjà un [plan pluie pour le personnel](/fr/blog/plan-pluie-personnel-evenement-plein-air), celui de la chaleur lui ressemble beaucoup : suivre la météo, prévoir les moyens et décider qui prévient qui.
 
 ## Avant l'événement : ce qui se décide à l'avance
 
-**Suivez la météo et les alertes.** En Argentine, le Service météorologique national dispose d'un système d'alerte précoce aux vagues de chaleur et à leurs effets sur la santé ; ailleurs, utilisez le service météo local. Consultez le la semaine de l'événement et à nouveau la veille. Une vague de chaleur, selon le ministère de la Santé, est une période d'au moins trois jours consécutifs où les maximales et les minimales dépassent les valeurs habituelles du lieu.
+**Suivez la météo et les alertes.** En Argentine, le Service météorologique national dispose d'un système d'alerte précoce aux vagues de chaleur et à leurs effets sur la santé ; ailleurs, utilisez le service météo local. Consultez-le la semaine de l'événement et à nouveau la veille. Une vague de chaleur, selon le ministère de la Santé, est une période d'au moins trois jours consécutifs où les maximales et les minimales dépassent les valeurs habituelles du lieu.
 
-**Regardez les horaires.** La recommandation officielle est d'éviter le soleil direct entre 10 h et 16 h. On ne peut pas toujours déplacer un événement, mais souvent le montage : si le déchargement et l'installation peuvent commencer plus tôt ou passer en fin d'après midi, faites le.
+**Regardez les horaires.** La recommandation officielle est d'éviter le soleil direct entre 10 h et 16 h. On ne peut pas toujours déplacer un événement, mais souvent le montage : si le déchargement et l'installation peuvent commencer plus tôt ou passer en fin d'après-midi, faites-le.
 
-**Commandez l'eau et l'ombre comme un prestataire de plus.** De l'eau potable pour toute l'équipe pendant toute la journée (bonbonnes, fontaines ou bouteilles), dans chaque zone et pas seulement à la base. Et un espace de repos à l'ombre : une tente, un barnum ou un endroit couvert près des postes.
+**Prévoyez l'eau et l'ombre comme n'importe quel autre poste du budget.** De l'eau potable pour toute l'équipe pendant toute la journée (bonbonnes, fontaines ou bouteilles), dans chaque zone et pas seulement à la base. Et un espace de repos à l'ombre : une tente, un barnum ou un endroit couvert près des postes.
 
-**Choisissez une tenue pensée pour le soleil.** Le ministère de la Santé recommande des vêtements amples, légers, en coton et de couleur claire, et de se couvrir la tête. Si la marque demande un t shirt noir pour tout le personnel en extérieur, cela vaut la peine d'en parler.
+**Choisissez une tenue pensée pour le soleil.** Le ministère de la Santé recommande des vêtements amples, légers, en coton et de couleur claire, et de se couvrir la tête. Si la marque demande un t-shirt noir pour tout le personnel en extérieur, cela vaut la peine d'en parler.
 
 ## Pendant l'événement : rotations, eau et un responsable
 
 **Faites tourner ceux qui sont au soleil.** Le poste du parking ou de la file d'entrée ne peut pas être tenu par la même personne pendant huit heures en plein soleil. Prévoyez des rotations qui alternent soleil et ombre, avec des relèves pour que chacun puisse boire et s'asseoir un moment. Cela demande un peu plus de monde qu'une journée tempérée ; les idées pour dimensionner les relèves sont dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
 
-**Apportez l'eau au poste.** La recommandation officielle est de boire souvent, même sans soif. Si le personnel doit quitter sa place pour aller chercher de l'eau, il ne boira pas. Un runner qui fait le tour des postes avec de l'eau règle une bonne partie du problème.
+**Apportez l'eau au poste.** La recommandation officielle est de boire souvent, même sans soif. Si le personnel doit quitter sa place pour aller chercher de l'eau, il boira beaucoup moins. Un runner qui fait le tour des postes avec de l'eau règle une bonne partie du problème.
 
-**Ni alcool ni boissons énergisantes.** Le ministère de la Santé conseille d'éviter l'alcool, qui déshydrate, ainsi que les boissons avec caféine ou très sucrées. Sur un événement avec bar, dites le clairement au briefing.
+**Pas d'alcool ni de boissons énergisantes.** Le ministère de la Santé conseille d'éviter l'alcool, qui déshydrate, ainsi que les boissons avec caféine ou très sucrées. Sur un événement avec bar, dites-le clairement au briefing.
 
-**Désignez quelqu'un qui veille sur l'équipe.** Ce peut être le coordinateur ou la coordinatrice du personnel : il fait le tour des postes, demande comment ça va et décide d'une relève s'il voit quelqu'un en difficulté. Abordez le au [briefing avant l'événement](/fr/blog/briefing-equipe-avant-evenement), avec l'emplacement de l'eau, l'espace de repos et la personne à prévenir en cas de malaise.
+**Désignez quelqu'un qui veille sur l'équipe.** Ce peut être le coordinateur ou la coordinatrice du personnel : il fait le tour des postes, demande comment ça va et décide d'une relève s'il voit quelqu'un en difficulté. Abordez-le au [briefing avant l'événement](/fr/blog/briefing-equipe-avant-evenement), avec l'emplacement de l'eau, l'espace de repos et la personne à prévenir en cas de malaise.
 
 ## Les signes à connaître
 
@@ -78,7 +82,7 @@ Face à un coup de chaleur, les consignes officielles sont :
 
 Ce qu'il ne faut pas faire : donner des antipyrétiques ou frotter la peau avec de l'alcool.
 
-## Dites le dans la convocation
+## Prévenir dans la convocation
 
 Le personnel se prépare mieux s'il sait avant d'accepter que le poste est au soleil. Indiquez dans le détail de la mission les heures d'exposition et ce qu'il faut apporter (casquette, crème solaire, gourde, vêtements clairs). Pour un grand événement en plein air, voyez aussi comment s'organise le [personnel d'un festival en plein air](/fr/blog/personnel-festival-plein-air).
 

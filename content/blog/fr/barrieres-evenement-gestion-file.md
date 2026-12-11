@@ -15,18 +15,22 @@ faqs:
   - q: "Comment calculer combien de mètres de barrières demander ?"
     a: "Dessinez le plan du lieu avec les entrées, la file, les points de contrôle, les sorties et les secteurs à fermer. Mesurez chaque tronçon sur le plan ou à la visite technique, additionnez les deux côtés de chaque couloir de file et les périmètres, et divisez par la longueur de chaque module indiquée par le loueur. Demandez une marge de modules en plus pour les ajustements du jour."
   - q: "Qui installe les barrières et qui gère la file ?"
-    a: "Le loueur livre, installe et reprend les barrières selon le plan que vous lui transmettez. La file est gérée par le personnel de contrôle d'accès : il organise l'entrée, vérifie billets ou accréditations et prévient la coordination si la file grandit plus que prévu. Ce sont deux métiers différents, et mieux vaut ne pas les mélanger."
+    a: "Le loueur livre, installe et reprend les barrières selon le plan que vous lui transmettez. La file est gérée par le personnel de contrôle d'accès : il organise l'entrée, vérifie billets ou accréditations et prévient la coordination si la file grandit plus que prévu. Ce sont deux métiers différents, qu'il vaut mieux confier à des personnes différentes."
   - q: "Les barrières peuvent-elles bloquer une sortie de secours ?"
     a: "Non. Les barrières organisent la circulation mais ne peuvent jamais bloquer les sorties, les couloirs d'évacuation ni les accès de secours. Les exigences concrètes en matière de sorties et d'évacuation dépendent du lieu et de l'autorisation de l'événement : confirmez-les avec le responsable du lieu, le service hygiène et sécurité et la municipalité avant de valider le plan."
   - q: "Comment constituer l'équipe de contrôle d'accès sur LABURO ?"
     a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement avec le poste de contrôle d'accès, la zone et les horaires. La recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue accepte l'offre depuis son téléphone. Le loueur de barrières se trouve dans l'annuaire des services, où vous lui demandez un devis par formulaire."
 ---
 
-Une file mal organisée se voit avant même le début de l'événement : du monde entassé sur le trottoir, des resquilleurs, une entrée qui n'avance pas et personne qui sait où finit la queue. Les barrières donnent forme à ce moment. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui vont monter un concert, un festival, un salon ou un événement avec billetterie : quels types de barrières existent, comment planifier la file, combien en demander et qui fait quoi.
+## Quelles barrières faut-il pour la file d'un événement ?
+
+Pour une file calme, des poteaux à sangle ou des barrières légères suffisent ; devant une scène ou là où le public pousse, il faut des barrières anti-foule, et les barrières de chantier servent à fermer des périmètres. La quantité se calcule sur le plan, en mesurant chaque tronçon et en comptant les deux côtés de chaque couloir de file.
+
+Cette note s'adresse aux producteurs, entreprises et organisateurs qui montent un concert, un festival, un salon ou un événement avec billetterie. Elle explique aussi comment dessiner le parcours de la file, ce qu'il faut convenir avec le loueur et qui gère la file une fois les barrières posées.
 
 ## À quoi servent les barrières
 
-Trois usages, qu'il vaut mieux distinguer car ils demandent des barrières différentes :
+On distingue trois usages, qui demandent des barrières différentes :
 
 - **Organiser les files.** Indiquer où le public attend et dans quel sens il avance.
 - **Contrôler les entrées.** Conduire tout le monde vers un point où l'on vérifie le billet, l'accréditation ou le sac.
@@ -40,14 +44,14 @@ Trois usages, qu'il vaut mieux distinguer car ils demandent des barrières diff�
 | **Barrière de chantier ou périmétrique** | Fermer des périmètres, couper le passage, délimiter des zones de chargement | Le devant de scène ou les zones avec pression du public |
 | **Barrière anti-foule** | Devant de scène, séparation du public lors de concerts et spectacles | Les files ordinaires, où elle est superflue et prend de la place |
 
-Le loueur sait quels modèles il a et ce que chacun supporte. Votre travail est de lui dire **ce que doit faire chaque tronçon** et quel public vous attendez. Avec cela, il vous recommande le type.
+Le loueur sait quels modèles il a et ce que chacun supporte. Dites-lui **ce que doit faire chaque tronçon** et quel public vous attendez, et il vous recommandera le type.
 
 ## Comment planifier le parcours de la file
 
-Commencez par le plan, pas par les barrières :
+On part du plan du lieu, avant de penser aux barrières :
 
 1. **Repérez les entrées et les sorties.** Les sorties de secours se repèrent en premier et restent toujours libres.
-2. **Placez les points de contrôle.** Où l'on scanne le billet, où l'on fouille les sacs, où se trouve l'accréditation. Chaque point est un entonnoir : la file doit y arriver une ou deux personnes à la fois.
+2. **Placez les points de contrôle.** Où l'on scanne le billet, où l'on fouille les sacs, où se trouve l'accréditation. La file doit y arriver une ou deux personnes à la fois.
 3. **Dessinez la file à rebours.** Du point de contrôle vers l'extérieur. Si elle ne tient pas en ligne droite, on la construit en zigzag avec des couloirs aller et retour.
 4. **Séparez les files par type.** Billets généraux, privilégiés, accrédités, presse. Chacune avec son panneau au début.
 5. **Laissez une voie libre.** Pour les personnes à mobilité réduite, pour les secours et pour que le personnel circule sans traverser la file.
@@ -57,7 +61,7 @@ Pour dimensionner le nombre de points de contrôle, la donnée qui commande est 
 
 ## Combien de barrières demander
 
-Il n'y a pas de chiffre fixe par invité. Cela vient du plan :
+Il n'y a pas de chiffre fixe par invité ; la quantité se calcule sur le plan :
 
 - **Mesurez chaque tronçon.** À la visite technique ou sur un plan à l'échelle : périmètres, façades, séparations de secteurs.
 - **Dans la file, comptez les deux côtés.** Un couloir de file a des barrières des deux côtés, et chaque virage du zigzag ajoute des tronçons.
@@ -81,7 +85,7 @@ Avant l'ouverture des portes, quelqu'un de la coordination parcourt l'installati
 
 ## Qui gère la file
 
-La barrière n'organise pas toute seule. C'est le **personnel de contrôle d'accès** qui fait fonctionner la file : il indique aux gens dans quelle file aller, vérifie billets ou accréditations, ouvre et ferme des postes selon le rythme et prévient la coordination si la queue dépasse les prévisions. Pour les événements avec beaucoup de public s'ajoute souvent la **sécurité**, un autre poste avec d'autres habilitations ; c'est expliqué dans [la sécurité privée lors des événements à Buenos Aires](/fr/blog/securite-privee-evenements-buenos-aires).
+Les barrières ne suffisent pas à faire avancer une file. C'est le **personnel de contrôle d'accès** qui la fait fonctionner : il indique aux gens dans quelle file aller, vérifie billets ou accréditations, ouvre et ferme des postes selon le rythme et prévient la coordination si la queue dépasse les prévisions. Pour les événements avec beaucoup de public s'ajoute souvent la **sécurité**, un autre poste avec d'autres habilitations ; c'est expliqué dans [la sécurité privée lors des événements à Buenos Aires](/fr/blog/securite-privee-evenements-buenos-aires).
 
 Si l'événement est un spectacle, lisez [le personnel d'un concert ou d'un spectacle live](/fr/blog/personnel-concert-spectacle-live), et s'il est en plein air, [le personnel d'un festival en plein air](/fr/blog/personnel-festival-plein-air).
 
@@ -96,12 +100,12 @@ Les exigences concrètes (nombre et largeur des sorties, plans d'évacuation, au
 
 ## Erreurs fréquentes
 
-- **Demander des barrières à l'intuition** sans plan ni mesures.
-- **Utiliser des barrières de chantier devant la scène.**
-- **Un seul point de contrôle** pour tout le public au pic.
-- **Des files sans panneau**, où les gens font la mauvaise queue.
-- **Des barrières qui bloquent une sortie** parce que « c'était juste un moment ».
-- **Personne en charge de la file**, seulement les barrières.
+- Demander des barrières sans plan ni mesures.
+- Utiliser des barrières de chantier devant la scène.
+- Ouvrir un seul point de contrôle pour tout le public au moment du pic.
+- Laisser des files sans panneau, de sorte que les gens se trompent de queue.
+- Bloquer une sortie avec des barrières « juste pour un moment ».
+- Poser les barrières sans affecter personne à la gestion de la file.
 
 ## Vous organisez un événement en Argentine ?
 
