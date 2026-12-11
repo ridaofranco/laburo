@@ -15,33 +15,37 @@ faqs:
   - q: "Que faut-il avoir sous la main lors de la visite d'une salle ?"
     a: "Le plan ou les dimensions, la capacité pour chaque format (assis, cocktail, auditorium), la liste écrite de ce que comprend la location et de ce qu'elle ne comprend pas, et les conditions de réservation : acompte, délais et annulation. Si c'est imprimé ou dans un fichier prêt à envoyer, la personne l'emporte et compare chez elle."
   - q: "Dans quel ordre montrer une salle lors d'une visite ?"
-    a: "Mieux vaut suivre le parcours des invités : l'arrivée et le parking, l'entrée, l'espace principal, les toilettes, l'extérieur s'il y en a un, et à la fin les espaces de service comme la cuisine et l'accès des prestataires. La personne imagine ainsi son événement au lieu de voir une liste de pièces."
+    a: "Mieux vaut suivre le parcours des invités : l'arrivée et le parking, l'entrée, l'espace principal, les toilettes, l'extérieur s'il y en a un, et à la fin les espaces de service comme la cuisine et l'accès des prestataires. La personne peut ainsi se représenter son événement pendant la visite."
   - q: "Que demander à la personne qui visite la salle ?"
     a: "Ce dont vous avez besoin pour bien chiffrer : date et horaire, nombre de personnes et format, type d'événement, prestataires qu'elle amène et ceux qu'elle cherche, présence de mineurs et comment arrivent les invités. Et une question de plus : qui d'autre décide, pour savoir s'il faudra une seconde visite."
   - q: "Comment assurer le suivi après la visite ?"
     a: "Envoyez un e-mail le jour même ou le lendemain avec le résumé de ce qui a été dit, le prix, ce qui est inclus et jusqu'à quand vous gardez la date sans engagement. Sans réponse, un seul rappel avant cette date suffit. Si la demande vous est arrivée par votre fiche LABURO, elle reste enregistrée dans votre espace avec ses informations."
 ---
 
-La visite est le moment où une demande devient une réservation, ou se perd. La personne a déjà vu vos photos, vous a écrit et vous lui avez répondu : maintenant, elle vient confirmer que ce qu'elle a imaginé est réel. Ce guide s'adresse aux propriétaires et gérants de salles, de domaines et d'espaces événementiels, et il suit l'ordre : quand proposer la visite, quoi montrer d'abord, quoi avoir sous la main, ce qu'on va vous demander, ce que vous devez demander et comment assurer le suivi.
+## Comment préparer la visite de sa salle d'événements ?
+
+Proposez la visite une fois vérifiés la date et la capacité, montrez la salle dans l'ordre où l'invité la parcourt le jour de l'événement et ayez par écrit la capacité par format, ce que comprend la location et les conditions de réservation. Le jour même ou le lendemain, envoyez un seul e-mail avec le résumé, le prix et la date jusqu'à laquelle vous gardez la réservation sans engagement.
+
+La personne qui vient a déjà vu vos photos et échangé avec vous, et elle vient vérifier que le lieu correspond à ce qu'elle imagine. Cette note s'adresse aux propriétaires et gérants de salles, de domaines et d'espaces événementiels.
 
 ## Quand la proposer
 
-La visite se propose **après** avoir vérifié deux choses : que la date est libre et que la salle convient pour ce nombre de personnes dans ce format. Sinon, chacun perd un après-midi. Comment répondre à cette première demande est expliqué dans [répondre à une demande pour votre salle](/fr/blog/repondre-demande-salle-evenement).
+La visite se propose **après** avoir vérifié que la date est libre et que la salle convient pour ce nombre de personnes dans ce format, sinon chacun perd un après-midi. Comment répondre à cette première demande est expliqué dans [répondre à une demande pour votre salle](/fr/blog/repondre-demande-salle-evenement).
 
-Proposez **deux ou trois créneaux précis**, pas « passez quand vous voulez ». Si possible, que l'un d'eux ressemble à l'horaire de l'événement : une salle le matin à la lumière du jour ne se voit pas comme le soir avec les éclairages. Et si la personne va décider avec quelqu'un d'autre (le conjoint, le patron, la famille de la jeune fille qui fête ses 15 ans), demandez-lui de venir avec cette personne. Une visite avec celui qui décide en vaut deux.
+Proposez **deux ou trois créneaux précis** plutôt qu'un « passez quand vous voulez ». Si possible, que l'un d'eux ressemble à l'horaire de l'événement, car une salle ne donne pas la même impression le matin à la lumière du jour et le soir avec les éclairages. Et si la personne va décider avec quelqu'un d'autre (le conjoint, le patron, la famille de la jeune fille qui fête ses 15 ans), demandez-lui de venir avec cette personne, pour éviter une seconde visite.
 
 ## Avant son arrivée
 
 Une demi-heure avant, parcourez la salle comme si vous étiez l'invité :
 
-- **Propre et éclairée.** Allumez tout ce qui servira pendant l'événement, y compris les lumières extérieures s'il y en a.
-- **Toilettes impeccables.** C'est l'une des choses dont on se souvient le plus après une visite.
-- **Température agréable.** Si vous avez la climatisation ou le chauffage, qu'ils fonctionnent, pour que cela se remarque.
+- **La salle propre et éclairée.** Allumez tout ce qui servira pendant l'événement, y compris les lumières extérieures s'il y en a.
+- **Les toilettes impeccables.** C'est l'une des choses dont on se souvient le plus après une visite.
+- **Une température agréable.** Si vous avez la climatisation ou le chauffage, allumez-les.
 - **Rien d'un autre événement** en vue, sauf si c'est installé exprès pour montrer un format.
 
 ## Quoi montrer et dans quel ordre
 
-Le meilleur ordre est celui que suit l'invité le jour de l'événement. La personne imagine ainsi sa fête au lieu de voir une liste de pièces :
+Le meilleur ordre est celui que suit l'invité le jour de l'événement, pour que la personne puisse se représenter sa fête :
 
 1. **L'arrivée.** Où l'on se gare, par où l'on entre, s'il y a une rampe ou des marches.
 2. **L'entrée et l'accueil.** Où l'on reçoit les invités, où peuvent aller un vestiaire ou une table d'accréditation.
@@ -50,11 +54,11 @@ Le meilleur ordre est celui que suit l'invité le jour de l'événement. La pers
 5. **L'extérieur**, si vous avez un jardin, une galerie ou une piscine. Si vous avez un extérieur, le plan pluie fait aussi partie de la visite (nous en parlons dans [domaine avec piscine en été](/fr/blog/domaine-avec-piscine-evenement-ete)).
 6. **Les espaces de service.** Cuisine, réserve, accès des prestataires, prises électriques et sorties de secours.
 
-Gardez les espaces de service pour la fin : celui qui engage le traiteur ou le son s'y intéresse beaucoup, mais ce n'est pas ce qui fait tomber amoureux du lieu.
+Gardez les espaces de service pour la fin. Ils intéressent beaucoup celui qui engage le traiteur ou le son, mais ce n'est pas sur eux que se décide le choix du lieu.
 
 ## Quoi avoir sous la main
 
-Ce qu'on vous demande pendant la visite sera comparé avec d'autres salles. Si c'est écrit, la personne l'emporte :
+Ce qu'on vous demande pendant la visite sera comparé avec d'autres salles, et la personne peut l'emporter si c'est écrit :
 
 - **Le plan ou les dimensions** de l'espace principal et de l'extérieur.
 - **La capacité par format.** Assis à table, cocktail debout, auditorium. C'est la donnée la plus souvent confondue, et la logique de l'autre côté est expliquée dans [choisir une salle selon sa capacité](/fr/blog/choisir-salle-evenement-capacite).
@@ -66,7 +70,7 @@ Si votre salle se trouve dans la ville de Buenos Aires, on peut aussi vous inter
 
 ## Les questions qu'on vous posera
 
-Ce sont presque toujours les mêmes. Mieux vaut avoir une réponse courte en tête :
+Ce sont presque toujours les mêmes, et il vaut mieux avoir une réponse courte en tête :
 
 - Jusqu'à quelle heure peut-on rester, et jusqu'à quelle heure avec de la musique ?
 - Puis-je venir avec mon propre traiteur, mon bar ou mon son ?
@@ -76,7 +80,7 @@ Ce sont presque toujours les mêmes. Mieux vaut avoir une réponse courte en tê
 - Que se passe-t-il s'il pleut ? (s'il y a un extérieur)
 - Que comprend exactement le prix ?
 
-Si vous ne savez pas quelque chose, dites que vous vous renseignez et que vous enverrez la réponse par écrit. Une réponse inventée pendant la visite devient une discussion le jour de l'événement.
+Si vous ne savez pas quelque chose, dites que vous vous renseignez et que vous enverrez la réponse par écrit. Une réponse improvisée pendant la visite risque de provoquer une discussion le jour de l'événement.
 
 ## Ce que vous demandez, vous
 
@@ -89,19 +93,19 @@ La visite vous sert aussi à bien chiffrer. Demandez :
 - **S'il y a des mineurs** et comment arrivent les invités.
 - **Qui d'autre décide**, pour savoir s'il faudra une autre visite.
 
-Notez-le sur le moment, pas le soir de mémoire.
+Notez-le sur le moment plutôt que le soir, de mémoire.
 
 ## Le suivi après la visite
 
 Le jour même ou le lendemain, envoyez **un seul e-mail** avec tout : le résumé de ce qui a été dit, le prix, ce qui est inclus, les conditions et jusqu'à quel jour exact vous gardez la date sans engagement. Si on vous a posé une question à laquelle vous ne saviez pas répondre, la réponse va dans cet e-mail.
 
-Sans réponse, un rappel avant l'échéance de la date gardée suffit. Si la réponse est non, remerciez et demandez ce qui a fait pencher pour un autre lieu : cette réponse vous servira pour la prochaine visite.
+Sans réponse, un rappel avant l'échéance de la date gardée suffit. Si la réponse est non, remerciez et demandez ce qui a fait pencher pour un autre lieu, ce qui vous servira pour les prochaines visites.
 
 Sur LABURO, les demandes qui arrivent par votre fiche vous parviennent par e-mail et restent enregistrées dans votre espace. Si la personne a laissé son téléphone, vous pouvez lui écrire sur WhatsApp depuis votre espace. S'il vous manque toujours la même information avant la visite, vous pouvez l'ajouter comme question à votre formulaire de demande.
 
 ## Avant la prochaine visite
 
-La visite commence sur la fiche : si les photos et la description sont fidèles, la personne arrive avec les bonnes attentes. Relisez [décrire sa salle pour qu'on la trouve](/fr/blog/decrire-sa-salle-evenementielle).
+Si les photos et la description de votre fiche sont fidèles, la personne arrive à la visite avec les bonnes attentes. Relisez [décrire sa salle pour qu'on la trouve](/fr/blog/decrire-sa-salle-evenementielle).
 
 ## Vous avez une salle en Argentine ?
 

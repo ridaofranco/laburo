@@ -19,10 +19,14 @@ faqs:
   - q: "Combien de contrôleurs la loi exige-t-elle selon le public ?"
     a: "L'article 28 exige un contrôleur pour 80 personnes présentes en même temps. Au-delà de 200 personnes, l'un d'eux doit être contrôleur spécialisé, et au-delà de 400 il doit y avoir un technicien en contrôle d'admission et de présence."
   - q: "Le personnel de porte peut-il refuser l'entrée à quelqu'un ?"
-    a: "Oui, mais seulement pour les motifs objectifs de l'article 11 : attitude violente, consommation ou ivresse manifeste qui dérange ou met en danger les autres, armes ou pyrotechnie, symboles racistes ou xénophobes, comportements qui gênent le spectacle, capacité atteinte, heure de fermeture dépassée et mineurs de moins de 18 ans quand la loi l'exige. Jamais de façon discriminatoire ou arbitraire."
+    a: "Oui, mais seulement pour les motifs objectifs de l'article 11 : attitude violente, consommation ou ivresse manifeste qui dérange ou met en danger les autres, armes ou pyrotechnie, symboles racistes ou xénophobes, comportements qui gênent le spectacle, capacité atteinte, heure de fermeture dépassée et mineurs de moins de 18 ans quand la loi l'exige. Le refus ne peut jamais être discriminatoire ou arbitraire."
 ---
 
-Si vous travaillez à la porte d'un événement en Argentine, ou si vous montez l'équipe des accès, une loi nationale vous concerne : la **loi 26.370**, réglementée par le **décret 1824/2009**. Ce guide résume ce que disent les deux textes, sans rien ajouter qui ne soit dans le texte officiel. Hors d'Argentine, les règles du contrôle d'accès dépendent de votre pays.
+## Que dit la loi 26.370 sur le personnel de contrôle d'accès en Argentine ?
+
+La loi 26.370, votée en 2008 et réglementée par le décret 1824/2009, exige que le personnel qui contrôle l'admission du public aux spectacles et lieux de divertissement soit salarié, habilité par l'autorité de sa juridiction et porteur d'une carte professionnelle valable un an. Elle fixe aussi les conditions pour être habilité, les motifs pour lesquels on peut refuser l'entrée et un effectif minimum d'un contrôleur pour 80 personnes présentes en même temps.
+
+Cette note résume ce que disent les deux textes, pour ceux qui travaillent à la porte et pour ceux qui montent l'équipe des accès, sans rien ajouter qui ne soit dans le texte officiel. Hors d'Argentine, les règles du contrôle d'accès dépendent de votre pays.
 
 > **Précision :** ceci est une information générale pour vous orienter. Ce n'est pas un conseil juridique. Avant d'habiliter du personnel ou d'ouvrir un lieu, consultez la norme en vigueur dans votre juridiction et, si besoin, un professionnel.
 
@@ -32,7 +36,7 @@ La loi a été votée le **7 mai 2008**. Son objet (article 1) est de fixer les 
 
 InfoLEG (la base législative argentine) répertorie quatre textes qui la complètent : le **décret 1824/2009**, qui la réglemente ; deux résolutions du ministère de la Justice (1024/2013 et 1826/2015) sur les conventions de mise en œuvre du registre national ; et la résolution 33/2016 du ministère de la Sécurité, qui crée un registre du droit d'admission pour les spectacles de football.
 
-Deux définitions :
+La loi pose deux définitions :
 
 - **Droit d'admission et de présence** (article 4) : la faculté du titulaire du lieu ou de l'événement d'admettre ou d'exclure des personnes, **à condition qu'elle repose sur des critères objectifs**, qu'elle ne soit pas contraire à la Constitution et n'implique pas de traitement discriminatoire ou arbitraire.
 - **Contrôle d'admission et de présence** (article 5) : les tâches effectuées par des **salariés** pour faire respecter ces critères.

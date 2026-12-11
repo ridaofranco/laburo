@@ -13,7 +13,7 @@ faqs:
   - q: "Pourquoi n'apparais-je pas dans les recherches de prestataires ?"
     a: "Le plus souvent, le service n'a aucune province cochée : sans province, vous n'apparaissez pas. Cela arrive aussi si vous avez choisi une catégorie différente de celle qu'utilise celui qui cherche. Vérifiez dans votre espace que chaque service a une catégorie et les provinces où vous travaillez vraiment."
   - q: "Vaut-il mieux tout mettre dans un seul service ?"
-    a: "Non. Créez un service par activité différente, car le filtre par catégorie cherche service par service. Si vous faites du son et louez aussi des écrans LED, avec deux services vous apparaissez dans les deux catégories ; avec un seul, dans une seule."
+    a: "Il vaut mieux créer un service par activité, car le filtre par catégorie cherche service par service. Si vous faites du son et louez aussi des écrans LED, deux services vous font apparaître dans les deux catégories, alors qu'avec un seul vous n'apparaissez que dans une."
   - q: "Dois-je indiquer un prix sur ma fiche ?"
     a: "Ce n'est pas obligatoire. Le prix « à partir de » est indicatif, en pesos argentins et avec une unité (par personne, par journée, par événement ou à l'heure), et le prix final se règle avec chaque client. L'indiquer aide à être contacté par ceux qui sont dans votre fourchette."
   - q: "Puis-je choisir les questions posées quand on me demande un devis ?"
@@ -22,7 +22,11 @@ faqs:
     a: "La fiche prestataire n'a pas de galerie photo : les photos sont réservées à la fiche des salles. Pour montrer vos réalisations, renseignez votre Instagram ou votre site avec de vrais travaux et décrivez dans le détail de chaque service ce qui est inclus et pour quelle taille d'événement il convient."
 ---
 
-Une fiche prestataire ne se lit pas : elle se parcourt. En face, il y a quelqu'un avec une liste de choses à régler pour son événement, qui compare trois ou quatre options d'un même métier en deux minutes. Ce guide sert à ce que, pendant ces deux minutes, vous ayez ce qu'il faut pour que ce soit à vous qu'on demande un prix.
+## Que mettre dans sa fiche de prestataire pour recevoir des demandes de devis ?
+
+Créez un service par activité, chacun avec la bonne catégorie et les provinces où vous travaillez vraiment, et écrivez une accroche avec le métier, la taille des événements et la zone. Dans le détail de chaque service, mettez ce que les clients demandent toujours dans votre métier, et ajoutez au formulaire de demande les deux ou trois questions sans lesquelles vous ne pouvez pas chiffrer.
+
+La personne qui consulte votre fiche compare en général trois ou quatre prestataires du même métier en quelques minutes. Cette note explique comment fonctionne la recherche dans l'annuaire des services de LABURO et ce qu'il vaut mieux écrire dans chaque champ.
 
 ## Comment on vous trouve
 
@@ -32,11 +36,11 @@ Dans l'annuaire des services de LABURO, celui qui cherche a trois chemins :
 - **La province.** Il regarde les provinces cochées **dans chaque service**, pas la province de votre entreprise.
 - **Un mot-clé.** La recherche porte sur votre nom, votre accroche, votre description et le titre, le détail et la catégorie de chaque service.
 
-D'où les trois règles de la fiche : la bonne catégorie pour chaque service, les provinces cochées dans chaque service et les mots de vos clients écrits quelque part.
+Il faut donc choisir la bonne catégorie pour chaque service, cocher les provinces dans chaque service et écrire quelque part les mots qu'utilisent vos clients.
 
 ## Un service par activité
 
-L'erreur la plus coûteuse est de tout mettre ensemble. Si vous faites du son, de l'éclairage et louez des écrans, et que vous mettez tout dans un seul service « Son », vous n'apparaissez pas quand quelqu'un filtre par « Éclairage » ou « Écrans LED ». Trois services, trois catégories, trois recherches.
+L'erreur la plus coûteuse est de tout mettre ensemble. Si vous faites du son, de l'éclairage et louez des écrans, et que vous mettez tout dans un seul service « Son », vous n'apparaissez pas quand quelqu'un filtre par « Éclairage » ou « Écrans LED ». Avec un service pour chaque activité, vous apparaissez dans les trois catégories.
 
 Chaque service a six champs :
 
@@ -49,11 +53,11 @@ Chaque service a six champs :
 | Unité | Par personne, par journée, par événement ou à l'heure |
 | Où vous travaillez | Les provinces où vous assurez ce service |
 
-**Les provinces, pour de vrai.** Si vous n'en cochez aucune, ce service n'apparaît pas dans les recherches. Si vous les cochez toutes et chiffrez ensuite avec des frais de déplacement qui doublent le prix, la demande n'aboutit pas. Cochez là où vous travaillez sans supplément, et précisez dans le détail si vous vous déplacez ailleurs.
+**Les provinces où vous travaillez réellement.** Si vous n'en cochez aucune, ce service n'apparaît pas dans les recherches. Si vous les cochez toutes et chiffrez ensuite avec des frais de déplacement qui doublent le prix, la demande n'aboutit pas. Cochez là où vous travaillez sans supplément, et précisez dans le détail si vous vous déplacez ailleurs.
 
 ## L'accroche et la description
 
-**L'accroche** est ce qu'on lit sous votre nom. Métier, taille et zone, sans superlatif : « Traiteur pour événements d'entreprise de 50 à 500 personnes à Buenos Aires et sa région » dit au visiteur s'il doit continuer à lire. « Le meilleur traiteur de Buenos Aires » ne lui dit rien.
+**L'accroche** est ce qu'on lit sous votre nom. Indiquez le métier, la taille des événements et la zone, sans superlatif : « Traiteur pour événements d'entreprise de 50 à 500 personnes à Buenos Aires et sa région » permet au visiteur de savoir tout de suite si vous correspondez à son besoin, ce que ne permet pas « Le meilleur traiteur de Buenos Aires ».
 
 **La description** est faite pour ce qui vaut pour tous vos services :
 
@@ -62,7 +66,7 @@ Chaque service a six champs :
 - Ce que vous ne faites pas. Si vous ne travaillez pas en plein air ou en dessous d'un certain nombre de personnes, dites-le.
 - Les documents en règle que vous pouvez envoyer si on vous les demande. Uniquement ce que vous avez vraiment.
 
-## Le détail de chaque service : ce qu'on vous demandera de toute façon
+## Le détail de chaque service
 
 Regardez comment on demande un devis de l'autre côté dans [demander un devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels) : l'organisateur veut comparer des choses comparables. Si le détail contient déjà ce qu'on demande toujours dans votre métier, votre fiche se compare mieux. Quelques exemples :
 
@@ -72,21 +76,21 @@ Regardez comment on demande un devis de l'autre côté dans [demander un devis a
 - **Structures :** dimensions, matériaux, montage inclus ou non et avec quelle anticipation.
 - **Transport :** véhicules et places, heures de disponibilité, chauffeur et péages inclus ou non.
 
-Pas besoin de tout chiffrer. Il suffit qu'on comprenne ce qui est inclus et ce qui est facturé à part.
+Il n'est pas nécessaire de tout chiffrer, mais on doit comprendre ce qui est inclus et ce qui est facturé à part.
 
-## Le prix à partir de : l'indiquer ou non
+## Le prix « à partir de »
 
-Le champ est facultatif et ne vous engage pas : le prix final se règle avec chaque client. L'indiquer joue en votre faveur parce que cela filtre : ceux qui vous contactent sont dans votre fourchette et vous évitez de répondre à des demandes qui n'aboutiront pas. Si vous l'indiquez, que l'unité soit claire (par personne, par journée, par événement, à l'heure) et que le chiffre soit tenable pour le service le plus simple que vous décrivez. Si vos prix changent souvent, revoyez-le de temps en temps depuis votre espace.
+Le champ est facultatif et ne vous engage pas, car le prix final se règle avec chaque client. L'indiquer permet que ceux qui vous contactent soient dans votre fourchette, et vous évite de répondre à des demandes qui n'aboutiront pas. Si vous l'indiquez, que l'unité soit claire (par personne, par journée, par événement, à l'heure) et que le chiffre soit tenable pour le service le plus simple que vous décrivez. Si vos prix changent souvent, revoyez-le de temps en temps depuis votre espace.
 
 ## Vos questions, dans le formulaire de demande
 
 Quand quelqu'un vous demande un devis depuis votre fiche, il remplit un formulaire et **vous le recevez par e-mail, déjà complet**. Vous le voyez aussi dans votre espace, dans « Mes demandes ». Si vous n'avez pas créé le vôtre, un formulaire de base avec six questions est utilisé : type d'événement, date, lieu, nombre de personnes, besoin et budget approximatif (facultatif).
 
-Dans la section où vous réglez comment on vous contacte, vous pouvez créer le vôtre : texte, paragraphe, nombre, date ou options, avec un maximum de 12 questions et une courte introduction. Ajoutez les deux ou trois sans lesquelles vous ne pouvez pas chiffrer dans votre métier. Un prestataire son demande si c'est en plein air et quelle puissance électrique est disponible ; un traiteur, combien de couverts et s'il y a des restrictions alimentaires. Et n'en faites pas trop : chaque question en plus, ce sont des gens qui abandonnent avant de vous envoyer la demande.
+Dans la section où vous réglez comment on vous contacte, vous pouvez créer le vôtre : texte, paragraphe, nombre, date ou options, avec un maximum de 12 questions et une courte introduction. Ajoutez les deux ou trois sans lesquelles vous ne pouvez pas chiffrer dans votre métier. Un prestataire son demande si c'est en plein air et quelle puissance électrique est disponible ; un traiteur, combien de couverts et s'il y a des restrictions alimentaires. N'en ajoutez pas trop, car plus le formulaire est long, plus il y a de gens qui abandonnent avant de l'envoyer.
 
 ## Photos et réalisations
 
-La fiche prestataire n'a pas de galerie photo (elle est réservée à la fiche des salles). Ce qui montre vos réalisations, ce sont votre **Instagram** et votre **site**, que vous renseignez dans vos informations. Si votre Instagram mélange vie personnelle et travail, pensez à en avoir un consacré à vos prestations : celui qui recrute veut voir le résultat de votre travail, pas vos vacances.
+La fiche prestataire n'a pas de galerie photo (elle est réservée à la fiche des salles). Ce qui montre vos réalisations, ce sont votre **Instagram** et votre **site**, que vous renseignez dans vos informations. Si votre Instagram mélange vie personnelle et travail, pensez à en avoir un consacré à vos prestations : celui qui recrute veut voir le résultat de votre travail.
 
 ## Publiez ou améliorez votre fiche
 

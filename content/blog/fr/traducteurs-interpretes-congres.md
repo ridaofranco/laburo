@@ -22,17 +22,21 @@ faqs:
     a: "Vous créez gratuitement un compte producteur et enregistrez le congrès avec le poste de traducteur ou interprète. Vous publiez la recherche, les interprètes du vivier postulent et vous choisissez la personne ; elle reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement."
 ---
 
-Un congrès avec des invités étrangers doit régler la question de la langue à plusieurs endroits à la fois : la scène, les supports imprimés, la table d'accréditation et la délégation qui arrive à l'aéroport. Chacun demande un profil différent, et l'erreur la plus fréquente est de recruter « un traducteur » pour tout couvrir. Ce guide s'adresse à l'organisateur : quel profil demander, combien en faut-il et ce que vous devez préparer pour que le travail se passe bien.
+## Combien d'interprètes faut-il pour un congrès ?
 
-## Quatre métiers qu'on confond
+Pour l'interprétation simultanée, il faut au moins deux interprètes par langue et par cabine, selon les normes professionnelles de l'AIIC, et davantage si la journée est longue, si plusieurs langues se combinent ou si le sujet est très technique. La consécutive, la traduction écrite et l'accompagnement des délégations sont d'autres métiers, avec d'autres profils.
+
+Dans un congrès avec des invités étrangers, la langue se règle à plusieurs endroits : la scène, les supports imprimés, la table d'accréditation et l'accueil des délégations. Cette note s'adresse à l'organisateur et explique quel profil demander pour chaque besoin, ce qu'il faut envoyer aux interprètes et ce qui dépend du prestataire technique.
+
+## Les quatre métiers
 
 ### La traduction écrite
 
-C'est le travail sur les textes : le programme, les présentations, les brochures, la signalétique, les attestations, les contenus du site de l'événement. Elle se fait avant (ou après, s'il y a des actes ou des documents finaux) et n'exige pas d'être en salle. Le traducteur a besoin de délais : un programme reçu la veille au soir se traduit dans la précipitation, et cela se voit.
+C'est le travail sur les textes : le programme, les présentations, les brochures, la signalétique, les attestations, les contenus du site de l'événement. Elle se fait avant (ou après, s'il y a des actes ou des documents finaux) et n'exige pas d'être en salle. Le traducteur a besoin de délais ; un programme reçu la veille au soir sera traduit dans la précipitation.
 
 ### L'interprétation simultanée
 
-L'interprète travaille depuis une cabine pendant que l'orateur parle, et le public écoute la version dans sa langue avec un casque. C'est l'option pour les plénières, les tables rondes et toute session où l'on ne peut pas casser le rythme. Elle exige une cabine, un équipement de transmission et des récepteurs pour le public : elle ne s'improvise pas avec un micro à main.
+L'interprète travaille depuis une cabine pendant que l'orateur parle, et le public écoute la version dans sa langue avec un casque. C'est l'option pour les plénières, les tables rondes et toute session où l'on ne peut pas casser le rythme. Elle exige une cabine, un équipement de transmission et des récepteurs pour le public.
 
 ### L'interprétation consécutive
 
@@ -40,17 +44,17 @@ L'orateur parle un moment, fait une pause, et l'interprète restitue dans l'autr
 
 ### L'accompagnement bilingue des délégations
 
-C'est le profil qui accompagne un groupe de visiteurs : il les accueille, les guide sur le site, règle les questions pratiques et fait le lien lors des échanges informels. Ce n'est pas de l'interprétation de conférence et cela ne remplace pas la cabine. Souvent, c'est un profil d'accueil avec un bon niveau de langue, comme ceux décrits dans [l'hôtesse d'accueil en événement d'entreprise](/fr/blog/hotesse-accueil-evenement-entreprise).
+C'est le profil qui accompagne un groupe de visiteurs : il les accueille, les guide sur le site, règle les questions pratiques et fait le lien lors des échanges informels. Ce travail ne remplace pas l'interprétation de conférence en cabine. Souvent, c'est un profil d'accueil avec un bon niveau de langue, comme ceux décrits dans [l'hôtesse d'accueil en événement d'entreprise](/fr/blog/hotesse-accueil-evenement-entreprise).
 
 ## Pourquoi la simultanée se travaille en binôme
 
-L'interprétation simultanée exige une concentration qui ne tient pas des heures d'affilée. C'est pourquoi les normes professionnelles de l'AIIC (l'Association internationale des interprètes de conférence) établissent qu'en règle générale une équipe compte **au moins deux interprètes par langue et par cabine**, et qu'un interprète ne devrait pas travailler seul en cabine sans un collègue disponible pour le relayer.
+L'interprétation simultanée exige une concentration qu'on ne peut pas tenir des heures d'affilée. Les normes professionnelles de l'AIIC (l'Association internationale des interprètes de conférence) établissent qu'en règle générale une équipe compte **au moins deux interprètes par langue et par cabine**, et qu'un interprète ne devrait pas travailler seul en cabine sans un collègue disponible pour le relayer.
 
 Ces mêmes normes indiquent que le nombre doit augmenter quand la journée est longue, quand plusieurs langues se combinent ou quand le congrès est technique ou scientifique et demande beaucoup de préparation. En pratique, les deux interprètes de la cabine se relaient : pendant que l'un interprète, l'autre se repose, suit le fil, cherche un terme ou note chiffres et noms.
 
 Pour votre planification, cela signifie :
 
-- **Comptez des binômes, pas des personnes isolées.** Une cabine par langue cible, avec son équipe d'interprètes.
+- **Comptez par équipe.** Il faut une cabine par langue cible, avec son équipe d'interprètes.
 - **S'il y a des sessions en parallèle,** chaque salle avec simultanée a besoin de sa propre cabine et de sa propre équipe.
 - **Demandez à l'interprète** combien de collègues il lui faut selon la durée et le sujet. C'est lui qui sait le mieux dimensionner son équipe.
 
@@ -69,7 +73,7 @@ Et ce qu'il vaut mieux demander à celui que vous recrutez : avec quelle combina
 
 ## La cabine est un autre prestataire
 
-Les interprètes apportent le métier ; l'équipement est fourni par un prestataire technique. Cela comprend les cabines, les pupitres des interprètes, le système de transmission et les récepteurs et casques pour le public. Les normes de l'AIIC demandent aussi de bonnes conditions de son, de visibilité et de confort, ainsi qu'une vue directe sur l'orateur et la salle.
+L'équipement d'interprétation est fourni par un prestataire technique, distinct des interprètes. Cela comprend les cabines, les pupitres des interprètes, le système de transmission et les récepteurs et casques pour le public. Les normes de l'AIIC demandent aussi de bonnes conditions de son, de visibilité et de confort, ainsi qu'une vue directe sur l'orateur et la salle.
 
 Quelques points à coordonner :
 
@@ -82,8 +86,8 @@ Dans l'annuaire des services de LABURO, vous pouvez chercher des prestataires so
 ## Erreurs fréquentes
 
 - **Recruter un seul interprète pour une journée de simultanée.** C'est contraire aux normes professionnelles et la qualité baisse au fil des heures.
-- **Envoyer les documents à la dernière minute.** L'interprète prépare le vocabulaire avant, pas en cabine.
-- **Demander à un traducteur écrit d'interpréter en direct,** ou l'inverse. Ce sont des métiers différents.
+- **Envoyer les documents à la dernière minute.** L'interprète a besoin de préparer le vocabulaire avant d'entrer en cabine.
+- **Demander à un traducteur écrit d'interpréter en direct,** ou l'inverse.
 - **Utiliser la consécutive pour une longue plénière.** Cela double les temps et désorganise le programme.
 - **Oublier les récepteurs** dans le budget ou dans la logistique de remise et de retour.
 - **Ne pas prévenir la cabine des changements d'orateur ou d'horaire.** L'interprète doit savoir qui parle et de quoi.
@@ -92,9 +96,7 @@ Dans l'annuaire des services de LABURO, vous pouvez chercher des prestataires so
 
 Sur LABURO, traducteur ou interprète est l'un des postes du catalogue, dans la famille autres profils, avec la coordination des bénévoles, le community management en direct et la voix off.
 
-1. **Vous enregistrez l'événement avec le poste** et publiez la recherche, à laquelle postulent les personnes d'un vivier de plus de 1 200 fiches.
-2. **Chaque personne reçoit l'offre avec la rémunération et les horaires,** en précisant dans la description s'il s'agit de simultanée, de consécutive, de traduction écrite ou d'accompagnement, et dans quelles langues.
-3. **La personne l'accepte** depuis son téléphone et est confirmée pour cet événement.
+Vous enregistrez l'événement avec le poste et publiez la recherche, en précisant s'il s'agit de simultanée, de consécutive, de traduction écrite ou d'accompagnement, et dans quelles langues. Les personnes du vivier, qui compte plus de 1 200 fiches, postulent et vous choisissez qui engager. La personne choisie reçoit l'offre avec la rémunération et les horaires, l'accepte depuis son téléphone et est confirmée pour cet événement.
 
 ## Sources
 

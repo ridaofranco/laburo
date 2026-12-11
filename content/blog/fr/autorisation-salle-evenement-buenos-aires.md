@@ -22,15 +22,19 @@ faqs:
     a: "Pour quelle activité elle est autorisée, si l'autorisation couvre le format de votre événement (par exemple avec musique ou danse), quelle capacité y figure et si elle peut vous envoyer les documents par écrit. Si votre événement dépasse mille personnes, demandez aussi qui fait la démarche du permis d'événement de masse."
 ---
 
-Quand une entreprise ou un producteur organise un événement dans une salle de la ville de Buenos Aires (CABA), la question arrive tôt ou tard : le lieu est-il autorisé pour cela ? Ce guide explique ce qu'est l'autorisation d'exploitation (« habilitación ») selon les sources officielles de la Ville, quels outils existent pour la vérifier et quoi demander à la salle. Si vous avez une salle, il vous sert à savoir ce qu'on va vous demander et à l'avoir prêt. Hors de Buenos Aires, le nom et les exigences dépendent de votre pays ou de votre ville.
+## Qu'est-ce que l'autorisation d'une salle d'événements à Buenos Aires ?
 
-Une précision avant d'aller plus loin : **vous ne trouverez ici ni exigences techniques ni capacités au mètre carré.** Elles dépendent de l'activité, de la zone et du cas, et pour votre salle seul compte ce que dit l'Agence gouvernementale de contrôle (AGC) ou un professionnel habilité. Ce qui suit est ce que publient les pages officielles de la Ville, consultées le 30/10/2026.
+Dans la ville de Buenos Aires (CABA), toute activité commerciale, y compris une salle d'événements, doit disposer d'une autorisation d'activité économique (« habilitación ») délivrée par l'Agence gouvernementale de contrôle (AGC) avant de fonctionner. Avant de réserver, il faut vérifier que la salle est autorisée pour l'activité que vous allez y mener et lui demander les documents par écrit.
+
+Cette note explique, d'après les sources officielles de la Ville, quels outils existent pour vérifier une autorisation, ce qui change au-delà de mille personnes et quoi demander à la salle. Si vous avez une salle, elle vous sert à savoir ce qu'on va vous demander. Hors de Buenos Aires, le nom et les exigences dépendent de votre pays ou de votre ville.
+
+**Vous ne trouverez ici ni exigences techniques ni capacités au mètre carré.** Elles dépendent de l'activité, de la zone et du cas, et pour votre salle seul compte ce que dit l'Agence gouvernementale de contrôle (AGC) ou un professionnel habilité. Ce qui suit est ce que publient les pages officielles de la Ville, consultées le 30/10/2026.
 
 ## Ce qu'est l'autorisation
 
 La page du gouvernement de la Ville consacrée aux autorisations indique que **toute activité commerciale doit disposer d'une « autorisation d'activité économique » avant de commencer à fonctionner**, et que s'y conformer permet d'éviter des sanctions comme des amendes ou l'interdiction de l'activité. L'organisme compétent est l'AGC.
 
-Pour celui qui loue une salle, cela se traduit par une question concrète : il ne suffit pas que le lieu « soit autorisé », il doit être autorisé **pour l'activité que vous allez y mener**. Un espace peut être autorisé pour une activité et pas pour une autre.
+Pour celui qui loue une salle, il ne suffit donc pas que le lieu soit autorisé en général : il doit l'être **pour l'activité que vous allez y mener**, car un espace peut être autorisé pour une activité et pas pour une autre.
 
 ## Comment savoir quelle autorisation correspond
 
@@ -46,10 +50,10 @@ Si vous avez une salle ou êtes sur le point d'en ouvrir une, c'est le premier e
 
 Il existe deux voies officielles :
 
-- **La demande d'antécédents d'autorisation pour les locaux commerciaux.** C'est une démarche gratuite, en ligne sur la plateforme TAD, qui exige un compte miBA de niveau 3. Vous saisissez l'adresse avec ses numéros cadastraux, l'étage ou le lot, et la période de l'autorisation. La page n'indique pas le délai de réponse : ne la laissez pas pour la semaine de l'événement.
+- **La demande d'antécédents d'autorisation pour les locaux commerciaux.** C'est une démarche gratuite, en ligne sur la plateforme TAD, qui exige un compte miBA de niveau 3. Vous saisissez l'adresse avec ses numéros cadastraux, l'étage ou le lot, et la période de l'autorisation. La page n'indique pas le délai de réponse, il vaut donc mieux la faire bien avant la semaine de l'événement.
 - **Le Livre numérique de l'AGC.** L'Agence le décrit comme un outil pour connaître les informations sur l'activité économique autorisée et sur les inspections. On y accède avec une clé fiscale de niveau 2 ou 3 : en pratique, c'est le titulaire du local qui le consulte.
 
-C'est pourquoi le plus simple est presque toujours de **demander les documents à la salle**. Une salle en règle les envoie sans problème.
+Le plus simple est donc presque toujours de **demander les documents à la salle**, qui peut les envoyer si elle est en règle.
 
 ## Si l'événement dépasse mille personnes
 
@@ -59,13 +63,13 @@ La Ville a une démarche spécifique pour les événements de masse. Selon sa pa
 - Elle est instruite par l'AGC. Si l'événement a lieu dans un **espace privé**, le dossier entre directement à l'AGC ; s'il est dans l'espace public, au ministère de l'Espace public et de l'Hygiène urbaine.
 - Parmi les documents demandés figurent notamment : le certificat d'inscription au registre public des producteurs d'événements de masse, le plan avec la capacité par secteur, les issues et les sanitaires, une assurance responsabilité civile, une étude d'impact acoustique, l'approbation par la Défense civile du système d'autoprotection, le justificatif du droit d'occupation du site et **le certificat d'autorisation du lieu**.
 
-Ce dernier point relie les deux sujets : si vous organisez un événement de masse dans une salle, l'autorisation de la salle fait partie de votre dossier. Ce qu'il faut savoir sur la sécurité de ces événements est dans [la sécurité privée lors des événements à Buenos Aires](/fr/blog/securite-privee-evenements-buenos-aires).
+Si vous organisez un événement de masse dans une salle, l'autorisation de la salle fait donc partie de votre dossier. Ce qu'il faut savoir sur la sécurité de ces événements est dans [la sécurité privée lors des événements à Buenos Aires](/fr/blog/securite-privee-evenements-buenos-aires).
 
 ## Quoi demander à la salle avant de réserver
 
 Si vous organisez, ajoutez ces questions à celles sur la capacité et le format que nous avons vues dans [choisir une salle selon sa capacité](/fr/blog/choisir-salle-evenement-capacite) :
 
-1. **Pour quelle activité le lieu est-il autorisé ?** Demandez qu'on vous la nomme, pas un « oui, tout est en règle ».
+1. **Pour quelle activité le lieu est-il autorisé ?** Demandez qu'on vous nomme l'activité précise.
 2. **L'autorisation couvre-t-elle le format de votre événement ?** S'il y a de la musique live, de la danse, un spectacle ou une billetterie payante, posez la question avec ces mots.
 3. **Quelle capacité figure dans les documents ?** Qu'elle corresponde à celle qu'on vous promet pour votre aménagement.
 4. **Peut-on vous envoyer les documents par écrit ?** Une copie ou le numéro de dossier. Si votre client est une entreprise, elle vous les demandera probablement.
@@ -74,7 +78,7 @@ Si vous organisez, ajoutez ces questions à celles sur la capacité et le format
 
 ## Si vous avez une salle
 
-Ayez les documents d'autorisation prêts à envoyer en PDF le jour même où on vous les demande, et indiquez sur votre fiche pour quels types d'événements votre espace est conçu. Si une entreprise vous les demande et que vous mettez une semaine à les trouver, la demande part vers une autre salle. Dans [décrire sa salle pour qu'on la trouve](/fr/blog/decrire-sa-salle-evenementielle), vous trouverez quoi écrire pour recevoir les demandes d'événements que vous pouvez accueillir.
+Ayez les documents d'autorisation prêts à envoyer en PDF le jour même où on vous les demande, et indiquez sur votre fiche pour quels types d'événements votre espace est conçu. Une entreprise qui attend une semaine ces documents risque de réserver une autre salle. Dans [décrire sa salle pour qu'on la trouve](/fr/blog/decrire-sa-salle-evenementielle), vous trouverez quoi écrire pour recevoir les demandes d'événements que vous pouvez accueillir.
 
 ## Sources
 

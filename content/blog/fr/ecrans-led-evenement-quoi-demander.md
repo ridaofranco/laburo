@@ -22,11 +22,15 @@ faqs:
     a: "Vous créez gratuitement un compte producteur ou entreprise et enregistrez l'événement avec le poste de technicien vidéo et LED, la zone et les horaires. La recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue accepte l'offre depuis son téléphone. Les loueurs d'écrans se trouvent dans l'annuaire des services, où vous leur demandez un devis par formulaire."
 ---
 
-L'écran, c'est ce que tout le public regarde en même temps. S'il paraît délavé par le soleil, si la vidéo arrive coupée ou si la présentation de l'orateur n'apparaît pas quand il monte sur scène, tout le monde voit l'erreur. Ce guide s'adresse aux producteurs, entreprises et organisateurs qui vont ajouter des écrans à un concert, un congrès, un lancement ou un festival : quand choisir le LED, quelles données transmettre au loueur, comment il se monte, d'où vient l'énergie et qui l'exploite.
+## Que faut-il demander pour louer un écran LED pour un événement ?
+
+Il faut donner au loueur le lieu et s'il est intérieur ou extérieur, l'horaire et la lumière prévue, la distance du public, l'emplacement de l'écran, l'énergie disponible et ce qui sera diffusé. Avec ces données, il propose la taille, la résolution et le montage, et le devis doit détailler aussi l'énergie nécessaire, les heures de technicien et ce qui se passe s'il pleut.
+
+Cette note s'adresse aux producteurs, entreprises et organisateurs qui ajoutent des écrans à un concert, un congrès, un lancement ou un festival. Elle explique aussi quand préférer un vidéoprojecteur, comment préparer le contenu et qui exploite l'écran pendant l'événement.
 
 ## LED ou vidéoprojecteur
 
-Les deux fonctionnent, pour des usages différents :
+Chacun convient à des situations différentes :
 
 | Situation | Choix le plus fréquent |
 |---|---|
@@ -36,14 +40,14 @@ Les deux fonctionnent, pour des usages différents :
 | Présentations et vidéos dans une salle de conférence | Vidéoprojecteur, ou LED si le budget le permet et que la lumière est forte |
 | Formats inhabituels (colonnes, bandes, sols) | Écran LED en modules |
 
-L'écran LED émet sa propre lumière et s'assemble en modules, il s'adapte donc à des tailles et des formes variées. Le vidéoprojecteur a besoin d'une relative obscurité et d'une surface, et l'image perd en force avec la lumière ambiante. La décision finale, c'est le loueur qui la prend avec les données du lieu.
+L'écran LED émet sa propre lumière et s'assemble en modules, il s'adapte donc à des tailles et des formes variées. Le vidéoprojecteur a besoin d'une relative obscurité et d'une surface, et l'image perd en force avec la lumière ambiante. Le loueur vous conseillera à partir des données du lieu.
 
 ## Quelles données transmettre au loueur
 
-Sans ces données, le devis est une devinette :
+Sans ces données, le loueur doit deviner ce qu'il chiffre :
 
 - **Intérieur ou extérieur.** Et en extérieur, s'il y a un toit ou si l'écran reste exposé aux intempéries.
-- **Horaire et lumière.** Un événement de nuit n'est pas un événement à midi avec le soleil en face.
+- **Horaire et lumière.** L'écran ne se choisit pas de la même façon pour un événement de nuit et pour un événement à midi avec le soleil en face.
 - **Taille du lieu.** Dimensions de l'espace et hauteur disponible.
 - **Distance du public.** À quelle distance est le premier rang et à quelle distance le dernier. C'est de là que vient la résolution adaptée (ce que le loueur appelle l'espacement entre pixels, ou *pitch*) : plus le public regarde de près, plus il doit être fin.
 - **Emplacement de l'écran.** Accroché à une structure, sur une tour, posé au sol, sur les côtés de la scène.
@@ -54,10 +58,10 @@ Demandez que le devis détaille la taille finale, la résolution, le montage, l'
 
 ## Structure et ancrage
 
-Un écran LED est lourd et offre de la prise au vent. C'est pourquoi :
+Un écran LED est lourd et offre de la prise au vent, ce qui demande de régler plusieurs points :
 
 - **Le loueur définit comment il se monte** : accroché (avec structure et points d'ancrage), sur des tours ou sur une base posée.
-- **S'il s'accroche au lieu**, le lieu doit confirmer quel poids supportent ses points d'accroche. Ne le supposez pas.
+- **S'il s'accroche au lieu**, le lieu doit confirmer par écrit quel poids supportent ses points d'accroche.
 - **En extérieur**, demandez comment il est lesté ou ancré et à partir de quel vent il faut le descendre ou l'éteindre.
 - **La zone dessous et autour** reste dégagée pendant le montage et le démontage.
 
@@ -69,10 +73,10 @@ L'écran a besoin d'une énergie stable et dédiée. Demandez au loueur la **con
 
 ## Contenus et format
 
-L'erreur la plus fréquente est d'envoyer le contenu le jour même et qu'il ne s'adapte pas :
+L'erreur la plus fréquente est d'envoyer le contenu le jour même et de découvrir qu'il ne s'adapte pas à l'écran :
 
 - **Demandez au loueur la résolution finale et la proportion** de l'écran monté. Un écran modulaire est rarement exactement en 16:9.
-- **Concevez pour cette dimension.** Vidéos et visuels se préparent à la résolution de l'écran, pas à celle d'une télévision.
+- **Concevez pour cette dimension.** Vidéos et visuels se préparent à la résolution de l'écran monté.
 - **Format de fichier** : demandez quels formats et codecs lit la régie vidéo.
 - **Présentations des orateurs** : rassemblez-les avant, dans un seul dossier, avec nom et ordre.
 - **Essai du contenu** : faites tout passer sur l'écran pendant la répétition, de jour si l'événement est de jour.
@@ -80,18 +84,18 @@ L'erreur la plus fréquente est d'envoyer le contenu le jour même et qu'il ne s
 
 ## Opérateur vidéo et mélangeur
 
-Si le contenu change pendant l'événement, quelqu'un doit le gérer. Le **technicien vidéo et LED** ou **opérateur de mélangeur** est à la régie : il lance les vidéos, passe de la présentation à la caméra en direct, sort les visuels à temps et suit le conducteur de l'événement avec la coordination. Le technicien du loueur s'assure que l'écran fonctionne ; l'opérateur s'occupe de ce qu'on voit et quand. C'est parfois la même personne, mais pour un spectacle, un congrès avec beaucoup d'orateurs ou un événement diffusé, mieux vaut qu'ils soient deux.
+Si le contenu change pendant l'événement, quelqu'un doit le gérer. Le **technicien vidéo et LED** ou **opérateur de mélangeur** est à la régie : il lance les vidéos, passe de la présentation à la caméra en direct, sort les visuels à temps et suit le conducteur de l'événement avec la coordination. Le technicien du loueur s'assure que l'écran fonctionne, et l'opérateur décide ce qu'on voit à chaque moment. C'est parfois la même personne, mais pour un spectacle, un congrès avec beaucoup d'orateurs ou un événement diffusé, il vaut mieux prévoir deux personnes.
 
 Ce que fait ce poste en détail est dans [travailler comme technicien vidéo et LED dans l'événementiel](/fr/blog/technicien-video-led-evenementiel). Si c'est un spectacle, lisez aussi [le personnel d'un concert ou d'un spectacle live](/fr/blog/personnel-concert-spectacle-live).
 
 ## Erreurs fréquentes
 
-- **Choisir un vidéoprojecteur pour un extérieur de jour.**
-- **Demander une taille sans indiquer la distance du public.**
-- **Ne pas demander le poids** que le lieu supporte pour l'accroche.
-- **Brancher l'écran** sur un circuit partagé.
-- **Un contenu en 16:9** pour un écran qui ne l'est pas.
-- **Personne à la régie** quand l'orateur monte sur scène.
+- Choisir un vidéoprojecteur pour un extérieur de jour.
+- Demander une taille sans indiquer la distance du public.
+- Ne pas demander quel poids le lieu supporte pour l'accroche.
+- Brancher l'écran sur un circuit partagé.
+- Préparer un contenu en 16:9 pour un écran qui n'a pas cette proportion.
+- Ne laisser personne à la régie au moment où l'orateur monte sur scène.
 
 ## Vous organisez un événement en Argentine ?
 

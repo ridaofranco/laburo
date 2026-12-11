@@ -15,39 +15,43 @@ faqs:
   - q: "Comment gérer l'agenda si deux clients demandent la même date ?"
     a: "Ayez un seul agenda avec trois statuts clairs : demandé, réservé avec acompte et confirmé. Une date n'est bloquée que lorsque la condition que vous avez définie pour réserver est remplie. D'ici là, prévenez chaque client que la date n'est pas prise et jusqu'à quand votre devis est valable."
   - q: "Quelles conditions écrire en haute saison ?"
-    a: "Ce que comprend le prix et ce qu'il ne comprend pas, la durée de validité du devis, comment et quand on paie, ce qui se passe si le client annule ou change de date, et les horaires de montage et de démontage. En haute saison, chaque date vaut plus : une annulation tardive sans conditions écrites vous laisse avec une date vide."
+    a: "Ce que comprend le prix et ce qu'il ne comprend pas, la durée de validité du devis, comment et quand on paie, ce qui se passe si le client annule ou change de date, et les horaires de montage et de démontage. En haute saison, une annulation tardive sans conditions écrites vous laisse une date vide qu'il est difficile de remplir."
   - q: "Que vérifier sur ma fiche LABURO avant décembre ?"
     a: "Que chaque service a la bonne catégorie et les provinces où vous travaillez cochées, car sans province vous n'apparaissez pas dans la recherche. Aussi, que le prix à partir de, si vous l'indiquez, est toujours valable, et que votre formulaire de demande pose les questions nécessaires pour chiffrer vite."
   - q: "Se publier comme prestataire sur LABURO coûte-t-il quelque chose ?"
     a: "Non. Publier votre service dans l'annuaire des prestataires de LABURO est gratuit. Vous vous inscrivez, créez un service par activité avec sa catégorie et ses provinces, et ceux qui cherchent des prestataires peuvent vous trouver et vous demander un devis."
 ---
 
-Novembre et décembre sont les mois où la différence entre un prestataire organisé et un prestataire débordé se voit le plus. Se cumulent les soirées de fin d'année des entreprises, les clôtures d'année, les événements privés et les engagements que tout le monde veut tenir « avant les fêtes ». Ce guide s'adresse à ceux qui fournissent du son, un traiteur, des structures, de la photo et de la vidéo, ou tout autre service événementiel, et veulent arriver en haute saison avec l'agenda, l'équipe et les papiers prêts. Il n'y a pas de chiffres sur la hausse de la demande, car nous n'avons pas de source sérieuse pour les donner : ce qui suit est une méthode.
+## Comment un prestataire événementiel se prépare-t-il pour la fin d'année ?
 
-## L'agenda : un seul, avec des statuts clairs
+Avant novembre, il faut un seul agenda avec des statuts clairs, une liste de renforts confirmée pour les dates fortes, des conditions écrites (prix, validité, paiement, annulation, horaires) et une fiche à jour dans l'annuaire. En fin d'année se cumulent les soirées d'entreprise, les clôtures d'année et les événements privés, souvent les mêmes week-ends.
 
-Le problème typique de fin d'année n'est pas le manque de travail : c'est de promettre deux fois la même date. Pour l'éviter :
+Cette note s'adresse à ceux qui fournissent du son, un traiteur, des structures, de la photo et de la vidéo ou tout autre service événementiel. Elle ne donne pas de chiffres sur la hausse de la demande, faute de source fiable.
 
-- **Un seul agenda,** partagé avec ceux qui prennent aussi les demandes (associé, responsable, personne au téléphone). Deux agendas, ce sont deux versions de la vérité.
+## Un seul agenda, avec des statuts clairs
+
+En fin d'année, le problème le plus fréquent est de promettre deux fois la même date. Pour l'éviter :
+
+- **Un seul agenda,** partagé avec ceux qui prennent aussi les demandes (associé, responsable, personne au téléphone). Avec deux agendas, ils finissent toujours par ne plus dire la même chose.
 - **Trois statuts :** *demandé* (on vous a demandé un prix), *réservé* (la condition que vous fixez pour prendre la date est remplie, par exemple un acompte) et *confirmé* (tout est conclu). Seuls les deux derniers bloquent la date.
-- **Des dates d'échéance.** Chaque devis doit dire combien de jours il est valable. S'il expire, la date redevient libre et vous le savez, vous ne le devinez pas.
-- **La capacité réelle par jour.** Si vous avez un système son complet, vous pouvez faire autant d'événements par jour que vous avez de systèmes et d'équipes, pas autant qu'on vous en demande. Écrivez combien vous pouvez en faire en même temps et ne dépassez pas.
+- **Des dates d'échéance.** Chaque devis doit dire combien de jours il est valable. S'il expire, la date redevient libre et vous le savez avec certitude.
+- **La capacité réelle par jour.** Vous pouvez faire autant d'événements par jour que vous avez de systèmes et d'équipes, quel que soit le nombre de demandes. Écrivez combien vous pouvez en faire en même temps et tenez-vous-y.
 - **Le temps de transport et de démontage.** Deux événements le même jour ne passent que si le démontage du premier et le trajet vers le second tiennent dans l'horaire.
 
 ## L'équipe de renfort, avant d'en avoir besoin
 
-En haute saison, ce n'est pas le matériel qui fait défaut : ce sont les gens. Quelqu'un tombe malade, quelqu'un a trouvé une autre date, quelqu'un n'arrive pas.
+En haute saison, c'est souvent le personnel qui fait défaut plus que le matériel : quelqu'un tombe malade, a accepté une autre date ou n'arrive pas.
 
 - **Constituez la liste de renforts en octobre,** avec le nom, le poste, la zone et la disponibilité de chacun pour les dates fortes.
 - **Confirmez par écrit** chaque journée avec l'heure d'arrivée, l'heure de fin et la rémunération convenue.
-- **Ayez un remplaçant prévu pour chaque poste clé,** pas pour tous : le technicien principal, le chef de cuisine, la personne qui gère la structure.
-- **Vérifiez le matériel** avant la première date : câbles, projecteurs, vaisselle, tentes, batteries et cartes mémoire. Ce qui casse en décembre se répare en janvier.
+- **Ayez un remplaçant prévu pour chaque poste clé,** comme le technicien principal, le chef de cuisine ou la personne qui gère la structure.
+- **Vérifiez le matériel** avant la première date : câbles, projecteurs, vaisselle, tentes, batteries et cartes mémoire. En décembre, il est difficile de faire réparer quoi que ce soit à temps.
 
-Si vous devez renforcer votre personnel pour la technique, le montage ou la restauration, LABURO dispose d'un vivier de plus de 1 200 fiches : vous publiez la recherche et les personnes qui font ce travail postulent ; la méthode pour réserver du monde à temps est dans [réserver le personnel pour décembre](/fr/blog/reserver-personnel-decembre-haute-saison).
+Si vous devez renforcer votre personnel pour la technique, le montage ou la restauration, LABURO dispose d'un vivier de plus de 1 200 fiches : vous publiez la recherche, les personnes qui font ce travail postulent et vous choisissez qui engager. La méthode pour réserver du monde à temps est dans [réserver le personnel pour décembre](/fr/blog/reserver-personnel-decembre-haute-saison).
 
 ## Les conditions, écrites avant de chiffrer
 
-En haute saison, chaque date vaut plus, et une annulation tardive vous laisse une date vide. C'est pourquoi il vaut mieux avoir un texte de base pour les conditions, qu'on adapte mais qu'on n'invente pas à chaque fois :
+En haute saison, une annulation tardive vous laisse une date vide. Il vaut donc mieux avoir un texte de base pour les conditions, que vous adaptez à chaque devis :
 
 - **Ce que comprend le prix et ce qu'il ne comprend pas :** transport, montage, heures, personnel, consommables.
 - **La validité du devis,** en jours.
@@ -79,7 +83,7 @@ Les demandes venues de votre fiche arrivent par e-mail et sont aussi visibles da
 
 ## Après décembre
 
-Notez quelles dates vous avez refusées faute de capacité, quels renforts ont fonctionné et quelles conditions vous ont manqué. C'est la matière pour préparer la saison suivante et décider s'il vaut mieux ajouter du matériel ou du monde. Ce que cherchent ceux qui recrutent pour la fin d'année est dans [le personnel d'une soirée de fin d'année d'entreprise](/fr/blog/soiree-fin-annee-entreprise-personnel), et comment ils demandent un prix, dans [demander un devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels).
+Notez quelles dates vous avez refusées faute de capacité, quels renforts ont fonctionné et quelles conditions vous ont manqué. Ces notes vous serviront à préparer la saison suivante et à décider s'il vaut mieux ajouter du matériel ou du monde. Ce que cherchent ceux qui recrutent pour la fin d'année est dans [le personnel d'une soirée de fin d'année d'entreprise](/fr/blog/soiree-fin-annee-entreprise-personnel), et comment ils demandent un prix, dans [demander un devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels).
 
 ## Vous êtes prestataire événementiel en Argentine ?
 

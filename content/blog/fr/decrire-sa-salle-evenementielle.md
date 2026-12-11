@@ -22,24 +22,28 @@ faqs:
     a: "Oui. À la publication, vous recevez par e-mail un lien vers votre espace, d'où vous modifiez les informations, publiez les photos et consultez les demandes. Si vous remplissez à nouveau le formulaire d'inscription avec le même e-mail, les données ne sont pas écrasées : pour changer quelque chose, passez par votre espace."
 ---
 
-Celui qui cherche une salle pour un événement ne visite pas vingt lieux : il regarde une liste, élimine vite et contacte deux ou trois salles. Ce qui décide si la vôtre passe ce premier filtre, c'est la façon dont vous l'avez décrite. Ce guide s'adresse aux propriétaires et gérants de salles, de domaines et d'espaces événementiels qui veulent être trouvés par les bonnes personnes, et recevoir des demandes pour des événements qui tiennent vraiment chez eux.
+## Comment décrire sa salle d'événements pour recevoir des demandes ?
 
-## La capacité, annoncée honnêtement
+Indiquez une capacité réelle pour chaque format, la province et la ville, ce qui est inclus dans la location et des photos qui montrent l'espace tel qu'il est. La personne qui cherche une salle regarde une liste et ne contacte que deux ou trois lieux, et elle choisit en fonction de ces informations.
+
+Cette note s'adresse aux propriétaires et gérants de salles, de domaines et d'espaces événementiels. Elle reprend chaque champ de la fiche sur LABURO et ce qu'il vaut mieux y écrire pour recevoir des demandes d'événements que la salle peut accueillir.
+
+## La capacité
 
 C'est la première chose qu'on vous demandera et le premier critère de recherche. Sur LABURO, la capacité se renseigne avec deux chiffres : **nombre maximum de personnes** (obligatoire) et **nombre minimum de personnes** (facultatif). Si quelqu'un cherche une salle pour 180, on lui montre les salles où 180 se situe entre le minimum et le maximum.
 
-Le problème, c'est que la capacité d'une salle n'est pas un chiffre unique : elle dépend du format. On ne fait pas tenir le même nombre de personnes assises pour un repas, debout pour un cocktail ou en rangées de chaises face à une scène. Pour que la recherche joue en votre faveur :
+La capacité d'une salle change selon le format. On ne fait pas tenir le même nombre de personnes assises pour un repas, debout pour un cocktail ou en rangées de chaises face à une scène. Voici comment la renseigner :
 
-- **Au maximum, indiquez ce qui tient vraiment dans votre format le plus large**, celui que vous proposez et que vous pouvez assumer avec votre autorisation d'exploitation, vos toilettes et vos sorties. Le gonfler vous apporte des demandes que vous devrez refuser, et une visite où le client découvre que son événement ne tient pas.
+- **Au maximum, indiquez ce qui tient vraiment dans votre format le plus large**, celui que vous proposez et que vous pouvez assumer avec votre autorisation d'exploitation, vos toilettes et vos sorties. Si vous gonflez ce chiffre, vous recevrez des demandes que vous devrez refuser, ou des visites où le client découvre que son événement ne tient pas.
 - **Si vous avez un seuil minimum pour louer, indiquez-le comme minimum.** Vous éviterez les demandes de fêtes de 20 personnes pour une salle de 400.
-- **Dans la description, précisez la capacité par format.** Par exemple : combien en banquet avec tables rondes, combien en cocktail debout, combien en auditorium. C'est l'information que le client voudra confirmer, et elle lui évite une question.
+- **Dans la description, précisez la capacité par format.** Par exemple : combien en banquet avec tables rondes, combien en cocktail debout, combien en auditorium. C'est l'information que le client voudra confirmer en premier.
 - **Si vous connaissez la surface, indiquez-la en m².** Il y a un champ pour cela, utile à celui qui calcule son propre aménagement.
 
-De l'autre côté, l'organisateur raisonne ainsi. Nous l'expliquons dans [choisir une salle selon le nombre de personnes](/fr/blog/choisir-salle-evenement-capacite) : le lire vous aide à répondre avant qu'on vous pose la question.
+La façon dont l'organisateur fait son calcul est expliquée dans [choisir une salle selon le nombre de personnes](/fr/blog/choisir-salle-evenement-capacite), et la lire vous aide à donner l'information avant qu'on vous la demande.
 
 ## Zone et accès
 
-L'autre moitié de la recherche, c'est l'emplacement. La **province est obligatoire** : sans elle, vous n'apparaissez dans aucune recherche par zone. Viennent ensuite la **ville ou localité** et l'**adresse**, affichées sur votre fiche.
+L'autre critère de recherche est l'emplacement. La **province est obligatoire** : sans elle, vous n'apparaissez dans aucune recherche par zone. Viennent ensuite la **ville ou localité** et l'**adresse**, affichées sur votre fiche.
 
 Renseignez les deux. Une bonne partie de la décision tient à la distance entre la salle et le domicile des invités, et personne ne se renseigne sur un lieu qu'il ne sait pas situer. Ce qui n'a pas de champ dédié, racontez-le dans la description :
 
@@ -51,11 +55,11 @@ Si votre salle est accessible en fauteuil roulant ou dispose de toilettes adapt�
 
 ## Des photos utiles
 
-Les photos se publient depuis votre espace, après l'inscription : **jusqu'à 8, et la première sert de couverture**. Une salle sans photo apparaît dans la liste avec du texte seulement, et à côté d'une salle avec photos, elle perd.
+Les photos se publient depuis votre espace, après l'inscription : **jusqu'à 8, et la première sert de couverture**. Une salle sans photo apparaît dans la liste avec du texte seulement, et elle reçoit en général moins de demandes que celles qui en ont.
 
 Ce qu'il vaut mieux montrer :
 
-- **La salle entière, vide et à la lumière du jour.** C'est la photo qui montre la vraie taille. Une bonne candidate pour la couverture.
+- **La salle entière, vide et à la lumière du jour.** C'est la photo qui montre la vraie taille, et elle convient bien pour la couverture.
 - **La salle aménagée pour un événement**, si vous avez vos propres photos d'un vrai aménagement.
 - **L'entrée et la façade**, pour qu'on sache ce qu'on trouvera en arrivant.
 - **Toilettes, cuisine, espace extérieur, parking**, ce que vous avez et qui vous distingue.
@@ -70,7 +74,7 @@ Le formulaire a trois endroits pour cela, et il vaut mieux tous les utiliser :
 - **Peut-on venir avec un traiteur extérieur ?** Oui, non ou sans réponse. C'est l'une des premières choses qui décident si un client continue, alors si vous connaissez la réponse, donnez-la.
 - **Y a-t-il un parking ?** Même chose.
 
-Ce qui est facturé à part ou soumis à conditions (heure de fermeture, sonorisation propre ou à louer, nettoyage inclus ou non) va dans la description, dit clairement. Une demande qui arrive en sachant ce que comprend le prix est une demande qui avance.
+Ce qui est facturé à part ou soumis à conditions (heure de fermeture, sonorisation propre ou à louer, nettoyage inclus ou non) va dans la description, écrit clairement. Le client qui vous écrit en sachant déjà ce que comprend la location vous fait gagner du temps à tous les deux.
 
 ## Pour quoi la salle se loue et comment on vous trouve par mot-clé
 
@@ -78,9 +82,9 @@ Dans la rubrique des usages, vous cochez les types d'événement : mariage, fêt
 
 C'est important parce que la recherche par mot-clé de l'annuaire des salles regarde le nom, l'accroche, la description, la ville, les types d'événement et les équipements cochés. Celui qui tape « mariage » ou « barbecue » vous verra si vous l'avez renseigné.
 
-C'est pourquoi deux champs de texte valent de l'or :
+Deux champs de texte comptent donc beaucoup :
 
-- **L'accroche, en une ligne.** C'est la première chose qu'on lit sous le nom dans la liste. Quelque chose de concret, comme « Salle avec jardin et espace barbecue », fonctionne mieux qu'un slogan.
+- **L'accroche, en une ligne.** C'est la première chose qu'on lit sous le nom dans la liste. Une phrase concrète, comme « Salle avec jardin et espace barbecue », dit mieux ce que vous proposez.
 - **La description.** Tout ce qui n'a pas de champ y va : la capacité par format, les accès, ce qui est facturé à part, les horaires. Écrivez-la comme vous la raconteriez à quelqu'un au téléphone.
 
 ## Vous avez une salle en Argentine ?

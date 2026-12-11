@@ -22,18 +22,22 @@ faqs:
     a: "Oui. Une disposition de février 2024 de la Direction générale de la sécurité privée établit que les prestataires qui recrutent des agents non armés pour des événements de masse et des discothèques doivent leur faire suivre au préalable une formation de spécialisation dédiée, de l'Institut supérieur de sécurité publique."
 ---
 
-Si vous organisez un événement dans la ville de Buenos Aires et prévoyez de la sécurité, il ne suffit pas de placer quelqu'un à la porte. La sécurité privée est une activité réglementée par la Ville, avec des entreprises autorisées, du personnel enregistré et des obligations pour celui qui recrute. Ce guide résume ce que dit la norme de Buenos Aires, d'après le texte officiel, pour que vous sachiez quoi demander. Hors de Buenos Aires, les règles dépendent de votre pays ou de votre ville.
+## Que faut-il pour avoir de la sécurité privée sur un événement à Buenos Aires ?
+
+Dans la ville de Buenos Aires, la sécurité privée doit être assurée par une entreprise autorisée par la Ville, avec des agents inscrits à son registre qui portent leur badge de façon visible. Avant de recruter, vous devez demander à l'entreprise le certificat de son autorisation et garder le contrat, que l'autorité peut vous demander lors d'un contrôle.
+
+Cette note résume ce que dit la norme de la Ville d'après le texte officiel : ce qu'elle exige de l'entreprise, de l'agent et de celui qui recrute, comment vérifier une autorisation et quoi demander par écrit. Hors de Buenos Aires, les règles dépendent de votre pays ou de votre ville.
 
 **Précision :** ceci est une information générale pour vous orienter, pas un conseil juridique. Pour votre cas précis, consultez l'autorité ou un professionnel.
 
-## La sécurité privée n'est pas le contrôle d'admission
+## Sécurité privée et contrôle d'admission
 
 À la porte d'un événement cohabitent souvent deux choses qu'on confond :
 
 - **La sécurité privée :** surveillance, garde et protection des personnes et des biens. Dans la Ville, elle est assurée par une entreprise ou une personne **autorisée** par le gouvernement de Buenos Aires, avec des **agents** inscrits à son registre.
 - **Le contrôle d'admission et de présence :** le personnel qui décide qui entre et qui reste dans un spectacle, encadré par la loi nationale argentine 26.370 et son décret, avec sa propre carte. Nous l'expliquons dans [le guide sur la loi 26.370](/fr/blog/loi-26370-controle-acces-argentine).
 
-Et à part, il y a le **contrôle d'accès et l'accréditation** (valider les billets, remettre bracelets ou badges, orienter), qui n'est ni l'un ni l'autre. Le livre VI lui-même indique que, pour ce qu'il ne prévoit pas, la loi 26.370 s'applique : ce sont des normes qui se touchent, mais ce ne sont pas les mêmes.
+Et à part, il y a le **contrôle d'accès et l'accréditation** (valider les billets, remettre bracelets ou badges, orienter), qui n'est ni l'un ni l'autre. Le livre VI lui-même indique que la loi 26.370 s'applique pour ce qu'il ne prévoit pas, mais il s'agit de deux normes distinctes.
 
 ## La norme qui s'applique dans la Ville
 
@@ -71,7 +75,7 @@ L'uniforme doit aussi porter de façon visible son nom, son prénom et son numé
 
 ### À vous, qui recrutez
 
-C'est ce qu'on oublie le plus : la loi impose aussi des obligations au **client**, c'est-à-dire celui qui recrute. Avant de recruter, vous devez demander à l'entreprise un **certificat attestant de son autorisation**. Et vous devez pouvoir présenter le **contrat en vigueur** si l'autorité le demande lors d'un contrôle.
+On l'oublie souvent, mais la loi impose aussi des obligations au **client**, c'est-à-dire à celui qui recrute. Avant de recruter, vous devez demander à l'entreprise un **certificat attestant de son autorisation**. Et vous devez pouvoir présenter le **contrat en vigueur** si l'autorité le demande lors d'un contrôle.
 
 ## Comment vérifier que l'entreprise est autorisée
 
@@ -92,14 +96,14 @@ Avant de conclure, demandez par e-mail ou dans le contrat :
 - **Ce que fait et ne fait pas** l'équipe : où se place chacun, les horaires et à qui il rend compte.
 - **Le contrat signé**, que vous garderez au cas où on vous le demanderait.
 
-Distinguez dans la demande ce qui relève de la sécurité et ce qui relève des accès ou de l'accréditation. Si la même personne doit scanner des billets et contenir une situation, elle fera mal les deux.
+Distinguez dans la demande ce qui relève de la sécurité et ce qui relève des accès ou de l'accréditation. Une même personne ne peut pas bien scanner des billets et, en même temps, contenir une situation tendue.
 
 ## Comment on le couvre sur LABURO
 
 LABURO ne propose pas de sécurité privée parmi son personnel : la sécurité se recrute auprès d'un prestataire autorisé. Ce que vous pouvez faire sur LABURO :
 
 - **Chercher des prestataires de sécurité** dans l'annuaire des services, qui a une catégorie sécurité, et leur demander un devis directement. Ce que vous venez de lire est ce qu'il faut demander à chacun. Pour comparer, lisez [demander un devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels).
-- **Constituer l'équipe d'accréditation et de contrôle d'accès** (hôtes d'accréditation, contrôle des billets, bracelets et badges) avec le personnel du vivier. Le détail est dans [les missions de l'hôte d'accréditation](/fr/blog/hote-accreditation-congres-missions).
+- **Constituer l'équipe d'accréditation et de contrôle d'accès** (hôtes d'accréditation, contrôle des billets, bracelets et badges) : vous publiez une recherche par poste, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Le détail est dans [les missions de l'hôte d'accréditation](/fr/blog/hote-accreditation-congres-missions).
 
 ## Sources
 
