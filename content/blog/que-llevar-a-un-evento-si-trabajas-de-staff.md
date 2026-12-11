@@ -1,5 +1,5 @@
 ---
-title: "Qué llevar a un evento si trabajás de staff: el kit que conviene tener armado"
+title: "Qué llevar a un evento si trabajás de staff"
 description: "La lista de lo que conviene llevar a un evento si trabajás de staff: documento, cargador, calzado de repuesto, abrigo, agua y lo que suma según tu rol."
 metaTitle: "Qué Llevar a un Evento si Trabajás de Staff | LABURO"
 slug: "que-llevar-a-un-evento-si-trabajas-de-staff"
@@ -11,9 +11,9 @@ order: 69
 lang: es
 faqs:
   - q: "¿Qué tengo que llevar sí o sí a un evento si trabajo de staff?"
-    a: "Documento, el celular cargado con una batería externa, el uniforme o la ropa que te pidieron y algo de abrigo. Con eso cubrís lo que te pueden pedir en la puerta y lo que más falla en un turno largo. El resto depende del rol y de cuántas horas dura el evento."
+    a: "Documento, el celular cargado con una batería externa, el uniforme o la ropa que te pidieron y algo de abrigo. Con eso cubrís lo que te pueden pedir en la puerta y lo que más falta hace en un turno largo. El resto depende del rol y de cuántas horas dura el evento."
   - q: "¿Conviene llevar un par de zapatillas de repuesto?"
-    a: "Si el turno es largo o vas a estar de pie, sí. Un segundo calzado cómodo en la mochila te salva si el que te pidieron para la imagen te lastima o si se moja. Preguntá antes si podés cambiarte en algún momento del turno y dónde dejar tus cosas."
+    a: "Si el turno es largo o vas a estar de pie, sí. Un segundo calzado cómodo en la mochila sirve si el que te pidieron para la imagen te lastima o si se moja. Preguntá antes si podés cambiarte en algún momento del turno y dónde dejar tus cosas."
   - q: "¿Me dan comida en un evento cuando trabajo de staff?"
     a: "Depende de cada evento y de quien te contrata. Algunos dan comida o un refrigerio, otros no. Preguntalo antes de aceptar y, si no está claro o el turno es largo, llevá algo que no necesite heladera."
   - q: "¿Qué llevo si trabajo en acreditación o en barra?"
@@ -22,34 +22,34 @@ faqs:
     a: "En la propuesta que te llegó: tiene el rol, el evento, la fecha, el lugar, el pago y un campo de condiciones donde quien contrata aclara lo particular, como la vestimenta o si hay que llevar algo. Leelo la noche anterior y, si algo no está claro, preguntá antes de salir."
 ---
 
-La mitad de los problemas de un turno no tienen que ver con el trabajo: el celular que se apaga a mitad de la noche, el calzado que lastima a la tercera hora, el frío de la madrugada cuando sacaste la campera para la foto. Esta nota es la lista de lo que conviene tener armado antes de salir, lo básico para cualquier rol y lo que suma según el puesto.
+## ¿Qué tengo que llevar a un evento si trabajo de staff?
 
-La idea es que elijas qué meter en la mochila según el evento, sin llevar todo.
+Para cualquier puesto conviene llevar el documento, el celular cargado con cargador y batería externa, la ropa o el uniforme que te pidieron y algo de abrigo. Si el turno es largo, sumá agua, algo para comer que no necesite heladera y un calzado cómodo de repuesto. Lo demás depende del rol, y abajo está separado por puesto, junto con dónde ver en LABURO lo que te pidieron para ese evento.
 
-## Primero: releé la propuesta
+## Antes de armar la mochila, releé la propuesta
 
-Antes de armar nada, mirá qué te pidieron. En LABURO, la propuesta que aceptaste tiene el rol, el evento, cuándo, dónde, el pago y las **condiciones**, que es donde quien contrata aclara lo particular: vestimenta, si hay que llevar algo, si hay lugar para dejar tus cosas. Si algo no está, preguntá antes de salir, no en la puerta.
+Antes de armar nada, mirá qué te pidieron. En LABURO, la propuesta que aceptaste tiene el rol, el evento, cuándo, dónde, el pago y las **condiciones**, que es donde quien contrata aclara lo particular: vestimenta, si hay que llevar algo, si hay lugar para dejar tus cosas. Si algo no está, preguntalo antes de salir para no enterarte en la puerta.
 
 Para el día completo (a qué hora llegar, cómo funciona el fichaje), está la guía del [primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento). Para la ropa, la nota de [dress code del staff de eventos](/blog/dress-code-del-staff-de-eventos).
 
 ## Lo básico, para cualquier rol
 
-- **Documento.** Te lo pueden pedir para entrar por el acceso de staff o para acreditarte. Sin documento, a veces no pasás.
+- **Documento.** Te lo pueden pedir para entrar por el acceso de staff o para acreditarte, y sin él a veces no te dejan pasar.
 - **Celular cargado, cargador y batería externa.** El teléfono es tu canal con quien coordina, tu forma de volver y, en muchos puestos, tu herramienta de trabajo. Un turno largo con el celular encendido todo el tiempo se come la batería.
-- **Abrigo.** Los eventos cambian de temperatura: el salón con aire, la carga y descarga afuera, la salida de madrugada. Algo liviano que entre en la mochila alcanza.
+- **Abrigo.** En un mismo turno podés pasar del salón con aire acondicionado a la carga y descarga afuera y a la salida de madrugada, así que conviene algo liviano que entre en la mochila.
 - **Agua.** Preguntá si hay agua para el staff; si no sabés, llevá una botella.
 - **Comida si el turno es largo.** No todos los eventos dan comida al equipo. Si no está claro, llevá algo que aguante horas sin heladera.
-- **Calzado cómodo de repuesto.** Si te piden un calzado para la imagen y vas a estar de pie muchas horas, un segundo par en la mochila te cambia el final del turno.
-- **Curitas.** Por si el calzado roza. Ocupan nada.
-- **Lapicera y un poco de cinta.** Para anotar un nombre, marcar una caja, pegar un cartel que se despegó. Siempre aparece algo.
+- **Calzado cómodo de repuesto.** Si te piden un calzado para la imagen y vas a estar de pie muchas horas, un segundo par en la mochila hace mucho más llevaderas las últimas horas.
+- **Curitas**, por si el calzado roza.
+- **Lapicera y un poco de cinta**, que sirven para anotar un nombre, marcar una caja o volver a pegar un cartel.
 - **Una muda o una remera extra** si el puesto es físico o si hay riesgo de mancharte.
 - **Plata o tarjeta para la vuelta** y el recorrido de regreso pensado antes de salir. Si el evento termina tarde, está la nota de [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
 
-Y una regla general: **lo que tenga valor, lo menos posible**. Preguntá si hay un lugar para dejar tus cosas durante el turno y quién lo cuida.
+Conviene llevar la menor cantidad posible de cosas de valor y preguntar si hay un lugar para dejarlas durante el turno y quién lo cuida.
 
-## El uniforme: lo que te pidan, completo
+## El uniforme
 
-Si te piden negro total, uniforme de marca o una prenda puntual, llevala completa y en condiciones. Si te dan el uniforme en el lugar, preguntá qué tenés que llevar debajo y qué calzado. Si tenés dudas sobre algo (un tatuaje visible, el pelo, accesorios), preguntá antes de aceptar, no el día del evento.
+Si te piden negro total, uniforme de marca o una prenda puntual, llevala completa y en condiciones. Si te dan el uniforme en el lugar, preguntá qué tenés que llevar debajo y qué calzado. Si tenés dudas sobre algo, como un tatuaje visible, el pelo o los accesorios, preguntalo antes de aceptar.
 
 ## Según el rol
 
@@ -77,7 +77,7 @@ Qué hace el puesto, en [qué hace un acreditador en un congreso](/blog/que-hace
 - Agua y comida: el montaje suele empezar temprano y terminar tarde.
 - Si el puesto pide elementos de protección, quién los da lo define quien te contrata: preguntalo antes.
 
-Lo que pide el oficio, con normas y fuentes, está en [montaje y desmontaje de eventos](/blog/montaje-y-desmontaje-de-eventos-como-cuidarte), y la página de [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos) explica cómo te llegan esas propuestas.
+Lo que pide el oficio, con normas y fuentes, está en [montaje y desmontaje de eventos](/blog/montaje-y-desmontaje-de-eventos-como-cuidarte), y la página de [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos) explica cómo postularte a esas búsquedas.
 
 ### Promotoras, azafatas y host
 
@@ -89,8 +89,8 @@ Más en la página de [trabajar de promotora o azafata](/para/trabajar-de-promot
 
 ## Una mochila armada de antemano
 
-Si trabajás seguido, conviene dejar una mochila de evento lista: batería, cargador, curitas, lapicera, cinta, una remera extra y una botella. Antes de cada evento sumás lo particular (uniforme, comida, abrigo según el pronóstico) y salís. Llegar con todo y sin correr también es parte de lo que hace que te vuelvan a llamar, como explica [cómo pasar de trabajar suelto a que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos).
+Si trabajás seguido, conviene dejar una mochila de evento lista: batería, cargador, curitas, lapicera, cinta, una remera extra y una botella. Antes de cada evento sumás lo particular, como el uniforme, la comida o el abrigo según el pronóstico. Llegar con todo y a horario pesa cuando la productora decide a quién vuelve a elegir, como explica [cómo pasar de trabajar suelto a que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos).
 
 ## Para tener más fechas
 
-En LABURO cargás tu perfil gratis, te llegan propuestas con rol, fecha, lugar y pago, y las aceptás o las rechazás desde el teléfono. [Sumate](/sumate).
+En LABURO cargás tu perfil gratis y te postulás a las búsquedas que publican las productoras. Si te eligen, te llega la propuesta con el rol, la fecha, el lugar y el pago, y la aceptás o la rechazás desde el teléfono. [Sumate](/sumate).
