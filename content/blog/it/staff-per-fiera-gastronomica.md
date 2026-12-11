@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis l'account da organizzatore e carichi la fiera con i ruoli (Runner, Control de accesos, Personal de limpieza, Cajero/a e altri del catalogo). Pubblichi la ricerca, le persone del pool della tua provincia e della tua città si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari, la accetta dal telefono e risulta confermata per quell'evento."
 ---
 
-Una fiera gastronomica ha due squadre che lavorano insieme: quella di ogni stand, che cucina e vende, e quella dell'organizzazione, che fa funzionare l'area. Questa guida parla della seconda. Se organizzi un mercato con stand e food truck, qui trovi i ruoli che servono quasi sempre, cosa fa ciascuno e cosa conviene mettere per iscritto prima di aprire.
+## Che staff serve per una fiera gastronomica?
+
+Oltre alla gente di ogni stand, l'organizzazione di una fiera gastronomica di solito copre accredito degli espositori, controllo accessi se c'è un biglietto, pulizie e rifiuti, runner per il rifornimento, casse se c'è un sistema centrale di gettoni e orientamento del pubblico. In Argentina chi tocca il cibo deve avere il carnet de manipulador de alimentos, e conviene scrivere nel regolamento dell'espositore cosa fa ogni stand e cosa fa l'organizzazione.
+
+Questa guida parla della squadra dell'organizzazione, quella che fa funzionare l'area. Se organizzi un mercato con stand e food truck, qui trovi i ruoli che servono quasi sempre e cosa fa ciascuno.
 
 ## Prima, separa cosa mette ogni stand e cosa mette l'organizzazione
 
@@ -51,7 +55,7 @@ Se la fiera è libera e gratuita, forse basta l'orientamento agli ingressi. Se c
 
 ## Pulizie e rifiuti
 
-In una fiera di cibo, la pulizia non è un dettaglio: è quello che la gente vede sui tavoli. Cosa bisogna coprire:
+In una fiera di cibo la gente nota subito se i tavoli sono puliti. Cosa bisogna coprire:
 
 - **Tavoli e spazi comuni** per tutta la giornata, non solo alla chiusura.
 - **Cestini**: svuotarli prima che trabocchino. Nel picco del pranzo o della sera si riempiono molto più in fretta.

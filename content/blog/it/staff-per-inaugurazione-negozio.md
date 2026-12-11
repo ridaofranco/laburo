@@ -22,13 +22,17 @@ faqs:
     a: "Crei gratis l'account da organizzatore e carichi l'apertura con i ruoli che ti mancano (Recepcionista, Promotor/a, Bartender, Host / Anfitrión). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
-L'inaugurazione di un negozio o di uno showroom è un evento corto: due, tre, quattro ore. Sembra che questo semplifichi tutto, ma fa il contrario. **Non c'è tempo per correggere strada facendo**: se la coda sul marciapiede si forma nella prima mezz'ora, è già la foto dell'evento. Questa guida ripassa i ruoli, come pensare il picco e cosa concordare con il brand e con il locale.
+## Che staff serve per l'inaugurazione di un negozio?
+
+Per inaugurare un negozio o uno showroom di solito servono accoglienza con lista all'ingresso, promoter o hostess all'interno, bar e catering, una persona per la stampa se ci sono media invitati e qualcuno che tenga in ordine il marciapiede, con un coordinamento sopra. Il numero si calcola sull'ora più piena, perché in un'apertura la gente arriva quasi tutta insieme.
+
+Un'inaugurazione dura due, tre o quattro ore, e se nella prima mezz'ora si forma una coda sul marciapiede non c'è tempo per correggere. Questa guida ripassa i ruoli, come pensare il picco e cosa concordare con il brand e con il locale.
 
 Se quello che apri non è un negozio ma un prodotto (con stampa di settore, prova generale e presentazione), l'organizzazione somiglia di più allo [staff per il lancio di un prodotto](/it/blog/staff-per-lancio-di-prodotto).
 
 ## Prima di contare le persone: lo spazio e il picco
 
-Un'apertura ha due limiti che comandano su tutto il resto.
+Un'apertura ha due limiti da conoscere prima di tutto.
 
 - **Quante persone entrano contemporaneamente nel locale.** Uno showroom ampio non è come un negozio stretto con la merce in esposizione. Chiedi a chi gestisce il posto quante persone possono stare dentro allo stesso tempo e progetta l'evento su quel numero.
 - **Quando arriva la gente.** In un'apertura su invito, buona parte arriva nella prima ora. Se c'è un momento annunciato (un taglio del nastro, un discorso del brand, un DJ), arrivano tutti insieme per quel momento.

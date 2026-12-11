@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis l'account da organizzatore e carichi il matrimonio con i ruoli che ti mancano. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve una proposta con compenso, orario e condizioni. La accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
-Un matrimonio è un evento lungo, con momenti molto marcati (arrivo, cena, brindisi, danze, uscita) e con diversi fornitori che portano già il loro personale. Per questo l'errore più comune non è che manchi personale ma che ce ne sia troppo da una parte e manchi dall'altra. Questa guida ripassa i ruoli, come calcolare ciascuno e cosa chiedere prima per non pagare due volte la stessa cosa.
+## Quanto staff serve per un matrimonio?
+
+Per un matrimonio di solito servono accoglienza, camerieri, bar, guardaroba, una persona di coordinamento e pulizie, e il numero di ognuno si calcola sul suo momento di picco più che sul totale degli invitati. Prima di contare conviene chiedere alla sala e al catering quali ruoli portano già, per non pagare due volte lo stesso lavoro.
+
+Un matrimonio è lungo, ha momenti molto marcati (arrivo, cena, brindisi, danze, uscita) e diversi fornitori portano il loro personale, quindi capita spesso di avere troppa gente da una parte e poca dall'altra. Questa guida ripassa i ruoli, come calcolare ciascuno e cosa chiedere prima.
 
 ## Prima: cosa porta la sala e cosa porta il catering
 
@@ -44,7 +48,7 @@ Riceve gli invitati, li orienta (dov'è il guardaroba, la cerimonia, i bagni) e,
 
 ### Camerieri
 
-È il ruolo che dipende di più dal tipo di servizio. Servizio al piatto, isole, cocktail con vassoi o un mix richiedono squadre diverse. Il modo serio di calcolarlo:
+È il ruolo che dipende di più dal tipo di servizio. Servizio al piatto, isole, cocktail con vassoi o un mix richiedono squadre diverse. Per calcolarlo:
 
 1. **Dividi la sala in settori** di tavoli che una persona può seguire.
 2. **Misura quanto ci mette un cameriere** a servire il suo settore in un evento simile o nella prova con il catering.
@@ -63,7 +67,7 @@ D'inverno è indispensabile e d'estate a volte basta una piccola postazione per 
 
 ### Coordinamento
 
-Una persona che non serve, non sta al bar e non accoglie: ha il programma, parla con la sala, il catering, il DJ e chi organizza, e risolve gli imprevisti. È lei ad avvisare quando esce la cena, quando ci si ferma per il brindisi e quando si apre il guardaroba per il ritiro. Nei matrimoni grandi conviene che abbia un runner che porti e prenda le cose.
+Una persona che non ha altri compiti: ha il programma, parla con la sala, il catering, il DJ e chi organizza, e risolve gli imprevisti. È lei ad avvisare quando esce la cena, quando ci si ferma per il brindisi e quando si apre il guardaroba per il ritiro. Nei matrimoni grandi conviene che abbia un runner che porti e prenda le cose.
 
 ### Pulizie
 
@@ -87,7 +91,7 @@ Come si prepara la griglia, con sovrapposizione tra i turni per il passaggio di 
 - Se c'è un pasto per lo staff e a che ora.
 - Compenso e condizioni.
 
-Quello che non è scritto si discute il giorno dell'evento. E abbi un piano se qualcuno non arriva: in [se ti manca qualcuno dello staff il giorno dell'evento](/it/blog/se-manca-uno-staff-il-giorno-evento) c'è una procedura.
+Se qualcosa non è scritto, di solito se ne discute il giorno dell'evento. E abbi un piano se qualcuno non arriva: in [se ti manca qualcuno dello staff il giorno dell'evento](/it/blog/se-manca-uno-staff-il-giorno-evento) c'è una procedura.
 
 ## Errori comuni
 

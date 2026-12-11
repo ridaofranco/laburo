@@ -17,12 +17,16 @@ faqs:
   - q: "Bisogna formare le promoter sul prodotto?"
     a: "Sì. In un lancio le promoter sono il primo volto del prodotto e verranno loro chieste come funziona, quanto costa e dove si trova. Il brand deve dare loro un materiale con quello che possono dire e quello che no, e un po' di pratica con il prodotto in mano prima di aprire le porte."
   - q: "A cosa serve la prova generale di un lancio?"
-    a: "Perché ogni ruolo sappia dove sta, cosa fa in ogni momento del programma e a chi risponde. Nella prova si testano i cambi tecnici, gli ingressi dei relatori e la presentazione del prodotto. Quello che non si prova si improvvisa con la stampa che guarda."
+    a: "Perché ogni ruolo sappia dove sta, cosa fa in ogni momento del programma e a chi risponde. Nella prova si testano i cambi tecnici, gli ingressi dei relatori e la presentazione del prodotto. Se qualcosa non si prova, il giorno dell'evento si improvvisa davanti alla stampa."
   - q: "Come ingaggio staff per un lancio con LABURO?"
     a: "Crei gratis l'account da organizzatore e carichi il lancio con i ruoli. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve una proposta con compenso, orario e condizioni, compreso l'orario della prova, la accetta con un clic dal telefono e risulta confermata."
 ---
 
-Il lancio di un prodotto dura poco e ha tanta gente che guarda: stampa, ospiti del brand, a volte content creator che trasmettono in diretta. Non c'è una seconda ripresa. Per questo lo staff di un lancio si organizza in modo diverso da quello di una festa: meno persone che servono e più persone che devono sapere esattamente cosa dire, dove posizionarsi e a chi indirizzare. Questa guida ripassa ogni ruolo, il brief e la prova generale.
+## Che staff serve per il lancio di un prodotto?
+
+Per il lancio di un prodotto di solito servono accrediti per stampa e ospiti, hostess, promoter che conoscono il prodotto, runner e la squadra tecnica di audio, luci e video, con una persona di coordinamento che tiene il programma. Prima dell'evento si prepara un brief unico, si decide chi parla con la stampa e si fa una prova generale con tutto lo staff.
+
+Un lancio dura poco e lo guardano stampa, ospiti del brand e a volte creator in diretta, quindi conta che ogni persona sappia cosa dire, dove stare e a chi indirizzare le domande. Questa guida ripassa ogni ruolo, il brief e la prova generale.
 
 ## Accrediti per stampa e ospiti
 
@@ -30,7 +34,7 @@ L'accredito è il primo contatto e definisce come inizia l'evento.
 
 - **Due liste, due banchi se possibile.** Stampa da una parte e ospiti dall'altra. La stampa di solito arriva con l'attrezzatura, chiede materiale e vuole sistemarsi in fretta; gli ospiti invece vogliono salutare ed entrare.
 - **Cosa riceve ciascuno.** Badge, cartella stampa, kit del prodotto. L'accredito deve averli ordinati per lista prima dell'apertura.
-- **Chi non è in lista.** Si indirizza a una persona del brand, non lo risolve il banco.
+- **Chi non è in lista.** Il banco lo indirizza a una persona del brand.
 
 In [cosa fa un addetto agli accrediti in un congresso](/it/blog/addetto-accrediti-congresso) c'è come misurare il ritmo del banco nel picco degli arrivi, e la logica è la stessa.
 
@@ -42,7 +46,7 @@ In [hostess e accoglienza negli eventi aziendali](/it/blog/hostess-accoglienza-e
 
 ## Promoter formate sul prodotto
 
-In un lancio la promoter non distribuisce volantini: mostra il prodotto a persone che non lo conoscono ancora, e a volte a giornalisti. Le chiederanno come funziona, in cosa si differenzia, quanto costa e quando arriva nei negozi.
+In un lancio la promoter mostra il prodotto a persone che non lo conoscono ancora, e a volte a giornalisti. Le chiederanno come funziona, in cosa si differenzia, quanto costa e quando arriva nei negozi.
 
 Per questo ha bisogno di:
 
@@ -58,7 +62,7 @@ I runner spostano quello che va spostato: riforniscono i kit agli accrediti, por
 
 ## Tecnica
 
-Audio, luci e video (schermi o ledwall). In un lancio la tecnica non è un elemento decorativo: la presentazione del prodotto di solito dipende da un video, da un cambio luci o da un microfono che deve funzionare al primo colpo.
+Audio, luci e video (schermi o ledwall). In un lancio la presentazione del prodotto di solito dipende da un video, da un cambio luci o da un microfono che deve funzionare al primo colpo.
 
 Chiedi che la squadra tecnica partecipi a tutta la prova, non solo al montaggio, e che ci sia una sola persona a dare gli ordini di cambio durante la presentazione.
 
@@ -85,7 +89,7 @@ Un unico documento per tutto lo staff, con una parte comune e una parte per ruol
 
 ## La prova generale
 
-La prova è il momento in cui il brief diventa reale. Conviene farla sul posto, con la tecnica funzionante e con tutto lo staff:
+Nella prova si verifica sul posto quello che dice il brief. Conviene farla sul posto, con la tecnica funzionante e con tutto lo staff:
 
 1. Giro del posto, ognuno nella sua posizione.
 2. Passaggio completo del programma, con i cambi di luci e video.
@@ -99,7 +103,7 @@ La prova è lavoro e deve essere nell'orario e nel compenso della proposta. Se �
 - **Ingaggiare le promoter il giorno prima** e aspettarsi che conoscano il prodotto.
 - **Non definire chi parla con la stampa.**
 - **Fare la prova senza la tecnica** o senza lo staff completo.
-- **Un brief diverso per ogni ruolo** senza una parte comune: ognuno sa il suo e nessuno sa il programma.
+- **Un brief diverso per ogni ruolo** senza una parte comune, così nessuno conosce il programma completo.
 
 Se il lancio è dentro una fiera, aggiungi quello che trovi in [staff per uno stand in fiera](/it/blog/staff-per-stand-in-fiera).
 

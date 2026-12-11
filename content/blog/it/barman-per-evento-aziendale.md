@@ -13,7 +13,7 @@ faqs:
   - q: "Che profilo di barman conviene per un evento aziendale?"
     a: "Qualcuno con esperienza nei bar degli eventi, non solo in un locale o in un ristorante, perché il ritmo del picco e il montaggio in un luogo non tuo sono un'altra cosa. In un evento aziendale conta molto il modo di fare: il barman è una delle poche persone dello staff che parla con ogni invitato. Se la carta prevede cocktail, chiedi che l'esperienza con i cocktail sia nel profilo."
   - q: "Quanti barman mi servono per il mio evento?"
-    a: "Si calcola sul ritmo, non sugli invitati. Stimi quante consumazioni bisogna servire nell'ora di punta e le dividi per quante ne serve una postazione bar in un'ora con la tua carta. Il risultato sono le postazioni contemporanee; poi aggiungi aiuto barman e cambi se l'evento è lungo."
+    a: "Si calcola sul ritmo di servizio. Stimi quante consumazioni bisogna servire nell'ora di punta e le dividi per quante ne serve una postazione bar in un'ora con la tua carta. Il risultato sono le postazioni contemporanee; poi aggiungi aiuto barman e cambi se l'evento è lungo."
   - q: "I barman hanno bisogno del carnet de manipulador de alimentos?"
     a: "In Argentina, secondo l'articolo 21 del Codice Alimentare Argentino, deve averlo chiunque sia o possa essere a contatto con alimenti, e al bar si maneggiano ghiaccio, frutta e bevande. Il carnet dura tre anni e vale in tutto il paese. Conviene chiederlo valido al momento della convocazione. In un altro paese i requisiti dipendono dalle regole locali."
   - q: "Cosa devo concordare con i barman prima dell'evento?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento e dichiari l'organico per ruolo, per esempio barman e aiuto barman separati. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono."
 ---
 
-In un evento aziendale il bar è il posto dove gli invitati fanno la coda senza che nessuno glielo abbia chiesto. Se si inceppa, è la prima cosa di cui si parla. Questa guida è per chi ingaggia (case di produzione, agenzie, uffici marketing o risorse umane): che profilo chiedere, come calcolare quanti bar e quanti barman, cosa chiedere prima e cosa deve mettere ogni parte. Gli esempi normativi sono argentini, perché è lì che opera LABURO.
+## Come si ingaggiano barman per un evento aziendale?
+
+Per un evento aziendale conviene chiedere barman con esperienza nei bar degli eventi e aiuto barman come ruolo separato, calcolare le postazioni sul ritmo di servizio nell'ora di punta e scrivere nella proposta orari, compenso, abbigliamento, carta e chi mette bevande, ghiaccio e attrezzatura. In Argentina chi lavora al bar deve avere il carnet de manipulador de alimentos valido.
+
+In un evento aziendale il bar è il posto dove si forma più facilmente la coda. Questa guida è per chi ingaggia (case di produzione, agenzie, uffici marketing o risorse umane): che profilo chiedere, come calcolare quanti bar e quanti barman, cosa chiedere prima e cosa deve mettere ogni parte. Gli esempi normativi sono argentini, perché è lì che opera LABURO.
 
 ## Prima di tutto: barman singoli o bar esterno?
 
@@ -35,10 +39,10 @@ Funzionano entrambe se è scritto chi mette cosa. Se scegli un fornitore, su LAB
 
 ## Che profilo chiedere
 
-Non chiedere «gente da bar». Chiedi ruoli separati:
+Conviene chiedere ruoli separati:
 
 - **Barman:** prepara e serve. Guarda nel profilo in che tipo di bar ha lavorato: volumi alti, mixology, eventi di massa. Un barman da cocktail bar d'autore e uno da festa per 800 persone fanno lavori diversi.
-- **Aiuto barman:** rifornisce, taglia, porta il ghiaccio, lava e riordina perché il barman non si muova dalla sua postazione. È il ruolo che si dimentica di più ed è quello che regge il ritmo.
+- **Aiuto barman:** rifornisce, taglia, porta il ghiaccio, lava e riordina perché il barman non si muova dalla sua postazione. Si dimentica spesso, ma è quello che permette al bar di tenere il ritmo.
 
 Per un evento aziendale, inoltre:
 
@@ -100,7 +104,7 @@ Su LABURO Bartender e Ayudante de barra (aiuto barman) sono ruoli distinti all'i
 
 1. **Crei l'account da casa di produzione**, gratis.
 2. **Carichi l'evento e dichiari l'organico per ruolo:** quanti barman e quanti aiuto barman. Il pannello mostra quanti posti sono coperti e quanti mancano.
-3. **Pubblichi la ricerca per il bar** e si candidano le persone di un pool di oltre 1.200 schede; se preferisci parlarne con noi, scrivici su WhatsApp o dalla richiesta sul sito.
+3. **Pubblichi la ricerca per il bar** e si candidano le persone di un pool di oltre 1.200 schede, e scegli tu chi ingaggiare; se preferisci parlarne con noi, scrivici su WhatsApp o dalla richiesta sul sito.
 4. **Ogni persona riceve l'offerta con compenso, orari e cosa deve portare.** La persona la accetta con un clic dal telefono.
 
 Se il bar fa parte di una squadra più grande, il quadro generale è in [i ruoli dello staff per eventi](/it/blog/ruoli-dello-staff-per-eventi).

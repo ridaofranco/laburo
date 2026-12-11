@@ -11,9 +11,9 @@ order: 44
 lang: it
 faqs:
   - q: "Cosa deve contenere il piano pioggia dello staff di un evento all'aperto?"
-    a: "Quattro cose scritte prima del giorno: chi decide se si continua, si sospende per un po' o si annulla; cosa succede con turni e compenso in ogni caso; che abbigliamento deve portare la squadra; e quali compiti cambiano o compaiono. Se questo è nella convocazione e nell'offerta, la pioggia è un problema operativo e non una discussione."
+    a: "Quattro cose scritte prima del giorno: chi decide se si continua, si sospende per un po' o si annulla; cosa succede con turni e compenso in ogni caso; che abbigliamento deve portare la squadra; e quali compiti cambiano o compaiono. Se questo è nella convocazione e nell'offerta, quando piove resta solo da organizzarsi."
   - q: "Cosa succede al turno dello staff se l'evento viene annullato per pioggia?"
-    a: "Dipende da quello che hai concordato, ed è per questo che deve essere scritto nell'offerta prima che la persona accetti. Conviene definire cosa si paga se si annulla prima della convocazione, se si annulla con la squadra già sul posto e se l'evento passa a un'altra data. Quello che non è scritto si discute sotto la pioggia."
+    a: "Dipende da quello che hai concordato, ed è per questo che deve essere scritto nell'offerta prima che la persona accetti. Conviene definire cosa si paga se si annulla prima della convocazione, se si annulla con la squadra già sul posto e se l'evento passa a un'altra data."
   - q: "Dove vedo se c'è un'allerta temporali per il giorno dell'evento?"
     a: "In Argentina, sul sito del Servicio Meteorológico Nacional, l'ente responsabile di emettere gli avvisi per i fenomeni meteorologici. Le sue allerte hanno tre livelli (giallo, arancione e rosso) in base all'intensità e vengono emesse con fino a 72 ore di anticipo. Guarda l'allerta della zona dell'evento, non quella della città più vicina. In un altro paese, consulta il servizio meteorologico ufficiale locale."
   - q: "Quali compiti nuovi compaiono per lo staff quando piove?"
@@ -22,11 +22,15 @@ faqs:
     a: "Crei l'account gratuito come agenzia e inserisci l'evento con ruoli, zona e orari, specificando che è all'aperto e cosa succede se piove. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-In un evento all'aperto la pioggia non è una sorpresa: è una delle due cose che possono succedere. Quello che la trasforma in un problema è che la squadra scopra sul momento cosa deve fare, cosa le viene pagato e dove ripararsi. Questa guida è per chi ingaggia: cosa cambia per lo staff se piove e cosa lasciare deciso prima perché la giornata non crolli.
+## Cosa deve prevedere il piano pioggia per lo staff?
+
+Il piano pioggia per lo staff di un evento all'aperto stabilisce prima del giorno chi decide se si continua, si sospende o si annulla, cosa succede con turni e compenso in ogni caso, che abbigliamento porta la squadra e quali compiti cambiano. Tutto questo va scritto nella convocazione e nella proposta che la persona accetta.
+
+In un evento all'aperto la pioggia è sempre possibile, e diventa un problema quando la squadra scopre sul momento cosa deve fare, cosa le viene pagato e dove ripararsi. Questa guida è per chi ingaggia.
 
 ## Chi decide, e quando
 
-La prima cosa da scrivere non è che vestiti portare, ma chi decide. In un evento all'aperto ci sono tre decisioni possibili: **continuare**, **sospendere per un po'** o **annullare**. Ognuna deve avere un responsabile con nome e telefono.
+La prima cosa da scrivere è chi decide. In un evento all'aperto ci sono tre decisioni possibili: **continuare**, **sospendere per un po'** o **annullare**. Ognuna deve avere un responsabile con nome e telefono.
 
 Alcune decisioni non spettano a te. Se ci sono tensostrutture, palchi o strutture, chi le monta definisce fino a quali condizioni si usano, e questo dovrebbe essere nel suo preventivo (ne parliamo per i fornitori in [tensostrutture per eventi](/it/blog/tensostrutture-per-eventi-ricevere-richieste)). Se c'è un'autorità locale o un responsabile dell'area, conta la sua indicazione.
 
@@ -36,14 +40,14 @@ Aggiungi due momenti di decisione fissi: **uno il giorno prima**, per confermare
 
 ## Cosa succede con turni e compenso
 
-È la domanda su cui si discute di più e quella che si scrive di meno. Prima di convocare, definisci:
+Su questo si discute spesso, perché raramente viene scritto. Prima di convocare, definisci:
 
 - **Se si annulla prima della convocazione:** cosa si paga, se si paga qualcosa, e con quanto anticipo si avvisa.
 - **Se si annulla con la squadra già sul posto:** quale parte del turno si paga.
 - **Se si sospende:** se il tempo di attesa conta come turno e dove si aspetta.
 - **Se passa a un'altra data:** se la persona mantiene il posto e cosa succede se quel giorno non può.
 
-Tutto questo deve essere nell'offerta che la persona accetta, non in un vocale dello stesso giorno. Come organizzare i pagamenti della squadra in generale è in [come organizzare i pagamenti dello staff](/it/blog/organizzare-i-pagamenti-dello-staff).
+Tutto questo deve essere nell'offerta che la persona accetta. Come organizzare i pagamenti della squadra in generale è in [come organizzare i pagamenti dello staff](/it/blog/organizzare-i-pagamenti-dello-staff).
 
 Se l'evento si sospende e si allunga, ricontrolla la griglia: un turno che doveva durare sei ore può finire a nove. Cambi e sovrapposizioni sono in [turni e orari dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 
@@ -71,7 +75,7 @@ Con la pioggia, il lavoro di ogni ruolo cambia, e compaiono compiti che non eran
 | Pulizie | Asciugare e segnalare i pavimenti, fango agli accessi e nei bagni: è il ruolo che cresce di più |
 | Guardaroba | Ricevere ombrelli e impermeabili se c'è una zona coperta |
 
-Assegna questi compiti prima, con nome: il piano B non funziona se tutti aspettano che qualcuno dica cosa fare. Per le pulizie, guarda [personale delle pulizie per eventi](/it/blog/personale-pulizie-per-eventi).
+Assegna questi compiti prima, con nome, perché altrimenti quando piove tutti aspettano che qualcuno dica cosa fare. Per le pulizie, guarda [personale delle pulizie per eventi](/it/blog/personale-pulizie-per-eventi).
 
 ## Dove si ripara la squadra
 

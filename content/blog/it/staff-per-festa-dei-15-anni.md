@@ -13,7 +13,7 @@ faqs:
   - q: "Che staff serve per una festa dei 15 anni?"
     a: "La base è l'accoglienza con la lista degli invitati, i camerieri, il bar, il guardaroba e una persona di coordinamento che parli con la sala e con la famiglia. Prima di ingaggiare, chiedi alla sala quali ruoli include già, per non raddoppiare camerieri o bar. Rispetto ad altre feste cambia una cosa: la maggior parte degli invitati è minorenne, e questo definisce il bar e l'uscita."
   - q: "Si può servire alcol a una festa dei 15 anni?"
-    a: "Ai minori, no: in Argentina la Legge 24.788 vieta in tutto il paese la vendita di bevande alcoliche ai minori di 18 anni. Se c'è un bar per gli adulti, conviene che sia separato o con una regola chiara su a chi si serve. La regola deve essere scritta nel brief del bar e la decide la famiglia con la sala, non il barman sul momento."
+    a: "Ai minori, no: in Argentina la Legge 24.788 vieta in tutto il paese la vendita di bevande alcoliche ai minori di 18 anni. Se c'è un bar per gli adulti, conviene che sia separato o con una regola chiara su a chi si serve. La regola deve essere scritta nel brief del bar e la decidono la famiglia e la sala prima dell'evento."
   - q: "Come si controlla l'ingresso a una festa dei 15 anni?"
     a: "Con una lista di invitati chiusa prima dell'evento, che la famiglia consegna e l'accoglienza usa alla porta. Chi non è in lista non entra senza consultare la persona della famiglia designata per questo. Così nessuno dello staff deve decidere da solo se qualcuno può entrare."
   - q: "Come si organizza l'uscita dei minori?"
@@ -22,13 +22,17 @@ faqs:
     a: "LABURO opera in Argentina e l'app è in spagnolo. La casa di produzione crea un account gratis e carica la festa con i ruoli che le mancano. Si pubblica la ricerca, le persone del bacino della zona si candidano e la casa di produzione sceglie chi ingaggiare. Ognuna delle persone scelte riceve una proposta con paga, orario e condizioni. La accetta con un clic dal telefono e risulta confermata. Il giorno dell'evento lo staff timbra entrata e uscita dal cellulare."
 ---
 
-Una festa dei 15 anni (in Argentina la «fiesta de 15» è la grande festa con cui si celebrano i quindici anni di una ragazza, con vestito, valzer e sala affittata) si organizza come un matrimonio, ma ha una differenza che cambia quasi tutto: la maggior parte degli invitati è minorenne. Questo definisce come si controlla la porta, cosa serve il bar e, soprattutto, come se ne vanno alla fine. Questa guida ripassa ogni ruolo e quello che conviene lasciare concordato con la sala e con la famiglia prima della data.
+## Che staff serve per una festa dei 15 anni?
+
+Per una festa dei 15 anni servono accoglienza con la lista degli invitati, camerieri, bar, guardaroba e una persona di coordinamento che parli con la sala e con la famiglia. Visto che la maggior parte degli invitati è minorenne, prima della data si decidono con la famiglia il bar analcolico e il modo in cui ogni ragazzo lascia la festa.
+
+In Argentina la «fiesta de 15» è la grande festa con cui si celebrano i quindici anni di una ragazza, con vestito, valzer e sala affittata, e si organizza in modo simile a un matrimonio. Questa guida ripassa ogni ruolo e quello che conviene lasciare concordato con la sala e con la famiglia prima della data.
 
 ## Prima di tutto: cosa porta la sala e cosa mette la famiglia
 
 Prima di contare persone, chiedi cosa include la sala. Se ingaggi camerieri per conto tuo senza chiedere, finisci con il doppio della gente in sala e metà senza un compito.
 
-Fai una lista semplice con tre colonne: quello che mette la sala, quello che mette la famiglia e quello che mette la produzione. Ogni ruolo di questa guida va in una delle tre. Quello che non sta in nessuna è quello che ci si dimentica.
+Fai una lista semplice con tre colonne: quello che mette la sala, quello che mette la famiglia e quello che mette la produzione. Ogni ruolo di questa guida va in una delle tre. Se un compito non sta in nessuna colonna, di solito nessuno lo fa.
 
 E definisci una sola persona della famiglia come contatto il giorno dell'evento. Non la festeggiata né la madre, che saranno alla festa: qualcuno di fiducia che possa rispondere a «questo ragazzo è invitato?» o «con chi va via questa ragazza?» senza perdersi quello che succede in pista.
 
@@ -50,18 +54,18 @@ Coordina con la sala chi comanda il servizio. Se i camerieri sono della sala e t
 
 ## Bar analcolico per i minori
 
-Qui non c'è margine: in Argentina la Legge 24.788 vieta su tutto il territorio nazionale la vendita di bevande alcoliche ai minori di 18 anni.
+Su questo la legge è chiara: in Argentina la Legge 24.788 vieta su tutto il territorio nazionale la vendita di bevande alcoliche ai minori di 18 anni.
 
 In pratica, in una festa dei 15 anni si risolve in uno di due modi, che decide la famiglia con la sala:
 
 1. **Bar analcolico per tutti.** Cocktail analcolici, bibite, succhi e acqua. È la soluzione più semplice da controllare.
 2. **Bar analcolico per i minori e un bar a parte per gli adulti.** Separato fisicamente o con un orario diverso, e con una regola scritta su a chi si serve e come si chiede l'età in caso di dubbio.
 
-Quello che non funziona è lasciare la decisione al barman sul momento. La regola va nel brief del bar prima dell'evento. In [barman per un evento aziendale](/it/blog/barman-per-evento-aziendale) trovi di più su come preparare quel brief, e la parte sui minori vale allo stesso modo.
+La decisione non va lasciata al barman sul momento. La regola va nel brief del bar prima dell'evento. In [barman per un evento aziendale](/it/blog/barman-per-evento-aziendale) trovi di più su come preparare quel brief, e la parte sui minori vale allo stesso modo.
 
 ## Guardaroba
 
-In una festa dei 15 anni il guardaroba riceve giacche, borse e, molte volte, il cambio di vestiti o di scarpe per la pista. Questo aggiunge sacche, non solo grucce.
+In una festa dei 15 anni il guardaroba riceve giacche, borse e, molte volte, il cambio di vestiti o di scarpe per la pista. Oltre alle grucce servono quindi posti per le sacche.
 
 Valgono le regole di sempre: ticket numerato, appendiabiti per blocchi, cartello con quello che non si accetta e dimensionamento pensato sull'uscita. E in una festa dei 15 anni l'uscita è ancora più concentrata, perché molte famiglie passano a prendere i ragazzi alla stessa ora. Tutto il dettaglio è in [come organizzare il guardaroba di un evento](/it/blog/guardaroba-per-eventi-organizzazione).
 
@@ -77,7 +81,7 @@ Se non sei sicuro che ti serva, in [quando serve un coordinatore dello staff](/i
 
 ## Orari e uscita dei minori
 
-Il momento più delicato di una festa dei 15 anni non è l'ingresso, è la fine.
+Il momento più delicato di una festa dei 15 anni è la fine.
 
 - **Concorda l'ora di chiusura e quella di ritiro** con la famiglia, e che compaia nell'invito se possibile.
 - **Definisci da quale porta si ritirano i ragazzi** e che l'accoglienza sia lì, con la stessa lista dell'ingresso.
