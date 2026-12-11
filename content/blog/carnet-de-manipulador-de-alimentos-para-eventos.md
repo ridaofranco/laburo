@@ -22,7 +22,9 @@ faqs:
     a: "En la Ciudad de Buenos Aires el trámite es gratuito según la página oficial del Gobierno de la Ciudad. Lo gestiona la Agencia Gubernamental de Control (AGC): te registrás en su plataforma, hacés el curso online o presencial y rendís el examen en forma presencial en sus oficinas. En otras jurisdicciones el procedimiento y el costo los define cada autoridad sanitaria."
 ---
 
-Si trabajás o querés trabajar en la gastronomía de un evento, tarde o temprano alguien te va a preguntar si tenés el carnet de manipulador. Esta nota explica qué es, quién lo necesita, cómo se saca y cuánto dura, con lo que dicen las fuentes oficiales y nada más.
+## ¿Quién necesita el carnet de manipulador de alimentos en un evento?
+
+Lo necesita toda persona que trabaje en contacto con alimentos o bebidas: cocina, barra, mozos, bacheros y sampling. Se saca aprobando un curso de manipulación segura de al menos 7 horas con examen presencial, dura tres años y vale en todo el país, según el artículo 21 del Código Alimentario Argentino. Abajo va cómo se saca en general y en la Ciudad de Buenos Aires, con lo que dicen las fuentes oficiales.
 
 ## Qué es y de dónde sale
 
@@ -49,7 +51,7 @@ La regla alcanza a quien esté o pueda estar en contacto con alimentos en lugare
 | Bachero/a | Lava y maneja vajilla y utensilios de cocina |
 | Sampling o degustación | Reparte alimentos o bebidas al público |
 
-En la práctica, quien organiza la gastronomía de un evento (un catering, una barra tercerizada, el propio salón) es quien responde ante la autoridad sanitaria, y por eso es habitual que pida el carnet vigente al convocar. Si vas a trabajar en estos puestos, tenerlo al día te ahorra quedar afuera de una convocatoria.
+En la práctica, quien organiza la gastronomía de un evento (un catering, una barra tercerizada, el propio salón) es quien responde ante la autoridad sanitaria, y por eso es habitual que pida el carnet vigente al convocar. Si vas a trabajar en estos puestos, conviene tenerlo al día para poder postularte a esas búsquedas.
 
 Si te interesa este tipo de trabajo, tenés el panorama completo en [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos). Y si sos quien arma el equipo, mirá [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos).
 
@@ -85,19 +87,19 @@ Si vivís en otra provincia o municipio, el procedimiento lo define tu autoridad
 - **Renovación obligatoria** al vencer, con un examen de conocimientos. La autoridad sanitaria puede pedir además un curso de actualización.
 - **Si reprobás el examen de renovación dos veces seguidas**, tenés que volver a hacer y aprobar el curso completo.
 
-Un consejo práctico: anotá la fecha de vencimiento. Un carnet vencido, para quien te convoca, es lo mismo que no tenerlo.
+Anotá la fecha de vencimiento, porque si está vencido no te lo van a aceptar.
 
 ## Validez nacional: por qué importa en eventos
 
 Desde la Resolución Conjunta 12/2019 el carnet **vale en todo el territorio nacional**, aunque te mudes o trabajes en otra provincia.
 
-Para quien trabaja en eventos esto es especialmente útil: si te convocan para un evento fuera de tu ciudad, el carnet que sacaste en tu jurisdicción sirve igual.
+Para quien trabaja en eventos esto sirve mucho: si te toca trabajar en un evento fuera de tu ciudad, el carnet que sacaste en tu jurisdicción sirve igual.
 
-## Cargalo en tu perfil
+## Cómo se usa en LABURO
 
-Si trabajás en bar o gastronomía, el carnet es un dato concreto que conviene que esté a la vista. En LABURO podés escribirlo en el detalle de tu experiencia, junto con los puestos que hacés. Quien busca staff de gastronomía lo lee cuando abre tu perfil.
+Si trabajás en bar o gastronomía, el carnet es un dato concreto que conviene que esté a la vista. En LABURO podés escribirlo en el detalle de tu experiencia, junto con los puestos que hacés. La productora lo ve cuando te postulás a una búsqueda de gastronomía y abre tu perfil.
 
-LABURO no emite ni valida el carnet: eso lo hace siempre la autoridad sanitaria. Lo que sí podés hacer es cargar tu perfil gratis, elegir tus puestos de gastronomía y tu zona, y recibir propuestas con el pago y los horarios escritos antes de aceptar: [sumate a LABURO](/sumate).
+El carnet lo emite y lo valida la autoridad sanitaria. En LABURO cargás tu perfil gratis, elegís tus puestos de gastronomía y tu zona, te postulás a las búsquedas y, si te eligen, recibís la propuesta con el pago y los horarios escritos antes de aceptar: [sumate a LABURO](/sumate).
 
 ## Fuentes
 

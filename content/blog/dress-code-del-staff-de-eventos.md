@@ -22,24 +22,24 @@ faqs:
     a: "Decilo antes de aceptar, no el día del evento. A veces se puede resolver (la productora te presta una prenda o acepta una alternativa parecida) y a veces no. Lo que no conviene es aceptar y llegar con otra cosa: es de los motivos más evitables para que no te vuelvan a llamar."
 ---
 
-En un evento, la ropa del staff es lo que le dice al invitado a quién preguntarle, lo que hace que la técnica no se vea en el escenario y lo que la marca paga cuando arma una activación. Por eso casi toda propuesta trae algo sobre vestimenta, y por eso es una de las cosas que más conviene aclarar antes de decir que sí.
+## ¿Qué ropa le piden al staff de un evento?
 
-Esta nota repasa lo que te pueden pedir, qué tener listo y qué preguntar.
+Lo más común es negro total, el uniforme de la marca en activaciones y stands, o camisa y pantalón oscuro en salón, siempre con calzado cerrado y cómodo. Casi toda propuesta trae algo sobre vestimenta, porque la ropa le indica al invitado a quién preguntarle y hace que la técnica no se vea en el escenario, así que conviene aclararlo antes de aceptar. Abajo va qué te pueden pedir, qué tener listo y qué preguntar.
 
 ## Negro total
 
-Es el código más común. Significa que **todo lo visible es negro**: remera o camisa, pantalón, medias y calzado. Sin estampas, sin logos, sin detalles brillantes.
+Es el código más común. Significa que **todo lo visible es negro**: remera o camisa, pantalón, medias y calzado. Sin estampas, logos ni detalles brillantes.
 
-Se pide sobre todo en puestos que tienen que pasar desapercibidos: técnica, backstage, montaje durante el evento, salón y barra en muchos casos. La idea es que el invitado vea el evento, no al equipo.
+Se pide sobre todo en puestos que tienen que pasar desapercibidos: técnica, backstage, montaje durante el evento, salón y barra en muchos casos. La idea es que el equipo no se note.
 
 Dudas típicas que conviene preguntar antes:
 
-- **¿Remera o camisa?** No es lo mismo en un evento corporativo que en un recital.
+- **¿Remera o camisa?** Cambia entre un evento corporativo y un recital.
 - **¿Vale jean negro?** A veces sí, a veces no.
 - **¿Zapatillas negras o zapato?** Depende del evento.
 - **¿Manga larga?** En algunos salones se pide aunque haga calor.
 
-Un consejo: si trabajás seguido, tené un conjunto negro completo solo para eventos, en buen estado y sin desteñir. Te ahorra la pregunta de «¿qué me pongo?» cada vez.
+Si trabajás seguido, tené un conjunto negro completo solo para eventos, en buen estado y sin desteñir. Así lo tenés siempre listo.
 
 ## Uniforme de marca
 
@@ -61,14 +61,14 @@ Preguntá si el delantal o el chaleco lo pone el salón o lo llevás vos.
 
 ## Calzado
 
-El calzado es lo que más se subestima y lo que más se sufre. Vas a estar muchas horas parado o caminando.
+Con el calzado conviene ser cuidadoso, porque vas a estar muchas horas parado o caminando.
 
 - **En montaje y técnica** pueden pedirte calzado de seguridad. Si es así, preguntá si te lo dan o lo llevás. Más sobre eso en [montaje y desmontaje de eventos](/blog/montaje-y-desmontaje-de-eventos-como-cuidarte).
 - **En salón y recepción** se suele pedir zapato cerrado y prolijo.
 - **Si te piden taco,** preguntá por cuántas horas, si hay un momento para cambiarte y dónde dejar el otro par.
-- **Al aire libre** (pasto, arena, tablones), un calzado estable vale más que uno lindo.
+- **Al aire libre** (pasto, arena, tablones), conviene un calzado estable aunque no sea el más lindo.
 
-Probá el calzado antes. Estrenar zapatos en una jornada de diez horas es mala idea.
+Probá el calzado antes y no estrenes zapatos en una jornada de diez horas.
 
 ## Presencia
 
@@ -80,8 +80,6 @@ Además de la ropa, quien contrata se fija en cómo llegás:
 - **Accesorios mínimos.** Si el puesto es de técnica o montaje, nada que se enganche.
 - **Credencial o identificación** visible si te la dan.
 
-Cuando piden presencia, lo que miran es la prolijidad: que se note que llegaste preparado para trabajar.
-
 ## Qué preguntar antes de aceptar
 
 La lista para cualquier propuesta:
@@ -92,12 +90,12 @@ La lista para cualquier propuesta:
 4. **¿Hay dónde cambiarse** y dejar las cosas en el lugar?
 5. **¿Cambia algo si el evento es al aire libre** o si llueve?
 
-Si te piden algo que no tenés, decilo en ese momento. A veces se resuelve con una alternativa y a veces no, pero es mucho mejor saberlo antes que llegar con otra cosa.
+Si te piden algo que no tenés, decilo en ese momento. A veces se resuelve con una alternativa, y si no, es mejor que lo sepan antes del evento.
 
 ## En LABURO
 
-Cada propuesta que recibís en LABURO trae el pago, la fecha, el lugar, los horarios y un campo de **condiciones**: ahí la productora puede escribir la vestimenta, el calzado y lo que tengas que llevar. Leelo la noche anterior, no en el colectivo, como dice [primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento). Y si no dice nada sobre ropa, preguntalo antes de aceptar: es una pregunta que muestra que sos profesional.
+Cada propuesta que recibís en LABURO trae el pago, la fecha, el lugar, los horarios y un campo de **condiciones**: ahí la productora puede escribir la vestimenta, el calzado y lo que tengas que llevar. Leelo la noche anterior, como dice [primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento). Y si no dice nada sobre ropa, preguntalo antes de aceptar.
 
-## Sumate
+## Para empezar
 
-LABURO es gratis para quien trabaja. [Cargá tu perfil](/sumate) con los oficios que sabés hacer y empezá a recibir propuestas con las condiciones escritas desde el principio.
+LABURO es gratis para quien trabaja. [Cargá tu perfil](/sumate) con los oficios que sabés hacer y postulate a las búsquedas que publican las productoras. Si te eligen, la propuesta te llega con las condiciones escritas desde el principio.
