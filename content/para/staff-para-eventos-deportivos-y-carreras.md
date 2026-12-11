@@ -104,4 +104,4 @@ Si la carrera es en otra provincia, mirá [staff para eventos en Misiones](/para
 
 ## Armá tu equipo
 
-Si organizás una carrera, una maratón o un torneo, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)) y cargá tu evento. Es gratis: publicás una búsqueda por puesto, se postula gente de tu zona, elegís vos y cada persona recibe la oferta con el pago y el horario de su bloque. Todas las páginas por público están en [/para](/para).
+Si organizás una carrera, una maratón o un torneo, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)) y cargá tu evento. Es gratis: publicás una búsqueda por puesto, se postula gente de tu zona, elegís vos y cada persona recibe la oferta con el pago y el horario de su bloque. La explicación general de cómo conseguir personal para eventos está en [personal para eventos](/para/personal-para-eventos), y todas las páginas por público, en [/para](/para).

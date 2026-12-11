@@ -111,4 +111,4 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar event
 
 Si producís fiestas en varios lugares o ciudades, mirá [staff para eventos: productoras y agencias](/para/staff-para-eventos-productoras-y-agencias). Y si hoy convocás por un grupo de WhatsApp, la comparación está en [planilla y WhatsApp o LABURO](/para/planilla-y-whatsapp-o-laburo-para-convocar-staff).
 
-Para arrancar a armar tu equipo de la noche, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)). Todas las páginas por público están en [/para](/para).
+Para arrancar a armar tu equipo de la noche, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)). La explicación general de cómo conseguir personal para eventos está en [personal para eventos](/para/personal-para-eventos), y todas las páginas por público, en [/para](/para).
