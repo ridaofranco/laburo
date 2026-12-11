@@ -22,32 +22,34 @@ faqs:
     a: "No. Publicar tu servicio en el directorio de proveedores de LABURO es gratis. Te registrás, cargás un servicio por cada cosa que hacés con su rubro y sus provincias, y quien busca proveedores te puede encontrar y pedirte presupuesto."
 ---
 
-Noviembre y diciembre son los meses en que más se nota la diferencia entre un proveedor ordenado y uno que va a los apurones. Se juntan las fiestas de fin de año de empresas, los cierres de ciclo, los eventos sociales y los compromisos que todo el mundo quiere hacer "antes de las fiestas". Esta nota es para quien da sonido, catering, estructuras, foto y video, o cualquier otro servicio de eventos, y quiere llegar a la temporada con la agenda, el equipo y los papeles listos. No hay cifras de cuánto crece la demanda porque no tenemos una fuente seria para darlas: lo que sigue es método.
+## ¿Cómo se prepara un proveedor de eventos para fin de año?
+
+Con una sola agenda con estados claros, una lista de refuerzos armada en octubre, las condiciones escritas antes de cotizar y la ficha del directorio al día antes de noviembre. En noviembre y diciembre se juntan las fiestas de empresa, los cierres de ciclo y los eventos sociales, y es cuando más se nota el orden. Esta nota es para quien da sonido, catering, estructuras, foto y video o cualquier otro servicio, y no trae cifras de cuánto crece la demanda porque no tenemos una fuente seria.
 
 ## La agenda: una sola y con estados claros
 
 El problema típico de fin de año es prometer la misma fecha dos veces. Para evitarlo:
 
-- **Una sola agenda,** compartida con quien también toma pedidos (socio, encargado, quien atiende el teléfono). Dos agendas son dos versiones de la verdad.
+- **Una sola agenda,** compartida con quien también toma pedidos (socio, encargado, quien atiende el teléfono). Con dos agendas es fácil que no coincidan.
 - **Tres estados:** *consultado* (te pidieron precio), *reservado* (se cumplió lo que pedís para tomar la fecha, por ejemplo una seña) y *confirmado* (todo cerrado). Solo los dos últimos bloquean.
-- **Fechas de vencimiento.** Cada presupuesto tiene que decir cuántos días vale. Si vence, la fecha vuelve a estar libre y lo sabés vos, no lo adivinás.
-- **Capacidad real por día.** Si tenés un equipo de sonido completo, son tantos eventos por día como equipos y gente tengas, no los que te pidan. Escribí cuántos podés hacer a la vez y no lo pases.
+- **Fechas de vencimiento.** Cada presupuesto tiene que decir cuántos días vale. Si vence, la fecha vuelve a estar libre y queda anotado.
+- **Capacidad real por día.** Si tenés un equipo de sonido completo, podés hacer tantos eventos por día como equipos y gente tengas. Escribí cuántos podés hacer a la vez y respetalo.
 - **Tiempo de traslado y desarme.** Dos eventos el mismo día solo entran si el desarme del primero y el viaje al segundo entran en el horario.
 
-## El equipo de refuerzo, antes de necesitarlo
+## El equipo de refuerzo
 
 En temporada alta lo que más falla es la gente, más que el equipo técnico. Alguien se enferma, alguien consiguió otra fecha, alguien no llega.
 
 - **Armá la lista de refuerzos en octubre,** con nombre, rol, zona y disponibilidad de cada uno para las fechas fuertes.
 - **Confirmá por escrito** cada jornada con horario de llegada, de cierre y pago acordado.
-- **Tené un reemplazo pensado para cada puesto clave,** no para todos: el técnico principal, el jefe de cocina, la persona que maneja la estructura.
-- **Revisá el equipo físico** antes de la primera fecha: cables, luces, vajilla, carpas, baterías y tarjetas de memoria. Lo que se rompe en diciembre se repara en enero.
+- **Tené un reemplazo pensado para cada puesto clave**, como el técnico principal, el jefe de cocina, la persona que maneja la estructura.
+- **Revisá el equipo físico** antes de la primera fecha: cables, luces, vajilla, carpas, baterías y tarjetas de memoria. En diciembre casi no hay tiempo para reparar.
 
 Si necesitás sumar personal para técnica, montaje o gastronomía, en LABURO hay un pool de más de 1.200 fichas: publicás la búsqueda y se postula la gente de [montaje, técnica y producción](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos). El método para reservar gente con tiempo está en [reservar staff para diciembre](/blog/reservar-staff-para-diciembre-temporada-alta).
 
 ## Las condiciones, escritas antes de cotizar
 
-En temporada alta cada fecha vale más, y una cancelación tarde te deja con la fecha vacía. Por eso conviene tener un texto base de condiciones, que se adapta pero no se inventa cada vez:
+En temporada alta cada fecha vale más, y una cancelación tarde te deja con la fecha vacía. Por eso conviene tener un texto base de condiciones que adaptás a cada pedido:
 
 - **Qué incluye y qué no incluye** el precio: traslado, montaje, horas, personal, consumibles.
 - **Validez del presupuesto,** en días.
@@ -81,6 +83,6 @@ Las consultas desde tu ficha te llegan por mail y también las ves en tu panel, 
 
 Anotá qué fechas rechazaste por falta de capacidad, qué refuerzos funcionaron y qué condiciones te faltaron. Es el material para preparar la temporada siguiente y para decidir si conviene sumar equipo o gente. Lo que buscan quienes contratan para fin de año está en [fiesta de fin de año de empresa](/blog/fiesta-de-fin-de-ano-de-empresa-como-armar-el-staff), y cómo piden precio, en [cómo pedir presupuesto a proveedores de eventos](/blog/como-pedir-presupuesto-a-proveedores-de-eventos).
 
-## Publicá tu servicio antes de la temporada
+## Para empezar
 
 Si todavía no estás en el directorio, cómo funciona está en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio). Publicarte es gratis: empezá en [registrar tu servicio](/registrar-proveedor).
