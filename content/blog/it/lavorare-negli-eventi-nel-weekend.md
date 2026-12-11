@@ -14,21 +14,23 @@ faqs:
     a: "Sì. Molti eventi privati, feste per bambini, concerti e feste si fanno il venerdì sera, il sabato o la domenica, quindi c'è lavoro per chi può solo in quei giorni. Conviene dirlo chiaramente nel profilo e prendere date che puoi rispettare senza danneggiare il tuo lavoro della settimana."
   - q: "Come segno su LABURO che posso solo nel fine settimana?"
     a: "LABURO opera in Argentina e l'app è in spagnolo. Nel profilo c'è una casella per la disponibilità nel fine settimana: spuntala. Poi scegli con quanto anticipo puoi accettare un lavoro e specificalo nel testo libero, per esempio che lavori dal lunedì al venerdì e da che ora del venerdì sei libero. Se la tua situazione cambia, lo modifichi dal profilo."
-  - q: "Cosa succede se mi arriva un'offerta per un giorno feriale?"
-    a: "La rifiuti dal telefono, senza giri di parole. Ogni offerta porta il ruolo, le date, gli orari e la paga, e decidi tu se accettarla. Rifiutare in tempo una data che non puoi fare è molto meglio che accettarla e tirarti indietro dopo."
+  - q: "Cosa faccio con le ricerche per un giorno feriale?"
+    a: "Non ti candidi. Su LABURO la casa di produzione pubblica la ricerca con il ruolo, le date e gli orari, tu ti candidi solo a quelle che puoi fare e, se ti scelgono, l'offerta ti arriva con la paga e la accetti dal telefono. Se ti arriva comunque un'offerta che non puoi rispettare, conviene rifiutarla subito invece di accettarla e tirarti indietro dopo."
   - q: "Come faccio a non arrivare distrutto il lunedì?"
-    a: "Prima di accettare, guarda a che ora finisce l'evento smontaggio compreso e come torni a casa. Se la domenica finisci a notte fonda e il lunedì entri presto, quella data conviene pensarla due volte. Lascia libero almeno un giorno del fine settimana ogni tanto e non concatenare eventi lunghi senza riposo."
+    a: "Prima di accettare, guarda a che ora finisce l'evento smontaggio compreso e come torni a casa. Se la domenica finisci a notte fonda e il lunedì entri presto, conviene valutare bene se prenderla. Lascia libero almeno un giorno del fine settimana ogni tanto e non concatenare eventi lunghi senza riposo."
   - q: "Devo fatturare se lavoro negli eventi oltre al mio impiego?"
     a: "Dipende da come ti ingaggiano a ogni evento. In Argentina, se ti chiedono fattura, la cosa più comune è il monotributo, il regime semplificato per lavoratori autonomi. Se hai anche un lavoro dipendente, va valutato insieme a quello che hai già, e conviene parlarne con un commercialista. Nella guida sul monotributo spieghiamo cos'è e come si fattura una giornata. Se lavori in un altro paese, chiedi al tuo commercialista."
 ---
 
-Hai un lavoro dal lunedì al venerdì e vuoi aggiungere soldi, esperienza o semplicemente qualcosa di diverso. Gli eventi si prestano a questo: molti cadono il venerdì sera, il sabato o la domenica. La sfida non è trovare date ma organizzarti perché l'evento non si mangi la tua settimana né il tuo riposo. Questa guida è per chi vuole lavorare negli eventi nel weekend senza lasciare l'altro lavoro: quali date prendere, come proteggerti e come segnare la disponibilità su LABURO.
+## Come si lavora negli eventi nel weekend se si ha un altro lavoro?
+
+Si lavora candidandosi solo alle date del venerdì sera, del sabato e della domenica che si possono rispettare, calcolando prima a che ora finisce l'evento con lo smontaggio e come si torna a casa, e segnando nel profilo la disponibilità nel fine settimana. Molti matrimoni, compleanni, concerti e feste si fanno proprio in quei giorni.
+
+Questa guida è per chi ha un lavoro dal lunedì al venerdì e vuole aggiungere eventi senza perdere il riposo. Spiega quali date prendere, come organizzarti e come segnare la disponibilità su LABURO.
 
 ## Perché il fine settimana funziona
 
-Matrimoni, feste dei 15 anni, compleanni, eventi per bambini, concerti e molte feste notturne si fanno nel fine settimana. Lì servono persone al bar, in sala, agli accessi, al guardaroba, all'animazione e all'allestimento. Se puoi in quei giorni, sei proprio quello che molti eventi cercano.
-
-Quello che non conviene è promettere più di quanto puoi mantenere. Un congresso o una fiera di solito sono in settimana e a giornata intera; se non puoi mancare al lavoro, quelle non sono le tue date.
+Matrimoni, feste dei 15 anni, compleanni, eventi per bambini, concerti e molte feste notturne si fanno nel fine settimana. Lì servono persone al bar, in sala, agli accessi, al guardaroba, all'animazione e all'allestimento. Chi è libero in quei giorni trova ricerche per molti ruoli, ma conviene non promettere più di quanto puoi mantenere. Un congresso o una fiera di solito sono in settimana e a giornata intera; se non puoi mancare al lavoro, quelle non sono le tue date.
 
 ## Prima di accettare: il conto delle ore
 
@@ -39,13 +41,13 @@ Un'offerta dice l'orario dell'evento, ma la tua giornata è più lunga. Somma:
 - **L'evento intero**, compreso lo smontaggio se ti tocca.
 - **Il ritorno.** Se finisce a notte fonda, come torni e a che ora arrivi. In [tornare a casa dopo un evento notturno](/it/blog/tornare-a-casa-dopo-evento-notturno) ci sono idee per risolverlo.
 
-Con questo davanti, chiediti: arrivo in forma al lavoro del lunedì? Se la risposta è «più o meno», quella data pensala due volte.
+Con questo conto davanti, valuta se arrivi riposato al lavoro del lunedì, e se hai dubbi conviene lasciare quella data.
 
 ## Come organizzarti
 
 **Scegli un tipo di data e mantienilo.** Per esempio: sabato sera sì, domenica solo se finisce presto. Ti mette ordine e dice a chi forma la squadra su cosa può contare.
 
-**Non concatenare eventi lunghi.** Venerdì sera, sabato con doppio turno e domenica di smontaggio è un fine settimana che si paga il lunedì. Ogni tanto lascia un giorno libero.
+**Non concatenare eventi lunghi.** Un fine settimana con venerdì sera, sabato con doppio turno e domenica di smontaggio si sente il lunedì, quindi ogni tanto conviene lasciare un giorno libero.
 
 **Proteggi il venerdì.** Se esci dal lavoro e vai dritto all'evento, porta i vestiti, il cibo e quello che ti serve fin dalla mattina. Cosa conviene avere a portata di mano è in [cosa portare se lavori nello staff di un evento](/it/blog/cosa-portare-se-lavori-staff-eventi).
 
@@ -65,21 +67,21 @@ LABURO opera in Argentina e l'app è in spagnolo. Il profilo ha campi pensati pe
 
 1. **Disponibilità nel fine settimana.** È una casella nella parte su esperienza e disponibilità. Spuntala: è il dato che dice che puoi sabato e domenica.
 2. **Con quanto anticipo puoi accettare un lavoro.** Scegli tra disponibilità immediata, con 24 o 48 ore di preavviso, con 1 settimana di preavviso o da concordare. Se la tua settimana è già organizzata, «con 1 settimana di preavviso» di solito è la scelta più onesta.
-3. **Il campo dell'esperienza.** Specifica nel testo libero quello che le caselle non dicono: «lavoro dal lunedì al venerdì fino alle 18, posso il venerdì dalle 20, sabato e domenica». Questo dettaglio evita offerte che non puoi accettare.
+3. **Il campo dell'esperienza.** Specifica nel testo libero quello che le caselle non dicono: «lavoro dal lunedì al venerdì fino alle 18, posso il venerdì dalle 20, sabato e domenica». Così chi legge il tuo profilo quando ti candidi sa quando puoi lavorare.
 4. **Disponibilità a viaggiare e mezzo proprio.** Spuntale solo se sono vere. Viaggiare un fine settimana in un'altra città può non conciliarsi con il lunedì.
-5. **I tuoi mestieri e la tua zona.** Segna i ruoli che sai fare: più sono, più offerte ti possono arrivare.
+5. **I tuoi mestieri e la tua zona.** Segna i ruoli che sai fare davvero.
 
-Se sei già iscritto, cambi tutto questo dal profilo quando vuoi. Se il tuo orario cambia (ti danno ferie, passi al part time, cambi turno), aggiornalo: è quello che fa sì che le offerte che ricevi ti servano. Altre idee per il profilo in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
+Se sei già iscritto, cambi tutto questo dal profilo quando vuoi. Se il tuo orario cambia (ti danno ferie, passi al part time, cambi turno), aggiornalo, così il profilo dice sempre quando puoi lavorare. Altre idee per il profilo in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
 ## Quando ti arriva un'offerta
 
-Ogni offerta porta il ruolo, le date, gli orari e la paga. La accetti o la rifiuti dal telefono. Rifiutare in tempo una data che non puoi fare è molto meglio che accettarla e tirarti indietro dopo. Se comunque ti succede, in [come disdire un evento già accettato](/it/blog/disdire-un-evento-gia-accettato) c'è come avvisare bene.
+Quando una casa di produzione ti sceglie tra chi si è candidato, ti arriva un'offerta con il ruolo, le date, gli orari e la paga, e la accetti o la rifiuti dal telefono. Se non puoi farla, conviene rifiutarla subito invece di accettarla e tirarti indietro dopo. Se comunque ti succede, in [come disdire un evento già accettato](/it/blog/disdire-un-evento-gia-accettato) c'è come avvisare bene.
 
 E se in più studi, [lavorare negli eventi da studente](/it/blog/lavorare-negli-eventi-da-studente) ha idee che servono anche a te.
 
 ## Come funziona su LABURO
 
-Iscriversi è gratis. Carichi il CV, segni i tuoi mestieri, la tua zona e la disponibilità nel fine settimana, ed entri nel bacino di oltre 1.200 candidati. Quando c'è un evento con il tuo ruolo nella tua zona, ti arriva la proposta e decidi tu.
+Iscriversi è gratis. Carichi il CV, segni i tuoi mestieri, la tua zona e la disponibilità nel fine settimana, ed entri nel bacino di oltre 1.200 candidati. Quando una casa di produzione pubblica una ricerca per il tuo ruolo nella tua zona, ti candidi; se ti sceglie, ti arriva la proposta e decidi tu se accettarla.
 
 ## Vuoi lavorare negli eventi nel weekend in Argentina?
 
