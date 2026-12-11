@@ -22,11 +22,15 @@ faqs:
     a: "Vous créez gratuitement un compte producteur et déclarez l'effectif par poste : hôte d'accréditation, réceptionniste, agent d'orientation, runner, traducteur ou interprète, technique et restauration figurent au catalogue. La recherche est publiée, les personnes du vivier postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne retenue reçoit l'offre avec la rémunération et l'horaire, et le tableau de bord montre combien de places sont couvertes."
 ---
 
-Un congrès ou une convention n'est pas un grand événement : ce sont plusieurs petits événements simultanés, dans des salles différentes, avec un même public qui circule entre eux toutes les quarante minutes. C'est pourquoi le personnel ne se constitue pas comme celui d'une soirée. Ce guide passe en revue les postes nécessaires, leur répartition par moment et par salle, et les erreurs qui reviennent.
+## Quel personnel faut-il pour un congrès ou une convention ?
 
-## Les moments de la journée, pas le total des participants
+Il faut de l'accréditation, de l'accueil et de l'orientation, un assistant par salle, quelqu'un pour la plénière, de la technique, des runners, la pause-café et le vestiaire, et une coordination par zone, avec en plus des interprètes s'il y a des orateurs étrangers. Le nombre de personnes se calcule par moment de la journée et par salle, parce qu'un congrès fonctionne comme plusieurs sessions en parallèle avec un public qui change de salle toutes les quarante minutes environ.
 
-La première chose est d'arrêter de penser « nous sommes tant ». Un congrès a des moments aux besoins très différents :
+Ce guide passe en revue chaque poste, la façon dont l'équipe se répartit dans la journée et les erreurs qui reviennent.
+
+## Les moments de la journée
+
+Le nombre total de participants ne suffit pas pour dimensionner l'équipe, parce qu'un congrès a des moments aux besoins très différents :
 
 - **L'ouverture du matin.** Presque tout le public arrive sur le même créneau et doit être accrédité avant la première conférence. C'est le pic le plus fort de la journée.
 - **Les sessions de conférences.** Le public se répartit dans les salles. Chaque salle a besoin de quelqu'un à l'intérieur.
@@ -40,7 +44,7 @@ Chaque moment demande un nombre différent de personnes à chaque poste. La faç
 
 ### L'accréditation
 
-C'est la première impression et le premier goulot d'étranglement. L'hôte d'accréditation cherche le participant dans le système, remet le badge ou le bracelet et règle les cas absents de la liste. Mieux vaut séparer le comptoir des préinscrits de celui des inscriptions sur place et de celui des cas particuliers (orateurs, presse, invités). Le détail du poste est dans [les missions de l'hôte d'accréditation dans un congrès](/fr/blog/hote-accreditation-congres-missions).
+C'est le premier contact du participant avec le congrès et l'endroit où se forment les premières files. L'hôte d'accréditation cherche le participant dans le système, remet le badge ou le bracelet et règle les cas absents de la liste. Mieux vaut séparer le comptoir des préinscrits de celui des inscriptions sur place et de celui des cas particuliers (orateurs, presse, invités). Le détail du poste est dans [les missions de l'hôte d'accréditation dans un congrès](/fr/blog/hote-accreditation-congres-missions).
 
 ### Accueil et orientation
 
@@ -48,7 +52,7 @@ Réceptionnistes, hôtesses et agents d'orientation accueillent, indiquent la sa
 
 ### Les assistants de salle
 
-Un par salle, au minimum, pendant chaque session. Il contrôle l'entrée si la salle a une jauge, apporte le micro au public pendant les questions, indique à l'orateur le temps qui lui reste, signale toute panne technique et prépare la salle pour la session suivante. C'est le poste le plus sous-estimé : sans lui, la production finit par courir de salle en salle.
+Un par salle, au minimum, pendant chaque session. Il contrôle l'entrée si la salle a une jauge, apporte le micro au public pendant les questions, indique à l'orateur le temps qui lui reste, signale toute panne technique et prépare la salle pour la session suivante. On l'oublie souvent, et sans lui la production finit par courir de salle en salle.
 
 ### La plénière et la scène
 
@@ -83,19 +87,19 @@ Les gens ne restent pas fixés à un poste toute la journée. Un schéma courant
 3. **Pendant la pause-café**, les assistants de salle préparent les salles et certains renforcent l'orientation.
 4. **À la clôture**, le renfort retourne au vestiaire et à la sortie.
 
-Ce mouvement doit être écrit dans le planning et expliqué au briefing. Sinon, en milieu de matinée, vous avez cinq personnes à un comptoir vide et des salles sans personne.
+Ce mouvement doit être écrit dans le planning et expliqué au briefing, sinon en milieu de matinée vous risquez d'avoir cinq personnes à un comptoir vide et des salles sans personne.
 
 ## Erreurs fréquentes
 
-- **Dimensionner sur les participants et non par moment.** L'équipe qui suffit pour les salles ne suffit pas pour l'accréditation du matin.
-- **Des salles sans assistant.** L'orateur finit par réclamer le micro en criant.
-- **Ne pas prévoir les changements de salle.** Des couloirs sans orientation et des sessions qui commencent en retard.
+- **Dimensionner sur le total des participants.** L'équipe qui suffit pour les salles ne suffit pas pour l'accréditation du matin.
+- **Des salles sans assistant.** Personne n'apporte le micro au public et l'orateur doit gérer seul les questions.
+- **Ne pas prévoir les changements de salle.** Les couloirs restent sans orientation et les sessions commencent en retard.
 - **Compter sur la technique du lieu sans confirmation écrite.**
 - **Un brief générique.** Chaque poste doit connaître sa salle, son horaire, son référent et ce qu'il fait à chaque moment de la journée.
 
 ## Comment on procède sur LABURO
 
-Sur LABURO, vous déclarez l'effectif par poste du congrès et vous publiez la recherche, à laquelle postulent les personnes d'un vivier de plus de 1 200 fiches. Hôte d'accréditation, réceptionniste, hôte, agent d'orientation, runner, régisseur plateau, traducteur ou interprète, technique et restauration figurent au catalogue. Chaque personne reçoit l'offre avec le poste, la rémunération et l'horaire, l'accepte depuis son téléphone, et le tableau de bord montre combien de places sont couvertes et combien restent ouvertes.
+Sur LABURO, vous déclarez l'effectif par poste du congrès et vous publiez la recherche, à laquelle postulent les personnes d'un vivier de plus de 1 200 fiches. Hôte d'accréditation, réceptionniste, hôte, agent d'orientation, runner, régisseur plateau, traducteur ou interprète, technique et restauration figurent au catalogue. Vous choisissez qui engager, chaque personne retenue reçoit l'offre avec le poste, la rémunération et l'horaire et l'accepte depuis son téléphone, et le tableau de bord montre combien de places sont couvertes et combien restent ouvertes.
 
 ## Vous organisez un congrès en Argentine ?
 

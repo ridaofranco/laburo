@@ -22,11 +22,15 @@ faqs:
     a: "Crei gratis l'account da organizzatore e dichiari l'organico per ruolo dell'evento: Acreditador/a, Recepcionista, Orientador/a, Runner, Traductor/a / intérprete, tecnica e ristorazione sono nel catalogo. La ricerca viene pubblicata, le persone del pool si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orario, e nella bacheca vedi quanti posti sono coperti."
 ---
 
-Un congresso o una convention non è un grande evento: sono tanti piccoli eventi che succedono insieme, in sale diverse, con lo stesso pubblico che si sposta tra l'uno e l'altro ogni quaranta minuti. Per questo lo staff non si organizza come quello di una festa. Questa guida ripassa le postazioni necessarie, come si distribuiscono per momento e per sala, e quali errori si ripetono.
+## Che staff serve per un congresso o una convention?
 
-## I momenti della giornata, non il totale dei partecipanti
+Servono accrediti, accoglienza e orientamento, un assistente per sala, qualcuno per la plenaria, tecnica, runner, coffee break e guardaroba, e un coordinamento per zona, più gli interpreti se ci sono relatori stranieri. Il numero di persone si calcola per momento della giornata e per sala, perché un congresso funziona come più sessioni in parallelo con un pubblico che cambia sala ogni quaranta minuti circa.
 
-La prima cosa è smettere di pensare «siamo tanti». Un congresso ha momenti con esigenze molto diverse:
+Questa guida passa in rassegna ogni postazione, come si distribuisce la squadra durante la giornata e gli errori che si ripetono.
+
+## I momenti della giornata
+
+Il totale dei partecipanti non basta per dimensionare la squadra, perché un congresso ha momenti con esigenze molto diverse:
 
 - **L'apertura del mattino.** Quasi tutto il pubblico arriva nella stessa fascia e deve accreditarsi prima del primo intervento. È il picco più forte della giornata.
 - **I blocchi di interventi.** Il pubblico si divide nelle sale. Ogni sala ha bisogno di qualcuno dentro.
@@ -40,7 +44,7 @@ Ogni momento richiede un numero diverso di persone in ogni postazione. Come fare
 
 ### Accrediti
 
-È la prima impressione e il primo collo di bottiglia. L'addetto agli accrediti cerca il partecipante nel sistema, consegna badge o braccialetto e risolve i casi che non compaiono in lista. Conviene separare il banco dei preaccreditati da quello delle iscrizioni sul posto e da quello dei casi speciali (relatori, stampa, ospiti). Il dettaglio della postazione è in [cosa fa un addetto agli accrediti in un congresso](/it/blog/addetto-accrediti-congresso).
+È il primo contatto del partecipante con il congresso e il punto dove si formano le prime code. L'addetto agli accrediti cerca il partecipante nel sistema, consegna badge o braccialetto e risolve i casi che non compaiono in lista. Conviene separare il banco dei preaccreditati da quello delle iscrizioni sul posto e da quello dei casi speciali (relatori, stampa, ospiti). Il dettaglio della postazione è in [cosa fa un addetto agli accrediti in un congresso](/it/blog/addetto-accrediti-congresso).
 
 ### Accoglienza e orientamento
 
@@ -48,7 +52,7 @@ Receptionist, hostess e addetti all'orientamento accolgono, indicano in che sala
 
 ### Assistenti di sala
 
-Almeno uno per sala, durante ogni blocco. Controlla l'ingresso se la sala ha una capienza limitata, porta il microfono al pubblico per le domande, avvisa il relatore di quanto tempo gli resta, segnala qualsiasi guasto tecnico e lascia la sala pronta per il blocco successivo. È la postazione più sottovalutata: senza di lei, la produzione finisce per correre da una sala all'altra.
+Almeno uno per sala, durante ogni blocco. Controlla l'ingresso se la sala ha una capienza limitata, porta il microfono al pubblico per le domande, avvisa il relatore di quanto tempo gli resta, segnala qualsiasi guasto tecnico e lascia la sala pronta per il blocco successivo. Spesso la si dimentica, e senza questa figura la produzione finisce per correre da una sala all'altra.
 
 ### Plenaria e palco
 
@@ -83,19 +87,19 @@ Le persone non restano ferme in una postazione tutto il giorno. Uno schema abitu
 3. **Nel coffee break**, gli assistenti di sala preparano le sale e alcuni rinforzano l'orientamento.
 4. **Alla chiusura**, il rinforzo torna al guardaroba e all'uscita.
 
-Questo movimento deve essere scritto nella griglia e spiegato nel briefing. Altrimenti a metà mattina hai cinque persone a un banco vuoto e sale senza nessuno.
+Questo movimento deve essere scritto nella griglia e spiegato nel briefing. Altrimenti a metà mattina rischi di avere cinque persone a un banco vuoto e sale senza nessuno.
 
 ## Errori comuni
 
-- **Dimensionare sui partecipanti e non sul momento.** La squadra che basta per le sale non basta per gli accrediti del mattino.
-- **Sale senza assistente.** Il relatore finisce per chiedere il microfono urlando.
-- **Non prevedere i cambi di sala.** Corridoi senza orientamento e blocchi che partono in ritardo.
+- **Dimensionare sul totale dei partecipanti.** La squadra che basta per le sale non basta per gli accrediti del mattino.
+- **Sale senza assistente.** Nessuno porta il microfono al pubblico e il relatore gestisce da solo le domande.
+- **Non prevedere i cambi di sala.** I corridoi restano senza orientamento e i blocchi partono in ritardo.
 - **Contare sulla tecnica della sede senza confermarlo per iscritto.**
 - **Brief generico.** Ogni postazione deve sapere la sua sala, il suo orario, a chi risponde e cosa fa in ogni momento della giornata.
 
 ## Come si organizza con LABURO
 
-Su LABURO dichiari l'organico per ruolo del congresso e pubblichi la ricerca, a cui si candidano le persone di un pool di più di 1.200 profili. Acreditador/a, Recepcionista, Host / Anfitrión, Orientador/a, Runner, Stage manager, Traductor/a / intérprete, tecnica e ristorazione sono nel catalogo. Ogni persona riceve l'offerta con ruolo, compenso e orario, la accetta dal telefono, e nella bacheca vedi quanti posti sono coperti e quanti restano aperti.
+Su LABURO dichiari l'organico per ruolo del congresso e pubblichi la ricerca, a cui si candidano le persone di un pool di più di 1.200 profili. Nel catalogo ci sono addetto agli accrediti, receptionist, host, addetto all'orientamento, runner, stage manager, traduttore o interprete, tecnica e ristorazione (nell'app i nomi dei ruoli sono in spagnolo). Scegli tu chi ingaggiare, ogni persona scelta riceve l'offerta con ruolo, compenso e orario e la accetta dal telefono, e nella bacheca vedi quanti posti sono coperti e quanti restano aperti.
 
 ## Organizzi un congresso in Argentina?
 
