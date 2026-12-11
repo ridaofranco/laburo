@@ -22,19 +22,21 @@ faqs:
     a: "As perguntas que se fazem a um fornecedor de palco são parecidas em quase todo lugar, então boa parte deste guia serve. Licenças e documentação dependem de cada país e cidade. O LABURO opera na Argentina, então o diretório de fornecedores e a equipe são para eventos lá."
 ---
 
+## O que pedir ao alugar um palco para um evento?
+
 Ao alugar um palco para um evento, passe ao fornecedor as medidas e a altura de que precisa, o que vai em cima (pessoas, instrumentos, telão), se precisa de cobertura, escada e rampa, e peça por escrito a montagem, a carga que o palco suporta e quem é o responsável técnico.
 
-Num evento com palco, todo mundo olha para o mesmo lugar. Se o tablado balança, se o palestrante não é visto do fundo ou se a cobertura não fica pronta antes da chuva, isso aparece na hora.
+Num evento com palco todo mundo olha para o mesmo lugar, então um tablado que balança, um palestrante que não é visto do fundo ou uma cobertura que não fica pronta antes da chuva aparecem na hora.
 
-## Tablado ou palco: do que você precisa de verdade
+## Tablado ou palco
 
-Nem todo evento precisa da mesma coisa.
+O tamanho depende do que acontece em cima:
 
 - **Tablado baixo**: uma apresentação num salão, um brinde, algumas palavras do dono da empresa, um DJ numa festa. Basta que quem está em cima seja visto das mesas do fundo.
 - **Palco médio**: uma banda, um desfile curto, uma premiação. Já é preciso espaço para equipamentos, uma escada confortável e, se for ao ar livre, pensar na cobertura.
 - **Palco grande com cobertura**: um show ou um festival. Aí a estrutura é planejada junto com som, luz e telões, porque eles ficam pendurados ou apoiados nela.
 
-Antes de pedir preço, escreva em duas linhas o que vai acontecer em cima e quantas pessoas precisam ver. Essa resposta organiza todo o resto.
+Antes de pedir preço, escreva em duas linhas o que vai acontecer em cima e quantas pessoas precisam ver, porque com isso o fornecedor consegue recomendar o tamanho e a altura.
 
 ## Os dados que o seu pedido precisa ter
 
@@ -43,7 +45,7 @@ Para receber um bom orçamento (e conseguir comparar), passe a mesma informaçã
 1. **Data, horário de montagem, horário do evento e horário de desmontagem.**
 2. **Endereço e tipo de local**: salão, área aberta, praça, terraço, interno ou externo.
 3. **Medidas aproximadas**: largura, profundidade e altura. Se você não souber, conte o que vai em cima e peça uma recomendação.
-4. **O que acontece em cima**: palestrantes, banda, DJ, desfile, dança. Duas pessoas com um púlpito não é o mesmo que um grupo pulando.
+4. **O que acontece em cima**: palestrantes, banda, DJ, desfile, dança. Um púlpito com duas pessoas pede muito menos estrutura do que um grupo pulando.
 5. **O piso onde ele se apoia**: grama, terra, cimento, madeira. Muda como se nivela e que proteção é necessária.
 6. **Como se chega**: se um caminhão entra, se há escadas ou elevador, a que distância fica a descarga.
 7. **O que mais você precisa**: cobertura, escada, rampa, guarda-corpo, saia (o tecido que esconde a estrutura), carpete ou piso preto.
@@ -63,7 +65,7 @@ Com dois ou três orçamentos na mão, pergunte o que costuma não vir escrito:
 
 ## Subir e descer do palco com segurança
 
-O que mais se esquece não é o palco: é como se sobe e se desce.
+Uma das coisas que mais se esquecem é como se sobe e se desce do palco.
 
 - **Escada firme e com corrimão**, num lugar onde não esbarre no público nem nos cabos.
 - **Rampa** se alguém em cadeira de rodas precisa subir ou se equipamentos pesados sobem num carrinho.
@@ -77,7 +79,7 @@ As exigências concretas dependem do local, do tamanho da estrutura e da licenç
 
 Se o evento é ao ar livre, o palco é o primeiro a sofrer com o clima. Peça cobertura se vai haver equipamentos ou pessoas em cima por horas, pergunte por laterais para o vento e combine com o fornecedor quem decide parar se o tempo fechar. Para o resto da equipe, veja o [plano B de chuva para um evento ao ar livre](/pt/blog/plano-b-de-chuva-evento-ao-ar-livre). Se for um festival, também ajuda [equipe para festival ao ar livre](/pt/blog/equipe-para-festival-ao-ar-livre).
 
-## A montagem também é uma equipe
+## A equipe em volta do palco
 
 O fornecedor monta a estrutura dele, mas em volta do palco trabalha mais gente: quem descarrega equipamentos, organiza cabos, arruma cadeiras e desmonta no fim. Vale saber de antemão o que a equipe do fornecedor faz e o que você precisa cobrir. Como essa equipe trabalha e se cuida está em [montagem e desmontagem de eventos](/pt/blog/montagem-e-desmontagem-de-eventos).
 
@@ -85,12 +87,8 @@ Se em cima do palco vai um telão, some o que conta o guia de [telão de LED par
 
 ## Erros comuns
 
-- **Pedir "um palco" sem medidas** e sem contar o que vai em cima.
-- **Comparar preços que não incluem o mesmo** (um com frete e montagem, outro sem).
-- **Deixar a escada para o final** e ela ficar no meio da passagem.
-- **Não perguntar pelo piso** e descobrir no dia que há declive ou grama mole.
-- **Montar sem margem** antes da passagem de som.
+O erro mais comum é pedir "um palco" sem medidas e sem contar o que vai em cima, e logo depois vem comparar orçamentos que não incluem o mesmo, como um com frete e montagem e outro sem. Também acontece de deixar a escada para o final, e ela acabar no meio da passagem, de não perguntar pelo piso e descobrir no dia que há declive ou grama mole, e de montar sem margem de tempo antes da passagem de som.
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de palco e estruturas e pede orçamento a cada um. Para o time do evento você publica a busca e se candidatam as pessoas da base, que tem mais de 1.100 candidatos.  Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20palco%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de palco e estruturas e pede orçamento a cada um. Para a equipe do evento, com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20palco%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).

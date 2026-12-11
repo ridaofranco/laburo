@@ -22,15 +22,15 @@ faqs:
     a: "Na proposta que chegou para você: ela tem a função, o evento, a data, o local, o pagamento e um campo de condições em que quem contrata esclarece o particular, como a roupa ou se é preciso levar algo. Leia na noite anterior e, se algo não estiver claro, pergunte antes de sair."
 ---
 
+## O que levar para trabalhar num evento?
+
 Para trabalhar num evento, leve documento, celular carregado e carregador portátil, calçado confortável já usado, um agasalho para a madrugada, água e algo para comer, além do que a função pedir.
 
-Metade dos problemas de um turno não tem a ver com o trabalho: o celular que desliga no meio da noite, o calçado que machuca na terceira hora, o frio da madrugada depois que você tirou a jaqueta para a foto.
+Muitos problemas de um turno não têm a ver com o trabalho em si, como o celular que desliga no meio da noite, o calçado que machuca na terceira hora ou o frio da madrugada depois que você tirou a jaqueta para a foto. A lista abaixo serve para você escolher o que colocar na mochila conforme o evento.
 
-Não é uma lista para levar tudo: é para você escolher o que colocar na mochila conforme o evento.
+## Releia a proposta antes
 
-## Primeiro: releia a proposta
-
-Antes de arrumar qualquer coisa, veja o que pediram. No LABURO, a proposta que você aceitou tem a função, o evento, quando, onde, o pagamento e as **condições**, que é onde quem contrata esclarece o particular: roupa, se é preciso levar algo, se há lugar para deixar suas coisas. Se algo não estiver ali, pergunte antes de sair, não na porta.
+Antes de arrumar qualquer coisa, veja o que pediram. No LABURO, a proposta que você aceitou tem a função, o evento, quando, onde, o pagamento e as **condições**, que é onde quem contrata esclarece o particular: roupa, se é preciso levar algo, se há lugar para deixar suas coisas. Se algo não estiver ali, pergunte antes de sair de casa.
 
 Para o dia completo (a que horas chegar, como funciona o registro de entrada), há o guia do [primeiro dia trabalhando em um evento](/pt/blog/primeiro-dia-trabalhando-em-evento). Para a roupa, o texto sobre [dress code da equipe de eventos](/pt/blog/dress-code-da-equipe-de-eventos).
 
@@ -41,17 +41,17 @@ Para o dia completo (a que horas chegar, como funciona o registro de entrada), h
 - **Agasalho.** Os eventos mudam de temperatura: o salão com ar-condicionado, a carga e descarga do lado de fora, a saída de madrugada. Algo leve que caiba na mochila basta.
 - **Água.** Pergunte se há água para a equipe; se não souber, leve uma garrafa.
 - **Comida se o turno for longo.** Nem todo evento dá comida para a equipe. Se não estiver claro, leve algo que aguente horas sem geladeira.
-- **Calçado confortável reserva.** Se pedem um calçado para a imagem e você vai ficar em pé muitas horas, um segundo par na mochila muda o final do turno.
-- **Curativos.** Para o caso de o calçado machucar. Não ocupam nada.
-- **Caneta e um pouco de fita.** Para anotar um nome, marcar uma caixa, colar um cartaz que descolou. Sempre aparece alguma coisa.
+- **Calçado confortável reserva.** Se pedem um calçado para a imagem e você vai ficar em pé muitas horas, um segundo par na mochila ajuda muito nas últimas horas.
+- **Curativos,** para o caso de o calçado machucar. Quase não ocupam espaço.
+- **Caneta e um pouco de fita,** para anotar um nome, marcar uma caixa ou colar um cartaz que descolou.
 - **Uma troca de roupa ou uma camiseta extra** se o posto é físico ou se há risco de se sujar.
 - **Dinheiro ou cartão para a volta** e o trajeto de retorno pensado antes de sair. Se o evento termina tarde, há o texto sobre [voltar para casa depois de um evento de madrugada](/pt/blog/voltar-para-casa-depois-de-evento-de-madrugada).
 
-E uma regra geral: **o que tiver valor, o mínimo possível**. Pergunte se há um lugar para deixar suas coisas durante o turno e quem cuida dele.
+Leve **o mínimo possível de coisas de valor** e pergunte se há um lugar para deixar suas coisas durante o turno e quem cuida dele.
 
-## O uniforme: o que pedirem, completo
+## O uniforme
 
-Se pedem preto total, uniforme da marca ou uma peça específica, leve completo e em boas condições. Se entregam o uniforme no local, pergunte o que você precisa levar por baixo e que calçado. Se tiver dúvidas sobre algo (uma tatuagem visível, o cabelo, acessórios), pergunte antes de aceitar, não no dia do evento.
+Se pedem preto total, uniforme da marca ou uma peça específica, leve completo e em boas condições. Se entregam o uniforme no local, pergunte o que você precisa levar por baixo e que calçado. Se tiver dúvidas sobre algo (uma tatuagem visível, o cabelo, acessórios), pergunte antes de aceitar a proposta.
 
 ## Conforme a função
 
@@ -93,4 +93,4 @@ Se você trabalha com frequência, vale deixar uma mochila de evento pronta: car
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Entrar na base é grátis: chegam propostas com função, data, local e pagamento, e você aceita ou recusa pelo telefone. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol); quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar.  [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20que%20levar%20para%20trabalhar%20em%20evento%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar, e a proposta chega com função, data, local e pagamento para você aceitar ou recusar pelo telefone. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20que%20levar%20para%20trabalhar%20em%20evento%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

@@ -22,19 +22,21 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o congresso com a função Tradutor e intérprete. Você publica a busca, os intérpretes da base se candidatam e você escolhe; a pessoa recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
 ---
 
-Num congresso com convidados de fora, a interpretação do palco pede intérpretes profissionais (em geral simultâneos, com cabine e equipamento), os materiais pedem tradutores, e o credenciamento e a recepção da delegação pedem equipe bilíngue. São perfis diferentes, contratados com tempos de preparação diferentes.
+## Que intérpretes e tradutores um congresso precisa?
 
-Um congresso com convidados de fora precisa resolver o idioma em vários lugares ao mesmo tempo: o palco, os materiais impressos, a mesa de credenciamento e a delegação que chega ao aeroporto. Cada um pede um perfil diferente, e o erro mais comum é contratar «um tradutor» para cobrir tudo.
+Num congresso com convidados de fora, o palco pede intérpretes profissionais (em geral em simultânea, com cabine e equipamento), os materiais pedem tradutores, e o credenciamento e a recepção da delegação pedem equipe bilíngue. São perfis diferentes, contratados com tempos de preparação diferentes.
 
-## Quatro trabalhos que se confundem
+O idioma precisa ser resolvido em vários lugares ao mesmo tempo: o palco, os materiais impressos, a mesa de credenciamento e a delegação que chega ao aeroporto. O erro mais comum é contratar «um tradutor» para cobrir tudo isso.
+
+## Os quatro trabalhos
 
 ### Tradução escrita
 
-É o trabalho com textos: a programação, as apresentações, os folhetos, a sinalização, os certificados, os conteúdos do site do evento. É feita antes (ou depois, se houver atas ou materiais finais) e não precisa estar no salão. O tradutor precisa de prazos: uma programação que chega na noite anterior é traduzida às pressas e isso aparece.
+É o trabalho com textos: a programação, as apresentações, os folhetos, a sinalização, os certificados, os conteúdos do site do evento. É feita antes (ou depois, se houver atas ou materiais finais) e não precisa estar no salão. O tradutor precisa de prazos: uma programação que chega na noite anterior é traduzida às pressas, e os erros aparecem no material impresso.
 
 ### Interpretação simultânea
 
-O intérprete trabalha numa cabine enquanto o palestrante fala, e o público ouve a versão no seu idioma por fones. É a opção para plenárias, painéis e qualquer sessão em que não se pode parar o ritmo. Precisa de cabine, equipamentos de transmissão e receptores para o público: não se improvisa com um microfone de mão.
+O intérprete trabalha numa cabine enquanto o palestrante fala, e o público ouve a versão no seu idioma por fones. É a opção para plenárias, painéis e qualquer sessão em que não se pode parar o ritmo. Precisa de cabine, equipamentos de transmissão e receptores para o público, e não dá para resolver com um microfone de mão.
 
 ### Interpretação consecutiva
 
@@ -42,7 +44,7 @@ O palestrante fala um trecho, faz uma pausa, e o intérprete repete no outro idi
 
 ### Acompanhamento bilíngue de delegações
 
-É o perfil que acompanha um grupo de visitantes: recebe, guia pelo espaço, resolve dúvidas práticas e faz a ponte em conversas informais. Não é interpretação de conferência e não substitui a cabine. Muitas vezes é coberto por um perfil de recepção com bom idioma, como os descritos em [hostess e recepção em eventos corporativos](/pt/blog/hostess-e-recepcao-em-eventos-corporativos).
+É o perfil que acompanha um grupo de visitantes: recebe, guia pelo espaço, resolve dúvidas práticas e faz a ponte em conversas informais. Esse perfil não faz interpretação de conferência nem substitui a cabine. Muitas vezes é coberto por um perfil de recepção com bom idioma, como os descritos em [hostess e recepção em eventos corporativos](/pt/blog/hostess-e-recepcao-em-eventos-corporativos).
 
 ## Por que a simultânea é feita em dupla
 
@@ -52,9 +54,9 @@ Essas mesmas normas dizem que o número precisa aumentar quando a jornada é lon
 
 Para o seu planejamento, isso significa:
 
-- **Conte duplas, não pessoas soltas.** Uma cabine por idioma de destino, com sua equipe de intérpretes.
+- **Conte em duplas.** Uma cabine por idioma de destino, com sua equipe de intérpretes.
 - **Se houver sessões em paralelo,** cada sala com simultânea precisa da sua própria cabine e da sua própria equipe.
-- **Consulte o intérprete** sobre quantos colegas ele precisa conforme a duração e o tema. É quem melhor sabe dimensionar a equipe.
+- **Consulte o intérprete** sobre quantos colegas ele precisa conforme a duração e o tema, porque é quem melhor sabe dimensionar a equipe.
 
 ## O que pedir ao intérprete e o que entregar antes
 
@@ -71,7 +73,7 @@ E o que vale perguntar a quem você contrata: com que combinação de idiomas tr
 
 ## A cabine é outro fornecedor
 
-Os intérpretes entram com o ofício; o equipamento vem de um fornecedor técnico. Isso inclui as cabines, os consoles dos intérpretes, o sistema de transmissão e os receptores e fones para o público. As normas da AIIC também pedem boas condições de som, visibilidade e conforto, e visão direta do palestrante e da sala.
+O equipamento de interpretação vem de um fornecedor técnico, e não do intérprete. Isso inclui as cabines, os consoles dos intérpretes, o sistema de transmissão e os receptores e fones para o público. As normas da AIIC também pedem boas condições de som, visibilidade e conforto, e visão direta do palestrante e da sala.
 
 Algumas coisas para coordenar:
 
@@ -81,20 +83,15 @@ Algumas coisas para coordenar:
 
 ## Erros comuns
 
-- **Contratar um único intérprete para uma jornada de simultânea.** Vai contra as normas profissionais e a qualidade cai à medida que as horas passam.
-- **Mandar o material na última hora.** O intérprete prepara o vocabulário antes, não na cabine.
-- **Pedir a um tradutor de textos que interprete ao vivo,** ou o contrário. São ofícios diferentes.
-- **Usar consecutiva numa plenária longa.** Duplica os tempos e desmonta a programação.
-- **Esquecer os receptores** no orçamento ou na logística de entrega e devolução.
-- **Não avisar a cabine sobre mudanças de palestrante ou de horário.** O intérprete precisa saber quem fala e sobre o quê.
+O erro mais sério é contratar um único intérprete para uma jornada de simultânea: vai contra as normas profissionais e a qualidade cai à medida que as horas passam. Também é frequente mandar o material na última hora, quando o intérprete precisava preparar o vocabulário dias antes, ou pedir a um tradutor de textos que interprete ao vivo, que é outro ofício. Usar consecutiva numa plenária longa duplica os tempos e atrasa toda a programação. E na logística costumam faltar duas coisas: os receptores, no orçamento ou na entrega e devolução, e o aviso à cabine quando muda um palestrante ou um horário, porque o intérprete precisa saber quem fala e sobre o quê.
 
 ## Como se cobre no LABURO
 
 No LABURO, Tradutor e intérprete é uma das funções do catálogo, dentro de outros perfis, junto com coordenação de voluntários, community manager ao vivo e locução.
 
-1. **Você cadastra o evento com a função** e publica a busca, e se candidatam as pessoas de uma base de mais de 1.200 perfis.
-2. **Cada pessoa recebe a proposta com o pagamento e os horários,** esclarecendo na descrição se é simultânea, consecutiva, tradução escrita ou acompanhamento, e em que idiomas.
-3. **A pessoa aceita** pelo celular e fica confirmada para esse evento.
+1. **Você publica a busca com essa função,** esclarecendo na descrição se é simultânea, consecutiva, tradução escrita ou acompanhamento, e em que idiomas.
+2. **As pessoas da base se candidatam** (a base tem mais de 1.200 perfis) e você escolhe quem contratar.
+3. **Cada pessoa escolhida recebe a proposta** com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento.
 
 ## Fontes
 

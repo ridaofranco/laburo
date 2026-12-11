@@ -19,16 +19,18 @@ faqs:
   - q: "Como se registram as chaves num serviço de manobrista?"
     a: "Cada carro recebe um número: uma metade do ticket vai para o convidado e a outra para a chave. Numa planilha se anota número, placa, hora de entrada, lugar onde o carro ficou estacionado e observações sobre o estado do carro. As chaves ficam num quadro ou caixa sob responsabilidade de uma única pessoa, que é a única que as entrega."
   - q: "Como monto a equipe de manobristas no LABURO?"
-    a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Manobrista, a região e os horários de chegada e saída. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a proposta com o pagamento e os horários e aceita pelo celular."
+    a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Manobrista, a região e os horários de chegada e saída. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a proposta com o pagamento e os horários e aceita pelo celular."
 ---
+
+## Como organizar o serviço de manobrista num evento?
 
 Para ter manobristas num evento, defina onde os carros vão ficar e a que distância, calcule quantas pessoas pelo pico de chegada e de saída, organize a guarda das chaves com ticket e combine por escrito quem responde por danos.
 
-O manobrista é a primeira coisa que um convidado vê ao chegar e a última quando vai embora. Se funciona, ninguém percebe. Se falha, a fila de carros na rua, a chave que não aparece ou o carro com um arranhão são o que o convidado leva do evento.
+O manobrista é a primeira pessoa que o convidado vê ao chegar e a última quando vai embora. Quando o serviço falha, o convidado sai do evento lembrando da fila de carros na rua, da chave que demorou a aparecer ou do arranhão no carro.
 
 ## O que faz o manobrista
 
-Quatro tarefas, nesta ordem:
+O trabalho tem quatro tarefas, nesta ordem:
 
 - **Receber.** O convidado para na porta, o manobrista abre, cumprimenta, passa os olhos pelo carro e entrega o comprovante.
 - **Estacionar.** Leva o carro ao lugar combinado (pátio do salão, estacionamento próximo, setor reservado) e volta para a porta.
@@ -41,15 +43,15 @@ No LABURO a função se chama **Manobrista (valet)**. Se o evento transporta con
 
 ## Quantas pessoas colocar
 
-Não basta a quantidade total de carros: o que manda é **quantos chegam juntos**. Num casamento ou numa gala, quase todos chegam na mesma meia hora e vão embora na mesma meia hora. Você precisa de três dados:
+Mais do que a quantidade total de carros, o que define a equipe é **quantos chegam juntos**. Num casamento ou numa gala, quase todos chegam na mesma meia hora e vão embora na mesma meia hora. Você precisa de três dados:
 
 1. **Quantos carros você espera.** Sai da lista de convidados e de quantos vêm de carro próprio (pergunte na confirmação).
 2. **A faixa de chegada mais cheia.** Que parte desses carros chega na primeira hora, e o mesmo para a saída.
-3. **O tempo de uma viagem completa.** Receber, dirigir até o lugar, estacionar, deixar a chave e voltar a pé até a porta. Depende da distância: um pátio dentro do espaço não é o mesmo que um estacionamento a duas quadras.
+3. **O tempo de uma viagem completa.** Receber, dirigir até o lugar, estacionar, deixar a chave e voltar a pé até a porta. Depende da distância, e com um pátio dentro do espaço a viagem é bem mais curta do que com um estacionamento a duas quadras.
 
-**Exemplo com números hipotéticos** (só para mostrar a conta, não são dados reais): você espera 80 carros e calcula que 56 chegam na primeira hora. Se uma viagem completa leva 8 minutos, um manobrista movimenta uns 7 carros por hora. Para 56 carros nessa hora você precisa de 8 manobristas dirigindo, mais uma pessoa fixa no posto de chaves que não dirige. Se na saída quase todos vão embora juntos, a equipe precisa estar completa de novo nesse momento, não pela metade.
+**Exemplo com números hipotéticos** (só para mostrar a conta, não são dados reais): você espera 80 carros e calcula que 56 chegam na primeira hora. Se uma viagem completa leva 8 minutos, um manobrista movimenta uns 7 carros por hora. Para 56 carros nessa hora você precisa de 8 manobristas dirigindo, mais uma pessoa fixa no posto de chaves que não dirige. Se na saída quase todos vão embora juntos, a equipe precisa estar completa de novo nesse momento.
 
-As horas do meio costumam ser tranquilas. Ali se organizam as pausas, mas ninguém vai embora antes do final: o pico de saída é o que mais aparece. Como montar essa escala está em [turnos e horários da equipe num evento longo](/pt/blog/turnos-da-equipe-em-evento-longo), e a lógica geral em [quantas pessoas de equipe você precisa para o seu evento](/pt/blog/quantas-pessoas-de-equipe-para-um-evento).
+As horas do meio costumam ser tranquilas. Ali se organizam as pausas, mas ninguém vai embora antes do final, porque no pico de saída a equipe inteira é necessária. Como montar essa escala está em [turnos e horários da equipe num evento longo](/pt/blog/turnos-da-equipe-em-evento-longo), e a lógica geral em [quantas pessoas de equipe você precisa para o seu evento](/pt/blog/quantas-pessoas-de-equipe-para-um-evento).
 
 ## O registro das chaves
 
@@ -89,12 +91,7 @@ Se o evento é num hotel, o hotel pode ter seu próprio serviço: esclareça ant
 
 ## Erros comuns
 
-- **Calcular pelo total de carros** e não pela faixa de chegada.
-- **Equipe pela metade na saída**, quando todos vão embora juntos.
-- **Chaves sem número** ou entregues por qualquer pessoa da equipe.
-- **Não anotar o estado do carro** ao recebê-lo.
-- **Não pedir a licença** até o dia do evento.
-- **Estacionamento sem visita prévia**, que acaba sendo mais longe ou menor do que parecia.
+O erro mais comum é calcular a equipe pelo total de carros em vez da faixa de chegada, e o segundo é deixar a equipe pela metade na saída, quando todos vão embora juntos. Com as chaves, os problemas aparecem quando não têm número ou quando qualquer pessoa da equipe pode entregá-las, e com os carros, quando ninguém anota o estado em que chegaram. Também acontece de pedir a licença só no dia do evento ou de confiar num estacionamento que ninguém visitou antes e que acaba sendo mais longe ou menor do que parecia.
 
 ## Fontes
 
@@ -102,4 +99,4 @@ Se o evento é num hotel, o hotel pode ter seu próprio serviço: esclareça ant
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você é produtora, empresa ou organizador e precisa de manobristas lá, você publica a busca, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e cada pessoa escolhida recebe a proposta com o pagamento e os horários. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20manobristas%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você é produtora, empresa ou organizador e precisa de manobristas lá, crie uma conta de produtora, que é grátis, e publique a busca: as pessoas da base, que tem mais de 1.200 candidatos, se candidatam, você escolhe quem contratar e cada pessoa escolhida recebe a proposta com o pagamento e os horários. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20manobristas%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

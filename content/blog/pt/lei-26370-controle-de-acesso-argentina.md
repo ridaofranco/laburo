@@ -19,12 +19,14 @@ faqs:
   - q: "Quantos controladores a lei exige conforme a quantidade de público?"
     a: "O artigo 28 exige um controlador para cada 80 pessoas presentes ao mesmo tempo. Com mais de 200 pessoas, um deles precisa ser controlador especializado, e com mais de 400 precisa haver um técnico em controle de admissão e permanência."
   - q: "O pessoal de porta pode negar a entrada a alguém?"
-    a: "Sim, mas só pelos casos objetivos do artigo 11: atitudes violentas, evidente consumo ou embriaguez que incomode ou ponha outros em perigo, armas ou fogos de artifício, símbolos racistas ou xenófobos, condutas que atrapalhem o espetáculo, lotação esgotada, horário de fechamento cumprido e menores de 18 quando a lei exige. Nunca de forma discriminatória ou arbitrária."
+    a: "Sim, mas só pelos casos objetivos do artigo 11: atitudes violentas, evidente consumo ou embriaguez que incomode ou ponha outros em perigo, armas ou fogos de artifício, símbolos racistas ou xenófobos, condutas que atrapalhem o espetáculo, lotação esgotada, horário de fechamento cumprido e menores de 18 quando a lei exige. A recusa nunca pode ser discriminatória ou arbitrária."
 ---
 
-Na Argentina, a Lei 26.370 e o Decreto 1824/2009 regulam quem faz controle de admissão e permanência em eventos e locais de entretenimento: exigem capacitação e registro de quem trabalha na porta e fixam o que essa pessoa pode e não pode fazer.
+## O que diz a Lei 26.370 sobre o controle de acesso na Argentina?
 
-Se você trabalha na porta de um evento na Argentina, ou se é quem monta a equipe de acessos lá, existe uma lei nacional que fala de você: a **Lei 26.370**, regulamentada pelo **Decreto 1824/2009**.
+Na Argentina, a **Lei 26.370** e o **Decreto 1824/2009**, que a regulamenta, tratam de quem faz controle de admissão e permanência em eventos e locais de entretenimento. Exigem capacitação e registro de quem trabalha na porta e fixam o que essa pessoa pode e não pode fazer.
+
+Esta nota resume o que a norma diz para quem trabalha na porta de um evento na Argentina e para quem monta a equipe de acessos lá.
 
 > **Esclarecimento:** isto é informação geral para orientar você. Não é assessoria jurídica. Antes de habilitar pessoal ou abrir um local, consulte a norma vigente na sua jurisdição e, se for preciso, um profissional.
 
@@ -34,7 +36,7 @@ A lei foi sancionada em **7 de maio de 2008**. O seu objeto (artigo 1) é fixar 
 
 O InfoLEG lista quatro normas que a complementam: o **Decreto 1824/2009**, que a regulamenta; duas resoluções do Ministério da Justiça (1024/2013 e 1826/2015) sobre convênios para implementar o registro nacional; e a Resolução 33/2016 do Ministério da Segurança, que cria um registro de direito de admissão em espetáculos de futebol.
 
-Duas definições:
+A lei define dois conceitos:
 
 - **Direito de admissão e permanência** (artigo 4): a faculdade do titular do local ou do evento de admitir ou excluir pessoas, **desde que se baseie em condições objetivas**, que não sejam contrárias à Constituição nem impliquem um tratamento discriminatório ou arbitrário.
 - **Controle de admissão e permanência** (artigo 5): as tarefas feitas por **trabalhadores com vínculo empregatício** para que essas condições sejam cumpridas.

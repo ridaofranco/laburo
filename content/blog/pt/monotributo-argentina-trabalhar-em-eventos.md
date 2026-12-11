@@ -11,7 +11,7 @@ order: 36
 lang: pt
 faqs:
   - q: "Preciso de monotributo para trabalhar em eventos na Argentina?"
-    a: "Depende de como cada produtora contrata você. Algumas pedem nota fiscal (factura) por cada diária e outras contratam de outra forma. Se pedem factura, o monotributo é o regime simplificado do ARCA (o órgão fiscal argentino) para pequenos contribuintes, e convém perguntar antes de aceitar a oferta, não depois do evento."
+    a: "Depende de como cada produtora contrata você. Algumas pedem nota fiscal (factura) por cada diária e outras contratam de outra forma. Se pedem factura, o monotributo é o regime simplificado do ARCA (o órgão fiscal argentino) para pequenos contribuintes, e convém perguntar isso antes de aceitar a oferta."
   - q: "O que é o monotributo?"
     a: "É o regime simplificado do ARCA para pequenos contribuintes: unifica numa só cota mensal o pagamento de impostos e contribuições. Para se inscrever você precisa de CUIT, clave fiscal e domicílio fiscal eletrônico, e de registrar a sua atividade."
   - q: "Como se fatura uma diária de evento?"
@@ -22,9 +22,11 @@ faqs:
     a: "O ARCA indica que a recategorização é semestral e é feita em fevereiro e agosto de cada ano. Se a sua receita subiu ou caiu, a categoria pode mudar e, com ela, a cota mensal."
 ---
 
-Na Argentina, quem trabalha em eventos e emite nota fiscal costuma estar inscrito no monotributo, o regime simplificado da ARCA, e é ele que permite emitir a «factura» que a produtora pede por cada diária.
+## Preciso de monotributo para trabalhar em eventos na Argentina?
 
-Se você trabalha em eventos na Argentina, cedo ou tarde uma produtora vai dizer: «me manda a factura». É uma guia de como funciona lá, útil para quem trabalha ou produz eventos na Argentina. Não substitui um contador: para o seu caso concreto (se você tem outro trabalho, se é empregado registrado, se mora numa província ou em outra), consulte um.
+Depende de como a produtora contrata você, mas quem trabalha em eventos na Argentina e emite nota fiscal costuma estar inscrito no monotributo, o regime simplificado do ARCA. É ele que permite emitir a «factura» que muitas produtoras pedem por cada diária.
+
+Esta nota explica como isso funciona lá, para quem trabalha ou produz eventos na Argentina. Ela não substitui um contador: para o seu caso concreto (se você tem outro trabalho, se é empregado registrado, se mora numa província ou em outra), consulte um.
 
 ## O que é o monotributo
 
@@ -44,7 +46,7 @@ Nem todas as produtoras contratam igual. Algumas pedem factura por cada diária,
 
 - **Pergunte se pedem factura** e em nome de quem.
 - **Pergunte quando se paga** contra essa factura.
-- **Se você ainda não fatura**, diga logo de cara. É melhor resolver antes do que ter o dinheiro travado depois do evento.
+- **Se você ainda não fatura**, diga logo de cara, porque é melhor resolver isso antes do que ter o pagamento travado depois do evento.
 
 Em [como é trabalhar em eventos e como se recebe](/pt/blog/como-e-trabalhar-em-eventos-e-receber) está o caminho completo, da oferta ao pagamento.
 
@@ -58,7 +60,7 @@ Depois da adesão e com o ponto de venda habilitado, faturar um evento é sempre
 4. **Fature o valor combinado na oferta.** Se houve horas extras ou uma mudança no pagamento, que esteja confirmado por escrito antes de faturar.
 5. **Envie assim que o trabalho terminar,** junto com o que tiverem pedido (por exemplo, o horário registrado).
 
-**Um detalhe que poupa problemas:** guarde a oferta aceita e o registro do seu horário. Se algo não bater, esses dois papéis são a sua garantia.
+Guarde também a oferta aceita e o registro do seu horário, porque se algo não bater, são esses dois papéis que respaldam o que você faturou.
 
 ## Que atividade escolher
 
@@ -66,11 +68,11 @@ Na inscrição você precisa registrar a atividade que faz. Em eventos, quase to
 
 O que convém saber, em geral:
 
-- **Escolha a atividade que descreve o que você faz de verdade,** não a que parece mais barata.
+- **Escolha a atividade que descreve o que você faz de verdade.**
 - **Se você faz várias coisas** (por exemplo, trabalha como staff e também vende algo próprio), a escolha muda. Aí, sim, consulte um contador.
 - **Se você tem outro trabalho como empregado registrado,** o monotributo se soma ao que você já tem e precisa ser visto em conjunto.
 
-O código exato de atividade não damos aqui porque depende do seu caso: um contador resolve numa consulta curta, e o buscador de atividades está dentro do trâmite de inscrição do ARCA.
+O código exato de atividade depende do seu caso: um contador resolve numa consulta curta, e o buscador de atividades está dentro do trâmite de inscrição do ARCA.
 
 ## Categorias e valores
 
@@ -89,15 +91,11 @@ Duas datas que o ARCA marca:
 
 ## Erros comuns
 
-- **Descobrir depois do evento** que pediam factura.
-- **Faturar com dados errados da produtora.** Peça sempre por escrito.
-- **Deixar de pagar a cota nos meses sem eventos.** O monotributo é pago todos os meses, trabalhando ou não.
-- **Não se recategorizar** quando a receita subiu.
-- **Tomar este guia como assessoria.** É uma orientação geral; o seu caso é visto por um contador.
+O mais frequente é descobrir só depois do evento que a produtora pedia factura, e o segundo é faturar com dados errados da produtora, o que se evita pedindo os dados sempre por escrito. Também acontece de deixar de pagar a cota nos meses sem eventos, quando o monotributo é pago todos os meses, com ou sem trabalho, e de não se recategorizar quando a receita subiu. Esta nota é uma orientação geral, e o seu caso concreto deve ser visto por um contador.
 
 ## O que você vê no LABURO
 
-No LABURO, a oferta que você recebe chega com a função, as datas, os horários e o pagamento, e você aceita ou recusa pelo link. Esse é o momento de perguntar se pedem factura. Nos eventos em que está habilitado, você registra entrada e saída pelo painel da equipe, e esse horário é o que depois respalda o que você fatura.
+No LABURO, quando uma produtora escolhe você entre os que se candidataram, a oferta chega com a função, as datas, os horários e o pagamento, e você aceita ou recusa pelo link. Esse é o momento de perguntar se pedem factura. Nos eventos em que está habilitado, você registra entrada e saída pelo painel da equipe, e esse horário é o que depois respalda o que você fatura.
 
 Se você está começando do zero, [trabalhar em eventos sem experiência](/pt/blog/trabalhar-em-eventos-sem-experiencia) organiza os primeiros passos.
 
@@ -109,4 +107,4 @@ Se você está começando do zero, [trabalhar em eventos sem experiência](/pt/b
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe as suas funções e a sua região, e as ofertas chegam com o pagamento e o horário à vista. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20monotributo%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis e você escolhe as suas funções e a sua região. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar, e a oferta chega com o pagamento e o horário à vista. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20monotributo%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

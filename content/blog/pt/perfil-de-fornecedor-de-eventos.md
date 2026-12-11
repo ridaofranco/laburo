@@ -22,9 +22,11 @@ faqs:
     a: "O perfil de fornecedor não tem galeria de fotos: as fotos são do perfil de salões. Para mostrar trabalhos, cadastre o seu Instagram ou o seu site com trabalhos reais e descreva no detalhe de cada serviço o que inclui e para que escala serve."
 ---
 
-Para receber pedidos de orçamento como fornecedor de eventos, o perfil precisa mostrar em poucos segundos o que você faz, onde trabalha, o que o serviço inclui e como pedir orçamento, porque quem contrata compara três ou quatro opções rapidamente.
+## O que colocar no perfil de fornecedor para receber pedidos de orçamento?
 
-Um perfil de fornecedor não se lê: se escaneia. Do outro lado há alguém com uma lista de pendências para o seu evento, comparando três ou quatro opções da mesma categoria em dois minutos.
+Para receber pedidos de orçamento como fornecedor de eventos, o perfil precisa mostrar em poucos segundos o que você faz, onde trabalha, o que o serviço inclui e como pedir orçamento.
+
+Quem contrata costuma passar os olhos pelo perfil em vez de lê-lo inteiro, porque tem uma lista de pendências para o evento e compara três ou quatro opções da mesma categoria em poucos minutos.
 
 ## Como encontram você
 
@@ -34,11 +36,11 @@ No diretório de serviços do LABURO, quem busca tem três caminhos:
 - **Província.** Olha as províncias que você marcou **em cada serviço**, não a província da sua empresa.
 - **Uma palavra.** A busca é feita no seu nome, na sua linha curta, na sua descrição e no título, no detalhe e na categoria de cada serviço.
 
-Daí saem as três regras do perfil: a categoria certa em cada serviço, as províncias marcadas em cada serviço e as palavras que o seu cliente usa escritas em algum lugar.
+Por isso, no perfil, o que mais importa é ter a categoria certa em cada serviço, as províncias marcadas em cada serviço e as palavras que o seu cliente usa escritas em algum lugar.
 
 ## Um serviço para cada coisa que você faz
 
-O erro mais caro é cadastrar tudo junto. Se você faz som, iluminação e aluga telões, e coloca tudo num único serviço de "Som", não aparece quando alguém filtra por "Iluminação" ou "Telões de LED". Três serviços, três categorias, três buscas.
+O erro mais caro é cadastrar tudo junto. Se você faz som, iluminação e aluga telões, e coloca tudo num único serviço de "Som", não aparece quando alguém filtra por "Iluminação" ou "Telões de LED". Com três serviços, cada um na sua categoria, você aparece nas três buscas.
 
 Cada serviço tem seis campos:
 
@@ -55,7 +57,7 @@ Cada serviço tem seis campos:
 
 ## A linha curta e a descrição
 
-**A linha curta** é o que se lê embaixo do seu nome. Categoria, escala e região, sem superlativos: "Buffet para eventos corporativos de 50 a 500 pessoas na Grande Buenos Aires (AMBA)" diz a quem busca se vale continuar lendo. "O melhor buffet de Buenos Aires" não diz nada.
+**A linha curta** é o que se lê embaixo do seu nome. Categoria, escala e região, sem superlativos: "Buffet para eventos corporativos de 50 a 500 pessoas na Grande Buenos Aires (AMBA)" diz a quem busca se vale continuar lendo, e um superlativo como "o melhor buffet de Buenos Aires" não ajuda quem está comparando.
 
 **A descrição** é para o que vale para todos os seus serviços:
 
@@ -64,7 +66,7 @@ Cada serviço tem seis campos:
 - O que você não faz. Se não trabalha com eventos ao ar livre ou não atende menos de certa quantidade de pessoas, diga.
 - Os documentos que você tem em ordem e pode enviar se pedirem. Só o que você tem de verdade.
 
-## O detalhe de cada serviço: o que vão perguntar de qualquer jeito
+## O detalhe de cada serviço
 
 Veja como se pede orçamento do outro lado em [como pedir orçamento a fornecedores de eventos](/pt/blog/pedir-orcamento-a-fornecedores-de-eventos): quem organiza quer poder comparar igual com igual. Se no detalhe já está o que sempre se pergunta na sua categoria, o seu perfil se compara melhor. Alguns exemplos:
 
@@ -78,17 +80,17 @@ Não precisa responder tudo com números. Basta que se entenda o que entra e o q
 
 ## Preço inicial: colocar ou não
 
-O campo é opcional e não compromete você: o preço final você combina com cada cliente. Colocar pesa a favor porque filtra: consulta você quem está na sua faixa, e você deixa de responder pedidos que não vão fechar. Se colocar, que a unidade seja clara (por pessoa, por diária, por evento, por hora) e que o número seja um que você consiga sustentar para o serviço mais básico que descreveu. Se os seus preços mudam com frequência, revise de vez em quando no seu painel.
+O campo é opcional e não compromete você: o preço final você combina com cada cliente. Colocar ajuda porque filtra as consultas: quem está na sua faixa consulta você, e você deixa de responder pedidos que não vão fechar. Se colocar, que a unidade seja clara (por pessoa, por diária, por evento, por hora) e que o número seja um que você consiga sustentar para o serviço mais básico que descreveu. Se os seus preços mudam com frequência, revise de vez em quando no seu painel.
 
 ## As suas perguntas, no formulário de consulta
 
 Quando alguém pede orçamento pelo seu perfil, preenche um formulário e **ele chega por e-mail para você, já preenchido**. Você também o vê no seu painel, em "Minhas consultas". Se não montou o seu, é usado um formulário base com seis perguntas: tipo de evento, data, local, quantidade de pessoas, o que precisa e orçamento aproximado (opcional).
 
-No bloco "Como quero ser consultado" você pode montar o seu: texto, parágrafo, número, data ou opções, com um limite de 12 perguntas e uma introdução curta. Some as duas ou três sem as quais você não consegue cotar na sua categoria. Um som pergunta se é ao ar livre e quanta energia há disponível; um buffet, quantos lugares e se há restrições alimentares. E não exagere: cada pergunta a mais é gente que desiste antes de enviar o pedido.
+No bloco "Como quero ser consultado" você pode montar o seu: texto, parágrafo, número, data ou opções, com um limite de 12 perguntas e uma introdução curta. Some as duas ou três sem as quais você não consegue cotar na sua categoria. Um som pergunta se é ao ar livre e quanta energia há disponível; um buffet, quantos lugares e se há restrições alimentares. Convém não exagerar, porque com perguntas demais há quem desista antes de enviar o pedido.
 
 ## Fotos e trabalhos
 
-O perfil de fornecedor não tem galeria de fotos (ela é do perfil de salões). O que mostra os seus trabalhos são o seu **Instagram** e o seu **site**, que você coloca nos seus dados. Se o seu Instagram mistura o pessoal com o profissional, pense em ter um só de trabalhos: quem contrata quer ver como ficou o que você fez, não as suas férias.
+O perfil de fornecedor não tem galeria de fotos (ela é do perfil de salões). O que mostra os seus trabalhos são o seu **Instagram** e o seu **site**, que você coloca nos seus dados. Se o seu Instagram mistura o pessoal com o profissional, pense em ter um só de trabalhos, porque quem contrata quer ver como ficaram os eventos que você fez.
 
 ## Publique ou melhore o seu perfil
 

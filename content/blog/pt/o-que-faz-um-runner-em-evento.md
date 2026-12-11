@@ -11,7 +11,7 @@ order: 26
 lang: pt
 faqs:
   - q: "O que faz um runner em um evento?"
-    a: "Resolve os recados do evento: leva e traz materiais, busca o que está faltando, repõe o buffet dos camarins, acompanha artistas ou palestrantes e dá uma mão para a técnica e para o stage manager. É a pessoa que resolve o pequeno para que o resto não saia do seu posto. Dependendo do evento, pode trabalhar mais perto da produção, do palco ou do bar."
+    a: "Resolve os recados do evento: leva e traz materiais, busca o que está faltando, repõe o buffet dos camarins, acompanha artistas ou palestrantes e dá uma mão para a técnica e para o stage manager. Assim, o resto da equipe não precisa sair do seu posto. Dependendo do evento, pode trabalhar mais perto da produção, do palco ou do bar."
   - q: "Precisa de experiência para trabalhar de runner?"
     a: "Em geral, não: é uma das funções em que mais gente começa em eventos. O que se pede é se mexer rápido, ser pontual, ter o celular com bateria e entender uma orientação de primeira. Se você já trabalhou com atendimento ao público, gastronomia ou logística, coloque isso no perfil."
   - q: "O que um runner precisa levar para um evento?"
@@ -19,16 +19,16 @@ faqs:
   - q: "A que funções o trabalho de runner pode levar?"
     a: "Como você vê o evento por dentro, o caminho mais comum é passar a assistente de produção e, com o tempo, a produtor de campo ou stage manager. Quem fica perto do palco costuma aprender as deixas e a linguagem da técnica, que é a base do stage manager."
   - q: "Como entro como runner no LABURO?"
-    a: "Você cria seu perfil grátis no LABURO e marca Runner entre suas funções (no catálogo, aparece dentro de Bar e gastronomia). Se você se interessa pelo lado da produção, marque também Assistente de produção ou Montagem e desmontagem. As ofertas chegam com o pagamento e o horário antes de você decidir."
+    a: "Você cria seu perfil grátis no LABURO e marca Runner entre suas funções (no catálogo, aparece dentro de Bar e gastronomia). Se você se interessa pelo lado da produção, marque também Assistente de produção ou Montagem e desmontagem. Quando uma produtora publica uma busca para essas funções, você se candidata, e se ela escolher você, a oferta chega com o pagamento e o horário antes de você aceitar."
 ---
 
-O runner é quem resolve os deslocamentos de um evento: busca o que falta no depósito, leva água ao camarim, leva um cabo ao palco e acompanha palestrantes, sem posto fixo. É uma das melhores portas de entrada para quem quer trabalhar em produção.
+## O que faz um runner em um evento?
 
-Em quase todo evento existe alguém que não tem um posto fixo e, mesmo assim, está em todo lugar: busca a caixa que ficou no depósito, leva água para o camarim, leva um cabo até o palco, acompanha um palestrante até a sala. Essa pessoa é o runner. Não é a função mais visível, mas é das que mais ensinam, e por isso é uma das melhores formas de entrar no ramo.
+O runner é quem faz os deslocamentos de um evento sem ter um posto fixo: busca o que falta no depósito, leva água ao camarim, leva um cabo ao palco e acompanha palestrantes até a sala. É uma das melhores portas de entrada para quem quer trabalhar em produção, porque nessa função se aprende muito de como um evento funciona por dentro.
 
 ## O que faz um runner
 
-O runner resolve o pequeno para que os outros não saiam do seu lugar. As tarefas mudam conforme o evento, mas quase sempre aparecem estas:
+O runner cuida das tarefas pequenas para que os outros não precisem sair do seu lugar. As tarefas mudam conforme o evento, mas quase sempre aparecem estas:
 
 - **Recados da produção:** comprar ou ir buscar o que falta (fita, pilhas, impressões, um adaptador), levar papéis de um setor a outro, avisar algo pessoalmente quando o rádio não resolve.
 - **Transporte de materiais:** mover caixas, merchandising, credenciais, sinalização ou elementos de cenografia entre o depósito, o salão e a área de carga.
@@ -40,14 +40,14 @@ Há eventos em que o runner trabalha colado na produção e outros em que fica d
 
 ## O que se espera de um runner
 
-A função não pede um saber técnico, mas pede um jeito de trabalhar:
+A função não pede conhecimento técnico, e o que se espera é este jeito de trabalhar:
 
-- **Se mexer rápido e sem se perder.** Um recado que demora o dobro trava quem pediu.
+- **Se mexer rápido e sem se perder.** Quando um recado demora o dobro, quem pediu fica parado esperando.
 - **Celular com bateria o dia todo.** Vão mandar mensagem e ligar. Leve carregador portátil e cabo.
-- **Conhecer o local.** Assim que chegar, percorra: entradas, depósito, camarins, palco, banheiros, saída de emergência, área de carga. O runner que sabe onde fica cada coisa vale o dobro.
+- **Conhecer o local.** Assim que chegar, percorra: entradas, depósito, camarins, palco, banheiros, saída de emergência, área de carga. Saber onde fica cada coisa poupa muito tempo em cada recado.
 - **Entender de primeira e confirmar.** Repita o pedido numa frase («levo duas águas para o camarim 3») e avise quando estiver feito.
-- **Discrição nos camarins.** Você vê de perto artistas, palestrantes e clientes. Não se tiram fotos, não se pede nada, não se comenta o que acontece lá dentro, nem na hora nem depois nas redes.
-- **Saber dizer «não sei, vou perguntar».** Melhor uma pergunta do que um recado errado.
+- **Discrição nos camarins.** Você vê de perto artistas, palestrantes e clientes. Ali não se tiram fotos nem se pede nada, e o que acontece lá dentro não se comenta, nem na hora nem depois nas redes.
+- **Saber dizer «não sei, vou perguntar».** É melhor perguntar do que levar um recado errado.
 
 ## Um dia típico, antes, durante e depois
 
@@ -63,11 +63,11 @@ Quando o evento abre, o ritmo muda: os pedidos chegam vários de uma vez e todos
 
 Na desmontagem, o runner volta a fazer parte da logística: esvaziar camarins, juntar materiais, devolver equipamentos e credenciais, carregar o que volta para o depósito. Antes de ir embora, avise seu responsável que terminou e passe qualquer novidade (algo que faltou, algo que quebrou, um pedido que ficou pendente).
 
-## Por que é a melhor porta de entrada
+## Por que é uma boa porta de entrada
 
-O runner vê o evento inteiro. Numa única jornada passa pela produção, palco, técnica, buffet e acessos, e conhece as pessoas de cada área. Quase nenhuma outra função de entrada dá isso.
+O runner vê o evento inteiro. Numa única jornada passa pela produção, pelo palco, pela técnica, pelo buffet e pelos acessos, e conhece as pessoas de cada área, algo que poucas funções de entrada permitem.
 
-Além disso, o runner que responde bem se destaca rápido: é a quem a produção diz «no próximo, vem você». Se você nunca trabalhou em eventos, em [como trabalhar em eventos sem experiência](/pt/blog/trabalhar-em-eventos-sem-experiencia) está como montar o primeiro perfil.
+Além disso, o runner que responde bem se destaca rápido, e é comum que a produção volte a chamá-lo no evento seguinte. Se você nunca trabalhou em eventos, em [como trabalhar em eventos sem experiência](/pt/blog/trabalhar-em-eventos-sem-experiencia) está como montar o primeiro perfil.
 
 ## A que funções isso leva
 
@@ -84,4 +84,4 @@ Na experiência, conte de forma concreta o que você fez: que tipo de evento, de
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você quer começar como runner ou usar essa função para chegar à produção, entrar na base é grátis, você escolhe suas funções e sua região, e as ofertas chegam com o pagamento e o horário antes de decidir. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol); quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar.  [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20trabalho%20de%20runner%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você quer começar como runner ou usar essa função para chegar à produção, entrar na base é grátis e você escolhe suas funções e sua região. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar, e a oferta chega com o pagamento e o horário antes de você aceitar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20trabalho%20de%20runner%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
