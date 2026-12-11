@@ -1,5 +1,5 @@
 ---
-title: "Trabajar de animador en eventos infantiles: qué te piden y cómo es la jornada"
+title: "Trabajar de animador en eventos infantiles"
 description: "Qué le piden a un animador en un evento infantil, cómo es la jornada completa, qué reglas hay que respetar y qué cargar en tu perfil."
 metaTitle: "Trabajar de Animador en Eventos Infantiles | LABURO"
 slug: "trabajar-de-animador-en-eventos-infantiles"
@@ -22,30 +22,32 @@ faqs:
     a: "Te sumás gratis en /sumate, marcás Animador/a, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás o la rechazás."
 ---
 
-Animar chicos en un cumpleaños de barrio y animar un evento infantil grande se parecen, pero no son lo mismo. En un evento con mucho público, una jornada de marca para familias o una fiesta de fin de año de colegio o de club, vos sos una parte de un equipo con reglas, cronograma y responsables. Esta nota es para quien quiere trabajar de animador o animadora en eventos infantiles: qué te van a pedir, cómo es la jornada y qué cargar en el perfil para que te llamen.
+## ¿Qué hace un animador en un evento infantil y qué le piden?
+
+El animador o la animadora arma juegos y dinámicas según la edad de los chicos, acompaña el show si lo hay, marca los momentos del cronograma y mira al grupo todo el tiempo. Le piden experiencia con grupos de chicos, energía para varias horas y cumplir reglas fijas, como no quedarse nunca a solas con un chico fuera de la vista del equipo. En un evento grande, como una jornada de marca para familias o la fiesta de fin de año de un colegio o un club, trabajás dentro de un equipo con cronograma y responsables, y abajo está cómo es la jornada y qué cargar en el perfil.
 
 ## Qué hace el animador en un evento infantil
 
-El animador sostiene el ritmo. Eso incluye:
+El animador sostiene el ritmo del evento, y eso incluye:
 
-- **Juegos, talleres o dinámicas** pensados para la edad de los chicos que van. No es lo mismo un grupo de 4 años que uno de 10.
+- **Juegos, talleres o dinámicas** pensados para la edad de los chicos, porque un grupo de 4 años necesita otras cosas que uno de 10.
 - **Acompañar el show de un proveedor**, si el evento lo trae: entrar antes para juntar al grupo, sostener la atención en los cambios y ordenar la salida.
 - **Marcar los momentos del cronograma**: la comida, la torta, la foto grupal, el cierre. Que los chicos lleguen a cada momento sin caos depende mucho de vos.
 - **Mirar al grupo todo el tiempo.** Mientras animás, contás cabezas. Si un chico se aparta, llora o se va hacia una zona cerrada, avisás.
 
-Lo que no te toca: la recepción y el control de retiro. Son puestos aparte y conviene que lo sean. Si te piden hacer las dos cosas a la vez, preguntá quién mira la lista cuando vos estés con el grupo.
+La recepción y el control de retiro no te tocan, porque son puestos aparte y conviene que lo sigan siendo. Si te piden hacer las dos cosas a la vez, preguntá quién mira la lista cuando vos estés con el grupo.
 
 ## Qué te piden
 
 **Experiencia con chicos.** Es lo primero que mira quien arma el equipo. No hace falta que hayas trabajado en eventos grandes, pero sí que hayas estado a cargo de grupos: cumpleaños, colonias, talleres, catequesis, clubes, escuelas.
 
-**Energía que dure.** Un evento infantil puede tener tres o cuatro horas de animación. El que arranca a mil y a la hora no da más se nota. Dosificá: alterná juegos movidos con otros más tranquilos.
+**Energía para todo el evento.** Un evento infantil puede tener tres o cuatro horas de animación, así que conviene alternar juegos movidos con otros más tranquilos para llegar bien al final.
 
-**Voz y presencia.** Que te escuchen sin gritar todo el tiempo. Si hay micrófono, preguntá antes quién lo maneja y si hay alguien de sonido.
+**Voz y presencia.** Tienen que escucharte sin que grites todo el tiempo. Si hay micrófono, preguntá antes quién lo maneja y si hay alguien de sonido.
 
-**Plan B.** Si un juego no prende, tenés que poder cambiarlo en el momento. Llevá más actividades de las que creés que vas a usar.
+**Actividades de repuesto.** Si un juego no prende, tenés que poder cambiarlo en el momento, así que conviene llevar más actividades de las que pensás usar.
 
-**Seguir reglas aunque haya presión.** En un evento con chicos hay reglas que no se discuten, y quien contrata quiere saber que las vas a cumplir. Las más comunes:
+**Cumplir las reglas aunque haya apuro.** En un evento con chicos hay reglas fijas, y quien contrata quiere saber que las vas a cumplir. Las más comunes son estas:
 
 - **Nunca a solas con un chico** fuera de la vista del resto del equipo. Esa regla cuida a los chicos y también a vos.
 - **Baños de a dos** o con alguien del equipo en la puerta, según lo que se haya acordado.
@@ -55,7 +57,7 @@ Lo que no te toca: la recepción y el control de retiro. Son puestos aparte y co
 
 ## Cómo es la jornada
 
-1. **Llegada con tiempo.** Antes que los chicos. Recorrés el espacio con tu responsable: dónde vas a animar, dónde están los baños, qué zonas están cerradas (cocina, pileta, depósito, salida a la calle).
+1. **Llegada con tiempo**, antes que los chicos. Recorrés el espacio con tu responsable: dónde vas a animar, dónde están los baños, qué zonas están cerradas (cocina, pileta, depósito, salida a la calle).
 2. **Armado.** Materiales, música si la usás, el lugar del juego. Si traés cosas propias, que estén en la oferta.
 3. **Repaso del cronograma.** Cuándo se come, cuándo se corta la torta, cuándo hay show, cuándo arranca el retiro. Preguntá también qué hacer si un chico no aparece: quién avisa y a quién.
 4. **Recepción de los chicos.** Mientras van llegando, un juego de bienvenida que no necesite que estén todos.
@@ -67,7 +69,7 @@ Cómo se arma el resto del equipo de un evento infantil (recepción, control de 
 
 ## Antes de aceptar una oferta
 
-Que esté claro:
+Conviene que la oferta deje claro esto:
 
 - **Edades y cantidad de chicos.**
 - **Duración y horario completo**, con llegada para armar y el final del retiro.
@@ -75,7 +77,7 @@ Que esté claro:
 - **Qué tenés que traer** (materiales, vestimenta, maquillaje, sonido) y qué pone el evento.
 - **El pago** y cómo se cobra.
 
-Si algo de eso no está, preguntalo antes de aceptar. Si ya aceptaste y no podés ir, avisá cuanto antes: en [cómo bajarte de un evento que ya aceptaste](/blog/como-bajarte-de-un-evento-que-ya-aceptaste) está cómo hacerlo sin quemarte.
+Si algo de eso no está, preguntalo antes de aceptar. Si ya aceptaste y no podés ir, avisá cuanto antes: en [cómo bajarte de un evento que ya aceptaste](/blog/como-bajarte-de-un-evento-que-ya-aceptaste) está cómo hacerlo sin perjudicar a la productora ni a vos.
 
 ## Qué preparar en tu perfil de LABURO
 

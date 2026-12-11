@@ -1,5 +1,5 @@
 ---
-title: "Trabajar de barista en eventos: qué cambia y qué te piden"
+title: "Trabajar de barista en eventos"
 description: "Cómo es trabajar de barista en eventos: estación móvil, picos de coffee break, café parejo sin cortar la fila, carnet de manipulador y tu perfil."
 metaTitle: "Trabajar de Barista en Eventos | LABURO"
 slug: "trabajar-de-barista-en-eventos"
@@ -11,18 +11,20 @@ order: 89
 lang: es
 faqs:
   - q: "¿En qué se diferencia ser barista en un evento y en una cafetería?"
-    a: "En una cafetería la máquina, el molino y el agua están siempre en el mismo lugar y el público llega repartido durante el día. En un evento la estación se arma para esa jornada, muchas veces en un lugar que no conocés, y la gente llega toda junta en el coffee break o al terminar una charla. Pesa más la velocidad, el orden y resolver con lo que hay."
+    a: "En una cafetería la máquina, el molino y el agua están siempre en el mismo lugar y el público llega repartido durante el día. En un evento la estación se arma para esa jornada, muchas veces en un lugar que no conocés, y la gente llega toda junta en el coffee break o al terminar una charla. Por eso pesan más la velocidad y el orden, y saber arreglarte con el equipo que haya."
   - q: "¿Qué le piden a un barista en un evento?"
     a: "Que saque un café parejo y rápido en los picos, que tenga la estación lista antes de que abra, que mantenga limpia la máquina y la barra durante todo el turno y que trate bien a una fila larga. A veces también te piden armar y desarmar la estación. Lo que te toca tiene que estar escrito en la oferta antes de que aceptes."
   - q: "¿Necesito carnet de manipulador de alimentos para trabajar de barista?"
-    a: "El artículo 21 del Código Alimentario Argentino pide el carnet a toda persona que esté o pudiera estar en contacto con alimentos donde se elaboran o comercializan, y un barista prepara bebidas y maneja leche. El carnet dura tres años y vale en todo el país. Tenerlo vigente te abre más ofertas de gastronomía."
+    a: "El artículo 21 del Código Alimentario Argentino pide el carnet a toda persona que esté o pudiera estar en contacto con alimentos donde se elaboran o comercializan, y un barista prepara bebidas y maneja leche. El carnet dura tres años y vale en todo el país. Tenerlo vigente te permite postularte a más búsquedas de gastronomía."
   - q: "¿Qué tipo de eventos contratan baristas?"
     a: "Los más comunes son congresos, convenciones y jornadas corporativas con coffee break, stands en ferias que ofrecen café para atraer visitantes y activaciones de marca. También aparecen en casamientos y fiestas con estación de café al final. Cada formato tiene su ritmo, así que conviene preguntar cuántas personas se esperan."
   - q: "¿Cómo consigo trabajo de barista en eventos con LABURO?"
     a: "Te sumás gratis en /sumate subiendo tu CV, marcás Barista, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás."
 ---
 
-Si ya trabajaste de barista en una cafetería, sabés moler, extraer y texturizar leche. En un evento vas a usar todo eso, pero en otras condiciones: una estación que se arma ese día, un público que llega en bloque y un turno que no se parece al de un local. Esta nota cuenta qué cambia, qué te piden y cómo cargar tu perfil para que te lleguen fechas.
+## ¿Cómo es trabajar de barista en eventos?
+
+Un barista de eventos saca café en una estación que se arma para esa jornada, muchas veces con una máquina que no es la suya, y atiende al público en picos, como el coffee break de un congreso. Le piden café parejo y rápido, la estación lista antes de abrir, limpieza durante todo el turno y, en general, el carnet de manipulador de alimentos. Si ya trabajaste en una cafetería, sabés moler, extraer y texturizar leche, y abajo está qué cambia en un evento y cómo cargar tu perfil para postularte.
 
 ## Qué cambia respecto de una cafetería
 
@@ -30,7 +32,7 @@ En una cafetería conocés tu máquina, tu molino y tu agua. Calibrás a la mañ
 
 - **La estación es móvil.** Puede ser una barra en el hall de un hotel, un mostrador en un stand o una mesa en un salón. Te toca ubicar todo para trabajar cómodo y sin cruzarte con el público.
 - **La máquina quizás no es la tuya.** Muchas veces la provee quien te contrata o un alquiler. Llegá con tiempo para conocerla y calibrar.
-- **Agua y electricidad mandan.** Preguntá antes si hay toma cerca, qué potencia banca y de dónde sale el agua. Es lo primero que se traba en una estación de evento.
+- **Agua y electricidad.** Preguntá antes si hay toma cerca, qué potencia aguanta y de dónde sale el agua, porque es lo primero que suele fallar en una estación de evento.
 - **El público llega en picos.** En un congreso, todo el mundo sale de la sala al mismo tiempo y tenés quince o veinte minutos para atender a una fila entera. Entre pico y pico, se repone, se limpia y se prepara el siguiente.
 - **La carta es corta.** Lo habitual es un puñado de opciones (espresso, cortado, con leche, alguna alternativa vegetal). La define quien contrata, no vos.
 
@@ -43,19 +45,19 @@ Los formatos donde más se pide un barista son:
 - **Activaciones de marca**, a veces con una bebida o una taza diseñada para la ocasión.
 - **Casamientos y fiestas** con estación de café al cierre de la cena.
 
-Cada uno tiene otro ritmo: en una feria el flujo es más parejo durante el día, en un congreso es todo o nada.
+Cada uno tiene otro ritmo: en una feria la gente llega repartida durante el día, y en un congreso llega toda junta en los cortes.
 
 ## Qué te piden
 
-**Café parejo en el pico.** El primer cortado y el número cien tienen que salir iguales. Si la fila te apura y empezás a recortar pasos, se nota en la taza.
+**Café parejo en el pico.** El cortado número cien tiene que salir igual que el primero, y si la fila te apura y recortás pasos, se nota en la taza.
 
 **Estación lista antes de abrir.** Máquina caliente, molino calibrado, leche fría a mano, tazas o vasos ordenados, azúcar, endulzante, cucharitas y servilletas en su lugar. Preguntá a qué hora tenés que llegar para armar.
 
-**Limpieza constante.** Purgar la lanceta, limpiar el portafiltro, secar la barra, retirar la borra. En un evento te mira mucha gente al mismo tiempo, y una estación sucia queda mal para la marca o la empresa que te contrató.
+**Limpieza constante.** Hay que purgar la lanceta, limpiar el portafiltro, secar la barra y retirar la borra durante todo el turno. En un evento te mira mucha gente al mismo tiempo, y una estación sucia queda mal para la marca o la empresa que te contrató.
 
 **Saber qué servís.** Si alguien pregunta si hay leche sin lactosa o una opción vegetal, tenés que saberlo antes de que abra la estación.
 
-**Trato con la fila.** Es el invitado de otro. Paciencia, una respuesta amable si algo se terminó y, si alguien se pone pesado, avisás a tu responsable.
+**Trato con la fila.** Quien hace la fila es invitado de la empresa o la marca que te contrató, así que hace falta paciencia y una respuesta amable si algo se terminó. Si alguien se pone pesado, avisale a tu responsable.
 
 **Coordinación con el resto del equipo.** Muchas veces el café comparte espacio con barra, mozos o runners. Si querés ver cómo trabajan al lado tuyo, están [trabajar de bartender en eventos](/blog/trabajar-de-bartender-en-eventos) y [trabajar de mozo en eventos](/blog/trabajar-de-mozo-en-eventos).
 

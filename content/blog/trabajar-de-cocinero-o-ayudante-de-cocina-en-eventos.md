@@ -1,5 +1,5 @@
 ---
-title: "Trabajar de cocinero o ayudante de cocina en eventos: qué te piden"
+title: "Trabajar de cocinero o ayudante de cocina en eventos"
 description: "Cómo es la cocina de un evento: producción para cientos de platos, cocina de campaña, roles de cocinero, ayudante y bachero, y carnet de manipulador."
 metaTitle: "Trabajar de Cocinero en Eventos | LABURO"
 slug: "trabajar-de-cocinero-o-ayudante-de-cocina-en-eventos"
@@ -15,23 +15,25 @@ faqs:
   - q: "¿Qué hace un ayudante de cocina en un evento?"
     a: "Prepara la mise en place (cortar, pelar, porcionar), ayuda en el emplatado en línea, repone insumos a los cocineros y mantiene ordenada su estación. Es el puesto donde más se aprende cómo se organiza una producción grande. Lo que te toca tiene que estar escrito en la oferta antes de que aceptes."
   - q: "¿Qué hace un bachero en un evento?"
-    a: "Lava vajilla, ollas y utensilios durante todo el servicio para que cocina y salón nunca se queden sin material. También ordena la zona de lavado y separa residuos. En un evento grande es un puesto clave: si la bacha se atrasa, se frena el emplatado."
+    a: "Lava vajilla, ollas y utensilios durante todo el servicio para que cocina y salón nunca se queden sin material. También ordena la zona de lavado y separa residuos. En un evento grande pesa mucho, porque si la bacha se atrasa se frena el emplatado."
   - q: "¿Necesito carnet de manipulador de alimentos para trabajar en la cocina de un evento?"
     a: "Sí. El artículo 21 del Código Alimentario Argentino pide el carnet a toda persona que esté o pudiera estar en contacto con alimentos donde se elaboran o comercializan, y en cocina eso es todo el turno. El carnet dura tres años, vale en todo el país y el único requisito es aprobar un curso de al menos 7 horas."
   - q: "¿Cómo consigo trabajo de cocina en eventos con LABURO?"
     a: "Te sumás gratis en /sumate subiendo tu CV, marcás Cocinero/a, Ayudante de cocina o Bachero/a, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás."
 ---
 
-En un evento, lo que ve el invitado es el salón. Lo que hace que el salón funcione está atrás: una cocina que tiene que sacar cientos de platos iguales, a la misma hora, muchas veces en un lugar que no es una cocina de todos los días. Esta nota es para quien quiere trabajar de cocinero, ayudante de cocina o bachero en eventos: qué cambia, qué hace cada puesto, qué papeles te piden y cómo cargar tu perfil.
+## ¿Cómo es trabajar en la cocina de un evento?
+
+En un evento la cocina saca cientos de platos iguales a la misma hora, con un menú fijo y mucha preparación previa, muchas veces en una cocina armada para ese día. Hay tres puestos, cocinero, ayudante de cocina y bachero, y para los tres se pide puntualidad, higiene, orden y el carnet de manipulador de alimentos que exige el artículo 21 del Código Alimentario Argentino. Abajo está qué hace cada puesto, qué preguntar antes de aceptar y cómo cargar tu perfil para postularte.
 
 ## Qué cambia respecto de un restaurante
 
-En un restaurante cocinás a pedido. En un evento cocinás **por producción**:
+En un restaurante cocinás a pedido, y en un evento cocinás **por producción**:
 
 - **Menú fijo y cerrado de antemano.** No hay comandas: sabés desde el principio qué sale, cuántos platos y en qué orden.
-- **Todo a la vez.** Cuando el salón marca la salida de un paso, la cocina tiene que emplatar todo junto. No hay margen para que una tanda salga diez minutos después.
-- **Mucha preparación antes.** Buena parte del trabajo se hace horas antes del servicio: cortar, porcionar, cocinar bases, dejar todo listo para terminar en el momento.
-- **Cocina de campaña.** Muchas veces se trabaja en una cocina armada para ese día en un predio, una carpa o el office de un salón, con hornos y anafes que no son los tuyos. Resolver con lo que hay es parte del oficio.
+- **Todo a la vez.** Cuando el salón marca la salida de un paso, la cocina tiene que emplatar todo junto, sin que una tanda salga diez minutos después.
+- **Mucha preparación antes.** Buena parte del trabajo se hace horas antes del servicio, cortando, porcionando y cocinando bases para terminar los platos en el momento.
+- **Cocina de campaña.** Muchas veces se trabaja en una cocina armada para ese día en un predio, una carpa o el office de un salón, con hornos y anafes que no son los tuyos, y hay que arreglarse con lo que haya.
 - **Coordinación con salón.** Quien coordina marca cuándo sale cada paso. La cocina y los mozos trabajan como un solo equipo; cómo lo viven del otro lado lo contamos en [trabajar de mozo en eventos](/blog/trabajar-de-mozo-en-eventos).
 
 ## Los tres puestos
@@ -40,7 +42,7 @@ En el catálogo de LABURO, dentro de bar y gastronomía, la cocina tiene tres ro
 
 ### Cocinero/a
 
-Ejecuta el menú que definió el catering o el chef a cargo. Se ocupa de las cocciones, de que cada plato salga igual y de manejar los tiempos de su estación. Se valora la experiencia en volumen: no es lo mismo cocinar para cuarenta cubiertos que para cuatrocientos.
+Ejecuta el menú que definió el catering o el chef a cargo. Se ocupa de las cocciones, de que cada plato salga igual y de manejar los tiempos de su estación. Se valora la experiencia en volumen, porque cocinar para cuatrocientos cubiertos pide otra organización que cocinar para cuarenta.
 
 ### Ayudante de cocina
 
@@ -48,7 +50,7 @@ Hace la mise en place (pelar, cortar, porcionar, armar bandejas), ayuda en el em
 
 ### Bachero/a
 
-Lava vajilla, ollas, bandejas y utensilios durante todo el servicio, y mantiene ordenada la zona de lavado. Parece el puesto más simple y es de los más decisivos: si la bacha se atrasa, cocina se queda sin bandejas y el salón sin platos limpios para el paso siguiente.
+Lava vajilla, ollas, bandejas y utensilios durante todo el servicio, y mantiene ordenada la zona de lavado. Es de los puestos que más pesan en el servicio, porque si la bacha se atrasa, cocina se queda sin bandejas y el salón sin platos limpios para el paso siguiente.
 
 ## Qué te piden
 
@@ -57,22 +59,22 @@ Lo que más se repite al convocar gente para la cocina de un evento:
 - **Puntualidad.** La producción arranca horas antes del primer invitado. Llegar tarde en cocina atrasa todo lo que viene después.
 - **Higiene y presencia.** Pelo recogido o cofia, uñas cortas, sin anillos ni pulseras, ropa limpia. El uniforme (chaqueta, pantalón, calzado cerrado y antideslizante) lo indica quien contrata: confirmalo antes.
 - **Orden en la estación.** Trabajar limpio y ordenado es lo que permite sacar volumen sin errores.
-- **Saber seguir una consigna.** En un evento el menú y el emplatado están definidos. Se valora hacerlo igual cien veces, no improvisar.
+- **Saber seguir una consigna.** En un evento el menú y el emplatado están definidos, y se valora que el plato cien salga igual que el primero.
 - **Atención a alérgenos.** Si hay platos especiales (sin gluten, vegetarianos), se preparan aparte y se marcan. Preguntá cómo se identifican antes de que empiece el servicio.
-- **Aguante.** Son turnos largos de pie y con calor. Cómo se organizan los horarios en una jornada larga está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
+- **Resistencia física**, porque son turnos largos de pie y con calor. Cómo se organizan los horarios en una jornada larga está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
 ## El carnet de manipulador de alimentos
 
 El artículo 21 del Código Alimentario Argentino pide el carnet de manipulador a toda persona que esté o pudiera estar en contacto con alimentos en establecimientos donde se elaboran, almacenan o comercializan. En cocina, eso es todo el turno.
 
-Lo que dice la norma, en corto:
+La norma dice esto:
 
 - El único requisito para obtenerlo es **aprobar un curso de manipulación segura de alimentos** de al menos 7 horas, presencial o virtual, con evaluación presencial.
 - El carnet **dura 3 años** y para renovarlo hay que rendir un examen.
 - Tiene **validez en todo el país**.
 - Es responsabilidad del empleador garantizar las condiciones para que el manipulador lo obtenga.
 
-Cómo se saca en la práctica y dónde se tramita está en [carnet de manipulador de alimentos para eventos](/blog/carnet-de-manipulador-de-alimentos-para-eventos). Tenerlo vigente y cargado en el perfil te evita quedar afuera de una convocatoria.
+Cómo se saca en la práctica y dónde se tramita está en [carnet de manipulador de alimentos para eventos](/blog/carnet-de-manipulador-de-alimentos-para-eventos). Tenerlo vigente y cargado en el perfil te permite postularte a las búsquedas que lo piden.
 
 ## Qué preguntar antes de aceptar
 

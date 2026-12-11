@@ -1,5 +1,5 @@
 ---
-title: "Trabajar de maître o jefe de salón en eventos: qué coordina y cómo se llega"
+title: "Trabajar de maître o jefe de salón en eventos"
 description: "Qué hace un maître en un casamiento o una cena de gala, cómo se llega desde mozo, qué te piden el día del evento y cómo cargar el rol Maître en LABURO."
 metaTitle: "Trabajar de Maître en Eventos | LABURO"
 slug: "trabajar-de-maitre-o-jefe-de-salon-en-eventos"
@@ -22,21 +22,23 @@ faqs:
     a: "Te sumás gratis en /sumate subiendo tu CV, marcás Maître y también Mozo / Camarero si lo seguís haciendo, y completás tu zona y disponibilidad. Quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te podés postular desde tu perfil y, si la productora te elige, te llega la propuesta con fechas, horarios y pago, que aceptás o no desde el teléfono."
 ---
 
-En un casamiento o una cena de gala, el invitado ve mozos que entran y salen en sincronía, platos que llegan calientes a todas las mesas a la vez y un brindis que arranca justo cuando todos tienen la copa llena. Detrás de eso hay una persona que marca el ritmo: el maître o jefe de salón. Esta nota es para quien trabaja en eventos y quiere llegar a ese rol: qué coordina, cómo se llega desde mozo y cómo cargarlo en tu perfil.
+## ¿Qué hace un maître o jefe de salón en un evento?
 
-Si todavía estás en el salón con bandeja, lo básico del oficio (servicio por pasos, emplatado, cóctel) está en [trabajar de mozo en eventos](/blog/trabajar-de-mozo-en-eventos). Acá arrancamos donde termina esa nota.
+El maître es quien conduce el servicio de mesa en un casamiento o una cena de gala: reparte las mesas entre los mozos, marca cuándo sale cada paso, hace de puente con cocina y barra y controla que los platos especiales lleguen a la silla correcta. Casi siempre se llega desde mozo, pasando por una zona más grande y por ser referente de un sector antes de conducir un salón entero. Abajo está qué coordina en cada tipo de evento, qué preguntar antes de aceptar y cómo cargar el rol en LABURO.
+
+Si todavía trabajás de mozo, lo básico del oficio (servicio por pasos, emplatado, cóctel) está en [trabajar de mozo en eventos](/blog/trabajar-de-mozo-en-eventos).
 
 ## Qué hace un maître en un evento
 
-En un restaurante el maître recibe, ubica y atiende un salón que conoce. En un evento el trabajo es otro: **armar y conducir el servicio de una sola noche**, con un menú fijo, un salón que capaz es nuevo para vos y un equipo que muchas veces se conoce ese día.
+En un restaurante el maître recibe, ubica y atiende un salón que conoce. En un evento, en cambio, arma y conduce **el servicio de una sola noche**, con un menú fijo, un salón que capaz es nuevo para vos y un equipo que muchas veces se conoce ese día.
 
-Lo que queda en tus manos:
+Esto es lo que queda a cargo del maître:
 
 - **El reparto del salón.** Qué mesas toma cada mozo, quién cubre la mesa principal, quién queda de apoyo.
-- **Los tiempos de cada paso.** Vos das la señal de salida a cocina y al salón. Nadie sale por su cuenta.
+- **Los tiempos de cada paso.** Das la señal de salida a cocina y al salón, y los mozos salen cuando la das.
 - **El puente con cocina y barra.** Si cocina se atrasa, lo sabés antes que nadie y reacomodás.
 - **Las restricciones.** Platos sin TACC, vegetarianos, alergias: controlás que cada uno llegue a la silla correcta.
-- **Lo que pasa en la mesa.** Una copa rota, un invitado que pide algo fuera del menú, una silla de más. Lo resolvés sin que el resto lo note.
+- **Lo que pasa en la mesa**, como una copa rota, un invitado que pide algo fuera del menú o una silla de más, que se resuelve sin que el resto lo note.
 
 ## Qué coordina en un casamiento
 
@@ -46,16 +48,16 @@ Un casamiento tiene un guion y el servicio tiene que acompañarlo. Antes del eve
 - **El minuto a minuto**: recepción, entrada de los novios, cada paso, vals, baile, mesa dulce, cierre.
 - **Qué trae el salón y qué trae el catering**, para saber quién repone vajilla o mantelería si falta.
 
-Durante la noche, tu trabajo es que el servicio no pise los momentos. Que no se esté retirando el principal en el medio del vals, que las copas estén servidas antes del brindis, que el postre no salga mientras todos bailan. Eso se habla antes con quien coordina el evento, porque los tiempos de la fiesta los marca otra persona y vos los traducís al salón. Cómo se dimensiona el equipo de un casamiento, mirado desde quien contrata, está en [staff para un casamiento](/blog/staff-para-un-casamiento).
+Durante la noche, tu trabajo es que el servicio no se cruce con los momentos de la fiesta: que no se esté retirando el principal en medio del vals, que las copas estén servidas antes del brindis y que el postre no salga mientras todos bailan. Eso se habla antes con quien coordina el evento, porque los tiempos de la fiesta los marca otra persona y vos los traducís al salón. Cómo se dimensiona el equipo de un casamiento, mirado desde quien contrata, está en [staff para un casamiento](/blog/staff-para-un-casamiento).
 
 ## Qué coordina en una cena de gala
 
 En una cena de gala o una cena de empresa el reloj es más estricto. Suele haber discursos, una premiación o un show en un horario fijo, y el servicio se acomoda alrededor.
 
 - **Cortes de servicio.** Mientras alguien habla en el escenario, el salón no se mueve. Vos decidís cuándo frenar y cuándo retomar.
-- **Servicio en bloque.** Muchos mozos entrando y saliendo juntos: la sincronía se nota más que en una fiesta.
+- **Servicio en bloque.** Muchos mozos entran y salen juntos, y la sincronía se nota más que en una fiesta.
 - **Mesas con protocolo.** La mesa de autoridades o de la dirección suele recibir primero, y eso hay que tenerlo resuelto antes.
-- **Menos margen para improvisar.** Si el principal tiene que estar retirado antes de un discurso, el cálculo lo hacés con cocina antes de empezar.
+- **Poco margen para improvisar.** Si el principal tiene que estar retirado antes de un discurso, el cálculo lo hacés con cocina antes de empezar.
 
 ## Cómo se llega desde mozo
 
@@ -66,9 +68,9 @@ Casi nadie arranca de maître. Se llega desde el salón, y el camino suele tener
 3. **Segundo del maître.** Acompañás a quien conduce el salón y aprendés cómo arma el reparto y cómo habla con cocina.
 4. **Salón propio.** Primero en eventos chicos, después en los grandes.
 
-Lo que te acerca: conocer todos los formatos de servicio, llevarte bien con cocina, saber leer una planilla de mesas y mantener la calma en el pico. Lo que te aleja: perder la paciencia con el equipo delante de los invitados.
+Te acerca a ese rol conocer todos los formatos de servicio, llevarte bien con cocina, saber leer una planilla de mesas y mantener la calma en el pico. Perder la paciencia con el equipo delante de los invitados es lo que más te aleja.
 
-Coordinar personas tiene su parte propia (cómo dar indicaciones cortas, cómo manejar a alguien que no se presentó, cómo ganarte la confianza de quien contrata). Eso lo contamos en [de staff a coordinador de equipo en eventos](/blog/de-staff-a-coordinador-de-equipo-en-eventos). La diferencia es que el maître hace todo eso adentro del salón y con el servicio de mesa como centro.
+Coordinar personas tiene su parte propia, como dar indicaciones claras, resolver un faltazo y ganarte la confianza de quien contrata, y está en [de staff a coordinador de equipo en eventos](/blog/de-staff-a-coordinador-de-equipo-en-eventos). El maître hace todo eso dentro del salón, con el servicio de mesa como centro.
 
 ## Qué conviene tener claro antes de aceptar
 

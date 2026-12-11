@@ -1,5 +1,5 @@
 ---
-title: "Trabajar de fotógrafo o filmmaker en eventos: qué acordar y cómo mostrarte"
+title: "Trabajar de fotógrafo o filmmaker en eventos"
 description: "Cómo trabajar de fotógrafo o filmmaker en eventos sociales y corporativos: qué acordar antes, entrega, derechos de uso y cómo mostrar tu trabajo."
 metaTitle: "Trabajar de Fotógrafo o Filmmaker en Eventos | LABURO"
 slug: "trabajar-de-fotografo-o-filmmaker-en-eventos"
@@ -22,13 +22,15 @@ faqs:
     a: "La ficha de proveedor no tiene galería de fotos. Mostrás tus trabajos con tu Instagram y tu web en la ficha, y en el perfil de staff con el campo Portfolio. Lo que importa es que el link lleve a trabajos de eventos reales."
 ---
 
-Fotografía y video son de los pocos oficios de un evento que dejan algo que dura: lo que vos registrás es lo que el cliente va a mirar después, y lo que va a mostrar. Esta nota es para quien quiere trabajar de fotógrafo o filmmaker en eventos: cómo funciona en LABURO, qué cambia entre un evento social y uno corporativo, qué acordar antes y cómo mostrar tu trabajo.
+## ¿Cómo se trabaja de fotógrafo o filmmaker en eventos?
+
+Se trabaja de dos maneras: como staff, cuando una productora te suma por jornada a su equipo, o como proveedor con tu propio servicio de cobertura. En los dos casos conviene acordar por escrito antes del evento las horas de cobertura, qué se entrega, en cuántos días y quién puede usar el material, y tener un portfolio con trabajos de eventos reales. Abajo está cómo funciona cada camino en LABURO, qué cambia entre un evento social y uno corporativo y cómo mostrar tu trabajo.
 
 ## Dos maneras de estar en LABURO
 
 En LABURO, la fotografía y el video aparecen de dos formas distintas, y conviene saber cuál es la tuya.
 
-**Como staff.** Si te contratan por jornada o por evento para sumarte a un equipo, cargás tu perfil y marcás los roles de la categoría **Audiovisual**:
+**Como staff.** Si querés que una productora te sume por jornada o por evento a su equipo, cargás tu perfil, marcás los roles de la categoría **Audiovisual** y te postulás a las búsquedas que se publiquen:
 
 - Fotógrafo/a
 - Camarógrafo/a
@@ -44,7 +46,7 @@ Podés estar de las dos maneras: hay quien trabaja de camarógrafo para otros y,
 
 ## Eventos sociales y corporativos
 
-La cámara es la misma, pero el trabajo cambia.
+Lo que se espera de la cobertura cambia bastante según el tipo de evento.
 
 **Eventos sociales** (casamientos, fiestas de 15, cumpleaños). Lo central son las personas y los momentos que no se repiten: la entrada, el brindis, el baile, la familia. Antes del evento conviene repasar con quien te contrata qué momentos no se pueden perder y quiénes son las personas clave. Si querés ver cómo se arma el resto del equipo en estos eventos, mirá [staff para un casamiento](/blog/staff-para-un-casamiento) y [staff para una fiesta de 15](/blog/staff-para-una-fiesta-de-15).
 
@@ -54,7 +56,7 @@ En los dos casos, trabajás al lado de técnica, escenario y producción. Saber 
 
 ## Qué acordar antes del evento
 
-La mayoría de los problemas con fotografía y video no aparecen el día del evento: aparecen después, cuando el cliente esperaba otra cosa. Para evitarlo, acordá por escrito, aunque sea en un mensaje:
+La mayoría de los problemas con fotografía y video aparecen después del evento, cuando el cliente esperaba otra cosa. Para evitarlo, conviene acordar por escrito, aunque sea en un mensaje:
 
 1. **Horas de cobertura.** Desde qué hora hasta qué hora, y qué pasa si el evento se extiende.
 2. **Qué se entrega.** Cuántas fotos editadas, qué piezas de video (resumen, evento completo, piezas cortas para redes), en qué formato y por qué medio.
@@ -70,9 +72,9 @@ Si te piden presupuesto, en [cómo responder un pedido de presupuesto](/blog/com
 ## El día del evento
 
 - **Llegá antes.** Reconocé el lugar, la luz y los recorridos antes de que llegue la gente.
-- **Llevá respaldo.** Baterías y tarjetas de más. Un equipo que se queda sin batería en el momento clave no tiene arreglo.
-- **Presentate con producción.** Que sepan quién sos y dónde vas a estar.
-- **No tapes a nadie.** Ni al público ni a otras cámaras ni al escenario.
+- **Llevá baterías y tarjetas de más**, porque en el momento importante no hay tiempo de ir a cargar.
+- **Presentate con producción** para que sepan quién sos y dónde vas a estar.
+- **Cuidá de no tapar** al público, a otras cámaras ni al escenario.
 
 Para lo que conviene llevar en general, mirá [qué llevar a un evento si trabajás de staff](/blog/que-llevar-a-un-evento-si-trabajas-de-staff).
 
@@ -80,14 +82,14 @@ Para lo que conviene llevar en general, mirá [qué llevar a un evento si trabaj
 
 Quien contrata fotografía o video quiere ver trabajos parecidos al suyo antes de decidir.
 
-**En tu perfil de staff.** Hay un campo **Portfolio** y otro de **LinkedIn**, y podés subir tu CV. En «Contanos tu experiencia» escribí qué tipo de eventos cubriste y qué hacías: «Cubrí eventos corporativos y casamientos, foto y video, con edición propia» dice mucho más que «tengo experiencia».
+**En tu perfil de staff.** Hay un campo **Portfolio** y otro de **LinkedIn**, y podés subir tu CV. En «Contanos tu experiencia» escribí qué tipo de eventos cubriste y qué hacías, por ejemplo «Cubrí eventos corporativos y casamientos, foto y video, con edición propia», en lugar de «tengo experiencia».
 
-**En tu ficha de proveedor.** La ficha no tiene galería de fotos (esa es de los salones). Tus trabajos se ven por tu **Instagram** y tu **web**, que se cargan en tus datos. En el detalle de cada servicio poné horas de cobertura, cuántas fotos o piezas entregás y en cuántos días: es lo que te van a preguntar igual. La guía completa está en [ficha de proveedor de eventos: qué cargar para que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio), y el alta en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
+**En tu ficha de proveedor.** La ficha no tiene galería de fotos (esa es de los salones). Tus trabajos se ven por tu **Instagram** y tu **web**, que se cargan en tus datos. En el detalle de cada servicio poné las horas de cobertura, cuántas fotos o piezas entregás y en cuántos días, que es lo primero que te van a preguntar. La guía completa está en [ficha de proveedor de eventos: qué cargar para que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio), y el alta en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
 
-En los dos casos: que el link lleve a trabajos de eventos reales, separados de lo personal, y que el material que muestres sea uno que tengas permiso de mostrar.
+En los dos casos conviene que el link lleve a trabajos de eventos reales, separados de lo personal, y que el material que muestres sea uno que tengas permiso de mostrar.
 
 Si la foto de eventos ya es tu negocio y no solo fechas sueltas, hito.agency tiene [cómo hacer crecer tu negocio de fotografía de eventos](https://hito.agency/blog/como-hacer-crecer-tu-negocio-de-fotografia-de-eventos/): paquetes, precio por cobertura, entrega con fecha, contrato y seña.
 
 ## Sumate
 
-Si trabajás de fotógrafo, camarógrafo o editor para otros, [cargá tu perfil en LABURO](/sumate) y elegí tus roles audiovisuales. Si tenés tu propio servicio, [publicalo gratis](/registrar-proveedor) en el rubro Fotografía y video.
+Si trabajás de fotógrafo, camarógrafo o editor para otros, [cargá tu perfil en LABURO](/sumate), elegí tus roles audiovisuales y postulate a las búsquedas que publican las productoras. Si tenés tu propio servicio, [publicalo gratis](/registrar-proveedor) en el rubro Fotografía y video.
