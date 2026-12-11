@@ -22,9 +22,13 @@ faqs:
     a: "Vous créez gratuitement un compte producteur et enregistrez le mariage avec les postes qui manquent. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne retenue reçoit une offre avec la rémunération, l'horaire et les conditions. Elle l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
-Un mariage est un événement long, avec des moments très marqués (arrivée, dîner, toast, soirée dansante, départ) et plusieurs prestataires qui viennent déjà avec leur propre personnel. C'est pourquoi l'erreur la plus fréquente n'est pas le manque de personnel, mais qu'il y en ait trop d'un côté et pas assez de l'autre. Ce guide passe en revue les postes, la façon de calculer chacun et ce qu'il faut demander avant pour ne pas payer deux fois la même chose.
+## De combien de personnel a besoin un mariage ?
 
-## D'abord : ce que fournissent la salle et le traiteur
+En général, d'un accueil, de serveurs, d'un bar, d'un vestiaire, d'une personne à la coordination et du nettoyage, mais le nombre de chaque poste dépend du type de service, du nombre de tables et de ce que la salle et le traiteur fournissent déjà. On commence donc par demander par écrit le personnel inclus par chaque prestataire, puis on calcule les postes qui restent, avec des relèves pour la fin de la fête.
+
+Un mariage est un événement long, avec des moments très marqués (arrivée, dîner, toast, soirée dansante, départ) et plusieurs prestataires qui viennent avec leur propre personnel, si bien qu'on se retrouve souvent avec trop de monde d'un côté et pas assez de l'autre. Ce guide passe en revue les postes, la façon de calculer chacun et ce qu'il faut demander avant pour ne pas payer deux fois la même chose.
+
+## Ce que fournissent la salle et le traiteur
 
 Avant de calculer quoi que ce soit, demandez par écrit quel personnel inclut chaque prestataire. Souvent, la salle fournit le nettoyage et la sécurité, et le traiteur les serveurs, la cuisine et parfois le bar. Ce que vous devez savoir de chacun :
 
@@ -34,7 +38,7 @@ Avant de calculer quoi que ce soit, demandez par écrit quel personnel inclut ch
 - **L'uniforme**, pour que le personnel que vous ajoutez ne détonne pas.
 - **Ce qui n'est pas inclus** : vestiaire, accueil, bar à cocktails, nettoyage des toilettes pendant la fête.
 
-Avec cette liste, faites un tableau simple : poste, qui le couvre, horaire. Ce qui reste vide, c'est ce que vous recrutez. Si vous demandez des prix à plusieurs prestataires, [demander un devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels) explique quoi mettre par écrit.
+Avec cette liste, faites un tableau simple : poste, qui le couvre, horaire. Les lignes qui restent vides sont les postes à recruter. Si vous demandez des prix à plusieurs prestataires, [demander un devis aux prestataires événementiels](/fr/blog/demander-devis-prestataires-evenementiels) explique quoi mettre par écrit.
 
 ## Les postes, un par un
 
@@ -44,7 +48,7 @@ Il reçoit les invités, les oriente (où est le vestiaire, la cérémonie, les 
 
 ### Les serveurs
 
-C'est le poste qui dépend le plus du type de service. À l'assiette, en buffets, en cocktail avec plateaux ou un mélange demandent des équipes différentes. La façon sérieuse de le calculer :
+C'est le poste qui dépend le plus du type de service. À l'assiette, en buffets, en cocktail avec plateaux ou un mélange demandent des équipes différentes. Pour le calculer :
 
 1. **Divisez la salle en secteurs** de tables qu'une personne peut servir.
 2. **Mesurez combien de temps met un serveur** pour servir son secteur lors d'un événement similaire ou de l'essai avec le traiteur.
@@ -55,15 +59,15 @@ N'utilisez pas un nombre d'invités par serveur trouvé sur internet : il change
 
 ### Le bar
 
-Si le traiteur ne fournit pas le bar, il faut le dimensionner sur le pic, qui lors d'un mariage est souvent le vin d'honneur et le début de la soirée dansante. Ce qui mesure la cadence, c'est le nombre de boissons par minute que sert chaque poste avec votre carte : bière et vin, ce n'est pas des cocktails d'auteur. Ajoutez un commis de bar pour la glace, les verres et le réassort, pour que le barman ne quitte pas son poste. Plus de détails dans [recruter des barmans pour un événement](/fr/blog/recruter-barmans-evenement-entreprise).
+Si le traiteur ne fournit pas le bar, il faut le dimensionner sur le pic, qui lors d'un mariage est souvent le vin d'honneur et le début de la soirée dansante. Ce qui mesure la cadence, c'est le nombre de boissons par minute que sert chaque poste avec votre carte : servir de la bière et du vin va beaucoup plus vite que préparer des cocktails. Ajoutez un commis de bar pour la glace, les verres et le réassort, pour que le barman ne quitte pas son poste. Plus de détails dans [recruter des barmans pour un événement](/fr/blog/recruter-barmans-evenement-entreprise).
 
 ### Le vestiaire
 
-En hiver, il est indispensable, et en été un petit poste pour les sacs suffit parfois. On le dimensionne sur la sortie, pas sur l'entrée : à la fin de la fête, tout le monde veut son manteau en même temps. La marche à suivre est dans [le vestiaire d'un événement](/fr/blog/vestiaire-evenement-organisation).
+En hiver, il est indispensable, et en été un petit poste pour les sacs suffit parfois. On le dimensionne sur la sortie, parce qu'à la fin de la fête, tout le monde veut son manteau en même temps. La marche à suivre est dans [le vestiaire d'un événement](/fr/blog/vestiaire-evenement-organisation).
 
 ### La coordination
 
-Une personne qui ne sert pas, ne tient pas le bar et n'accueille pas : elle a le déroulé, parle avec la salle, le traiteur, le DJ et l'organisateur, et règle ce qui se présente. C'est elle qui annonce quand le dîner sort, quand on coupe pour le toast et quand on ouvre le vestiaire pour la restitution. Sur les grands mariages, mieux vaut qu'elle ait un runner pour aller et venir.
+Il s'agit d'une personne qui n'a aucun autre poste : elle a le déroulé, parle avec la salle, le traiteur, le DJ et l'organisateur, et règle ce qui se présente. C'est elle qui annonce quand le dîner sort, quand on coupe pour le toast et quand on ouvre le vestiaire pour la restitution. Sur les grands mariages, mieux vaut qu'elle ait un runner pour aller et venir.
 
 ### Le nettoyage
 
@@ -71,10 +75,10 @@ Si la salle ne le couvre pas pendant la fête, il faut au moins ajouter les toil
 
 ## Longues journées et relèves
 
-Entre l'installation et la fin, un mariage peut garder le personnel debout de longues heures. Trois règles :
+Entre l'installation et la fin, un mariage peut garder le personnel debout de longues heures. Il vaut mieux prévoir trois choses :
 
 - **Les pauses se placent dans les moments calmes**, en général pendant la soirée dansante, et une par secteur à la fois. Jamais à l'arrivée, au dîner ou au toast.
-- **Si la journée est trop longue pour une seule personne, organisez une seconde équipe** pour la fin au lieu d'étirer la première. Celui qui arrive frais à une heure du matin est plus efficace que celui qui a dix heures dans les jambes.
+- **Si la journée est trop longue pour une seule personne, organisez une seconde équipe** pour la fin au lieu d'étirer la première. Quelqu'un qui arrive reposé à une heure du matin travaille mieux que quelqu'un qui est debout depuis dix heures.
 - **Un repas pour le personnel** à un horaire fixe et avant le service fort. Convenez-en avec le traiteur.
 
 Comment construire le planning, avec un chevauchement entre équipes pour la passation, est expliqué dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
@@ -87,7 +91,7 @@ Comment construire le planning, avec un chevauchement entre équipes pour la pas
 - S'il y a un repas pour le personnel et à quelle heure.
 - La rémunération et les conditions.
 
-Ce qui n'est pas écrit se discute le jour de l'événement. Et ayez un plan si quelqu'un ne vient pas : [que faire en cas d'absence le jour de l'événement](/fr/blog/absence-personnel-jour-evenement) propose une procédure.
+Ce qui n'est pas écrit finit souvent discuté le jour de l'événement. Ayez aussi un plan si quelqu'un ne vient pas : [que faire en cas d'absence le jour de l'événement](/fr/blog/absence-personnel-jour-evenement) propose une procédure.
 
 ## Erreurs fréquentes
 
@@ -99,7 +103,7 @@ Ce qui n'est pas écrit se discute le jour de l'événement. Et ayez un plan si 
 
 ## Comment on le couvre sur LABURO
 
-Sur LABURO, vous enregistrez le mariage avec les postes et publiez la recherche : les personnes du vivier de votre zone postulent et vous choisissez qui engager ; le vivier compte en tout plus de 1 200 fiches. Chaque personne reçoit une offre avec le poste, la date, le lieu, la rémunération et un champ de conditions où figurent l'horaire, les tâches et la tenue. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone : à la fin, vous savez qui était là et à quel horaire. Si vous avez aussi des fêtes des 15 ans, lisez [le personnel d'une fête des 15 ans](/fr/blog/personnel-fete-des-15-ans).
+Sur LABURO, vous enregistrez le mariage avec les postes et publiez la recherche : les personnes du vivier de votre zone postulent et vous choisissez qui engager ; le vivier compte en tout plus de 1 200 fiches. Chaque personne retenue reçoit une offre avec le poste, la date, le lieu, la rémunération et un champ de conditions où figurent l'horaire, les tâches et la tenue. La personne l'accepte en un clic depuis son téléphone et est confirmée. Le jour de l'événement, le personnel pointe son arrivée et son départ depuis son téléphone : à la fin, vous savez qui était là et à quel horaire. Si vous avez aussi des fêtes des 15 ans, lisez [le personnel d'une fête des 15 ans](/fr/blog/personnel-fete-des-15-ans).
 
 ## Vous organisez un mariage en Argentine ?
 

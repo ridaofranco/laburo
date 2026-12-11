@@ -11,22 +11,26 @@ order: 44
 lang: fr
 faqs:
   - q: "Que doit contenir le plan pluie du personnel d'un événement en plein air ?"
-    a: "Quatre choses écrites avant le jour J : qui décide si l'on continue, si l'on fait une pause ou si l'on annule ; ce qu'il advient des vacations et de la rémunération dans chaque cas ; quelle tenue l'équipe doit apporter ; et quelles tâches changent ou apparaissent. Si c'est dans la convocation et dans l'offre, la pluie devient un problème opérationnel et non une discussion."
+    a: "Quatre choses écrites avant le jour J : qui décide si l'on continue, si l'on fait une pause ou si l'on annule ; ce qu'il advient des vacations et de la rémunération dans chaque cas ; quelle tenue l'équipe doit apporter ; et quelles tâches changent ou apparaissent. Quand tout cela figure dans la convocation et dans l'offre, la pluie se gère sans discussion avec l'équipe."
   - q: "Que devient la vacation du personnel si l'événement est annulé pour cause de pluie ?"
-    a: "Cela dépend de ce que vous avez convenu, c'est pourquoi cela doit être écrit dans l'offre avant que la personne accepte. Il vaut mieux définir ce qui est payé si l'on annule avant la convocation, si l'on annule avec l'équipe déjà sur place et si l'événement est reporté. Ce qui n'est pas écrit se discute sous la pluie."
+    a: "Cela dépend de ce que vous avez convenu, c'est pourquoi cela doit être écrit dans l'offre avant que la personne accepte. Il vaut mieux définir ce qui est payé si l'on annule avant la convocation, si l'on annule avec l'équipe déjà sur place et si l'événement est reporté. Ce qui n'est pas écrit finit discuté sur place."
   - q: "Où vérifier s'il y a une alerte aux orages pour le jour de l'événement ?"
-    a: "En Argentine, sur le site du Service météorologique national, l'organisme chargé d'émettre les avis météorologiques. Ses alertes ont trois niveaux (jaune, orange et rouge) selon l'intensité et sont émises jusqu'à 72 heures à l'avance. Regardez l'alerte de la zone de l'événement, pas celle de la ville la plus proche. Ailleurs, consultez le service météorologique de votre pays."
+    a: "En Argentine, sur le site du Service météorologique national, l'organisme chargé d'émettre les avis météorologiques. Ses alertes ont trois niveaux (jaune, orange et rouge) selon l'intensité et sont émises jusqu'à 72 heures à l'avance. Regardez l'alerte de la zone exacte de l'événement, qui peut différer de celle de la ville la plus proche. Ailleurs, consultez le service météorologique de votre pays."
   - q: "Quelles nouvelles tâches apparaissent pour le personnel quand il pleut ?"
     a: "Couvrir ou déplacer le matériel, les caisses et le matériel d'accréditation, sécher et signaler les sols glissants, réorganiser les files sous abri et renforcer le nettoyage, car la boue et l'eau le multiplient. Apparaît aussi le vestiaire pour parapluies et imperméables s'il y a un secteur couvert. Mieux vaut avoir attribué à l'avance qui fait quoi."
   - q: "Comment constituer le personnel d'un événement en plein air avec LABURO ?"
     a: "Vous créez gratuitement un compte producteur ou agence et enregistrez l'événement avec les postes, la zone et les horaires, en précisant qu'il est en plein air et ce qui se passe s'il pleut. La recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone."
 ---
 
-Sur un événement en plein air, la pluie n'est pas une surprise : c'est l'une des deux choses qui peuvent arriver. Ce qui en fait un problème, c'est que l'équipe découvre sur le moment ce qu'elle doit faire, ce qui lui est payé et où s'abriter. Ce guide s'adresse à ceux qui recrutent : ce qui change pour le personnel s'il pleut et ce qu'il faut avoir décidé avant pour que la journée ne tombe pas à l'eau.
+## Que doit prévoir le plan pluie du personnel ?
+
+Il doit dire qui décide si l'on continue, si l'on fait une pause ou si l'on annule, ce qu'il advient de la vacation et de la rémunération dans chaque cas, ce que l'équipe doit apporter et quelles tâches changent quand il pleut. Tout cela s'écrit dans la convocation et dans l'offre, avant que la personne accepte.
+
+Quand rien n'est prévu, l'équipe découvre sur le moment ce qu'elle doit faire, ce qui lui sera payé et où s'abriter. Ce guide s'adresse à ceux qui recrutent pour un événement en plein air.
 
 ## Qui décide, et quand
 
-La première chose à écrire n'est pas la tenue à apporter, mais qui décide. Sur un événement en plein air, il y a trois décisions possibles : **continuer**, **faire une pause** ou **annuler**. Chacune doit avoir un responsable avec un nom et un téléphone.
+La première chose à écrire est le nom de la personne qui décide. Sur un événement en plein air, il y a trois décisions possibles : **continuer**, **faire une pause** ou **annuler**. Chacune doit avoir un responsable avec un nom et un téléphone.
 
 Certaines décisions ne vous appartiennent pas. S'il y a des tentes, des scènes ou des structures, celui qui les monte définit jusqu'à quelles conditions elles sont utilisées, et cela devrait figurer dans son devis (nous l'expliquons côté prestataires dans [tentes et structures événementielles](/fr/blog/tentes-et-structures-evenementielles-devis)). S'il y a une autorité locale ou un responsable du site, ses consignes priment.
 
@@ -43,7 +47,7 @@ C'est la question la plus discutée et la moins écrite. Avant de convoquer, dé
 - **Si l'on fait une pause :** si le temps d'attente compte comme vacation et où l'on attend.
 - **Si l'événement est reporté :** si la personne garde sa place et ce qui se passe si elle n'est pas disponible ce jour-là.
 
-Tout cela doit figurer dans l'offre que la personne accepte, pas dans un message vocal le jour même. Comment organiser les paiements de l'équipe en général est expliqué dans [organiser le paiement du personnel](/fr/blog/organiser-paiement-personnel-evenement).
+Tout cela doit figurer dans l'offre que la personne accepte. Comment organiser les paiements de l'équipe en général est expliqué dans [organiser le paiement du personnel](/fr/blog/organiser-paiement-personnel-evenement).
 
 Si l'événement fait une pause et s'étire, revoyez le planning : une vacation prévue pour six heures peut finir en neuf. Relèves et chevauchements sont dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
 
@@ -52,7 +56,7 @@ Si l'événement fait une pause et s'étire, revoyez le planning : une vacation 
 Si l'événement est en plein air, la convocation doit le dire en toutes lettres. Demandez :
 
 - **Un imperméable ou une veste étanche**, ou précisez que l'organisation le fournit.
-- **Des chaussures fermées** qui ne glissent pas. Des baskets en toile mouillées pendant six heures, c'est un problème.
+- **Des chaussures fermées** qui ne glissent pas. Des baskets en toile mouillées pendant six heures font souffrir n'importe qui.
 - **Des vêtements de rechange** (au moins chaussettes et t-shirt) dans un sac.
 - **Une pochette pour le téléphone.**
 
@@ -71,7 +75,7 @@ Avec la pluie, le travail de chaque poste change, et des tâches apparaissent qu
 | Nettoyage | Sécher et signaler les sols, boue dans les accès et les toilettes : c'est le poste qui grossit le plus |
 | Vestiaire | Recevoir parapluies et imperméables s'il y a un secteur couvert |
 
-Attribuez ces tâches à l'avance, nommément : le plan B ne fonctionne pas si tout le monde attend que quelqu'un dise quoi faire. Pour le nettoyage, voyez [le personnel de nettoyage d'un événement](/fr/blog/personnel-de-nettoyage-evenement).
+Attribuez ces tâches à l'avance, nommément, pour que personne n'attende qu'on lui dise quoi faire. Pour le nettoyage, voyez [le personnel de nettoyage d'un événement](/fr/blog/personnel-de-nettoyage-evenement).
 
 ## Où s'abrite l'équipe
 

@@ -22,7 +22,11 @@ faqs:
     a: "Vous créez gratuitement un compte producteur ou agence et enregistrez l'événement avec les postes nécessaires, par exemple hôte d'accréditation, contrôle d'accès, runner et technicien vidéo et LED. La recherche est publiée, les personnes du vivier, qui compte plus de 1 200 candidats, postulent et l'entreprise qui l'a publiée choisit qui engager. Chaque personne reçoit l'offre avec la rémunération et les horaires et l'accepte depuis son téléphone."
 ---
 
-Un événement gaming ou e-sport ressemble à la fois à un salon, à un concert et à un studio de télévision. Il y a un public qui arrive par vagues, des postes de jeu qui ne peuvent pas tomber en panne, une diffusion en direct et, souvent, des enfants et des adolescents avec leurs familles. Ce guide s'adresse aux producteurs, agences et marques qui doivent constituer cette équipe : quels postes couvrir, comment penser l'accès avec un public jeune et comment tenir de longues journées.
+## Quel personnel faut-il pour un événement gaming ou e-sport ?
+
+La base est l'accréditation et le contrôle d'accès, du personnel aux postes de jeu, la technique (son, vidéo et diffusion), des runners et une coordination ; selon le format, on ajoute un animateur sur scène, la voix off, un vestiaire et la vente de merchandising. Le nombre se calcule sur le public qui arrive à l'ouverture et aux finales et sur le nombre de postes de jeu ouverts en même temps, et la règle d'âge doit être écrite avant l'ouverture s'il vient des mineurs.
+
+Ces événements mélangent un salon, un concert et un plateau de télévision : un public qui arrive par vagues, des postes de jeu qui ne peuvent pas tomber en panne, une diffusion en direct et, souvent, des enfants et des adolescents avec leurs familles. Ce guide s'adresse aux producteurs, agences et marques qui doivent constituer cette équipe : quels postes couvrir, comment penser l'accès avec un public jeune et comment tenir de longues journées.
 
 ## Les postes indispensables
 
@@ -34,15 +38,15 @@ Un événement gaming ou e-sport ressemble à la fois à un salon, à un concert
 
 **La technique.** Le son, les écrans et la diffusion sont le cœur de l'événement. Les postes sont **technicien son**, **technicien vidéo et LED**, **opérateur de mélangeur vidéo** et **streaming et diffusion**. S'il y a des commentateurs, ajoutez **voix off et régie**. Cette équipe se constitue tôt et se confirme avec un essai technique la veille.
 
-**Les runners.** Ils apportent une manette de rechange, un câble, de l'eau à la cabine, une liste imprimée à la porte. Sur un événement avec beaucoup de postes, sans runners, tout s'arrête. Ce qu'ils font est décrit dans [les missions du runner](/fr/blog/runner-evenement-missions).
+**Les runners.** Ils apportent une manette de rechange, un câble, de l'eau à la cabine, une liste imprimée à la porte. Sur un événement avec beaucoup de postes, ce sont eux qui évitent qu'une partie reste bloquée pour un câble. Ce qu'ils font est décrit dans [les missions du runner](/fr/blog/runner-evenement-missions).
 
 **Scène et public.** Un **animateur** ou un **hôte** pour présenter les parties et occuper les temps morts, et un **community manager en direct** si la marque veut des réseaux sociaux pendant l'événement.
 
 **Ce qu'on oublie souvent.** Le **vestiaire** (le public arrive avec sacs à dos et vestes), la **vente de merchandising**, le **personnel de nettoyage** des zones de jeu, et un **secouriste** ou un **infirmier** selon la taille et les exigences du lieu.
 
-## Public jeune et mineurs : la règle est écrite
+## Public jeune et mineurs
 
-Beaucoup d'événements gaming accueillent des mineurs. Cela ne complique pas l'événement, mais oblige à définir avant ce qui, ailleurs, se règle à la porte :
+Beaucoup d'événements gaming accueillent des mineurs, ce qui oblige à définir avant l'ouverture des règles qu'on laisse parfois à l'appréciation de la porte :
 
 - **L'âge par secteur.** Quelles zones sont tout public et lesquelles non. Si un tournoi ou une zone a un âge minimum, qu'il figure à l'entrée et sur l'affiche.
 - **Mineurs seuls ou accompagnés.** Si un adulte responsable est exigé, comment l'identifier (bracelet de même couleur, badge lié) et que faire s'ils se séparent.
@@ -50,11 +54,11 @@ Beaucoup d'événements gaming accueillent des mineurs. Cela ne complique pas l'
 - **Bar avec alcool.** En Argentine, la loi 24.788 interdit dans tout le pays la vente de boissons alcoolisées aux moins de 18 ans (article 1). S'il y a un bar, le badge doit distinguer qui peut acheter et l'équipe du bar doit pouvoir refuser sans discuter. Ailleurs, appliquez la règle de votre pays.
 - **L'image.** En Argentine, la loi 26.061 reconnaît le droit des enfants et adolescents au respect de leur image et interdit de diffuser des images qui les identifient contre leur volonté et celle de leurs parents quand elles portent atteinte à leur dignité ou à leur réputation (article 22). Sur un événement diffusé, prévenez à l'inscription qu'il y aura des caméras et que l'équipe de streaming sache quoi faire si une famille demande à ne pas apparaître.
 
-L'équipe de porte ne décide pas de ces règles : elle les applique. C'est pourquoi elles doivent figurer dans le brief, identiques pour toutes les vacations. Si l'événement s'adresse directement aux enfants, lisez aussi [le personnel d'un événement pour enfants](/fr/blog/personnel-evenement-enfants).
+L'équipe de porte applique ces règles sans avoir à les décider, et c'est pour ça qu'elles doivent figurer dans le brief, identiques pour toutes les vacations. Si l'événement s'adresse directement aux enfants, lisez aussi [le personnel d'un événement pour enfants](/fr/blog/personnel-evenement-enfants).
 
 ## Combien de personnes prévoir
 
-On calcule selon la cadence, pas à l'intuition. Trois données commandent :
+On calcule à partir de la cadence, avec trois données :
 
 1. **Combien de personnes arrivent à l'heure d'ouverture** et aux heures des finales. C'est là que se forme la file.
 2. **Combien de postes de jeu sont ouverts en même temps.** Chaque zone de démo avec une file a besoin d'au moins une personne pour l'organiser.
@@ -64,7 +68,7 @@ On calcule selon la cadence, pas à l'intuition. Trois données commandent :
 
 ## Longues journées et finales qui s'étirent
 
-Un tournoi ne finit pas à l'heure prévue par le programme : il y a des parties qui s'allongent, des pauses techniques et des finales qui glissent. Trois choses aident :
+Un tournoi finit rarement à l'heure prévue par le programme, à cause des parties qui s'allongent, des pauses techniques et des finales qui glissent. Il vaut donc mieux prévoir :
 
 - **Des vacations avec relève** pour les postes qui ne peuvent pas rester vides : porte, postes de jeu, cabine technique.
 - **Une heure de fin écrite** dans l'offre, et ce qui se passe si l'événement se prolonge.

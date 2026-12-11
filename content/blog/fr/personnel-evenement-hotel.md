@@ -13,7 +13,7 @@ faqs:
   - q: "Quel personnel l'hôtel fournit-il pour un événement ?"
     a: "En général, l'hôtel couvre ce qui relève de son service banquets : cuisine, serveurs, maître d'hôtel ou chef de salle et, souvent, la sécurité du bâtiment. Chaque hôtel le définit différemment : cela doit être écrit dans la proposition du service événements avant que vous constituiez votre équipe."
   - q: "Quel personnel l'agence apporte-t-elle généralement à un événement à l'hôtel ?"
-    a: "Ce qui est propre à l'événement et non au bâtiment : accréditation, hôtesses et accueil, runners, coordination, animatrices s'il y a des marques, et la technique que ne fournit pas l'hôtel ou un prestataire recruté à part. La règle pratique : l'hôtel s'occupe de ses salles et l'agence s'occupe de son événement."
+    a: "Ce qui est propre à l'événement et non au bâtiment : accréditation, hôtesses et accueil, runners, coordination, animatrices s'il y a des marques, et la technique que ne fournit pas l'hôtel ou un prestataire recruté à part. En pratique, l'hôtel s'occupe de ses salles et de son service, et l'agence de ce qui est propre à son événement."
   - q: "Puis-je venir avec mes propres serveurs ou barmans à l'hôtel ?"
     a: "Cela dépend de l'hôtel. Beaucoup d'hôtels n'autorisent pas de restauration extérieure dans leurs salles, ou seulement sous conditions. Demandez-le par écrit au service événements avant de convoquer qui que ce soit, car c'est l'une des choses qui changent le plus d'une maison à l'autre."
   - q: "Comment se fait un montage de nuit à l'hôtel ?"
@@ -22,15 +22,19 @@ faqs:
     a: "Vous créez gratuitement un compte producteur et enregistrez l'événement avec les postes. Vous publiez la recherche, les personnes du vivier de votre zone postulent et vous choisissez qui engager. Chaque personne retenue reçoit une offre avec la rémunération et les horaires, y compris l'entrée par l'accès de service, l'accepte en un clic depuis son téléphone et est confirmée pour cet événement."
 ---
 
-Un événement à l'hôtel a un avantage et un piège. L'avantage : il y a une cuisine, des salles, des toilettes, du personnel et quelqu'un qui connaît le bâtiment. Le piège : l'hôtel est une maison avec ses règles et ses clients, et si l'on ne sait pas clairement qui fait quoi, le jour de l'événement apparaissent des trous (personne à l'accréditation) ou des collisions (vos serveurs et ceux de l'hôtel dans la même salle). Ce guide organise ce que fournit généralement l'hôtel, ce qu'apporte généralement l'agence et comment se coordonner pour éviter les surprises.
+## Quel personnel faut-il prévoir pour un événement à l'hôtel ?
+
+En général, l'hôtel fournit le service banquets (cuisine, serveurs, chef de salle), souvent le bar et la sécurité du bâtiment, et l'agence apporte l'accréditation, l'accueil, les runners, la coordination et la technique que l'hôtel ne fournit pas. Chaque hôtel répartit les choses à sa façon, donc la liste de ce que fait chacun doit être écrite avec le service événements avant de convoquer qui que ce soit.
+
+L'hôtel a l'avantage d'avoir déjà une cuisine, des salles, du personnel et quelqu'un qui connaît le bâtiment, mais il a aussi ses règles et ses clients. Quand la répartition n'est pas claire, il arrive le jour de l'événement que personne ne soit à l'accréditation, ou que vos serveurs et ceux de l'hôtel se retrouvent dans la même salle. Ce guide organise ce que fournit généralement l'hôtel, ce qu'apporte généralement l'agence et comment se coordonner pour éviter les surprises.
 
 ## Ce que fournit généralement l'hôtel
 
-Chaque hôtel construit sa proposition différemment : ce qui suit est l'usage, pas une règle. Ce qui compte, c'est ce que dit par écrit le service événements.
+Chaque hôtel construit sa proposition différemment. Ce qui suit est l'usage le plus courant, et ce qui fait foi est ce qu'écrit le service événements.
 
 - **Les banquets.** Cuisine, serveurs, chef de salle ou maître d'hôtel, mise en place des tables et linge. C'est le cœur du service de l'hôtel, presque toujours assuré par son propre personnel.
 - **Les boissons.** Souvent, le bar appartient aussi à l'hôtel. Si vous voulez votre propre bar ou des barmans extérieurs, demandez-le avant : c'est l'une des premières choses restreintes.
-- **La sécurité du bâtiment.** L'hôtel protège son bâtiment et ses clients. Ce n'est pas la même chose que le contrôle d'accès à votre salle : l'agent de sécurité de l'hôtel ne vérifiera pas votre liste d'invités.
+- **La sécurité du bâtiment.** L'hôtel protège son bâtiment et ses clients. Le contrôle d'accès à votre salle reste à votre charge, parce que l'agent de sécurité de l'hôtel ne vérifiera pas votre liste d'invités.
 - **La technique de base.** Certains hôtels ont leur sonorisation et leur projection, ou un prestataire technique qui travaille à demeure. Demandez si l'on peut venir avec une technique extérieure et à quelles conditions.
 - **La maintenance et le nettoyage** des espaces communs.
 
@@ -49,15 +53,15 @@ Tout ce qui relève de l'événement et non du bâtiment :
 
 Le service événements (ou banquets) est votre interlocuteur. Avant de convoquer une seule personne, réglez avec lui :
 
-1. **Qui fait quoi, par écrit.** Une simple liste en deux colonnes : ce que fournit l'hôtel et ce que fournit l'agence. Ce qui n'est dans aucune colonne est un trou.
-2. **Un contact pour le jour de l'événement.** Pas le commercial qui vous a vendu la salle : la personne présente à l'hôtel ce jour-là, avec son téléphone.
+1. **Qui fait quoi, par écrit.** Une simple liste en deux colonnes : ce que fournit l'hôtel et ce que fournit l'agence. Ce qui ne figure dans aucune colonne risque de ne pas être fait.
+2. **Un contact pour le jour de l'événement.** Il s'agit de la personne présente à l'hôtel ce jour-là, avec son téléphone, qui n'est souvent pas le commercial qui vous a vendu la salle.
 3. **Les horaires de la maison.** À partir de quand on peut entrer pour monter, jusqu'à quand il faut démonter et s'il y a un autre événement avant ou après dans la même salle.
 4. **Combien de personnes extérieures vont entrer.** L'hôtel demande souvent une liste avec nom et pièce d'identité du personnel et des prestataires.
 5. **Où mange et où se change votre équipe.** Tous les hôtels n'offrent pas de repas ni de vestiaire au personnel extérieur. S'il n'y en a pas, prévenez votre équipe avant.
 
 ## Les montages de nuit
 
-À l'hôtel, il est courant de monter la nuit ou au petit matin, quand la salle se libère d'un autre événement. Trois points à garder en tête :
+À l'hôtel, il est courant de monter la nuit ou au petit matin, quand la salle se libère d'un autre événement. Il faut alors penser à trois choses :
 
 - **Le bruit.** Des clients dorment. Demandez ce qu'on peut faire à cette heure (visser, déplacer des structures, tester le son) et ce qu'il faut laisser pour le matin.
 - **Les vacations.** Un montage de nuit suivi de l'événement fait une longue journée pour celui qui enchaîne les deux. Séparez l'équipe de montage de celle de l'événement quand c'est possible. La logique des vacations est dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long), et la protection du corps dans [montage et démontage : comment se protéger](/fr/blog/montage-demontage-evenement-se-proteger).
@@ -80,10 +84,10 @@ Chaque hôtel a les siennes, et mieux vaut les demander par écrit pour les tran
 
 ## Si vous travaillez sur un événement à l'hôtel
 
-- **Arrivez par l'entrée indiquée,** pas par le hall.
+- **Arrivez par l'entrée qu'on vous a indiquée,** qui est rarement le hall.
 - **Ayez votre pièce d'identité à portée de main :** on vous cherchera probablement sur une liste.
 - **Respectez les espaces de l'hôtel :** vous êtes invité dans une maison qui continue de fonctionner pendant que vous travaillez.
-- **Adressez-vous à votre coordination, pas au personnel de l'hôtel,** sauf indication contraire.
+- **Adressez-vous à votre coordination** plutôt qu'au personnel de l'hôtel, sauf indication contraire.
 
 ## Comment on procède sur LABURO
 
