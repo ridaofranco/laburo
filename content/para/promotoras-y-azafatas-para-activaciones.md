@@ -22,9 +22,9 @@ faqs:
     a: "Con una aceptación explícita por escrito de las condiciones, un recordatorio antes del turno y un margen en los puestos críticos. En LABURO la oferta lleva pago y horarios, la persona la acepta con un click desde el teléfono, y el tablero muestra cuántos lugares están cubiertos y cuántos faltan. Tener marcadas como favoritas a las que ya trabajaron bien con vos acelera mucho el reemplazo."
 ---
 
-Una activación de marca dura poco y se juega en los primeros segundos de contacto. La persona que está en el stand, en la puerta del local o en el punto de sampling es la marca durante esas horas. Por eso elegir promotoras y azafatas no es "conseguir chicas y chicos para el sábado": es elegir quién va a hablar en nombre de tu cliente.
+Para conseguir promotoras y azafatas para una activación podés publicar gratis en LABURO una búsqueda por puesto, con el brief, el horario y el pago, y elegir entre la gente del pool que se postula mirando la experiencia de cada perfil en activaciones, sampling o ferias.
 
-Esta página es para marcas, agencias de marketing y productoras que arman activaciones, sampling, ferias o lanzamientos: cuántas personas pedir, qué perfil, cómo armar el brief y los turnos, y cómo se hace en LABURO.
+Durante esas horas, la persona que está en el stand, en la puerta del local o en el punto de sampling es quien habla en nombre de la marca, así que conviene elegirla con el mismo cuidado que el resto de la acción. Lo que sigue sirve para marcas, agencias de marketing y productoras, y cuenta cuántas personas pedir, qué perfil, cómo armar el brief y los turnos.
 
 ## Primero, el rol exacto
 

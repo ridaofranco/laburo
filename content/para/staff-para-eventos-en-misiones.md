@@ -21,9 +21,9 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis. El pago al staff lo definís vos en cada oferta."
 ---
 
-Producir un evento en Misiones tiene un problema que en Buenos Aires casi no existe: encontrar gente con experiencia en eventos sin conocer a nadie en la ciudad. Si sos una productora de otra provincia, una marca que hace una activación en Posadas o una organización local que arma su primer congreso, lo habitual es preguntar en un grupo de WhatsApp y esperar que alguien conozca a alguien.
+Para conseguir staff para eventos en Misiones podés publicar gratis en LABURO una búsqueda por puesto y elegir entre la gente de la provincia que se postula. Hoy hay más de 140 personas de Misiones anotadas, más de 110 en Posadas, sobre todo de control de accesos, catering y atención al público.
 
-Esta página es para quien contrata staff en Misiones: qué gente hay en LABURO en la provincia, cómo dimensionar el equipo y cómo confirmarlo.
+Si sos una productora de otra provincia, una marca que hace una activación en Posadas o una organización local que arma su primer congreso, lo habitual es preguntar en un grupo de WhatsApp y esperar que alguien conozca a alguien. Lo que sigue cuenta qué gente hay en LABURO en la provincia, cómo dimensionar el equipo y cómo confirmarlo.
 
 ## Quién hay en Misiones
 

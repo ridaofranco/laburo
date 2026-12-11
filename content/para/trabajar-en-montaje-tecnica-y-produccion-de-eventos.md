@@ -104,7 +104,7 @@ Tenés la guía completa en [qué poner en tu perfil para trabajar en eventos](/
 3. **La aceptás con un click desde el teléfono**, sin crear contraseña para responder.
 4. **Queda registrado** qué aceptaste y en qué condiciones.
 
-Es gratis. Y no te vamos a prometer una cantidad de eventos: depende de que haya montajes que necesiten tu rol en tu zona y en tus horarios.
+Es gratis. No podemos prometerte una cantidad de eventos, porque depende de que haya montajes que necesiten tu rol en tu zona y en tus horarios.
 
 ## Antes de aceptar
 

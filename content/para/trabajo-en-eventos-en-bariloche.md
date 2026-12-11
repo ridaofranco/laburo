@@ -12,9 +12,9 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Cómo consigo trabajo en eventos en Bariloche?"
-    a: "Cargando un perfil en el pool con el que se arma el staff de los eventos: tus oficios, tu zona, tu disponibilidad y tu experiencia. En LABURO lo hacés una vez desde /sumate y es gratis. Cuando alguien carga un evento en Bariloche que necesita tu rol, te llega una oferta con el pago, la fecha y los horarios, y la aceptás desde el celular."
+    a: "Cargando un perfil con tus oficios, tu zona, tu disponibilidad y tu experiencia. En LABURO lo hacés una vez desde /sumate y es gratis. Cuando una productora publica una búsqueda en Bariloche para tu puesto, te postulás desde la bolsa de trabajo, y si te elige te llega la oferta con el pago, la fecha y los horarios, que aceptás desde el celular."
   - q: "¿LABURO me garantiza trabajo en la temporada?"
-    a: "No. LABURO no garantiza trabajo ni una cantidad de eventos, ni en temporada alta ni en baja. Las ofertas llegan cuando alguien carga un evento en Bariloche que necesita lo que vos hacés. Lo que sí hace es que, cuando ese evento existe, te encuentren y te manden la oferta con todo por escrito."
+    a: "No. LABURO no garantiza trabajo ni una cantidad de eventos, ni en temporada alta ni en baja. Las ofertas llegan cuando alguien carga un evento en Bariloche que necesita lo que vos hacés. Lo que sí hace es que, cuando ese evento existe, te manden la oferta con todo por escrito."
   - q: "¿Qué tipo de eventos hay en Bariloche?"
     a: "Además del turismo de invierno, en Bariloche hay congresos y convenciones, viajes de incentivo de empresas, casamientos de destino, eventos de marca y la movida del turismo estudiantil. Cada uno pide puestos distintos: acreditación en congresos, barra y mozos en casamientos, accesos en fiestas."
   - q: "¿Hay gente de Bariloche en LABURO?"
@@ -23,24 +23,24 @@ faqs:
     a: "Nada. Cargar tu perfil y recibir ofertas es gratis. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
 ---
 
-Bariloche vive del turismo, y buena parte de ese turismo viene con eventos: congresos, viajes de incentivo de empresas, casamientos de gente que eligió la ciudad para casarse, lanzamientos de marca, fiestas de egresados, la temporada de invierno. Muchos de esos eventos los producen equipos que viven lejos y necesitan gente de la ciudad. Esta página es para vos si vivís en Bariloche y querés ser parte de esa gente.
+Para trabajar en eventos en Bariloche podés cargar tu perfil gratis en [LABURO](/sumate) y postularte a las búsquedas de la ciudad que aparecen en la [bolsa de trabajo](/empleos). En Bariloche hay congresos, viajes de incentivo de empresas, casamientos de destino, lanzamientos de marca y fiestas de egresados, y muchos los producen equipos que viven en otra ciudad y buscan gente de Bariloche para la puerta, la barra, el salón y el montaje.
 
-Si tenés poco tiempo, lo importante: [cargá tu perfil gratis en LABURO](/sumate) y cuando alguien arme un evento en Bariloche que necesite lo que hacés, te llega la oferta al celular.
+Más abajo está qué eventos hay en la ciudad, cuánta gente hay anotada hoy, cómo es el trabajo y qué hace que te elijan.
 
-## Primero, lo que no te vamos a prometer
+## Qué podés esperar
 
-LABURO **no garantiza trabajo**, ni en temporada alta ni en baja. No te podemos decir cuántos eventos vas a hacer ni cuánto vas a ganar. Las ofertas llegan cuando alguien carga un evento en Bariloche que necesita tu rol, en tus horarios.
+LABURO **no garantiza trabajo**, ni en temporada alta ni en baja. No te podemos decir cuántos eventos vas a hacer ni cuánto vas a ganar. Las búsquedas aparecen cuando una productora arma un evento en Bariloche y necesita tu puesto en tus horarios.
 
-Lo que sí es real:
+LABURO te ordena el resto del camino:
 
-- **Cargás tu perfil una vez** y cuando un evento pide tu rol en la ciudad, te llega la oferta.
-- **Las ofertas llegan con el pago, la fecha y los horarios escritos.**
+- **Cargás tu perfil una vez** y después te postulás a las búsquedas de tu puesto en la ciudad.
+- **Si te eligen, la oferta llega con el pago, la fecha y los horarios escritos.**
 - **Aceptás o rechazás desde el celular**, con un click.
-- **Es gratis.** No pagás por estar ni por recibir ofertas.
+- **Es gratis** estar en el pool y recibir ofertas.
 
 ## Qué eventos hay en Bariloche
 
-No vamos a darte cifras de cuántos eventos o turistas recibe la ciudad: no tenemos una fuente oficial a mano y preferimos no inventar. Lo que sí podemos decirte es qué tipos de evento aparecen y qué puestos piden:
+No tenemos una fuente oficial con la cantidad de eventos que recibe la ciudad, así que te contamos qué tipos de evento aparecen y qué puestos piden:
 
 - **Congresos y convenciones.** Piden acreditación, recepción, atención en salas, asistencia de producción y, a veces, técnica. Mirá [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso).
 - **Viajes de incentivo y eventos de empresa.** Cenas, fiestas y actividades para grupos que vienen de otra ciudad: recepción, mozos, barra, coordinación.
@@ -48,7 +48,7 @@ No vamos a darte cifras de cuántos eventos o turistas recibe la ciudad: no tene
 - **Turismo estudiantil.** Las fiestas y salidas de los viajes de egresados piden control de accesos, barra y limpieza, muchas veces de noche.
 - **Temporada de invierno.** Con la ciudad llena aparecen más eventos de marca, activaciones y fiestas, y también se cruzan con otros trabajos de temporada.
 
-Si trabajás en hotelería, gastronomía o turismo durante el día, los eventos pueden ser un complemento. Contalo en tu perfil: esa experiencia sirve para casi cualquier puesto de atención.
+Si trabajás en hotelería, gastronomía o turismo durante el día, los eventos pueden ser un complemento. Contalo en tu perfil, porque esa experiencia sirve para casi cualquier puesto de atención.
 
 ## Quién hay hoy en Bariloche
 
@@ -65,22 +65,22 @@ En LABURO hay **más de 90 fichas de personas de Bariloche** y más de 100 de R�
 
 Una misma persona puede marcar más de un oficio, por eso los números no suman el total. Son de octubre de 2026 y cambian a medida que se suma gente.
 
-Leela así: en gastronomía, puerta y producción vas a competir con más perfiles, así que tu experiencia tiene que estar bien contada. En técnica (sonido, luces) y coordinación hay menos gente, y quien produce desde lejos suele necesitar ese rol en la ciudad. Si sabés hacerlo, marcalo.
+En gastronomía, puerta y producción vas a competir con más perfiles, así que conviene contar tu experiencia con detalle. En técnica (sonido y luces) y en coordinación hay menos gente, y quien produce desde otra ciudad suele necesitar esos puestos en Bariloche, así que si sabés hacerlo, marcalo.
 
-## Cómo es el trabajo, sin adornos
+## Cómo es el trabajo
 
 El trabajo en eventos es **eventual**: se contrata por evento, con fecha, horario de convocatoria y tarea definidos.
 
 - **Los horarios son los del evento**: muchos de noche y fines de semana, y en temporada se juntan varios seguidos.
 - **Los turnos pueden ser largos**, y en casi todos los puestos se está de pie.
-- **El montaje y el desmontaje también son trabajo.** En invierno, muchas veces con frío y nieve: llevá ropa para eso. Mirá [qué llevar a un evento si trabajás de staff](/blog/que-llevar-a-un-evento-si-trabajas-de-staff).
+- **El montaje y el desmontaje también son parte del trabajo**, y en invierno muchas veces se hacen con frío y nieve, así que llevá ropa para eso. Mirá [qué llevar a un evento si trabajás de staff](/blog/que-llevar-a-un-evento-si-trabajas-de-staff).
 - **Pensá cómo volvés.** Si el evento termina de madrugada en un lugar alejado del centro, resolvelo antes: [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
 
 Si el evento dura varios días, como un congreso, leé [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
-## Cómo te encuentran en LABURO
+## Cómo funciona LABURO
 
-LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos de Buenos Aires, para armar eventos con staff, proveedores y salones. Del otro lado hay productoras, agencias y organizadores que cargan sus eventos, muchas veces desde otra ciudad, y el staff de cada uno se arma por **rol, zona y experiencia**.
+LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos de Buenos Aires, para armar eventos con staff, proveedores y salones. Del otro lado hay productoras, agencias y organizadores, muchas veces de otra ciudad, que publican búsquedas por puesto y eligen entre quienes se postulan.
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): los puestos que sabés hacer, tu ciudad, tu disponibilidad y tu experiencia. Podés subir tu CV para completar más rápido.
 2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
@@ -89,12 +89,12 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora 
 
 ## Qué hace que te elijan
 
-Quien produce desde lejos no te conoce. Lo único que tiene es tu perfil:
+Quien produce desde otra ciudad no te conoce y decide mirando tu perfil, así que importa esto:
 
-- **Que hayas marcado el puesto.** Si no marcaste "acreditación", para esa búsqueda no aparecés. Marcá lo que sabés hacer de verdad.
+- **Que hayas marcado el puesto.** Si no marcaste "acreditación", tu perfil no aparece en esa búsqueda. Conviene marcar solo los puestos que ya hiciste o que sabés hacer.
 - **Que la experiencia sea concreta.** Escribí algo como "Tres inviernos de mozo en hotel y dos congresos en acreditación" en lugar de "tengo experiencia en turismo".
-- **Que marques tu disponibilidad.** Fin de semana y movilidad propia son filtros que se usan, y en Bariloche la movilidad pesa cuando el evento es lejos del centro.
-- **Que contestes.** Rechazar una oferta no te juega en contra. Dejar que venza sin responder, sí.
+- **Que marques tu disponibilidad.** Quien publica mira si podés los fines de semana y si tenés movilidad propia, que en Bariloche importa cuando el evento es lejos del centro.
+- **Que contestes.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
 
 La guía completa está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y lo que hace que te vuelvan a llamar, en [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos).
 
@@ -121,4 +121,4 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 
 ## Cargá tu perfil
 
-Es gratis y toma unos minutos: elegís tus puestos, tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool de Bariloche. No te garantizamos eventos, pero cuando alguien arme uno en la ciudad que necesite lo que hacés, la oferta te llega con el pago y los horarios escritos: [sumate a LABURO](/sumate).
+Es gratis y toma unos minutos: elegís tus puestos, tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool de Bariloche. No podemos garantizarte una cantidad de eventos. Cuando se publique una búsqueda en la ciudad para lo que hacés, te postulás, y si te eligen la oferta te llega con el pago y los horarios escritos. El perfil se carga en [sumate](/sumate).

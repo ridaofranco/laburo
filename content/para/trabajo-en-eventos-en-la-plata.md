@@ -31,13 +31,13 @@ Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy anotada
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos, para armar eventos con staff, proveedores y salones. En todo el país ya hay más de 1.200 fichas de gente que trabaja en eventos. En La Plata el pool está empezando: **hoy hay 17 fichas en la ciudad, todas con sus oficios cargados, y 8 de esas personas tienen movilidad propia**.
 
-Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en tu ciudad vas a competir con pocos postulantes. En una ciudad con cientos de perfiles cargados, las compartís con muchos más.
+Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en tu ciudad vas a competir con pocos postulantes.
 
 Estamos armando el pool de La Plata, y si te sumás ahora llegás temprano. Podés hacerlo en [/sumate](/sumate).
 
-## En qué es fuerte el pool de La Plata (y en qué no)
+## Qué puestos tiene hoy el pool de La Plata
 
-Mirando los oficios que marcó la gente de La Plata, el pool tiene una cara muy clara: **accesos y acreditación**. Estos son los puestos que más se repiten entre las 17 fichas:
+Mirando los oficios que marcó la gente de La Plata, se ve que la mayoría hace **accesos y acreditación**. Estos son los puestos que más se repiten entre las 17 fichas:
 
 - **Pulseras y credenciales:** 10 personas.
 - **Operador de escáner o ticketing:** 10.
@@ -46,18 +46,18 @@ Mirando los oficios que marcó la gente de La Plata, el pool tiene una cara muy 
 - **Recepcionista:** 7.
 - **Asistente de producción:** 7.
 
-Eso tiene dos lecturas, y las dos te sirven:
+Qué significa eso para vos depende de lo que hagas:
 
 - **Si hacés accesos o acreditación**, vas a estar en un grupo con experiencia parecida a la tuya. Para destacarte, contá en detalle qué hiciste: qué tipo de evento, cuánta gente entraba, si manejaste escáner o lista, si estuviste a cargo de un sector.
-- **Si hacés barra, gastronomía o técnica** (bartender, mozo, cocina, sonido, luces, montaje), hoy hay menos perfiles de eso en La Plata. Cuando un evento de la zona pida esos roles, el pool local es más chico, y tu ficha pesa más.
+- **Si hacés barra, gastronomía o técnica** (bartender, mozo, cocina, sonido, luces, montaje), hoy hay menos perfiles de eso en La Plata. Cuando un evento de la zona pida esos roles, el pool local es más chico, y tu ficha tiene más chances de que la elijan.
 
-Es una foto de hoy, al 30 de octubre de 2026. Va a cambiar a medida que se sume gente.
+Son números del 30 de octubre de 2026 y van a cambiar a medida que se sume gente.
 
 ## La Plata, Berisso, Ensenada y el Gran La Plata
 
 En LABURO cada búsqueda se publica para un puesto y una ciudad, y quien la publica elige mirando la experiencia de cada perfil, así que importa que cargues tu ciudad y no solo la provincia. Por ejemplo:
 
-- Si vivís en **La Plata** o en el Gran La Plata (City Bell, Gonnet, Los Hornos, Villa Elisa y alrededores), cargá tu ciudad tal cual para que te lleguen las ofertas de eventos que se hagan ahí.
+- Si vivís en **La Plata** o en el Gran La Plata (City Bell, Gonnet, Los Hornos, Villa Elisa y alrededores), cargá tu ciudad tal cual para postularte a las búsquedas de eventos que se hagan ahí.
 - Si vivís en **Berisso o Ensenada**, también cargala tal cual. Un evento se arma mejor con gente que vive cerca y puede llegar y volver sin depender de un viaje largo.
 - Si **tenés movilidad propia o podés viajar**, marcalo en tu perfil. Hoy 8 de las 17 fichas de La Plata la tienen, y sirve sobre todo para eventos que terminan tarde o en lugares sin transporte a mano.
 
@@ -96,10 +96,10 @@ Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
-Que te llegue una oferta depende de lo que tenga adentro tu perfil:
+Que te elijan depende bastante de lo que tengas cargado en el perfil:
 
-- **Puestos marcados.** Si no marcaste "operador de escáner", cuando un evento pida ese rol no entrás en la cuenta.
-- **Ciudad bien cargada.** Es lo primero que define a qué eventos llegás. "La Plata", "Berisso" o "Ensenada", tal cual.
+- **Puestos marcados.** Si no marcaste "operador de escáner", tu perfil no aparece cuando alguien busca ese puesto.
+- **Ciudad bien cargada.** Es lo primero que mira quien publica la búsqueda. "La Plata", "Berisso" o "Ensenada", tal cual.
 - **Experiencia concreta.** Escribí algo como "Acreditación en congresos de 300 a 1.000 personas, con escáner y listas" en lugar de "tengo experiencia en atención al público".
 - **Disponibilidad real.** Aclará si podés fines de semana o solo de noche porque estudiás y también los días en que no podés.
 - **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
@@ -108,7 +108,7 @@ La guía completa está en [qué poner en tu perfil para trabajar en eventos](/b
 
 ## Si estás en otra parte del país
 
-El funcionamiento es el mismo en todas las provincias. Además de la guía de [Buenos Aires](/para/trabajo-en-eventos-buenos-aires), hay páginas para [Rosario y Santa Fe](/para/trabajo-en-eventos-en-rosario) y [Córdoba](/para/trabajo-en-eventos-en-cordoba). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
+Además de la guía de [Buenos Aires](/para/trabajo-en-eventos-buenos-aires), hay páginas para [Rosario y Santa Fe](/para/trabajo-en-eventos-en-rosario) y [Córdoba](/para/trabajo-en-eventos-en-cordoba). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
 
 ## Otras ciudades con pool de LABURO
 
@@ -127,4 +127,4 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 
 ## Sumate al pool de La Plata
 
-Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando se publique una búsqueda en La Plata, Berisso, Ensenada o tu zona para lo que hacés, te postulás, y si te eligen te llega la oferta con el pago, la fecha y los horarios escritos, y la respondés desde el celular. Hoy somos 17 en la ciudad, y si hacés algo que no sea accesos, todavía hay más lugar: [sumate a LABURO](/sumate).
+Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando se publique una búsqueda en La Plata, Berisso, Ensenada o tu zona para lo que hacés, te postulás, y si te eligen te llega la oferta con el pago, la fecha y los horarios escritos, y la respondés desde el celular. Hoy hay 17 personas anotadas en la ciudad, casi todas de accesos, así que si hacés otra cosa vas a competir con menos gente. El perfil se carga en [sumate](/sumate).

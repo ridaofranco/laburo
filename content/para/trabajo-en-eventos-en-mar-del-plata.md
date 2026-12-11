@@ -23,7 +23,9 @@ faqs:
     a: "Sí. Cargá tu ciudad real, marcá Mar del Plata entre las zonas donde querés trabajar y aclará en tu experiencia desde y hasta cuándo vas a estar. Así no te llegan ofertas para fechas que no podés tomar."
 ---
 
-Si vivís en Mar del Plata, o pensás pasar ahí la temporada, y querés trabajar en eventos (recitales, congresos, fiestas, casamientos, activaciones de marca, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona y cuánta gente hay hoy en la ciudad.
+Si vivís en Mar del Plata o vas a pasar ahí la temporada y buscás trabajo en eventos, podés cargar tu perfil gratis en LABURO y postularte a las búsquedas de la ciudad que aparecen en la [bolsa de trabajo](/empleos), sean recitales, congresos, fiestas, casamientos, activaciones de marca o eventos de empresa. En Mar del Plata LABURO recién arranca y hoy hay pocas búsquedas, así que conviene tener el perfil listo para cuando aparezcan y revisar también los portales de empleo de siempre.
+
+Abajo está cómo funciona y cuánta gente hay hoy anotada en la ciudad.
 
 ## Dónde estamos en Mar del Plata, con números reales
 
@@ -38,22 +40,21 @@ Los oficios que más aparecen en esas fichas son:
 - **Asistente de producción** (3)
 - **Guardarropa** (3)
 
-Es decir: el pool de Mar del Plata hoy es, sobre todo, gente de puerta y de producción. Te lo contamos así porque te sirve:
+O sea que hoy el pool de Mar del Plata es sobre todo gente de puerta y de producción.
 
-Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Con 9 fichas, cuando haya un evento en tu ciudad, tenés muy poca gente con quien compartir las ofertas. Y si lo tuyo es la barra, el salón, la técnica o la atención al público, hoy en Mar del Plata hay muy pocas fichas para esos roles.
+Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Con 9 fichas, cuando aparezca una búsqueda en la ciudad vas a competir con muy pocos postulantes. Y si lo tuyo es la barra, el salón, la técnica o la atención al público, hoy en Mar del Plata hay muy pocas fichas para esos roles.
 
-Estamos armando el pool de Mar del Plata, y conviene estar desde el principio. Podés sumarte en [/sumate](/sumate).
+Estamos armando el pool de Mar del Plata y conviene anotarse desde el principio en [/sumate](/sumate).
 
 ## La temporada y el resto del año
 
-Mar del Plata es una ciudad donde el verano cambia todo: llega mucha gente, y con ella recitales, fiestas, paradores y activaciones de marca. Pero no es solo verano: también es una ciudad de congresos y eventos durante el año. Para tu perfil, eso significa:
+En verano llega mucha gente a Mar del Plata y con ella vienen recitales, fiestas, paradores y activaciones de marca, pero durante el resto del año la ciudad también tiene congresos y eventos. Para tu perfil eso quiere decir lo siguiente:
 
 - **Si vivís en Mar del Plata todo el año**, cargá tu disponibilidad real para todos los meses, no solo enero y febrero.
 - **Si venís solo para la temporada**, cargá tu ciudad real, marcá Mar del Plata entre las zonas donde querés trabajar y aclará desde y hasta cuándo vas a estar.
 - **Si tenés movilidad propia**, decilo. Hay eventos que quedan lejos del centro y terminan de madrugada.
 
-Cómo preparar la temporada (papeles, dónde dormir, qué preguntar antes de aceptar) está en la nota de [trabajar en eventos en verano en la costa](/blog/trabajar-en-eventos-en-verano-en-la-costa). No la repetimos acá.
-
+Cómo preparar la temporada (papeles, dónde dormir, qué preguntar antes de aceptar) está en la nota de [trabajar en eventos en verano en la costa](/blog/trabajar-en-eventos-en-verano-en-la-costa). 
 ## Qué puestos podés marcar
 
 Los oficios de LABURO están agrupados en familias, y son los mismos en todo el país:
@@ -87,11 +88,11 @@ Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
-Que te llegue una oferta depende de lo que tu perfil tenga adentro:
+Que te elijan depende bastante de lo que tengas cargado en el perfil:
 
-- **Puestos marcados.** Si no marcaste "operador de escáner", cuando un evento pida ese rol no te llega.
+- **Puestos marcados.** Si no marcaste "operador de escáner", tu perfil no aparece cuando alguien busca ese puesto.
 - **Ciudad y zonas bien cargadas.** Sobre todo si venís de otra ciudad para la temporada.
-- **Fechas claras.** "Del 20 de diciembre al 28 de febrero" vale más que "todo el verano".
+- **Fechas claras.** Poné las fechas exactas, por ejemplo "del 20 de diciembre al 28 de febrero", en lugar de "todo el verano".
 - **Experiencia concreta.** Escribí algo como "Acreditación en congresos de 500 personas, con escáner y pulseras" en lugar de "tengo experiencia en eventos".
 - **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
 
@@ -99,7 +100,7 @@ La guía completa está en [qué poner en tu perfil para trabajar en eventos](/b
 
 ## Si estás en otra parte de la provincia o del país
 
-El funcionamiento es el mismo en todo el país. Si vivís en el AMBA, mirá la guía de [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires); si estás en el sur de la provincia, la de [trabajo en eventos en Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
+Si vivís en el AMBA, mirá la guía de [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires); si estás en el sur de la provincia, la de [trabajo en eventos en Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
 
 ## Otras ciudades con pool de LABURO
 

@@ -12,9 +12,9 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Cómo consigo trabajo en eventos en Formosa?"
-    a: "Cargando un perfil en el pool con el que se arma el staff de los eventos: tus oficios, tu zona, tu disponibilidad y tu experiencia. En LABURO lo hacés una vez desde /sumate y es gratis. Cuando alguien carga un evento en Formosa que necesita tu rol, te llega una oferta con el pago, la fecha y los horarios, y la aceptás desde el celular."
+    a: "Cargando un perfil con tus oficios, tu zona, tu disponibilidad y tu experiencia. En LABURO lo hacés una vez desde /sumate y es gratis. Cuando una productora publica una búsqueda en Formosa para tu puesto, te postulás desde la bolsa de trabajo, y si te elige te llega la oferta con el pago, la fecha y los horarios, que aceptás desde el celular."
   - q: "¿LABURO me garantiza trabajo en eventos en Formosa?"
-    a: "No. LABURO no garantiza trabajo ni una cantidad de eventos por mes. Las ofertas llegan cuando alguien carga un evento en tu zona que necesita lo que vos hacés. Lo que sí hace es que, cuando ese evento existe, te llegue la oferta con todo por escrito."
+    a: "No. LABURO no garantiza trabajo ni una cantidad de eventos por mes. Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita lo que vos hacés. Si te postulás y te elige, la oferta te llega con todo por escrito."
   - q: "¿Hay gente de Formosa en LABURO?"
     a: "Sí, todavía poca. Hoy hay más de 20 fichas de personas que viven en la provincia, casi todas en la ciudad de Formosa. Los oficios que más se repiten son control de accesos, producción, catering y técnica. Que el pool sea chico también quiere decir que, si sabés hacer algo, hay menos perfiles compitiendo con el tuyo."
   - q: "¿Necesito experiencia para trabajar en eventos en Formosa?"
@@ -23,24 +23,24 @@ faqs:
     a: "Nada. Cargar tu perfil y recibir ofertas es gratis. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
 ---
 
-En Formosa hay eventos: fiestas, casamientos, recitales, congresos, eventos de empresa, activaciones de marca, ferias. Cada uno necesita gente que trabaje unas horas o unos días. Esta página es para vos si vivís en la provincia y querés ser parte de esa gente: qué puestos hay, qué esperar y cómo hacer para que te encuentren.
+Para trabajar en eventos en Formosa podés cargar tu perfil gratis en [LABURO](/sumate) y postularte a las búsquedas de la provincia que aparecen en la [bolsa de trabajo](/empleos). Lo que más se pide es gente para la puerta, la barra, la atención al público y el montaje de fiestas, casamientos, recitales, congresos, eventos de empresa y ferias, y el trabajo es por evento, de unas horas o de unos días.
 
-Si tenés poco tiempo, lo importante: [cargá tu perfil gratis en LABURO](/sumate) y cuando alguien arme un evento en tu zona que necesite lo que hacés, te llega la oferta al celular.
+Más abajo está qué puestos se piden, cuánta gente hay anotada hoy en la provincia, cómo es el trabajo y qué hace que te elijan.
 
-## Primero, lo que no te vamos a prometer
+## Qué podés esperar
 
-LABURO **no garantiza trabajo**. No te podemos decir cuántos eventos vas a hacer por mes ni cuánto vas a ganar. Las ofertas llegan cuando alguien carga un evento en Formosa que necesita tu rol, en tus horarios. Hay semanas con varias y semanas sin ninguna.
+LABURO **no garantiza trabajo**. No te podemos decir cuántos eventos vas a hacer por mes ni cuánto vas a ganar. Las búsquedas aparecen cuando una productora arma un evento en Formosa y necesita tu puesto en tus horarios. Puede haber varias en una semana y ninguna en la siguiente.
 
-Lo que sí es real:
+LABURO te ordena el resto del camino:
 
-- **Cargás tu perfil una vez** y cuando un evento pide tu rol en tu zona, te llega la oferta.
-- **Las ofertas llegan con el pago, la fecha y los horarios escritos.** No hay que preguntar "¿y cuánto pagan?" por WhatsApp.
+- **Cargás tu perfil una vez** y después te postulás a las búsquedas de tu puesto en tu zona.
+- **Si te eligen, la oferta llega con el pago, la fecha y los horarios escritos**, así que no tenés que preguntar cuánto pagan por WhatsApp.
 - **Aceptás o rechazás desde el celular**, con un click.
-- **Es gratis.** No pagás por estar ni por recibir ofertas.
+- **Es gratis** estar en el pool y recibir ofertas.
 
 ## Quién hay hoy en Formosa
 
-En LABURO hay **más de 20 fichas de personas que viven en la provincia de Formosa**, casi todas en la **ciudad de Formosa**, y más de 15 marcaron que tienen movilidad propia. Es un pool chico, y eso tiene dos caras. La mala: todavía hay pocas productoras buscando en la provincia. La buena: cuando una productora de otra provincia arma un evento en Formosa, busca primero a quien ya vive ahí, porque le ahorra pasajes, hotel y traslados, y hay pocos perfiles para elegir.
+En LABURO hay **más de 20 fichas de personas que viven en la provincia de Formosa**, casi todas en la **ciudad de Formosa**, y más de 15 marcaron que tienen movilidad propia. Es un pool chico. Todavía hay pocas productoras publicando búsquedas en la provincia, pero cuando una productora de otra provincia arma un evento en Formosa, busca primero a quien ya vive ahí, porque le ahorra pasajes, hotel y traslados, y hay pocos perfiles para elegir.
 
 Los oficios que más marcó la gente de la provincia:
 
@@ -56,11 +56,11 @@ Los oficios que más marcó la gente de la provincia:
 
 Una misma persona puede marcar más de un oficio, por eso los números no suman el total. Son de octubre de 2026 y cambian a medida que se suma gente.
 
-Leela al revés de como la lee una productora: donde hay más gente marcada (puerta, producción) tu experiencia tiene que estar bien contada para destacarte. Donde casi no hay nadie (mozos, logística, foto y video) cualquier perfil serio se nota, así que si sabés hacerlo, marcalo.
+Si hacés lo que más se repite (puerta, producción), contá tu experiencia con detalle para que se distinga de las demás. Si sabés hacer lo que casi nadie marcó (mozos, logística, foto y video), marcalo, porque cualquier perfil bien cargado se va a notar.
 
 ## Qué puestos se piden
 
-Los puestos que aparecen en casi cualquier evento son los mismos en Formosa que en Buenos Aires: todo evento con público tiene una puerta, algo para tomar, algo que armar y algo que limpiar.
+Los puestos que aparecen en casi cualquier evento son los mismos en Formosa que en Buenos Aires, porque casi todo evento con público necesita gente en la puerta, en la barra, en el armado y en la limpieza.
 
 - **Accesos y acreditación:** control de entradas, acreditación en congresos, guardarropa. Mirá [trabajar en control de accesos y acreditación](/para/trabajar-en-control-de-accesos-y-acreditacion).
 - **Bar y gastronomía:** barra, ayudante de barra, mozo, runner, bachero. Mirá [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos).
@@ -69,20 +69,20 @@ Los puestos que aparecen en casi cualquier evento son los mismos en Formosa que 
 
 Si no sabés por cuál arrancar, en [qué oficios de eventos tienen más salida](/blog/oficios-de-eventos-con-mas-salida) está cuáles se piden más y qué hace que un puesto valga más.
 
-## Cómo es el trabajo, sin adornos
+## Cómo es el trabajo
 
-El trabajo en eventos es **eventual**: se contrata por evento, con fecha, horario de convocatoria y tarea definidos. No es un empleo fijo.
+El trabajo en eventos es **eventual**: se contrata por evento, con fecha, horario de convocatoria y tarea definidos.
 
 - **Los horarios son los del evento**: muchos de noche, fines de semana y feriados.
 - **Los turnos pueden ser largos**, y en casi todos los puestos se está de pie.
 - **El montaje y el desmontaje también son trabajo**, antes de que llegue el público y después de que se va.
-- **La puntualidad pesa mucho.** Si la puerta abre a las 21, a las 21 tiene que haber alguien.
+- **La puntualidad pesa mucho**, porque si la puerta abre a las 21 la gente tiene que estar en su puesto antes de esa hora.
 
 Si terminás tarde, pensá de antemano cómo volvés: [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada). Y si nunca trabajaste en uno, leé [trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia).
 
-## Cómo te encuentran en LABURO
+## Cómo funciona LABURO
 
-LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos de Buenos Aires, para armar eventos con staff, proveedores y salones. Del otro lado hay productoras, agencias y organizadores que cargan sus eventos, y el staff de cada uno se arma por **rol, zona y experiencia**.
+LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos de Buenos Aires, para armar eventos con staff, proveedores y salones. Del otro lado hay productoras, agencias y organizadores que publican búsquedas por puesto y eligen entre quienes se postulan.
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): los puestos que sabés hacer, tu ciudad, tu disponibilidad y tu experiencia. Podés subir tu CV para completar más rápido.
 2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
@@ -91,19 +91,19 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora 
 
 ## Qué hace que te elijan
 
-Quien contrata mira una lista de perfiles y decide rápido. Lo que pesa:
+Quien publica la búsqueda mira los perfiles de quienes se postularon y suele decidir rápido. Lo que más pesa es esto:
 
-- **Que hayas marcado el puesto.** Si no marcaste "control de accesos", para esa búsqueda no aparecés. Marcá lo que sabés hacer de verdad, no todo.
+- **Que hayas marcado el puesto.** Si no marcaste "control de accesos", tu perfil no aparece en esa búsqueda. Conviene marcar solo los puestos que ya hiciste o que sabés hacer.
 - **Que tu ciudad esté bien cargada.** Muchas búsquedas se hacen por cercanía al lugar del evento.
 - **Que la experiencia sea concreta.** Escribí algo como "Dos años de caja en un comercio y tres fiestas como ayudante de barra" en lugar de "tengo experiencia".
-- **Que marques tu disponibilidad.** Fin de semana y movilidad propia son filtros que usan las productoras.
-- **Que contestes.** Rechazar una oferta no te juega en contra. Dejar que venza sin responder, sí.
+- **Que marques tu disponibilidad.** Las productoras miran si podés los fines de semana y si tenés movilidad propia.
+- **Que contestes.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
 
 La guía completa está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y lo que hace que te vuelvan a llamar, en [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos).
 
 ## Papeles que conviene tener en orden
 
-- **Monotributo.** Algunas productoras te van a pedir factura y otras no. Preguntalo antes de aceptar, no después del evento. Está explicado en [monotributo para trabajar en eventos](/blog/monotributo-para-trabajar-en-eventos).
+- **Monotributo.** Algunas productoras te van a pedir factura y otras no. Conviene preguntarlo antes de aceptar la oferta. Está explicado en [monotributo para trabajar en eventos](/blog/monotributo-para-trabajar-en-eventos).
 - **Carnet de manipulador de alimentos.** Si vas a estar en contacto con comida o bebida, conviene tenerlo. Cómo se saca, en [carnet de manipulador de alimentos para eventos](/blog/carnet-de-manipulador-de-alimentos-para-eventos).
 
 ## ¿Contratás staff en Formosa?
@@ -127,4 +127,4 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 
 ## Cargá tu perfil
 
-Es gratis y toma unos minutos: elegís tus puestos, tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool de Formosa. No te garantizamos eventos, pero cuando alguien arme uno en tu zona que necesite lo que hacés, la oferta te llega con el pago y los horarios escritos: [sumate a LABURO](/sumate).
+Es gratis y toma unos minutos: elegís tus puestos, tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool de Formosa. No podemos garantizarte una cantidad de eventos. Cuando se publique una búsqueda en tu zona para lo que hacés, te postulás, y si te eligen la oferta te llega con el pago y los horarios escritos. El perfil se carga en [sumate](/sumate).

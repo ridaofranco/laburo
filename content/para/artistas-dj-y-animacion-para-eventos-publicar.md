@@ -83,7 +83,7 @@ Hay dos caminos:
 
 Para contestar bien cualquiera de los dos, tenés una guía en [cómo responder un pedido de presupuesto de evento](/blog/como-responder-un-pedido-de-presupuesto-de-evento).
 
-Lo que no te vamos a prometer: una cantidad de fechas. Depende de que haya eventos en tu zona que busquen lo que hacés. Lo que sí controlás es tener la ficha completa y contestar rápido.
+No podemos prometerte una cantidad de fechas, porque depende de que haya eventos en tu zona que busquen lo que hacés. Lo que sí controlás es tener la ficha completa y contestar rápido.
 
 ## Si trabajás de staff en eventos
 

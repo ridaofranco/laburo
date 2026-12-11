@@ -20,10 +20,12 @@ faqs:
   - q: "¿Cómo me llega una oferta?"
     a: "Cuando una productora publica una búsqueda de tu rol en tu zona, te postulás desde la bolsa de trabajo. Si te elige, te llega un link con el pago, la fecha y los horarios escritos, y la oferta la aceptás o la rechazás desde el celular, sin crear una contraseña. Lo que aceptaste queda registrado."
   - q: "¿Sirve tener movilidad propia?"
-    a: "Sí, sobre todo en una zona donde hay eventos en distintas localidades. Si tenés auto o moto, marcalo en tu perfil. Hoy 10 de las 25 fichas de Bahía Blanca lo tienen cargado, y es un dato que pesa cuando el evento queda lejos del centro o termina tarde."
+    a: "Sí, sobre todo en una zona donde hay eventos en distintas localidades. Si tenés auto o moto, marcalo en tu perfil. Hoy 10 de las 25 fichas de Bahía Blanca lo tienen cargado, y quien publica una búsqueda lo mira cuando el evento queda lejos del centro o termina tarde."
 ---
 
-Si vivís en Bahía Blanca, en Punta Alta, en Ingeniero White o en cualquier ciudad del sudoeste bonaerense y querés trabajar en eventos (fiestas, congresos, casamientos, recitales, ferias, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona y cuánta gente hay hoy en la zona.
+Si vivís en Bahía Blanca, en Punta Alta, en Ingeniero White o en cualquier ciudad del sudoeste bonaerense y buscás trabajo en eventos, podés cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona que aparecen en la [bolsa de trabajo](/empleos), sean fiestas, congresos, casamientos, recitales, ferias o eventos de empresa. En la zona LABURO recién arranca y hoy hay pocas búsquedas, así que conviene tener el perfil listo para cuando aparezcan y revisar también los portales de empleo de siempre.
+
+Abajo está cómo funciona y cuánta gente hay hoy anotada en la zona.
 
 ## Dónde estamos en Bahía Blanca, con números reales
 
@@ -38,19 +40,19 @@ Los oficios que más aparecen en esas fichas son:
 - **Ayudante de cocina** (2)
 - **Técnica** (2)
 
-Son números chicos y te los mostramos igual, porque te sirven para decidir:
+Son números chicos, pero te sirven para saber con quién vas a competir.
 
 Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en tu ciudad vas a competir con pocos postulantes. Y si tu oficio no está en la lista de arriba (bartender, mozo, montaje, fotografía, limpieza), hoy hay muy pocas fichas en la zona para ese rol.
 
-Estamos armando el pool de Bahía Blanca y el sudoeste bonaerense, y conviene estar desde el principio. Podés sumarte en [/sumate](/sumate).
+Estamos armando el pool de Bahía Blanca y el sudoeste bonaerense y conviene anotarse desde el principio en [/sumate](/sumate).
 
 ## Bahía Blanca, Punta Alta, Ingeniero White y la región
 
-El staff de cada evento se arma por **rol, zona y experiencia**. La zona es tu ciudad, no la provincia entera, y en Buenos Aires eso pesa más que en ningún lado: no es lo mismo vivir en el AMBA que en el sudoeste. Entonces:
+En LABURO cada búsqueda se publica para un puesto y una ciudad, y quien la publica elige mirando la experiencia de cada perfil. Por eso importa que cargues tu ciudad y no solo la provincia, sobre todo en Buenos Aires, donde una búsqueda del AMBA no te sirve si vivís en el sudoeste. Por ejemplo:
 
 - Si vivís en **Bahía Blanca, Punta Alta o Ingeniero White**, cargá tu localidad tal cual. Un evento cerca de tu casa se arma mejor con gente que vive ahí.
-- Si vivís en **otra ciudad del sudoeste bonaerense**, también cuenta. Marcá hasta dónde te podés mover.
-- Si **tenés movilidad propia**, decilo. En una zona con distancias largas y eventos que terminan de madrugada, es un dato que pesa. Para la vuelta, leé [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
+- Si vivís en **otra ciudad del sudoeste bonaerense**, cargala igual y aclará hasta dónde te podés mover.
+- Si **tenés movilidad propia**, decilo. En una zona con distancias largas y eventos que terminan de madrugada, quien publica la búsqueda lo tiene en cuenta. Para la vuelta, leé [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
 
 ## Qué puestos podés marcar
 
@@ -88,10 +90,10 @@ Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
-Que te llegue una oferta depende de lo que tu perfil tenga adentro:
+Que te elijan depende bastante de lo que tengas cargado en el perfil:
 
-- **Puestos marcados.** Si no marcaste "control de accesos", cuando un evento pida ese rol no te llega.
-- **Ciudad bien cargada, y movilidad si la tenés.** Bahía Blanca, Punta Alta o Ingeniero White no son lo mismo cuando el evento termina a la noche.
+- **Puestos marcados.** Si no marcaste "control de accesos", tu perfil no aparece cuando alguien busca ese puesto.
+- **Ciudad bien cargada, y movilidad si la tenés.** Cuando el evento termina a la noche, quien publica la búsqueda mira si vivís en Bahía Blanca, en Punta Alta o en Ingeniero White y si tenés cómo volver.
 - **Experiencia concreta.** Escribí algo como "Tres temporadas de ayudante de cocina en un servicio de catering para casamientos" en lugar de "tengo experiencia en gastronomía".
 - **Disponibilidad real.** Aclará si podés fines de semana y también los días en que no podés.
 - **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
@@ -100,7 +102,7 @@ La guía completa está en [qué poner en tu perfil para trabajar en eventos](/b
 
 ## Si estás en otra parte de la provincia o del país
 
-El funcionamiento es el mismo en todo el país. Si vivís en el AMBA, mirá la guía de [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires). Si en verano pensás moverte a la costa, está la de [trabajo en eventos en Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata) y la nota de [trabajar en eventos en verano en la costa](/blog/trabajar-en-eventos-en-verano-en-la-costa). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
+Si vivís en el AMBA, mirá la guía de [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires). Si en verano pensás moverte a la costa, está la de [trabajo en eventos en Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata) y la nota de [trabajar en eventos en verano en la costa](/blog/trabajar-en-eventos-en-verano-en-la-costa). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
 
 ## Otras ciudades con pool de LABURO
 

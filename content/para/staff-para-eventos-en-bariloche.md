@@ -21,9 +21,9 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis. El pago al staff lo definís vos en cada oferta."
 ---
 
-Bariloche recibe eventos todo el año: congresos, viajes de incentivo, casamientos, lanzamientos y eventos de marca, muchos de ellos producidos por equipos que viven a 1.600 kilómetros. El problema se repite: llevar a todo el staff desde Buenos Aires es caro, y encontrar gente con experiencia en la ciudad sin conocer a nadie es lento.
+Para conseguir staff para eventos en Bariloche podés publicar gratis en LABURO una búsqueda por puesto y elegir entre la gente de la ciudad que se postula. Hoy hay más de 90 personas de Bariloche anotadas, sobre todo de gastronomía, accesos y producción.
 
-Esta página es para quien contrata staff en Bariloche: qué gente hay en LABURO en la ciudad, cómo dimensionar el equipo y cómo confirmarlo cuando producís a distancia.
+La ciudad recibe congresos, viajes de incentivo, casamientos, lanzamientos y eventos de marca todo el año, y muchos los producen equipos que viven a 1.600 kilómetros, para quienes llevar todo el staff desde Buenos Aires sale caro. Lo que sigue cuenta qué gente hay en LABURO en Bariloche, cómo dimensionar el equipo y cómo confirmarlo cuando producís a distancia.
 
 ## Quién hay en Bariloche
 

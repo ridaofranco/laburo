@@ -22,9 +22,9 @@ faqs:
     a: "Confirmando solo con aceptación escrita de rol, horario y pago, dejando margen en la barra y en el salón en el pico, y teniendo a mano a la gente que ya trabajó con vos. En LABURO el tablero muestra cuántos lugares están cubiertos y cuántos faltan, y quien está confirmado recibe un recordatorio antes del turno."
 ---
 
-La gastronomía es donde un evento se siente lento. Una barra con cola de veinte minutos o un salón donde las bandejas no llegan al fondo se notan mucho más que cualquier error de producción, y casi siempre se explican por lo mismo: se pidió poca gente, o la gente correcta en el rol equivocado.
+Para conseguir mozos y bartenders para un evento podés publicar gratis en LABURO una búsqueda por puesto, con la cantidad, el horario y el pago, y elegir entre la gente del pool que se postula. La cantidad depende de cómo se sirve (emplatado, cóctel o barra libre) y de cuántos puntos de servicio hay al mismo tiempo.
 
-Esta página es para quien arma la parte de gastronomía de un evento (productoras, salones, caterings que necesitan reforzar, organizadores de fiestas y eventos de empresa): cuántos mozos y bartenders pedir, qué mirar en cada perfil, cómo armar los turnos y cómo se hace en LABURO.
+Cuando la barra tiene veinte minutos de cola o las bandejas no llegan al fondo del salón, casi siempre es porque se pidió poca gente o porque alguien quedó en un puesto que no conocía. Lo que sigue sirve para productoras, salones, caterings que necesitan reforzar y organizadores de fiestas y eventos de empresa, y cuenta cuántos mozos y bartenders pedir, qué mirar en cada perfil y cómo armar los turnos.
 
 ## Los roles de bar y gastronomía
 

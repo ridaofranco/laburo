@@ -78,7 +78,7 @@ Para el detalle general de una buena ficha, mirá [la ficha de proveedor que hac
 
 Para que tu respuesta se pueda comparar, tenés una guía en [cómo responder un pedido de presupuesto de evento](/blog/como-responder-un-pedido-de-presupuesto-de-evento).
 
-Lo que no te vamos a prometer: una cantidad de pedidos. Depende de los eventos que haya en tu zona. Lo que sí controlás es tener la ficha completa y contestar rápido, con plazo claro.
+No podemos prometerte una cantidad de pedidos, porque depende de los eventos que haya en tu zona. Lo que sí controlás es tener la ficha completa y contestar rápido, con plazo claro.
 
 ## Dónde más se usa lo que hacés
 

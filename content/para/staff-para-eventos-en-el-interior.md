@@ -23,9 +23,9 @@ faqs:
     a: "Creás la cuenta gratis como productora o empresa, cargás el evento con la ciudad y publicás una búsqueda por cada rol que te falta. Se postula gente del pool que vive en esa zona y elegís vos. Cada persona que elegís recibe la oferta con el pago, la fecha y los horarios, y la acepta desde el teléfono."
 ---
 
-Producir un evento fuera de Buenos Aires tiene un problema que en la capital casi no existe: armar el equipo sin conocer a nadie en la ciudad. Lo habitual es preguntar en un grupo de WhatsApp, esperar que alguien conozca a alguien, o llevar a toda la gente desde Buenos Aires, con pasajes, hotel y viáticos.
+Para conseguir staff para un evento en el interior podés publicar gratis en LABURO una búsqueda por puesto en la ciudad del evento y elegir entre la gente que vive ahí y se postula. Donde más gente hay fuera del AMBA es en Posadas y en Bariloche, y abajo están los números de cada ciudad.
 
-Esta página es para productoras, agencias y marcas que hacen eventos en el interior: en qué ciudades LABURO tiene gente que vive ahí, con los números reales, y cómo pedir el equipo.
+La otra opción habitual es preguntar en un grupo de WhatsApp o llevar a toda la gente desde Buenos Aires, con pasajes, hotel y viáticos. Lo que sigue sirve para productoras, agencias y marcas que hacen eventos fuera de Buenos Aires y cuenta en qué ciudades hay gente anotada y cómo se publica la búsqueda.
 
 ## Dónde hay gente, con números reales
 

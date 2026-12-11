@@ -23,9 +23,9 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis. El pago a cada persona lo definís vos en la oferta, junto con la fecha y el horario, y la persona lo ve antes de aceptar."
 ---
 
-Un festival o un recital se juega en pocos minutos: la apertura de puertas. Si el ingreso se traba, la fila llega a la calle, el público se pierde el primer show y el resto de la noche arranca con fastidio. Después vienen las barras en el pico, los cambios de escenario y el desarme cuando el público ya se fue y el equipo lleva muchas horas parado.
+Un festival o un recital necesita staff de accesos y acreditación, barras, runners, técnica y montaje, con relevos cuando la jornada es larga o dura varios días. En LABURO publicás gratis una búsqueda por cada puesto y elegís entre la gente del pool que se postula.
 
-Esta página es para productoras de festivales, recitales y shows en vivo: qué roles pedir, cómo dimensionarlos, cómo organizar turnos largos y varios días, y cómo confirmar a la gente sin perseguir a nadie.
+El momento más delicado suele ser la apertura de puertas, porque si el ingreso se traba la fila llega a la calle y el público se pierde el primer show. Después vienen las barras en el pico, los cambios de escenario y el desarme, cuando el equipo ya lleva muchas horas trabajando. Lo que sigue sirve para productoras de festivales, recitales y shows en vivo y cuenta qué roles pedir, cómo dimensionarlos, cómo organizar turnos largos y cómo confirmar a la gente.
 
 ## Los bloques de staff de un festival
 

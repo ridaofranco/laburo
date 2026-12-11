@@ -89,7 +89,7 @@ Lo que no conviene: describir todo en una sola línea genérica, cargar provinci
 
 Quien te consulta puede estar pidiendo precio a varios proveedores del mismo rubro para comparar. Por eso conviene responder con un presupuesto claro: qué incluye, qué no incluye, cómo se paga y hasta cuándo vale.
 
-Lo que no te vamos a prometer: una cantidad de consultas. Depende de que haya eventos que necesiten tu rubro en tu zona. Lo que sí podés controlar es que tu ficha esté completa y que cuando te consulten, contestes rápido y claro.
+No podemos prometerte una cantidad de consultas, porque depende de que haya eventos que necesiten tu rubro en tu zona. Lo que sí podés controlar es que tu ficha esté completa y que cuando te consulten, contestes rápido y claro.
 
 ## Papeles que conviene tener en orden
 

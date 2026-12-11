@@ -23,9 +23,9 @@ faqs:
     a: "Sí. Al 30 de octubre de 2026, de las más de 1.200 fichas del pool, más de 850 marcaron disponibilidad para el fin de semana. Ese dato aparece en cada perfil, junto con el oficio y la zona, así que lo ves cuando elegís entre quienes se postulan."
 ---
 
-Un boliche o una fiesta nocturna necesita barra y caja, puerta, guardarropa, runners y limpieza, con refuerzos para las fechas fuertes. El evento dura seis horas o más, el pico no es a la entrada sino a las dos de la mañana en la barra, y el cierre es cuando más gente quiere irse al mismo tiempo. Un boliche que funciona de jueves a sábado no necesita el mismo equipo un jueves tranquilo que un sábado de fin de semana largo.
+Un boliche o una fiesta nocturna necesita gente en la barra y la caja, en la puerta, en el guardarropa, runners y limpieza, más refuerzos para las fechas fuertes. En LABURO publicás gratis una búsqueda por cada puesto y elegís entre la gente del pool que se postula.
 
-Esta página es para quien maneja un boliche, un bar con pista, un espacio que hace fiestas temáticas o una productora de fiestas nocturnas: qué puestos cubrir, cómo pensar la cantidad, qué separar de la seguridad regulada y cómo armar un equipo fijo con refuerzos para las fechas fuertes.
+La noche dura seis horas o más, la barra se carga alrededor de las dos de la mañana y al cierre mucha gente quiere irse al mismo tiempo, así que un jueves tranquilo no lleva el mismo equipo que un sábado de fin de semana largo. Lo que sigue sirve para quien maneja un boliche, un bar con pista o un espacio de fiestas temáticas, y para las productoras de fiestas nocturnas: qué puestos cubrir, cómo pensar la cantidad, qué separar de la seguridad regulada y cómo armar un equipo fijo con refuerzos.
 
 ## Los puestos de una noche
 

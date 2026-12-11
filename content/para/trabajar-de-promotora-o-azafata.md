@@ -83,7 +83,7 @@ Tenés más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/
 3. **La aceptás con un click desde el teléfono**, sin crear contraseña para responder.
 4. **Queda registrado** qué aceptaste y en qué condiciones.
 
-Cargar tu perfil es gratis. Lo que no te vamos a prometer es una cantidad de eventos: depende de que haya acciones que necesiten tu rol, en tu zona y en tus horarios.
+Cargar tu perfil es gratis. No podemos prometerte una cantidad de eventos, porque depende de que haya acciones que necesiten tu rol, en tu zona y en tus horarios.
 
 ## Tres cosas que hacen que te vuelvan a llamar
 

@@ -63,7 +63,7 @@ El funcionamiento es el mismo en todo el país. Cada ciudad tiene su página, co
 
 **Con la bolsa de trabajo.** En [la bolsa de trabajo](/empleos) están las búsquedas abiertas que publican productoras y empresas, cada una con el puesto, la fecha, el lugar, el pago y las condiciones. Para postularte necesitás tu perfil. La empresa ve tu perfil y te contesta por LABURO.
 
-Lo que no te vamos a prometer: estar en el pool no garantiza que te convoquen ni una cantidad de eventos por mes. Depende de que haya eventos que pidan tu puesto, en tu zona y en tus horarios.
+Estar en el pool no garantiza que te convoquen ni una cantidad de eventos por mes. Depende de que haya eventos que pidan tu puesto, en tu zona y en tus horarios.
 
 ## Cómo es el trabajo
 

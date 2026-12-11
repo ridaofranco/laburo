@@ -14,7 +14,7 @@ faqs:
   - q: "¿Hay trabajo en eventos en Resistencia y Corrientes a través de LABURO?"
     a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool se está armando: hoy hay 14 fichas en Resistencia, 15 en todo Chaco y 12 en la provincia de Corrientes. No te prometemos una cantidad de eventos; lo que sí te podemos decir es que, con un pool chico, cuando haya un evento en tu ciudad tenés menos gente con quien compartir las ofertas."
   - q: "Vivo en Corrientes y el evento es en Resistencia (o al revés), ¿me puede llegar la oferta?"
-    a: "Puede pasar. Las dos capitales están unidas por el puente General Belgrano, y si en tu perfil marcás que podés viajar o que tenés movilidad propia, eso se tiene en cuenta cuando se arma el staff de un evento del otro lado del río."
+    a: "Puede pasar. Las dos capitales están unidas por el puente General Belgrano, y si en tu perfil marcás que podés viajar o que tenés movilidad propia, quien publica una búsqueda del otro lado del río lo ve en tu perfil."
   - q: "¿Cuánto cuesta estar en LABURO?"
     a: "Nada. Cargar tu perfil es gratis y no pagás por recibir ofertas. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
   - q: "¿Cómo me llega una oferta?"
@@ -34,7 +34,7 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora 
 - **Resistencia:** 14 fichas (15 en toda la provincia de Chaco).
 - **Provincia de Corrientes:** 12 fichas.
 
-Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en tu ciudad vas a competir con pocos postulantes. En una ciudad con cientos de perfiles cargados, las compartís con muchos más.
+Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en tu ciudad vas a competir con pocos postulantes.
 
 Estamos armando el pool de Resistencia y Corrientes, y si te sumás ahora llegás temprano. Podés hacerlo en [/sumate](/sumate).
 
@@ -42,21 +42,21 @@ Estamos armando el pool de Resistencia y Corrientes, y si te sumás ahora llegá
 
 Entre las 14 fichas de Resistencia hay dos cosas que se notan enseguida:
 
-- **Casi todos se mueven solos.** 13 de las 14 personas tienen movilidad propia. Es un dato fuerte para eventos que terminan de madrugada o que se hacen fuera del centro.
+- **Casi todos tienen movilidad propia.** Son 13 de las 14 personas, algo que sirve mucho en eventos que terminan de madrugada o que se hacen fuera del centro.
 - **El oficio más marcado es control de accesos** (6 personas), y después recepcionista (2). El resto de los puestos aparece de a uno o directamente no aparece.
 
-Leído al revés: si hacés barra, gastronomía, técnica, montaje o audiovisual, hoy casi no hay perfiles de eso en Resistencia. Cuando un evento de la zona pida esos roles, el pool local es muy chico, y tu ficha pesa más. Si hacés accesos, contá en detalle tu experiencia (qué eventos, cuánta gente, si manejaste escáner o lista) para que tu perfil diga algo más que el puesto.
+Al mismo tiempo, si hacés barra, gastronomía, técnica, montaje o audiovisual, hoy casi no hay perfiles de eso en Resistencia. Cuando un evento de la zona pida esos roles, el pool local es muy chico, y tu ficha tiene más chances de que la elijan. Si hacés accesos, contá en detalle tu experiencia (qué eventos, cuánta gente, si manejaste escáner o lista) para que tu perfil diga algo más que el puesto.
 
-Es una foto de hoy, al 30 de octubre de 2026. Va a cambiar a medida que se sume gente.
+Son números del 30 de octubre de 2026 y van a cambiar a medida que se sume gente.
 
-## Dos capitales, un puente
+## Resistencia y Corrientes
 
 Resistencia y Corrientes están una frente a la otra, unidas por el **puente General Belgrano** sobre el río Paraná. Para quien trabaja en eventos eso cuenta: un evento en una de las dos ciudades puede completar su staff con gente de la otra.
 
 Por eso, en tu perfil:
 
-- **Cargá tu ciudad tal cual.** Resistencia, Barranqueras, Fontana, Puerto Vilelas, Corrientes capital o la localidad donde vivas. La zona es tu ciudad, no solo la provincia.
-- **Si podés cruzar, marcalo.** Si tenés movilidad propia o te queda cómodo viajar a la otra capital, ponelo en tu disponibilidad. Así entrás en la cuenta cuando un evento del otro lado del río pide tu rol.
+- **Cargá tu ciudad tal cual.** Resistencia, Barranqueras, Fontana, Puerto Vilelas, Corrientes capital o la localidad donde vivas.
+- **Si podés cruzar, marcalo.** Si tenés movilidad propia o te queda cómodo viajar a la otra capital, ponelo en tu disponibilidad. Así quien publica una búsqueda del otro lado del río sabe que podés llegar.
 - **Si vivís en el interior** de Chaco o de Corrientes, cargá tu localidad igual. Un evento cerca de tu casa se arma mejor con gente que vive ahí.
 
 ## Qué puestos podés marcar
@@ -93,10 +93,10 @@ Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
-Que te llegue una oferta depende de lo que tenga adentro tu perfil:
+Que te elijan depende bastante de lo que tengas cargado en el perfil:
 
-- **Puestos marcados.** Si no marcaste "bartender", cuando un evento pida bartenders no entrás en la cuenta.
-- **Ciudad bien cargada.** Es lo primero que define a qué eventos llegás.
+- **Puestos marcados.** Si no marcaste "bartender", tu perfil no aparece cuando alguien busca ese puesto.
+- **Ciudad bien cargada.** Es lo primero que mira quien publica la búsqueda.
 - **Experiencia concreta.** Escribí algo como "Dos temporadas de control de accesos en fiestas de 500 personas" en lugar de "tengo experiencia en atención al público".
 - **Disponibilidad real.** Aclará si podés fines de semana, de noche o cruzar el puente y también los días en que no podés.
 - **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
@@ -105,7 +105,7 @@ La guía completa está en [qué poner en tu perfil para trabajar en eventos](/b
 
 ## Si estás en otra provincia del NEA
 
-El funcionamiento es el mismo en todo el país. Si vivís más al norte, mirá la guía de [trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa), y si estás más al este, la de [trabajo en eventos en Posadas y Misiones](/para/trabajo-en-eventos-en-posadas-y-misiones). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
+Si vivís más al norte, mirá la guía de [trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa), y si estás más al este, la de [trabajo en eventos en Posadas y Misiones](/para/trabajo-en-eventos-en-posadas-y-misiones). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
 
 ## Otras ciudades con pool de LABURO
 

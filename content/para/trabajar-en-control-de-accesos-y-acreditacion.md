@@ -90,7 +90,7 @@ Si nunca trabajaste en eventos, contá lo que sí hiciste: caja en un comercio, 
 3. **La aceptás con un click desde el teléfono.** Queda registrado qué aceptaste y en qué condiciones.
 4. **El día del evento**, según cómo lo arme quien contrata, podés fichar entrada y salida desde el celular y tus horas quedan guardadas.
 
-Cargar tu perfil es gratis. Lo que no te vamos a prometer es una cantidad de fechas: depende de que haya eventos que necesiten tu rol, en tu zona y en tus horarios.
+Cargar tu perfil es gratis. No podemos prometerte una cantidad de fechas, porque depende de que haya eventos que necesiten tu rol, en tu zona y en tus horarios.
 
 ## Antes de aceptar, preguntá
 

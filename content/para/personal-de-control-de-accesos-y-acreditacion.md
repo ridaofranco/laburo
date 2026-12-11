@@ -24,9 +24,9 @@ faqs:
     a: "Creás tu cuenta gratis, cargás el evento con los puestos (control de accesos, acreditador, operador de escáner, pulseras y credenciales, guardarropa) y publicás una búsqueda por cada uno. Se postula gente de un pool de más de 1.200 fichas y elegís vos. Cada persona que elegís recibe la oferta con pago y horarios y la acepta con un click desde el teléfono."
 ---
 
-La puerta es el único lugar del evento que ve todo el mundo. Si la acreditación se traba, la fila llega a la calle, el cliente lo ve desde adentro y el evento arranca tarde. Y es, además, el momento que mejor se puede calcular.
+El personal de control de accesos y acreditación se calcula por la cantidad de gente que tiene que entrar, los minutos en que querés que entre y el ritmo de cada puesto, y se pide por rol: acreditadores, controladores de acceso, operadores de escáner y guardarropa. En LABURO publicás gratis una búsqueda por cada uno y elegís entre la gente del pool que se postula.
 
-Esta página es para quien tiene que armar la puerta de un evento (congreso, recital, feria, lanzamiento, evento corporativo): cuántos puestos poner, qué perfil pedir, qué no le corresponde al personal de accesos y cómo se resuelve en LABURO.
+La puerta es lo primero que ve el público y el cliente, y si la acreditación se traba el evento arranca tarde. Lo que sigue sirve para quien arma la puerta de un congreso, un recital, una feria, un lanzamiento o un evento corporativo, y cuenta cuántos puestos poner, qué perfil pedir y qué tareas no le corresponden al personal de accesos.
 
 ## Los roles de la puerta
 

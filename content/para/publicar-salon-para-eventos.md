@@ -90,7 +90,7 @@ Después, desde tu panel, **subís fotos**: hasta 8, de hasta 5 MB cada una.
 
 Muchas veces quien consulta está mirando varios salones a la vez. Una respuesta rápida con disponibilidad concreta, qué incluye el alquiler y cómo se reserva suele ser lo que define.
 
-Lo que no te vamos a prometer: una cantidad de consultas. Depende de que haya eventos que busquen un salón de tu tamaño en tu zona. Lo que sí podés controlar es que tu ficha esté completa y que respondas rápido.
+No podemos prometerte una cantidad de consultas, porque depende de que haya eventos que busquen un salón de tu tamaño en tu zona. Lo que sí podés controlar es que tu ficha esté completa y que respondas rápido.
 
 ## Antes de publicar, tené a mano
 

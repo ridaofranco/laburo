@@ -23,9 +23,9 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis. El pago al staff lo definís vos en cada oferta."
 ---
 
-Producir un evento en Formosa tiene un problema que en Buenos Aires casi no existe: encontrar gente con experiencia en eventos sin conocer a nadie en la ciudad. Si sos una productora de otra provincia, una marca que hace una activación en la capital formoseña o una organización local que arma su primer congreso, lo habitual es preguntar en un grupo de WhatsApp y esperar que alguien conozca a alguien.
+Para conseguir staff para eventos en Formosa podés publicar gratis en LABURO una búsqueda por puesto y elegir entre la gente de la provincia que se postula. Hoy hay más de 20 personas de Formosa anotadas, casi todas en la capital, sobre todo de control de accesos, producción y catering.
 
-Esta página es para quien contrata staff en Formosa: qué gente hay en LABURO en la provincia, para qué alcanza, cómo dimensionar el equipo y cómo confirmarlo.
+Si sos una productora de otra provincia, una marca que hace una activación en la capital formoseña o una organización local que arma su primer congreso, lo habitual es preguntar en un grupo de WhatsApp y esperar que alguien conozca a alguien. Lo que sigue cuenta qué gente hay en LABURO en la provincia, para qué alcanza, cómo dimensionar el equipo y cómo confirmarlo.
 
 ## Quién hay en Formosa
 

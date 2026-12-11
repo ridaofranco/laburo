@@ -23,9 +23,9 @@ faqs:
     a: "Sí, pero conviene buscar primero en la zona del evento y completar con gente de más lejos. Si convocás desde otra punta del AMBA, tené en cuenta el tiempo de viaje en la hora de citación y en la de salida, y dejalo claro en la oferta."
 ---
 
-Al armar el staff para eventos en Buenos Aires, gente hay: en LABURO son más de 470 fichas en la Ciudad y la Provincia. Lo que hay que resolver es que esa gente está repartida en un área enorme y el evento está en un punto. Un predio en las afueras, una citación a las 7 de la mañana o un cierre a las 4 cambian quién puede llegar y quién puede volver. Si eso no se piensa antes, aparece el día del evento como faltazo o como llegada tarde.
+Para conseguir staff para eventos en Buenos Aires podés publicar gratis en LABURO una búsqueda por cada puesto y elegir entre la gente del pool que se postula. En la Ciudad y la Provincia hay más de 470 personas anotadas, con mucha base en puerta, acreditación, recepción y producción.
 
-Esta página es para quien contrata staff o personal para eventos en la Ciudad de Buenos Aires y el conurbano (productoras, agencias, marcas, salones, organizadores): qué gente hay en LABURO en el AMBA, cómo pensar zonas y traslados, y cómo confirmar el equipo. Si buscás qué puestos lleva un evento en cualquier provincia, está la guía general de [staff para eventos](/para/personal-para-eventos).
+Lo que hay que resolver en el AMBA son las distancias, porque la gente vive repartida en un área enorme y el evento está en un punto. Un predio en las afueras, una citación a las 7 de la mañana o un cierre a las 4 cambian quién puede llegar y quién puede volver, y si no se piensa antes aparece como faltazo o como llegada tarde. Lo que sigue sirve para productoras, agencias, marcas, salones y organizadores, y cuenta qué gente hay en el AMBA, cómo pensar zonas y traslados y cómo confirmar el equipo. Si buscás qué puestos lleva un evento en cualquier provincia, está la guía general de [personal para eventos](/para/personal-para-eventos).
 
 ## Staff para eventos en Buenos Aires: quién hay
 

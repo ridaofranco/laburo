@@ -23,9 +23,9 @@ faqs:
     a: "Creás la cuenta gratis, cargás el evento y publicás una búsqueda por cada puesto y bloque horario. Se postula gente de un pool de más de 1.200 fichas y elegís vos. Cada persona que elegís recibe la oferta con el pago, la fecha y los horarios de su bloque, y la acepta con un click desde el teléfono. Solo las aceptadas cuentan como lugar cubierto."
 ---
 
-Una carrera de calle o un torneo no pasan en un solo lugar. Pasan en la carpa de kits el día anterior, en la largada a primera hora, en cada cruce del circuito y en la llegada cuando entra el grueso. Cada uno de esos lugares tiene su pico en un momento distinto, y si el staff se piensa como un solo bloque, siempre falta gente en algún punto.
+Una carrera de calle o un torneo necesita staff para la entrega de kits, la largada, los puestos de hidratación y los cruces del circuito, la llegada y la acreditación. En LABURO publicás gratis una búsqueda por cada uno de esos puestos y elegís entre la gente del pool que se postula.
 
-Esta página es para quien organiza carreras, maratones, torneos o cualquier evento deportivo con público y participantes: qué bloques armar, cómo dimensionar cada uno y cómo confirmar a la gente.
+Cada uno de esos lugares se carga en un momento distinto: la carpa de kits el día anterior, la largada a primera hora y la llegada cuando entra el grueso de los corredores, así que el equipo se arma por bloques. Lo que sigue sirve para quien organiza carreras, maratones, torneos o cualquier evento deportivo con público y participantes, y cuenta qué bloques armar, cómo dimensionar cada uno y cómo confirmar a la gente.
 
 ## Los bloques del equipo, en orden de reloj
 
