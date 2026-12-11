@@ -22,7 +22,9 @@ faqs:
     a: "Creás la cuenta gratis como productora o empresa en /registrar-productora y cargás el evento con el rol Técnico de video/LED, la zona y los horarios. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona que elegís acepta la oferta desde el teléfono. A los proveedores de pantallas los encontrás en /servicios y les pedís precio por formulario."
 ---
 
-La pantalla es lo que mira todo el público al mismo tiempo. Si se ve lavada por el sol, si el video llega cortado o si la presentación del orador no aparece cuando sube al escenario, el error lo ven todos. Esta nota es para productoras, empresas y organizadores que van a sumar pantallas a un recital, un congreso, un lanzamiento o un festival: cuándo conviene LED, qué datos pasarle al proveedor, cómo se monta, de dónde sale la energía y quién la opera.
+## ¿Qué datos hay que pasarle al proveedor de pantallas LED?
+
+Si es interior o exterior, el horario y la luz, el tamaño del lugar, la distancia de la primera y la última fila, dónde va la pantalla, qué se va a mostrar y las fechas de armado y desarme. Con eso el proveedor define el tamaño, la resolución, el montaje y la energía, y conviene pedir que el presupuesto lo detalle junto con las horas de técnico y qué pasa si llueve. Abajo va cuándo conviene LED o proyector, cómo preparar el contenido y quién opera la pantalla.
 
 ## LED o proyector
 
@@ -40,10 +42,10 @@ La pantalla LED emite su propia luz y se arma en módulos, así que se adapta a 
 
 ## Qué datos pasarle al proveedor
 
-Sin estos datos, el presupuesto es una adivinanza:
+Sin estos datos, el proveedor cotiza a ciegas:
 
 - **Interior o exterior.** Y si es exterior, si hay techo o la pantalla queda a la intemperie.
-- **Horario y luz.** No es lo mismo un evento de noche que uno al mediodía con sol de frente.
+- **Horario y luz.** Un evento de noche pide mucho menos brillo que uno al mediodía con sol de frente.
 - **Tamaño del lugar.** Medidas del espacio y altura disponible.
 - **Distancia del público.** A qué distancia está la primera fila y a cuánto la última. De esto sale la resolución que conviene (lo que el proveedor llama distancia entre píxeles o *pitch*): cuanto más cerca mira la gente, más fina tiene que ser.
 - **Dónde va la pantalla.** Colgada de una estructura, sobre una torre, apoyada en el piso, a los costados del escenario.
@@ -57,7 +59,7 @@ Pedí que el presupuesto detalle tamaño final, resolución, montaje, energía n
 Una pantalla LED pesa y ofrece superficie al viento. Por eso:
 
 - **El proveedor define cómo se monta**: colgada (con estructura y puntos de anclaje), sobre torres o en una base apoyada.
-- **Si se cuelga del lugar**, el lugar tiene que confirmar qué peso soportan sus puntos de colgado. No lo supongas.
+- **Si se cuelga del lugar**, el lugar tiene que confirmar por escrito qué peso soportan sus puntos de colgado.
 - **En exteriores**, preguntá cómo se lastra o ancla y a partir de qué viento hay que bajarla o apagarla.
 - **La zona debajo y alrededor** queda despejada durante el armado y el desarme.
 
@@ -72,7 +74,7 @@ La pantalla necesita energía estable y dedicada. Pedile al proveedor el **consu
 El error más común es mandar el contenido el mismo día y que no encaje:
 
 - **Pedile al proveedor la resolución final y la proporción** de la pantalla armada. Una pantalla de módulos rara vez es 16:9 exacto.
-- **Diseñá para esa medida.** Los videos y las placas se arman a la resolución de la pantalla, no a la de una TV.
+- **Diseñá para esa medida.** Los videos y las placas se arman a la resolución de la pantalla armada.
 - **Formato de archivo**: preguntá qué formatos y códecs reproduce el control de video.
 - **Presentaciones de oradores**: juntalas antes, en una sola carpeta, con nombre y orden.
 - **Prueba de contenido**: pasá todo por la pantalla en el ensayo, de día si el evento es de día.
@@ -80,7 +82,7 @@ El error más común es mandar el contenido el mismo día y que no encaje:
 
 ## Operador de video y switcher
 
-Si el contenido cambia durante el evento, alguien tiene que manejarlo. El **técnico de video/LED** o **operador de switcher** está en el control: pasa los videos, cambia entre la presentación y la cámara en vivo, saca las placas a tiempo y sigue la escaleta del evento con coordinación. El técnico del proveedor se ocupa de que la pantalla funcione; el operador se ocupa de qué se ve y cuándo. A veces son la misma persona, pero en shows, congresos con muchos oradores o eventos con transmisión, conviene que sean dos.
+Si el contenido cambia durante el evento, alguien tiene que manejarlo. El **técnico de video/LED** o **operador de switcher** está en el control: pasa los videos, cambia entre la presentación y la cámara en vivo, saca las placas a tiempo y sigue la escaleta del evento con coordinación. El técnico del proveedor se ocupa de que la pantalla funcione y el operador de qué se ve y cuándo. A veces son la misma persona, pero en shows, congresos con muchos oradores o eventos con transmisión, conviene que sean dos.
 
 Qué hace ese rol en detalle está en la nota sobre [trabajar de técnico de video, LED o switcher en eventos](/blog/trabajar-de-tecnico-de-video-led-o-switcher-en-eventos). Si el evento además se transmite, mirá [streaming y transmisión de eventos](/para/streaming-y-transmision-de-eventos-publicar), y si es un show, [staff para un recital o show en vivo](/blog/staff-para-un-recital-o-show-en-vivo).
 
@@ -93,6 +95,6 @@ Qué hace ese rol en detalle está en la nota sobre [trabajar de técnico de vid
 - **Contenido armado en 16:9** para una pantalla que no lo es.
 - **Nadie en el control** cuando sube el orador.
 
-## Armá el equipo
+## Cómo se hace en LABURO
 
 Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Técnico de video/LED, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. A los proveedores de pantallas los encontrás en [servicios](/servicios) y les pedís precio por formulario.
