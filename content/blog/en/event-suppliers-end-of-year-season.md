@@ -22,32 +22,36 @@ faqs:
     a: "No. Listing your service in LABURO's supplier directory is free. LABURO operates in Argentina and the platform is in Spanish: you add one service for each thing you do with its category and provinces, and people looking for suppliers can find you and ask for a quote."
 ---
 
-November and December are the months when the difference between an organised supplier and one running around in a rush shows most. Company end-of-year parties, end-of-term events, social events and all the commitments everyone wants to fit in "before the holidays" pile up at once. This guide is for anyone who provides sound, catering, structures, photo and video, or any other event service, and wants to reach the season with the diary, the team and the paperwork ready. There are no figures on how much demand grows because we don't have a serious source to give them: what follows is method.
+## How should an event supplier prepare for the end-of-year season?
+
+Before November, get a single diary with clear booking statuses, a backup crew for the key positions, written conditions you can paste into every quote and an up-to-date directory profile. In Argentina, November and December bring company end-of-year parties, end-of-term events and social events on the same weekends, and suppliers who prepare beforehand reply faster and double-book less.
+
+This guide is for anyone who provides sound, catering, structures, photo and video or any other event service. We don't give figures on how much demand grows because we have no reliable source for them; what follows is how to organise yourself.
 
 ## The diary: one only, with clear statuses
 
-The typical year-end problem isn't a lack of work: it's promising the same date twice. To avoid it:
+At year-end the usual problem is promising the same date to two clients. To avoid it:
 
-- **A single diary,** shared with anyone else who takes bookings (partner, manager, whoever answers the phone). Two diaries are two versions of the truth.
+- **A single diary,** shared with anyone else who takes bookings (partner, manager, whoever answers the phone). With two diaries, sooner or later they stop matching.
 - **Three statuses:** *enquired* (they asked for a price), *reserved* (what you require to hold the date has been met, for example a deposit) and *confirmed* (everything closed). Only the last two block the date.
-- **Expiry dates.** Every quote has to say how many days it's valid. If it expires, the date is free again and you know it, you don't guess it.
-- **Real capacity per day.** If you have one complete sound rig, you can do as many events per day as you have rigs and people, not as many as you're asked for. Write down how many you can do at once and don't go over it.
+- **Expiry dates.** Every quote has to say how many days it's valid. When it expires, the date is free again and you know it for sure.
+- **Real capacity per day.** If you have one complete sound rig, you can do as many events per day as you have rigs and people, however many requests come in. Write down how many you can do at once and don't go over it.
 - **Travel and pack-down time.** Two events on the same day only fit if packing down the first and travelling to the second fit within the schedule.
 
 ## The backup crew, before you need it
 
-In peak season, what fails isn't the equipment: it's people. Someone gets ill, someone took another date, someone doesn't turn up.
+In peak season people let you down more often than equipment does: someone gets ill, someone takes another date, someone doesn't turn up.
 
 - **Build your backup list in October,** with the name, role, area and availability of each person for the busy dates.
 - **Confirm each shift in writing** with arrival time, finish time and agreed pay.
-- **Have a replacement in mind for each key position,** not for all of them: the lead technician, the head chef, the person who handles the structure.
-- **Check the physical equipment** before the first date: cables, lights, tableware, marquees, batteries and memory cards. What breaks in December gets repaired in January.
+- **Have a replacement in mind for each key position,** such as the lead technician, the head chef or the person who handles the structure.
+- **Check the physical equipment** before the first date: cables, lights, tableware, marquees, batteries and memory cards. Anything that breaks in December is hard to get repaired before January.
 
 If you need to add staff for technical work, setup or food service, LABURO has a pool of more than 1,200 profiles: you post the search and the people who do that work apply. The method for booking people in good time is in [booking event staff for December](/en/blog/booking-event-staff-for-december).
 
 ## Conditions, written before you quote
 
-In peak season every date is worth more, and a late cancellation leaves you with an empty date. That's why it's worth having a base text of conditions, which you adapt but don't reinvent each time:
+In peak season every date is worth more, and a late cancellation leaves you with an empty date. That's why it's worth having a base text of conditions that you adapt for each quote:
 
 - **What the price includes and doesn't include:** travel, setup, hours, staff, consumables.
 - **How long the quote is valid,** in days.
