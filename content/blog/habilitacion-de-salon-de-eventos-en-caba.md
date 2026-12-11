@@ -22,7 +22,9 @@ faqs:
     a: "Para qué actividad está habilitado, si la habilitación es para el formato de tu evento (por ejemplo, con música o baile), qué capacidad figura y si te puede mandar la documentación por escrito. Si tu evento supera las mil personas, preguntá también quién tramita el permiso de evento masivo."
 ---
 
-Cuando una empresa o una productora va a hacer un evento en un salón de la Ciudad de Buenos Aires, tarde o temprano aparece la pregunta: ¿el lugar está habilitado para esto? Esta nota explica qué es la habilitación según las fuentes oficiales de la Ciudad, qué herramientas hay para consultarla y qué conviene preguntarle al salón. Si tenés un salón, te sirve para saber qué te van a pedir y tenerlo listo.
+## ¿Cómo se sabe si un salón de eventos está habilitado en la Ciudad de Buenos Aires?
+
+Toda actividad comercial en la Ciudad necesita una Autorización de Actividad Económica, y el salón tiene que estar habilitado para la actividad que vas a hacer, así que lo más simple es pedirle la documentación con el nombre de la actividad y la capacidad que figura. También se puede consultar con el asistente de habilitaciones de la AGC o pedir los antecedentes del local por TAD, y si el evento supera las mil personas hay un trámite de evento masivo con 20 días de anticipación.
 
 Una aclaración antes de seguir: **acá no vas a encontrar requisitos técnicos ni capacidades por metro cuadrado.** Dependen del rubro, de la zona y del caso, y para tu salón lo que vale es lo que diga la Agencia Gubernamental de Control (AGC) o un profesional habilitado. Lo que sigue es lo que publican las páginas oficiales de la Ciudad, abiertas el 30/10/2026.
 
@@ -30,7 +32,7 @@ Una aclaración antes de seguir: **acá no vas a encontrar requisitos técnicos 
 
 La página de habilitación del Gobierno de la Ciudad dice que **toda actividad comercial tiene que tener una "Autorización de Actividad Económica" antes de empezar a funcionar**, y que cumplirlo sirve para evitar sanciones como multas o la prohibición de la actividad. El organismo que se ocupa es la AGC.
 
-Para quien alquila un salón, eso se traduce en una pregunta concreta: no alcanza con que el lugar "tenga habilitación", tiene que estar habilitado **para la actividad que vas a hacer**. Un espacio puede estar habilitado para un rubro y no para otro.
+Para quien alquila un salón, eso significa que el lugar tiene que estar habilitado **para la actividad que vas a hacer**, más allá de que «tenga habilitación». Un espacio puede estar habilitado para un rubro y no para otro.
 
 ## Cómo saber qué habilitación corresponde
 
@@ -65,7 +67,7 @@ Ese último punto es el que une las dos cosas: si vas a hacer un evento masivo e
 
 Si estás organizando, sumá estas preguntas a las de capacidad y formato que ya vimos en [cómo elegir un salón por capacidad](/blog/como-elegir-salon-para-un-evento-por-capacidad):
 
-1. **¿Para qué actividad está habilitado el lugar?** Pedí que te lo digan con el nombre de la actividad, no con un "sí, está todo en regla".
+1. **¿Para qué actividad está habilitado el lugar?** Pedí que te lo digan con el nombre de la actividad.
 2. **¿La habilitación cubre el formato de tu evento?** Si va a haber música en vivo, baile, un show o cobro de entradas, preguntalo así, con esas palabras.
 3. **¿Qué capacidad figura en la documentación?** Que coincida con la que te prometen para tu armado.
 4. **¿Te pueden mandar la documentación por escrito?** Una copia o el número de expediente. Si tu cliente es una empresa, probablemente se la pida a vos.
@@ -74,11 +76,11 @@ Si estás organizando, sumá estas preguntas a las de capacidad y formato que ya
 
 ## Si tenés un salón
 
-Tené la documentación de habilitación lista para mandar en PDF el mismo día que te la pidan, y decí en tu ficha para qué tipo de eventos es tu espacio. Si una empresa te la pide y tardás una semana en conseguirla, la consulta se va a otro salón. En [cómo describir tu salón](/blog/como-describir-tu-salon-para-que-te-encuentren) está qué escribir para que te consulten los eventos que podés hacer, y en [publicar tu salón para eventos](/para/publicar-salon-para-eventos) cómo funciona el directorio.
+Tené la documentación de habilitación lista para mandar en PDF el mismo día que te la pidan, y decí en tu ficha para qué tipo de eventos es tu espacio. Si una empresa te la pide y tardás una semana en conseguirla, es probable que siga con otro salón. En [cómo describir tu salón](/blog/como-describir-tu-salon-para-que-te-encuentren) está qué escribir para que te consulten los eventos que podés hacer, y en [publicar tu salón para eventos](/para/publicar-salon-para-eventos) cómo funciona el directorio.
 
 Si estás por abrir un salón o firmar un alquiler, [qué revisar de la habilitación de un salón de fiestas](https://hito.agency/blog/habilitacion-de-un-salon-de-fiestas-que-tener-en-cuenta/) (rubro, trámite, capacidad, plan de evacuación y seguro) es una nota de hito.agency que lo mira desde el lado del dueño.
 
-## Buscá o publicá un salón
+## Para empezar
 
 Si estás buscando dónde hacer tu evento, en [salones de LABURO](/salones) filtrás por cuántos son y dónde, y consultás directo. Si tenés un salón, publicarlo es gratis: empezá en [registrar tu salón](/registrar-salon).
 
