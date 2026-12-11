@@ -13,20 +13,22 @@ faqs:
   - q: "¿Qué hace un stage manager en un evento?"
     a: "Es la persona que hace que lo que pasa en el escenario salga en el orden y en el momento previstos. Arma o sigue la escaleta, da los pies a técnica (sonido, luces, video), avisa a oradores y artistas cuándo entran y resuelve los cambios en vivo. Durante el show es quien marca los tiempos desde el costado del escenario."
   - q: "¿En qué se diferencia un stage manager de un productor?"
-    a: "El productor decide qué se hace y con qué recursos: contrata, arma el presupuesto, habla con el cliente y define el programa. El stage manager ejecuta ese programa sobre el escenario, minuto a minuto. El productor responde por el evento entero; el stage manager, por lo que pasa arriba y alrededor del escenario."
+    a: "El productor decide qué se hace y con qué recursos: contrata, arma el presupuesto, habla con el cliente y define el programa. El stage manager ejecuta ese programa sobre el escenario, minuto a minuto. El productor responde por el evento entero y el stage manager por lo que pasa arriba y alrededor del escenario."
   - q: "¿Qué diferencia hay entre stage manager y coordinador de piso?"
     a: "Depende de cada productora, y a veces es la misma persona. Lo habitual es que el coordinador de piso se ocupe del salón y de la gente (staff, circulación, sectores) y el stage manager del escenario y de quién sube y cuándo. En eventos chicos un solo puesto cubre las dos cosas."
   - q: "¿Cómo se llega a ser stage manager?"
-    a: "Casi nunca se entra directo. Los caminos más comunes son desde asistente de producción, desde runner de escenario o desde técnica (stagehand, backline, sonido o luces). Lo que te lleva al puesto es haber visto muchos shows de cerca, conocer cómo trabaja cada área y demostrar calma cuando algo cambia."
+    a: "Se llega casi siempre desde otro puesto. Los caminos más comunes son desde asistente de producción, desde runner de escenario o desde técnica (stagehand, backline, sonido o luces). Lo que te lleva al puesto es haber visto muchos shows de cerca, conocer cómo trabaja cada área y demostrar calma cuando algo cambia."
   - q: "¿Cómo me postulo como stage manager en LABURO?"
     a: "Creás tu perfil gratis en /sumate, marcás Stage manager entre tus puestos (está en Producción y logística) junto con los que ya hacés, y detallás en qué eventos trabajaste y en qué rol. Si tenés escaletas o un portfolio, cargá el link: es lo que mira quien busca este perfil."
 ---
 
-En un congreso, una gala o un recital, el público ve a un orador que entra justo cuando termina el video, una banda que arranca cuando bajan las luces y un cierre que llega a horario. Detrás hay una persona al costado del escenario, con handy y escaleta, que dijo «ahora» en cada momento. Esa persona es el stage manager. Esta nota explica qué hace, en qué se diferencia de otros puestos de producción y cómo se llega a serlo.
+## ¿Qué hace un stage manager en un evento?
+
+El stage manager se ocupa de que lo que pasa en el escenario salga en el orden y en el momento previstos: sigue la escaleta, les da los pies a sonido, luces y video, avisa a oradores y artistas cuándo entran y resuelve los cambios en vivo desde el costado del escenario. Es quien hace que un orador entre justo cuando termina el video o que un cierre llegue a horario. Abajo va en qué se diferencia de otros puestos de producción y cómo se llega a serlo.
 
 ## Qué hace un stage manager
 
-El stage manager es responsable de que lo que pasa en el escenario salga en el orden, en el tiempo y en la forma que se planificó. No decide el programa, pero lo ejecuta, y es quien coordina a todos los que tocan el escenario: técnica, oradores, artistas, presentadores y el staff de escenario.
+El stage manager es responsable de que lo que pasa en el escenario salga en el orden, en el tiempo y en la forma que se planificó. El programa lo decide producción y él lo ejecuta, y es quien coordina a todos los que tocan el escenario: técnica, oradores, artistas, presentadores y el staff de escenario.
 
 Su herramienta central es la **escaleta** (también se la llama rundown o guion técnico): el documento que dice, bloque por bloque, qué pasa, quién está en escena, qué suena, qué se ve en pantalla, qué luz va y cuánto dura cada cosa.
 
@@ -39,7 +41,7 @@ Su herramienta central es la **escaleta** (también se la llama rundown o guion 
 
 ### Durante el show o el congreso
 
-- **Llamar a cada persona a tiempo:** el orador que sigue tiene que estar en el costado antes de que lo presenten, no saliendo del baño.
+- **Llamar a cada persona a tiempo:** el orador que sigue tiene que estar en el costado antes de que lo presenten.
 - **Dar los pies por handy:** avisar a sonido, luces y video el momento exacto de cada cambio («entra video», «baja luz de sala», «micrófono dos abierto»).
 - **Controlar los tiempos:** si un orador se pasa, el stage manager lo sabe primero y avisa a producción qué bloque se acorta o se mueve.
 - **Resolver lo que cambia:** un video que no arranca, un artista que llega tarde, un orador que pide otra música. Se decide rápido y se avisa a todos en el mismo canal.
@@ -74,13 +76,13 @@ En eventos chicos estas funciones se juntan, y el stage manager puede ser tambi�
 
 - **Calma bajo presión.** El show no se detiene, y los cambios se resuelven en segundos.
 - **Organización y lectura de la escaleta,** con la capacidad de rehacerla en el momento si algo se mueve.
-- **Conocimiento básico de técnica:** no hace falta operar una consola, pero sí entender qué necesita sonido, luces y video para cada cambio.
+- **Conocimiento básico de técnica:** sin necesidad de operar una consola, hay que entender qué necesita sonido, luces y video para cada cambio.
 - **Trato con oradores y artistas.** Hay que decirle a alguien que se le acabó el tiempo o que espere, sin generar un conflicto.
 - **Idioma,** si el evento recibe oradores o artistas de afuera.
 
 ## Cómo se llega a ser stage manager
 
-Casi nunca se entra directo: se llega después de ver muchos shows de cerca. Los caminos más comunes:
+Casi siempre se llega desde otro puesto, después de ver muchos shows de cerca. Los caminos más comunes:
 
 1. **Desde asistente de producción.** Se aprende a armar cronogramas, a tratar con proveedores y a entender cómo se decide un programa. El paso natural es pedir que te pongan al costado del escenario.
 2. **Desde runner de escenario o asistente de stage manager.** Llevás a los oradores, buscás a los artistas, cargás la escaleta.
@@ -90,18 +92,18 @@ En todos los casos, lo que te acerca al puesto es pedir estar en los ensayos, mi
 
 ## Cómo armar el perfil para que te llamen
 
-Quien busca un stage manager no busca a cualquiera: busca a alguien que ya estuvo en un escenario. Tu perfil tiene que mostrar eso.
+Quien publica una búsqueda de stage manager quiere a alguien que ya estuvo en un escenario, así que tu perfil tiene que mostrarlo cuando te postulás.
 
-- **Marcá Stage manager y también los puestos que ya hacés** (asistente de producción, stagehand, backline). Así te llaman para esos mientras sumás experiencia en el otro.
+- **Marcá Stage manager y también los puestos que ya hacés** (asistente de producción, stagehand, backline). Así te podés postular a esos mientras sumás experiencia en el otro.
 - **Detallá la experiencia en concreto:** qué tipo de evento (congreso, show, gala), qué tamaño y qué hacías vos. «Asistí al stage manager en un congreso de dos días con veinte oradores» dice mucho más que «experiencia en producción».
 - **Cargá el link de tu portfolio o LinkedIn,** y si tenés escaletas que armaste (sin datos del cliente), mostralas.
-- **Marcá bien zona y disponibilidad,** que son filtros con los que te encuentran.
+- **Marcá bien zona y disponibilidad,** que es lo primero que mira la productora cuando te postulás.
 
 La guía completa, campo por campo, está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos). Y si querés que te convoquen más seguido, mirá [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos). Si estás en Capital o el Gran Buenos Aires, en [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires) está cómo se mueve la zona.
 
-## Sumate
+## Para empezar
 
-Si querés trabajar de stage manager o empezar por los puestos que te llevan ahí, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, y las ofertas te llegan con el pago y el horario antes de decidir.
+Si querés trabajar de stage manager o empezar por los puestos que te llevan ahí, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, te postulás a las búsquedas que publican las productoras y las ofertas te llegan con el pago y el horario antes de decidir.
 
 ## Fuentes
 

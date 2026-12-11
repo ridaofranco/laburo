@@ -22,7 +22,9 @@ faqs:
     a: "Creás la cuenta gratis y cargás el congreso con cuántos acreditadores necesitás. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
-En un congreso o un evento corporativo, la primera impresión no la da el escenario: la da la mesa de acreditación. Si la fila avanza, el evento arranca bien. Si se traba, la primera charla empieza con la mitad de la sala vacía. Esta nota explica qué hace un acreditador o acreditadora, qué perfil se busca y cómo se organiza el trabajo para que la apertura no se convierta en un embudo.
+## ¿Qué hace un acreditador en un congreso?
+
+El acreditador recibe a cada asistente en la entrada, confirma que esté registrado, valida su acceso y le entrega la credencial de su categoría, y además resuelve los casos que no figuran o que perdieron la credencial. Es la primera persona del congreso que ve cada asistente, y si la fila se traba, la primera charla arranca con la sala a medio llenar. Abajo va qué perfil se pide y cómo se organizan los puestos en el pico de entrada.
 
 ## Qué hace un acreditador
 
@@ -64,17 +66,17 @@ Si buscás trabajar de esto, la experiencia en recepción, atención al público
 
 ## Cómo se organizan los puestos en el pico de entrada
 
-La mayoría de los asistentes de un congreso llega en la hora previa a la primera charla. Ese pico, y no el total de inscriptos, es lo que define cuántos puestos hacen falta. La clave es separar tareas:
+La mayoría de los asistentes de un congreso llega en la hora previa a la primera charla. Ese pico es lo que define cuántos puestos hacen falta, más que el total de inscriptos, y conviene separar tareas:
 
 1. **Puestos de escaneo** para quien trae su QR o figura en la lista. Es la fila rápida.
-2. **Un puesto de excepciones:** el que no se registró, el que usó otro mail, el que llegó sin batería. Si estos casos se atienden en la fila rápida, la frenan entera.
+2. **Un puesto de excepciones:** el que no se registró, el que usó otro mail, el que llegó sin batería. Si estos casos se atienden en la fila rápida, la frenan.
 3. **Un puesto de impresión y entrega,** si hay credenciales impresas. La impresora marca su propio ritmo, y conviene que no la maneje la misma persona que escanea.
 4. **Un mostrador para categorías especiales** (ponentes, prensa, sponsors), para que no esperen en la fila general.
 5. **Una persona en la fila,** que ordena, pregunta antes de que la gente llegue al mostrador si tiene el QR a mano y deriva excepciones.
 
-### Cómo medir el ritmo en vez de adivinarlo
+### Cómo medir el ritmo
 
-No hay un número de acreditaciones por minuto que sirva para todos los eventos: depende del sistema, de si se imprime o no, de cuántas excepciones aparecen y de la experiencia de cada persona. Lo que sí se puede hacer es medirlo:
+Las acreditaciones por minuto cambian según el sistema, si se imprime o no, cuántas excepciones aparecen y la experiencia de cada persona, así que conviene medirlo:
 
 - En la prueba previa, **cronometrá varias acreditaciones reales** de punta a punta (desde que la persona llega al mostrador hasta que se va con la credencial) y sacá el promedio.
 - **Separá los tiempos:** uno para quien trae QR, otro para una excepción. Suelen ser muy distintos.
@@ -84,11 +86,11 @@ La cuenta completa, puesto por puesto, está en [cuánta gente necesito para mi 
 
 ## Errores comunes
 
-- **Mezclar excepciones con la fila rápida.** Un solo caso complicado frena a todos los que vienen atrás.
-- **No hacer la prueba previa.** El problema de conexión o de impresora aparece justo cuando abre la puerta.
+- **Mezclar excepciones con la fila rápida**, donde un solo caso complicado frena a todos los que vienen atrás.
+- **No hacer la prueba previa**, con lo que un problema de conexión o de impresora aparece cuando abre la puerta.
 - **Convocar al horario de apertura.** El acreditador tiene que estar con el puesto armado antes de que llegue el primer asistente.
-- **Dimensionar por inscriptos y no por pico.** Mil inscriptos repartidos en el día no son lo mismo que mil en una hora.
-- **No definir quién decide.** Ante un invitado que no figura, el acreditador necesita saber a quién consultar, no improvisar.
+- **Calcular por inscriptos en lugar de por pico.** Mil inscriptos repartidos en el día cargan la puerta mucho menos que mil en una hora.
+- **No definir quién decide.** Ante un invitado que no figura, el acreditador necesita saber a quién consultar.
 
 ## La herramienta también cuenta
 
@@ -104,6 +106,6 @@ En LABURO, Acreditador/a es uno de los roles del catálogo, dentro de accesos y 
 
 Si estás armando la puerta completa, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion). Si es parte de un equipo más grande para una empresa, está [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
 
-## Sumate
+## Para empezar
 
-Si querés trabajar de acreditador o acreditadora, cargá tu perfil en [LABURO](/sumate): es gratis, elegís el rol y la zona, y las ofertas te llegan con el pago y el horario antes de decidir.
+Si querés trabajar de acreditador o acreditadora, cargá tu perfil en [LABURO](/sumate): es gratis, elegís el rol y la zona, te postulás a las búsquedas de las productoras y las ofertas te llegan con el pago y el horario antes de decidir.
