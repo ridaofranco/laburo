@@ -1,5 +1,5 @@
 ---
-title: "Monotributo para trabajar en eventos: qué es y cómo se factura una jornada"
+title: "Monotributo para trabajar en eventos"
 description: "Qué es el monotributo, cuándo te lo pide una productora, cómo se factura una jornada de evento y qué mirar al elegir actividad y categoría en ARCA."
 metaTitle: "Monotributo para Trabajar en Eventos | LABURO"
 slug: "monotributo-para-trabajar-en-eventos"
@@ -11,7 +11,7 @@ order: 36
 lang: es
 faqs:
   - q: "¿Necesito monotributo para trabajar en eventos?"
-    a: "Depende de cómo te contrate cada productora. Algunas te piden factura por cada jornada y otras te contratan de otra forma. Si te piden factura, el monotributo es el régimen simplificado de ARCA para pequeños contribuyentes, y conviene preguntarlo antes de aceptar la oferta, no después del evento."
+    a: "Depende de cómo te contrate cada productora. Algunas te piden factura por cada jornada y otras te contratan de otra forma. Si te piden factura, el monotributo es el régimen simplificado de ARCA para pequeños contribuyentes, y conviene preguntar a nombre de quién va la factura antes de aceptar la oferta, para no enterarte después del evento."
   - q: "¿Qué es el monotributo?"
     a: "Es el régimen simplificado de ARCA para pequeños contribuyentes: unifica en una sola cuota mensual el pago de impuestos y aportes. Para darte de alta necesitás CUIT, clave fiscal y domicilio fiscal electrónico, y registrar tu actividad."
   - q: "¿Cómo se factura una jornada de evento?"
@@ -22,7 +22,11 @@ faqs:
     a: "ARCA indica que la recategorización es semestral y se hace en febrero y agosto de cada año. Si tus ingresos subieron o bajaron, la categoría puede cambiar y con ella la cuota mensual."
 ---
 
-Si trabajás en eventos, tarde o temprano una productora te va a decir: «mandame la factura». Esta nota explica qué es el monotributo, cuándo te lo piden, cómo se factura una jornada y qué mirar al darte de alta. No reemplaza a un contador: para tu caso concreto (si tenés otro trabajo, si estás en relación de dependencia, si vivís en una provincia u otra), consultalo con uno.
+## ¿Necesito monotributo para trabajar en eventos?
+
+Necesitás monotributo si la productora que te contrata te pide factura por la jornada o por el evento, y eso depende de cada productora. El monotributo es el régimen simplificado de ARCA para pequeños contribuyentes, que junta impuestos y aportes en una cuota mensual, y para facturar una jornada tenés que estar dado de alta con la actividad de servicios y tener un punto de venta habilitado.
+
+Esta nota explica qué es el monotributo, cuándo te lo piden, cómo se factura una jornada y qué mirar al darte de alta. Es información general: si tenés otro trabajo, si estás en relación de dependencia o si tenés dudas por la provincia donde vivís, conviene que lo mires con un contador.
 
 ## Qué es el monotributo
 
@@ -38,7 +42,7 @@ ARCA también tiene un **monotributo social** con condiciones propias. Si creés
 
 ## Cuándo te lo piden
 
-No todas las productoras contratan igual. Algunas te piden factura por cada jornada, otras por evento y otras te contratan de otra forma. Lo importante es **saberlo antes de aceptar**:
+Cada productora contrata a su manera: algunas te piden factura por cada jornada, otras una por evento y otras te contratan de otra forma. Conviene **saberlo antes de aceptar**:
 
 - **Preguntá si te piden factura** y a nombre de quién.
 - **Preguntá cuándo se paga** contra esa factura.
@@ -56,7 +60,7 @@ Una vez que tenés el alta y el punto de venta habilitado, facturar un evento es
 4. **Facturá el monto acordado en la oferta.** Si hubo horas extra o un cambio en el pago, que esté confirmado por escrito antes de facturarlo.
 5. **Mandala apenas termina el trabajo,** junto con lo que te hayan pedido (por ejemplo, el horario fichado).
 
-**Un detalle que ahorra problemas:** guardá la oferta aceptada y el registro de tu horario. Si algo no coincide, esos dos papeles son tu respaldo.
+Guardá la oferta aceptada y el registro de tu horario. Si después algo no coincide con lo que te pagan, con esos dos papeles podés mostrar qué se acordó y cuántas horas trabajaste.
 
 ## Qué actividad elegir
 
@@ -64,7 +68,7 @@ Al darte de alta tenés que registrar la actividad que hacés. En eventos, casi 
 
 Lo que conviene saber, en general:
 
-- **Elegí la actividad que describe lo que hacés de verdad,** no la que te suena más barata.
+- **Elegí la actividad que describe lo que hacés de verdad,** aunque otra tenga una cuota más baja, porque la actividad registrada tiene que coincidir con lo que facturás.
 - **Si hacés varias cosas** (por ejemplo, trabajás de staff y además vendés algo propio), la elección cambia. Ahí sí, consultalo con un contador.
 - **Si tenés otro trabajo en relación de dependencia,** el monotributo se suma a lo que ya tenés y hay que mirarlo junto.
 
@@ -91,11 +95,11 @@ Dos fechas que marca ARCA:
 - **Facturar con datos de la productora equivocados.** Pedilos siempre por escrito.
 - **Dejar de pagar la cuota en los meses sin eventos.** El monotributo se paga todos los meses, trabajes o no.
 - **No recategorizarte** cuando subieron tus ingresos.
-- **Tomar esta nota como asesoramiento.** Es una guía general; tu caso lo mira un contador.
+- **Tomar esta nota como asesoramiento.** Es información general, y tu caso particular conviene mirarlo con un contador.
 
 ## Qué ves en LABURO
 
-En LABURO, la oferta que recibís llega con el rol, las fechas, los horarios y el pago, y la aceptás o rechazás desde el link. Ese es el momento de preguntar si te piden factura. En los eventos donde está habilitado, fichás entrada y salida desde el panel de staff, y ese horario es el que después respalda lo que facturás.
+En LABURO te postulás a las búsquedas que publican las productoras y, si la productora te elige, te llega una oferta con el rol, las fechas, los horarios y el pago, que aceptás o rechazás desde el link. Antes de aceptarla es el momento de preguntar si te piden factura. En los eventos donde está habilitado, fichás entrada y salida desde el panel de staff, y ese horario es el que después respalda lo que facturás.
 
 Si trabajás en Buenos Aires, mirá [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires). Si sos proveedor y tus clientes son empresas, en [proveedores para eventos: publicá tu servicio](/para/proveedores-para-eventos-publicar-servicio) está lo que te van a pedir. Y si arrancás de cero, [trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia) te ordena los primeros pasos.
 
@@ -103,7 +107,7 @@ Si ya no trabajás solo por jornada sino que tenés tu propio negocio de eventos
 
 ## Sumate
 
-Si querés trabajar en eventos, [cargá tu perfil en LABURO](/sumate): es gratis, elegís tus roles y tu zona, te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario a la vista.
+Si querés trabajar en eventos, [cargá tu perfil en LABURO](/sumate). Es gratis y ahí elegís tus roles y tu zona. Después te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario a la vista.
 
 ## Fuentes
 

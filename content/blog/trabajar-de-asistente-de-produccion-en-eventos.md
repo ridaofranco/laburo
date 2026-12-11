@@ -1,5 +1,5 @@
 ---
-title: "Trabajar de asistente de producción en eventos: qué hacés y qué te piden"
+title: "Trabajar de asistente de producción en eventos"
 description: "Cómo es trabajar de asistente de producción en eventos: qué hacés antes, durante y después, qué te piden, cómo se arranca y cómo cargar tu perfil."
 metaTitle: "Trabajar de Asistente de Producción en Eventos | LABURO"
 slug: "trabajar-de-asistente-de-produccion-en-eventos"
@@ -11,7 +11,7 @@ order: 103
 lang: es
 faqs:
   - q: "¿Qué hace un asistente de producción en un evento?"
-    a: "Resuelve lo que la producción necesita para que el evento salga: recibe proveedores, controla que llegue lo pedido, hace compras de último momento, lleva y trae cosas y personas, y ayuda a que el horario se cumpla. Trabaja al lado del productor o del productor de campo y responde a lo que le piden. Es el puesto que conecta a todos los demás durante el día."
+    a: "Resuelve lo que la producción necesita para que el evento salga: recibe proveedores, controla que llegue lo pedido, hace compras de último momento, lleva y trae cosas y personas, y ayuda a que el horario se cumpla. Trabaja al lado del productor o del productor de campo y responde a lo que le piden, por eso durante el día está en contacto con casi todos los demás puestos."
   - q: "¿Necesito experiencia para trabajar de asistente de producción?"
     a: "No siempre, pero ayuda haber trabajado antes en eventos en cualquier puesto, porque ya sabés cómo es un montaje, cuánto dura un día y quién es quién. Muchos llegan después de haber hecho de runner, de staff de accesos o de montaje. Lo que más se valora es que seas resolutivo, ordenado y que avises antes de que algo se complique."
   - q: "¿Cuál es la diferencia entre runner y asistente de producción?"
@@ -22,7 +22,11 @@ faqs:
     a: "Te sumás gratis en /sumate, subís tu CV y marcás Asistente de producción entre tus oficios, junto con los otros que hagas. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con las fechas, los horarios y el pago, y la respondés desde el teléfono."
 ---
 
-El asistente de producción es quien resuelve lo que la producción necesita para que el evento salga: recibe proveedores, controla que llegue lo pedido, sale a comprar lo que falta y ayuda a que el horario se cumpla. No tiene un solo puesto fijo: va donde haga falta. Esta nota es para quien quiere trabajar de asistente de producción en eventos: qué se hace, qué te van a pedir y cómo se arranca.
+## ¿Qué hace un asistente de producción en un evento?
+
+El asistente de producción resuelve lo que la producción necesita para que el evento salga: recibe proveedores, controla que llegue lo pedido, sale a comprar lo que falta y ayuda a que el horario se cumpla. No tiene un puesto fijo, porque se mueve adonde lo mande el productor, y casi siempre llega con el montaje y se va cuando el último proveedor retiró lo suyo.
+
+Si querés trabajar de asistente de producción en eventos, acá está qué se hace en cada momento del día, qué te van a pedir, cómo se suele llegar al puesto y qué conviene preguntar antes de aceptar.
 
 ## Qué hace un asistente de producción
 
@@ -38,13 +42,13 @@ Lo que lo distingue de otros puestos es que tiene que pensar un paso adelante. S
 
 **Durante el evento.** Seguís el horario, resolvés lo que aparece (algo que falta, un invitado que necesita algo, un proveedor que pide una firma) y estás disponible para lo que te pida producción. Muchas veces vas con un handy o con el teléfono siempre a mano.
 
-**Después.** Coordinás que cada proveedor retire lo suyo, revisás que no quede nada y ayudás a cerrar. El día termina cuando se va el último camión, no cuando se va el público.
+**Después.** Coordinás que cada proveedor retire lo suyo, revisás que no quede nada y ayudás a cerrar. Contá con quedarte bastante después de que se va el público, porque tu día termina cuando sale el último camión.
 
 ## Lo que más te van a pedir
 
-- **Ser resolutivo.** No se espera que sepas todo, pero sí que busques la respuesta en vez de quedarte quieto.
-- **Avisar a tiempo.** Un problema avisado temprano tiene arreglo; avisado tarde, no.
-- **Orden.** Listas, horarios, teléfonos de los proveedores. Lo que no está anotado se olvida a las tres horas de montaje.
+- **Ser resolutivo.** Nadie espera que sepas todo, pero sí que salgas a buscar la respuesta cuando algo no lo sabés.
+- **Avisar a tiempo.** Cuanto antes avisás un problema, más margen tiene producción para resolverlo.
+- **Orden.** Conviene llevar anotados los horarios de llegada y los teléfonos de cada proveedor, porque después de tres horas de montaje es difícil acordarse de todo.
 - **Buen trato con todos.** Hablás con proveedores, con el staff, con gente del cliente y con el público. El tono que uses con cada uno se nota.
 - **Aguante.** Son días largos, con mucho caminar y poco tiempo quieto.
 - **Saber qué no te toca decidir.** Cambiar algo que pidió el cliente o aceptar un costo extra de un proveedor no lo resuelve el asistente: se consulta.
@@ -71,7 +75,7 @@ Para el contexto general de cómo se arreglan los pagos y los horarios, mirá [c
 
 1. **Entrá a [/sumate](/sumate) y subí tu CV.** Se completa buena parte del formulario solo; después revisás y corregís.
 2. **Marcá Asistente de producción.** Si también hacés runner, montaje, control de accesos u otros puestos, sumalos: se pueden marcar varios oficios.
-3. **Contá en el texto libre en qué eventos trabajaste y qué resolviste**: recibir proveedores, manejar listas, coordinar entregas. Es el campo que más pesa cuando te abren el perfil.
+3. **Contá en el texto libre en qué eventos trabajaste y qué resolviste**: recibir proveedores, manejar listas, coordinar entregas. Es lo que más ayuda a la productora a entender qué sabés hacer cuando mira tu postulación.
 4. **Marcá tu zona y con cuánta anticipación podés tomar un trabajo.**
 
 Más ideas en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y una mirada sobre los puestos técnicos y de producción en [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos).
