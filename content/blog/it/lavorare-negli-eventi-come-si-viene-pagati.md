@@ -15,75 +15,71 @@ faqs:
   - q: "Come trovo lavoro negli eventi?"
     a: "Inserendo il tuo profilo nel pool: compili il modulo pubblico di LABURO con i tuoi dati, carichi il CV, scegli i mestieri che sai fare e indichi la tua disponibilità e la tua zona. Da lì, quando un'azienda pubblica una ricerca per il tuo ruolo nella tua zona e nella tua fascia oraria, ti candidi e, se ti sceglie, ti arriva una proposta per email. Non si paga niente per stare nel pool. LABURO opera in Argentina."
   - q: "Devo creare un account o una password per accettare un lavoro?"
-    a: "No. La proposta arriva per email con un link personale: apri il link, vedi ruolo, date, orari e compenso, e accetti o rifiuti lì stesso. Il link scade, quindi conviene rispondere in fretta: una proposta scaduta non si può più accettare."
+    a: "No. La proposta arriva per email con un link personale: apri il link, vedi ruolo, date, orari e compenso, e accetti o rifiuti lì stesso. Il link scade, quindi conviene rispondere in fretta, perché una proposta scaduta non si può più accettare."
   - q: "Lavorare negli eventi è un impiego fisso?"
-    a: "No. È lavoro occasionale: si viene ingaggiati per evento, con date e orari definiti. Stare nel pool non garantisce che ti chiamino, e accettare un evento non significa entrare in una squadra permanente: resti confermato per quell'evento. Quello che funziona è che le persone che mantengono la parola sono quelle che vengono richiamate."
+    a: "No. È lavoro occasionale: si viene ingaggiati per evento, con date e orari definiti. Stare nel pool non garantisce che ti chiamino, e accettare un evento non significa entrare in una squadra permanente: resti confermato per quell'evento. Nella pratica, chi mantiene la parola viene scelto più spesso quando la stessa casa di produzione pubblica un'altra ricerca."
 ---
 
-Se stai pensando di lavorare negli eventi, ecco cosa conviene sapere prima: com'è il lavoro davvero, come si entra, come arrivano le proposte e (la domanda che tutti fanno e a cui pochi rispondono chiaramente) **quando si viene pagati**. Parliamo di come funziona LABURO, che opera in Argentina.
+## Come si viene pagati quando si lavora negli eventi?
 
-## Com'è il lavoro, senza abbellimenti
+Su LABURO l'importo, i tempi e il modo di pagamento sono scritti nella proposta che ricevi prima di accettare, insieme al ruolo, alle date e agli orari. Il lavoro è occasionale e si viene ingaggiati per evento: la casa di produzione pubblica una ricerca, chi è nel pool si candida e la casa di produzione sceglie, e solo la persona scelta riceve la proposta.
 
-Il lavoro negli eventi è **occasionale**. Non è un impiego fisso con orario d'ufficio: si viene ingaggiati per evento, con date e orari definiti.
+Qui raccontiamo com'è il lavoro, come si entra nel pool, come arriva la proposta e cosa succede il giorno dell'evento. Parliamo di come funziona LABURO, che opera in Argentina.
+
+## Com'è il lavoro
+
+Il lavoro negli eventi è **occasionale**: si viene ingaggiati per evento, con date e orari definiti, e non c'è un orario d'ufficio.
 
 Alcune cose che conviene avere chiare fin dall'inizio:
 
-- **Gli orari sono quelli dell'evento**, non i tuoi. Spesso sono fine settimana, festivi e notti.
+- **Gli orari li decide l'evento**, e spesso sono fine settimana, festivi e notti.
 - **I turni possono essere lunghi** e in gran parte dei ruoli si sta in piedi.
 - **Il montaggio e lo smontaggio esistono.** Buona parte del lavoro si fa prima che arrivi il pubblico e dopo che se ne va, a volte all'alba.
 - **La domanda non è costante.** Ci sono settimane con diversi eventi e settimane senza nessuno.
-- **La puntualità è quasi tutto.** In un evento non c'è margine: se la porta apre alle 20, alle 20 deve esserci qualcuno.
+- **La puntualità conta molto**, perché se la porta apre alle 20 a quell'ora la squadra deve essere già al suo posto.
 
-Niente di tutto questo serve a scoraggiarti. Serve perché tu decida con le informazioni reali: molte persone ne fanno la loro entrata principale e per loro funziona, ma funziona sapendo com'è.
+Lo diciamo perché tu possa decidere sapendo com'è il lavoro. C'è chi ne fa la sua entrata principale e chi lo alterna con lo studio o con un altro impiego.
 
 ## Come si entra nel pool
 
 Su LABURO si entra compilando il **modulo pubblico**. Ci vogliono pochi minuti:
 
-1. **I tuoi dati e il tuo CV.** Puoi caricare il CV per fare prima: se si legge bene, compila buona parte del modulo e tu controlli e correggi. Se qualcosa non viene, si inserisce a mano e basta.
+1. **I tuoi dati e il tuo CV.** Puoi caricare il CV per fare prima: se si legge bene, compila buona parte del modulo e tu controlli e correggi, e quello che manca lo inserisci a mano.
 2. **I mestieri che sai fare.** Scegli da una lista concreta: barman, aiuto barman, cameriere, runner, controllo accessi, addetto all'accredito, operatore scanner, montaggio e smontaggio, tecnico del suono, luci, promoter, hostess, cassiere, pulizie, autista e molti altri.
-3. **La tua esperienza.** In quali eventi, in quali ruoli, con quali marche hai lavorato. Qui conviene essere concreti: è quello che guarda un produttore.
+3. **La tua esperienza.** In quali eventi, in quali ruoli, con quali marche hai lavorato. Conviene essere concreti, perché è la parte che il produttore legge quando ti candidi.
 4. **La tua disponibilità e la tua zona.** Fine settimana, notti, fin dove puoi spostarti.
 
 **Inserire il tuo profilo è gratis.** Non si paga niente per stare nel pool.
 
-Un consiglio pratico: il profilo vago non viene scelto. «Ho esperienza nella ristorazione» perde contro «due stagioni al bar in eventi da 500 a 2.000 persone». Non serve inventare niente, basta scrivere con precisione quello che hai fatto.
+Un profilo concreto aiuta chi deve scegliere: «due stagioni al bar in eventi da 500 a 2.000 persone» dice molto di più di «ho esperienza nella ristorazione». Non serve inventare niente, basta scrivere con precisione quello che hai fatto.
 
 ## Come arriva il lavoro
 
-Quando un evento ha bisogno del tuo ruolo, nella tua zona e nella tua fascia di disponibilità, **ti arriva una proposta per email**.
+Quando una casa di produzione ha bisogno di un ruolo per un evento, pubblica una ricerca. Ti candidi a quelle che corrispondono al tuo ruolo, alla tua zona e alla tua disponibilità, e la casa di produzione sceglie tra chi si è candidato. Se sceglie te, **ti arriva una proposta per email**.
 
-Quella proposta riporta, prima che tu accetti: **il ruolo, le date, gli orari e quanto si paga**. Non devi scoprire niente dopo né negoziare su WhatsApp: è tutto scritto lì.
+La proposta riporta **il ruolo, le date, gli orari e quanto si paga**, tutto scritto prima che tu accetti, senza doverlo negoziare dopo su WhatsApp.
 
 Per rispondere **non devi creare un account né una password**. L'email contiene un link personale: lo apri, guardi le condizioni e accetti o rifiuti lì stesso. Se accetti, resti confermato per quell'evento e la cosa viene registrata.
 
-**Il link scade.** Conviene rispondere in fretta: una proposta scaduta non si può più accettare, e quel posto viene offerto a un'altra persona. Rifiutare non ti penalizza; non rispondere è ciò che fa smettere di arrivarti proposte.
+**Il link scade.** Conviene rispondere in fretta: una proposta scaduta non si può più accettare, e quel posto viene offerto a un'altra persona. Rifiutare non ti penalizza, mentre lasciar scadere le proposte senza rispondere pesa quando la casa di produzione deve scegliere di nuovo.
 
 ## Il giorno dell'evento
 
-Arrivi all'orario di convocazione. Negli eventi dove è abilitato, **timbri entrata e uscita dal pannello staff**: così resta registrato il tuo orario reale, senza dipendere dalla memoria di nessuno. È quello che poi giustifica il tuo pagamento.
+Arrivi all'orario di convocazione. Negli eventi dove è abilitato, **timbri entrata e uscita dal pannello staff**, così resta registrato il tuo orario reale e c'è un dato preciso su cui calcolare il pagamento.
 
 ## Come si viene pagati
 
-La domanda diretta, con la risposta diretta:
-
-> **I tempi e il modo di pagamento sono scritti nella proposta che accetti.**
-
-Anche l'importo è nella proposta, quindi non si definisce dopo né si aggiusta strada facendo.
+I tempi e il modo di pagamento sono scritti nella proposta che accetti, e lo stesso vale per l'importo, che quindi non si definisce dopo.
 
 Se qualcosa non coincide (l'orario che hai timbrato, l'importo, le date), lo si discute con le informazioni sotto gli occhi, che è proprio a cosa serve avere tutto registrato.
 
-## Quello che non ti prometteremo
+## Cosa non è garantito
 
-Preferiamo dirlo prima:
+Stare nel pool non garantisce lavoro, perché dipende dalle ricerche che vengono pubblicate per il tuo ruolo, nella tua zona e nella tua disponibilità, e da chi sceglie la casa di produzione. Quando accetti una proposta resti confermato per quell'evento, senza entrare in una squadra permanente e senza un numero di eventi garantito al mese.
 
-- **Stare nel pool non garantisce che ti chiamino.** Dipende dal fatto che ci siano eventi che hanno bisogno del tuo ruolo, nella tua zona, nella tua disponibilità.
-- **Non è un impiego permanente.** Quando accetti una proposta, resti confermato **per quell'evento**.
-- **Non c'è un numero di eventi garantito** al mese.
+Quello che dipende da te è arrivare in orario, fare bene il lavoro e avvisare presto quando non puoi andare. Chi ingaggia tiene conto di queste cose quando sceglie per l'evento successivo.
 
-Quello che è vero, ed è l'unica cosa che controlli davvero: **le persone che arrivano in orario, fanno bene il loro lavoro e avvisano quando non possono vengono richiamate.** In un settore dove la maggior parte dei problemi nasce da chi non si presenta, essere affidabile è la carta migliore che hai.
-
-Dall'altra parte di questi ingaggi c'è una casa di produzione concreta: [SOMOS DER](https://somosder.com/it/), che produce eventi a Buenos Aires e compone il suo staff con LABURO. I tempi e i modi di pagamento di questa guida sono quelli che applica davvero, non una media di mercato.
+Una delle case di produzione che pubblica ricerche su LABURO è [SOMOS DER](https://somosder.com/it/), che produce eventi a Buenos Aires e ha creato la piattaforma.
 
 Se stai iniziando ora, leggi anche [lavorare negli eventi senza esperienza](/it/blog/lavorare-negli-eventi-senza-esperienza).
 
