@@ -10,7 +10,7 @@ import { SumateClient } from "./sumate-client";
 import { LaburoWordmark } from "@/components/laburo-wordmark";
 
 const DESCRIPCION =
-  "Promotoras, bartenders, mozos, seguridad y técnicos: subí tu CV y, cuando un evento pide tu rol en tu zona, te llega la oferta con el pago escrito. Gratis.";
+  "Promotoras, bartenders, mozos, seguridad y técnicos: subí tu CV y postulate a las búsquedas de tu rol y tu zona, con el pago escrito en la oferta.";
 
 export const metadata: Metadata = {
   title: "Trabajo en eventos: sumate con tu CV | LABURO",

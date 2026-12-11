@@ -39,7 +39,7 @@ export const CTA_POR_AUDIENCIA: Record<
   trabaja: {
     titulo: "Cargá tu perfil una vez.",
     texto:
-      "Elegí tus roles y tu zona. Cuando haya un evento que encaje, te llega la oferta con pago y fechas, y la aceptás con un click desde el teléfono.",
+      "Elegí tus roles y tu zona, y postulate a las búsquedas abiertas. Si te eligen, te llega la oferta con pago y fechas y la aceptás desde el teléfono.",
     principal: { label: "Sumate al pool", href: "/sumate" },
     // 16/11: antes mandaba al blog. La bolsa de trabajo (/empleos) es lo que
     // busca quien llegó por «trabajo en eventos», y casi nadie la enlazaba.

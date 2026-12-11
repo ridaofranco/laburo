@@ -211,19 +211,19 @@ const PASOS = [
     n: "PASO 01",
     titulo: "Cargás tu evento",
     texto:
-      "Creás tu cuenta gratis y cargás la fecha, el lugar y qué te falta. Dos minutos y ya estás adentro.",
+      "Creás tu cuenta gratis y cargás la fecha, el lugar y qué te falta. Lleva un par de minutos.",
   },
   {
     n: "PASO 02",
-    titulo: "Buscás y elegís vos",
+    titulo: "Publicás y elegís vos",
     texto:
-      "Buscás gente por rol y zona entre los perfiles cargados, y proveedores y salones por rubro, zona y capacidad. La elección es tuya: LABURO no elige, no contrata ni intermedia.",
+      "Publicás una búsqueda por cada puesto, se postula la gente del pool que hace ese trabajo y elegís mirando cada perfil. Proveedores y salones los buscás por rubro, zona y capacidad. LABURO no elige, no contrata ni intermedia.",
   },
   {
     n: "PASO 03",
     titulo: "Cerrás directo",
     texto:
-      "Cada persona recibe la oferta con pago y horarios y la acepta con un click desde el teléfono. Al proveedor y al salón les consultás por formulario y te contestan por mail. Todo queda registrado.",
+      "Cada persona que elegiste recibe la oferta con pago y horarios y la acepta desde el teléfono. Al proveedor y al salón les consultás por formulario y te contestan por mail, y todo queda registrado en tu cuenta.",
   },
 ];
 
@@ -549,9 +549,9 @@ export default async function LandingPage() {
             <Reveal>
               <Eyebrow>02 // Respaldo</Eyebrow>
               <h2 className="font-[family-name:var(--font-syne)] font-bold uppercase tracking-tighter text-[clamp(40px,8vw,96px)] leading-none mt-4">
-                No es una promesa.
+                Lo usamos
                 <br />
-                Es operación.
+                en SOMOS DER.
               </h2>
               {/* Decia "el mismo pool y el mismo sistema que usamos para armar
                 * el staff": el respaldo se apoyaba en uno solo de los cuatro
@@ -685,10 +685,10 @@ export default async function LandingPage() {
                   Trabajás en eventos
                 </h3>
                 <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#8a8a8a]">
-                  Cargá tu perfil una sola vez. Cuando haya un evento que
-                  encaje con tus roles y tu zona, te llega una oferta con pago
-                  y fechas, y la aceptás con un click. Quedás confirmado/a para
-                  ese evento.
+                  Cargá tu perfil una sola vez y postulate a las búsquedas de
+                  tus roles y tu zona. Si te eligen, te llega la oferta con el
+                  pago y las fechas, y al aceptarla desde el teléfono quedás
+                  confirmado/a para ese evento.
                 </p>
                 <Link
                   href="/sumate"
@@ -778,7 +778,7 @@ export default async function LandingPage() {
                 </h2>
                 <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#8a8a8a] mt-6 max-w-[420px]">
                   Si preferís que lo veamos juntos, dejá tu consulta y te
-                  escribimos por mail para coordinar. Sin llamadas en frío.
+                  escribimos por mail para coordinar.
                 </p>
                 {/* ⚠️ EL COMENTARIO DE ACÁ DECÍA QUE LOS DOS CTA DEL HERO APUNTAN
                  * A ESTA SECCIÓN. Dejó de ser cierto el 7/9/2026: ahora van

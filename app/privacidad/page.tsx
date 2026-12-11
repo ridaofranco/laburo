@@ -26,7 +26,7 @@ export default function PrivacidadPage() {
   return (
     <LegalShell
       titulo="Privacidad"
-      bajada="Qué guardamos, quién lo ve y cómo lo sacás. Sin vueltas."
+      bajada="Qué datos guardamos, quién los ve y cómo los sacás."
       actualizado="5 de septiembre de 2026"
     >
       <Bloque titulo="Lo más importante, primero">

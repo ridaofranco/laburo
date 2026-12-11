@@ -30,8 +30,8 @@ export function RegistroListo({ modo }: { modo: Modo }) {
           Quedaste registrado/a
         </h1>
         <p className="text-[18px] text-[#cfc4c5] mt-6 max-w-[460px] mx-auto leading-[1.6]">
-          Te sumaste al pool de SOMOS DER. Cuando haya un evento que encaje con
-          tu perfil, te llega la oferta. Podés entrar a tu cuenta con este mismo email.
+          Te sumaste al pool de SOMOS DER. Ya podés postularte a las búsquedas
+          abiertas en la bolsa de trabajo, y si te eligen te llega la oferta. Podés entrar a tu cuenta con este mismo email.
         </p>
         {modo === "rapido" ? (
           <p className="text-[16px] text-[#988e90] mt-5 max-w-[460px] mx-auto leading-[1.6]">
