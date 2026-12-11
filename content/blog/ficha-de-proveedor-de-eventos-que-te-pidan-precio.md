@@ -22,21 +22,23 @@ faqs:
     a: "La ficha de proveedor no tiene galería de fotos: las fotos son de la ficha de salones. Para mostrar trabajos, cargá tu Instagram o tu web con trabajos reales y describí en el detalle de cada servicio qué incluye y para qué escala sirve."
 ---
 
-Una ficha de proveedor no se lee: se escanea. Del otro lado hay alguien con una lista de pendientes para su evento, comparando tres o cuatro opciones del mismo rubro en dos minutos. Esta nota es para que, en esos dos minutos, tengas lo que hace falta para que te pidan precio a vos. Si todavía no te publicaste, el alta paso a paso está en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
+## ¿Qué hay que cargar en la ficha de proveedor para que te pidan precio?
+
+Un servicio por cada cosa que hacés, cada uno con su rubro correcto y las provincias donde trabajás, una línea corta con rubro, escala y zona, y en el detalle lo que siempre te preguntan en tu rubro. Quien busca compara tres o cuatro proveedores del mismo rubro en pocos minutos, y con eso entiende rápido si le servís. Si todavía no te publicaste, el alta paso a paso está en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
 
 ## Cómo te encuentran
 
 En [/servicios](/servicios), quien busca tiene tres caminos:
 
 - **Rubro.** Un selector de rubros, como sonido, iluminación, pantallas LED, catering y gastronomía, seguridad, fotografía y video, DJ y música o transporte y logística. El filtro mira el rubro de cada servicio que cargaste, y tiene que coincidir exacto.
-- **Provincia.** Mira las provincias que marcaste **en cada servicio**, no la provincia de tu empresa.
+- **Provincia.** Mira las provincias que marcaste **en cada servicio**, que pueden ser distintas de la provincia de tu empresa.
 - **Una palabra.** Se busca en tu nombre, en tu línea corta, en tu descripción y en el título, el detalle y el rubro de cada servicio.
 
-De ahí salen las tres reglas de la ficha: el rubro correcto en cada servicio, las provincias marcadas en cada servicio y las palabras que usa tu cliente escritas en algún lado.
+Por eso conviene poner el rubro correcto en cada servicio, marcar las provincias en cada servicio y escribir en algún lado las palabras que usa tu cliente.
 
 ## Un servicio por cada cosa que hacés
 
-El error más caro es cargar todo junto. Si hacés sonido, iluminación y alquilás pantallas, y lo ponés en un solo servicio de "Sonido", no aparecés cuando alguien filtra por "Iluminación" o "Pantallas LED". Tres servicios, tres rubros, tres búsquedas.
+El error más caro es cargar todo junto. Si hacés sonido, iluminación y alquilás pantallas, y lo ponés en un solo servicio de "Sonido", no aparecés cuando alguien filtra por "Iluminación" o "Pantallas LED". Conviene cargar tres servicios, uno por rubro.
 
 Cada servicio tiene seis campos:
 
@@ -49,11 +51,11 @@ Cada servicio tiene seis campos:
 | Por qué unidad | Por persona, por jornada, por evento o por hora |
 | Dónde trabajás | Las provincias donde prestás ese servicio |
 
-**Las provincias, de verdad.** Si no marcás ninguna, ese servicio no aparece en búsquedas. Si marcás todas y después cotizás con un viático que duplica el precio, la consulta no cierra. Marcá donde trabajás sin recargo, y en el detalle aclará si viajás a otras.
+**Las provincias, de verdad.** Si no marcás ninguna, ese servicio no aparece en búsquedas. Si marcás todas y después cotizás con un viático que duplica el precio, lo más probable es que la consulta no avance. Marcá donde trabajás sin recargo, y en el detalle aclará si viajás a otras.
 
 ## La línea corta y la descripción
 
-**La línea corta** es lo que se lee debajo de tu nombre. Rubro, escala y zona, sin superlativos: "Catering para eventos corporativos de 50 a 500 personas en AMBA" le dice a quien busca si sigue leyendo. "El mejor catering de Buenos Aires" no le dice nada.
+**La línea corta** es lo que se lee debajo de tu nombre. Conviene rubro, escala y zona, sin superlativos: "Catering para eventos corporativos de 50 a 500 personas en AMBA" le dice a quien busca si le servís, y "El mejor catering de Buenos Aires" no le da ningún dato.
 
 **La descripción** es para lo que vale para todos tus servicios:
 
@@ -62,7 +64,7 @@ Cada servicio tiene seis campos:
 - Qué no hacés. Si no trabajás eventos al aire libre o no hacés menos de cierta cantidad de personas, decilo.
 - La documentación que tenés en orden y podés mandar si te la piden. Solo lo que tenés de verdad.
 
-## El detalle de cada servicio: lo que te van a preguntar igual
+## El detalle de cada servicio
 
 Mirá cómo se pide presupuesto del otro lado en [cómo pedir presupuesto a proveedores de eventos](/blog/como-pedir-presupuesto-a-proveedores-de-eventos): quien organiza quiere poder comparar lo mismo con lo mismo. Si en el detalle ya está lo que siempre se pregunta en tu rubro, tu ficha se compara mejor. Algunos ejemplos:
 
@@ -72,24 +74,24 @@ Mirá cómo se pide presupuesto del otro lado en [cómo pedir presupuesto a prov
 - **Estructuras:** medidas, materiales, si el montaje está incluido y con cuánta anticipación.
 - **Transporte:** vehículos y plazas, horas de disposición, si chofer y peajes están incluidos.
 
-No hace falta contestar todo con números. Alcanza con que se entienda qué entra y qué se cobra aparte.
+Alcanza con que se entienda qué entra y qué se cobra aparte, aunque no pongas todos los números.
 
 ## Precio desde: ponerlo o no
 
-El campo es opcional y no te compromete: el precio final lo arreglás con cada cliente. Pesa a favor ponerlo porque filtra: te consulta quien está en tu rango y te ahorrás responder pedidos que no van a cerrar. Si lo ponés, que la unidad sea clara (por persona, por jornada, por evento, por hora) y que el número sea uno que puedas sostener para el servicio más básico que describiste. Si tus precios cambian seguido, revisalo cada tanto desde tu panel.
+El campo es opcional y no te compromete: el precio final lo arreglás con cada cliente. Ponerlo ayuda a que te consulte quien está en tu rango. Si lo ponés, que la unidad sea clara (por persona, por jornada, por evento, por hora) y que el número sea uno que puedas sostener para el servicio más básico que describiste. Si tus precios cambian seguido, revisalo cada tanto desde tu panel.
 
 ## Tus preguntas, en el formulario de consulta
 
 Cuando alguien te pide presupuesto desde tu ficha, completa un formulario y **te llega por mail, ya completo**. También lo ves en tu panel, en "Mis consultas". Si no armaste el tuyo, se usa uno base con seis preguntas: tipo de evento, fecha, lugar, cantidad de personas, qué necesita y presupuesto aproximado (opcional).
 
-Desde el bloque "Cómo quiero que me consulten" podés armar el tuyo: texto, párrafo, número, fecha u opciones, con un tope de 12 preguntas y una intro corta. Sumá las dos o tres sin las que no podés cotizar en tu rubro. Un sonido pregunta si es al aire libre y cuánta energía hay disponible; un catering, cuántos cubiertos y si hay restricciones alimentarias. Y no te pases: cada pregunta de más es gente que abandona antes de mandarte el pedido.
+Desde el bloque "Cómo quiero que me consulten" podés armar el tuyo: texto, párrafo, número, fecha u opciones, con un tope de 12 preguntas y una intro corta. Sumá las dos o tres sin las que no podés cotizar en tu rubro. Un sonido pregunta si es al aire libre y cuánta energía hay disponible; un catering, cuántos cubiertos y si hay restricciones alimentarias. No agregues de más, porque con cada pregunta extra hay gente que deja el formulario sin mandarlo.
 
 ## Fotos y trabajos
 
-La ficha de proveedor no tiene galería de fotos (esa es de la ficha de salones). Lo que muestra tus trabajos son tu **Instagram** y tu **web**, que se cargan en tus datos. Si tu Instagram mezcla lo personal con lo laboral, pensá en uno de trabajos: quien contrata quiere ver cómo quedó lo que hiciste, no tus vacaciones.
+La ficha de proveedor no tiene galería de fotos (esa es de la ficha de salones). Lo que muestra tus trabajos son tu **Instagram** y tu **web**, que se cargan en tus datos. Si tu Instagram mezcla lo personal con lo laboral, pensá en uno solo de trabajos, porque quien contrata quiere ver cómo quedó lo que hiciste.
 
 Cuando el pedido llega por WhatsApp y no por la ficha, sirve [qué preguntar primero y cuándo mandar un «desde»](https://hito.agency/blog/responder-un-pedido-de-presupuesto-por-whatsapp/), y para tener el precio listo, [cómo armar tu lista de precios de proveedor](https://hito.agency/blog/lista-de-precios-de-proveedor-de-eventos-como-armarla/). Las dos son notas de hito.agency.
 
-## Publicá o mejorá tu ficha
+## Para empezar
 
 Revisá tu ficha con esta lista: un servicio por rubro, provincias marcadas en cada uno, línea corta con escala y zona, detalle con lo que se pregunta siempre y tu formulario de consulta. Si todavía no estás, publicar es gratis: empezá en [registrar tu servicio](/registrar-proveedor). Cuando te llegue el primer pedido, seguí con [cómo responder un pedido de presupuesto](/blog/como-responder-un-pedido-de-presupuesto-de-evento).
