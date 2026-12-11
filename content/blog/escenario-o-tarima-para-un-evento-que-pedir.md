@@ -22,17 +22,19 @@ faqs:
     a: "En /servicios podés filtrar por el rubro Escenario y estructuras, ver la ficha de cada proveedor y pedirle precio con el formulario de su ficha. Si además necesitás gente para el armado o el evento, creás tu cuenta gratis en /registrar-productora y cargás el evento con los roles."
 ---
 
-En un evento con escenario, todo el mundo mira al mismo lugar. Si la tarima se mueve, si el orador no se ve desde el fondo o si el techo no llega a armarse antes de que llueva, se nota enseguida. Esta nota es para productoras, empresas y organizadores que tienen que contratar un escenario o una tarima: qué pedir, qué datos pasar y qué preguntar antes de elegir proveedor.
+## ¿Qué hay que pedirle al proveedor de escenario o tarima?
 
-## Tarima o escenario: qué necesitás de verdad
+Hay que pasarle a cada proveedor los mismos datos: fecha y horarios de armado, evento y desarme, dirección y tipo de lugar, medidas, qué pasa arriba, el piso donde se apoya, cómo se llega y qué más necesitás (techo, escalera, rampa, barandas, faldón). Después conviene preguntar qué incluye el precio, cuánto tardan en armar y qué hacen si llueve o hay viento. Esta nota es para productoras, empresas y organizadores.
 
-No todos los eventos necesitan lo mismo.
+## Tarima o escenario
+
+Cada evento pide algo distinto.
 
 - **Tarima baja**: una presentación en un salón, un brindis, unas palabras del dueño de la empresa, un DJ en una fiesta. Alcanza con que se vea a quien está arriba desde las mesas del fondo.
 - **Escenario mediano**: una banda, un desfile corto, una entrega de premios. Ya hace falta espacio para equipos, una escalera cómoda y, si es al aire libre, pensar en el techo.
 - **Escenario grande con techo**: un recital o un festival. Ahí la estructura se habla junto con sonido, luces y pantallas, porque cuelgan o se apoyan sobre ella.
 
-Antes de pedir precio, escribí en dos líneas qué va a pasar arriba y cuánta gente tiene que verlo. Esa respuesta ordena todo lo demás.
+Antes de pedir precio, escribí en dos líneas qué va a pasar arriba y cuánta gente tiene que verlo. Con eso se ordena todo lo demás.
 
 ## Los datos que tiene que tener tu pedido
 
@@ -41,7 +43,7 @@ Para que te coticen bien (y para poder comparar), pasale a cada proveedor lo mis
 1. **Fecha, horario de armado, horario del evento y horario de desarme.**
 2. **Dirección y tipo de lugar**: salón, predio, plaza, terraza, interior o exterior.
 3. **Medidas aproximadas**: ancho, fondo y alto. Si no las sabés, contale qué va arriba y pedile que te recomiende.
-4. **Qué pasa arriba**: oradores, banda, DJ, desfile, baile. No es lo mismo dos personas con un atril que un grupo saltando.
+4. **Qué pasa arriba**: oradores, banda, DJ, desfile, baile. Dos personas con un atril cargan mucho menos que un grupo saltando.
 5. **El piso donde se apoya**: pasto, tierra, cemento, parquet. Cambia cómo se nivela y qué protección hace falta.
 6. **Cómo se llega**: si entra un camión, si hay escaleras o ascensor, a qué distancia queda la descarga.
 7. **Qué más necesitás**: techo, escalera, rampa, barandas, faldón (la tela que tapa la estructura), alfombra o piso negro.
@@ -61,7 +63,7 @@ Con dos o tres presupuestos en la mano, preguntá lo que no suele venir escrito:
 
 ## Accesos y seguridad arriba del escenario
 
-Lo que más se olvida es cómo se sube y se baja del escenario.
+Lo que más se olvida es por dónde se sube y se baja del escenario.
 
 - **Escalera firme y con baranda**, en un lugar donde no choque con el público ni con los cables.
 - **Rampa** si tiene que subir alguien en silla de ruedas o si se suben equipos pesados con carro.
@@ -79,7 +81,7 @@ Si el evento es afuera, el escenario es lo primero que sufre el clima. Pedí tec
 
 El proveedor arma su estructura, pero alrededor del escenario trabaja más gente: quien descarga equipos, quien ordena cables, quien acomoda sillas y quien desarma al final. Conviene saber de antemano qué hace el equipo del proveedor y qué tenés que cubrir vos. Cómo trabaja esa gente y cómo se cuida está en [montaje y desmontaje de eventos](/blog/montaje-y-desmontaje-de-eventos-como-cuidarte), y qué perfil pedir, en [personal de montaje y armado para eventos](/para/personal-de-montaje-y-armado-para-eventos).
 
-Si arriba del escenario va una pantalla, sumá también lo que cuenta la nota de [pantallas LED para un evento](/blog/pantallas-led-para-un-evento-que-pedir): la estructura y la pantalla se tienen que hablar juntas.
+Si arriba del escenario va una pantalla, la estructura y la pantalla se hablan juntas, como se cuenta en [pantallas LED para un evento](/blog/pantallas-led-para-un-evento-que-pedir).
 
 ## Errores comunes
 
@@ -89,6 +91,6 @@ Si arriba del escenario va una pantalla, sumá también lo que cuenta la nota de
 - **No preguntar por el piso** y descubrir el día del evento que hay pendiente o pasto blando.
 - **Armar sin margen** antes de la prueba de sonido.
 
-## Buscá el proveedor y armá el equipo
+## Cómo se hace en LABURO
 
-En [servicios](/servicios) podés filtrar por el rubro Escenario y estructuras, ver la ficha de cada proveedor y pedirle precio con el formulario de su ficha. Si además necesitás gente para el armado o el evento, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.100 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono.
+En [servicios](/servicios) podés filtrar por el rubro Escenario y estructuras, ver la ficha de cada proveedor y pedirle precio con el formulario de su ficha. Si además necesitás gente para el armado o el evento, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono.
