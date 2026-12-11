@@ -11,7 +11,7 @@ order: 19
 lang: it
 faqs:
   - q: "Cosa devo concordare per iscritto con lo staff prima dell'evento?"
-    a: "L'importo, cosa include (quante ore, se c'è il pasto, se ci sono rimborsi spese), l'orario di convocazione e quello di fine stimato, come si pagano gli straordinari, cosa succede se qualcuno si tira indietro e quando e come si paga. Se è tutto scritto prima, la chiusura dell'evento è un conto e non una discussione."
+    a: "L'importo, cosa include (quante ore, se c'è il pasto, se ci sono rimborsi spese), l'orario di convocazione e quello di fine stimato, come si pagano gli straordinari, cosa succede se qualcuno si tira indietro e quando e come si paga. Se è tutto scritto prima, alla chiusura dell'evento basta fare il conto."
   - q: "Come misuro quante ore ha lavorato ogni persona?"
     a: "Con una registrazione di entrata e uscita che non dipenda dalla memoria di nessuno. Su LABURO ogni persona confermata timbra entrata e uscita dal telefono con il GPS, e chi ingaggia vede la timbratura nel pannello dell'evento e può correggerla a mano con un motivo se qualcuno si è dimenticato di timbrare."
   - q: "Come gestisco gli straordinari dello staff?"
@@ -22,9 +22,11 @@ faqs:
     a: "No. Su LABURO mandi offerte con importo e condizioni, e la persona le accetta dal telefono. Il pagamento lo fai tu, con il mezzo concordato. LABURO ti aiuta a lasciare tutto per iscritto, a misurare la giornata con la timbratura e a vedere nella schermata Pagos quanto hai impegnato con ogni persona confermata."
 ---
 
-Quasi tutte le discussioni con lo staff dopo un evento sono per soldi, e quasi nessuna è in malafede. Nascono da cose non dette: se il pasto era incluso, se lo smontaggio si pagava a parte, da che ora partiva lo straordinario. Questa guida è per chi ingaggia e vuole chiudere l'evento con un conto chiaro che tutti possono verificare.
+## Come si organizzano i pagamenti dello staff di un evento?
 
-Non ti daremo importi: dipendono dal ruolo, dalla zona e dall'evento. Qui c'è il metodo.
+Prima di convocare si scrive nella proposta l'importo, cosa include, gli orari, come si pagano gli straordinari, cosa succede con le assenze e quando e come si paga. Poi si misura la giornata con una timbratura e si chiude con un foglio che ha una riga per persona, che ognuno può controllare prima di ricevere il pagamento.
+
+Quasi tutte le discussioni sui soldi dopo un evento nascono da cose non dette, come se il pasto era incluso o da che ora partiva lo straordinario. Questa guida è per chi ingaggia. Non diamo importi, perché dipendono dal ruolo, dalla zona e dall'evento.
 
 ## 1. Lascia tutto per iscritto prima di convocare
 
@@ -35,12 +37,12 @@ Quello che non è scritto viene ricordato in modo diverso da ciascuna parte. Pri
 - **Orario di convocazione e di fine stimato.** Con dentro montaggio e smontaggio, non solo l'orario dell'evento.
 - **Straordinari.** Come si pagano e chi li autorizza.
 - **Assenze.** Fino a quando si può avvisare e cosa succede se qualcuno non si presenta.
-- **Quando e come si paga.** Data concreta e mezzo di pagamento. «Dopo l'evento» non è una data.
+- **Quando e come si paga.** Data concreta e mezzo di pagamento, perché scrivere «dopo l'evento» non basta.
 - **Quali documenti ti servono.** Se chiederai una fattura, dillo dall'inizio. In Argentina chi lavora in proprio di solito è iscritto al monotributo, il regime semplificato per lavoratori autonomi: ne parliamo in [il monotributo per lavorare negli eventi](/it/blog/monotributo-argentina-lavoro-eventi), e dalla parte di chi ingaggia in [documenti per ingaggiare personale occasionale](/it/blog/documenti-per-assumere-personale-occasionale). Se lavori in un altro paese, chiedi al tuo commercialista cosa serve lì.
 
 Su LABURO ogni offerta riporta il ruolo, la data e l'ora, il luogo, l'**importo** e un campo **condizioni** per orari, compiti e tutto ciò che vuoi chiarire. La persona la legge per intero e la accetta dal telefono. Usa quel campo per scrivere quanto sopra: resta la stessa informazione per tutti e per iscritto.
 
-## 2. Misura la giornata con una registrazione, non con la memoria
+## 2. Misura la giornata con una registrazione
 
 Se il pagamento dipende dalle ore, devi sapere a che ora è entrata e uscita ogni persona. Il foglio di carta firmato dal coordinatore funziona finché non si bagna, si perde o qualcuno firma per un altro.
 
@@ -55,7 +57,7 @@ Se l'evento ha turni lunghi o cambi, conviene organizzarli prima con [turni e or
 
 ## 3. Straordinari: autorizzati e annotati sul momento
 
-L'evento si allunga: il cliente chiede di restare, lo smontaggio dura di più, il camion arriva tardi. Lo straordinario in sé non è il problema. Il problema è lo straordinario che nessuno ha autorizzato e che ognuno conta in modo diverso.
+L'evento si allunga: il cliente chiede di restare, lo smontaggio dura di più, il camion arriva tardi. Le discussioni nascono quando nessuno ha autorizzato lo straordinario e ognuno lo conta in modo diverso.
 
 - **Una sola persona autorizza** lo straordinario (tu o chi coordina) e lo dice ad alta voce alla squadra: «restiamo un'ora in più, si paga come concordato».
 - **La regola su come si paga è scritta nell'offerta** fin dall'inizio.
@@ -63,7 +65,7 @@ L'evento si allunga: il cliente chiede di restare, lo smontaggio dura di più, i
 
 ## 4. Disdette e assenze: la stessa regola per tutti
 
-Qualcuno si tirerà indietro. Quello che conta è che la regola sia scritta prima e si applichi a tutti allo stesso modo. Alcuni punti da definire:
+Prima o poi qualcuno si tira indietro. Quello che conta è che la regola sia scritta prima e si applichi a tutti allo stesso modo. Alcuni punti da definire:
 
 - Fino a quando si può avvisare di una disdetta.
 - Cosa succede a chi non si presenta senza avvisare.
@@ -93,7 +95,7 @@ Manda a ogni persona la sua riga prima di pagare. Se qualcuno vede un errore, si
 
 ## 6. Paga quando hai detto
 
-Quello che pesa di più perché la stessa squadra voglia tornare a lavorare con te non è l'importo: è pagare nella data che hai promesso. Se qualcosa ritarda, avvisa prima della data, non dopo. Una squadra che si fida di essere pagata è una squadra che non si tira indietro.
+Perché la stessa squadra voglia tornare a lavorare con te conta molto pagare nella data che hai promesso. Se qualcosa ritarda, avvisa prima di quella data.
 
 E alla chiusura approfitta per annotare chi ha funzionato: lo spiega [come valutare lo staff dopo l'evento](/it/blog/valutare-lo-staff-dopo-evento).
 

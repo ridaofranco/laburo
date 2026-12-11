@@ -11,18 +11,20 @@ order: 26
 lang: it
 faqs:
   - q: "Quanto costa ingaggiare personale per un evento?"
-    a: "Non esiste una tariffa unica, e diffida di chiunque ti dia un numero senza aver visto il brief. Il costo nasce dal moltiplicare cinque variabili: quante persone per ruolo, quante ore reali copre ognuna (dalla convocazione allo smontaggio, non la durata dell'evento), quanto vale quel ruolo nella tua piazza, quali extra operativi aggiunge la fascia oraria e che margine lasci per le assenze. Cambiane una sola e il numero si sposta tutto."
+    a: "Non esiste una tariffa unica, e un numero dato senza aver visto il brief serve a poco. Il costo nasce dal moltiplicare cinque variabili: quante persone per ruolo, quante ore reali copre ognuna (dalla convocazione allo smontaggio, non la durata dell'evento), quanto vale quel ruolo nella tua piazza, quali extra operativi aggiunge la fascia oraria e che margine lasci per le assenze. Se ne cambia una, cambia anche il totale."
   - q: "Cosa include il costo dello staff di un evento oltre alle ore?"
     a: "Quasi sempre ci sono cinque costi che non si mettono a preventivo e arrivano lo stesso: il montaggio e lo smontaggio (spesso all'alba), i cambi per pasti e pause, i rimborsi e i trasferimenti quando l'evento finisce senza mezzi pubblici, il pasto dello staff e il tempo di coordinamento di chi gestisce lo staff occasionale il giorno dell'evento. Se non sono nel preventivo, si pagano comunque, ma escono dal tuo margine."
   - q: "Come calcolo il margine di un evento sul costo dello staff?"
     a: "Il margine è quello che fai pagare al cliente meno quello che ti costa lo staff confermato. La trappola è calcolarlo sulle proposte che hai inviato invece che su quelle accettate: solo l'accettato è denaro impegnato. Su LABURO inserisci l'incasso del cliente quando crei l'evento e il pannello Redditività calcola il margine sull'importo delle offerte accettate, non su quelle inviate."
   - q: "Conviene quotare lo staff a ore o a evento?"
-    a: "Va bene tutto, purché entrambe le parti sappiano quali ore copre. Il problema non è l'unità, è l'ambiguità: se quoti a giornata e non c'è scritto a che ora inizia e a che ora finisce, la discussione arriva allo smontaggio. Chiudi sempre con ruolo, data, orario di convocazione, orario stimato di uscita e importo, e fai in modo che la persona accetti con tutto questo davanti."
+    a: "Va bene tutto, purché entrambe le parti sappiano quali ore copre. Il problema nasce quando non è chiaro quali ore copre il prezzo: se quoti a giornata e non c'è scritto a che ora inizia e a che ora finisce, la discussione arriva allo smontaggio. Chiudi sempre con ruolo, data, orario di convocazione, orario stimato di uscita e importo, e fai in modo che la persona accetti con tutto questo davanti."
 ---
 
-"Quanto mi costa lo staff?" è la prima domanda che arriva, e l'unica risposta onesta è che dipende da cinque cose che ancora non mi hai detto.
+## Quanto costa lo staff per un evento?
 
-Qui non troverai una tabella di tariffe. Troverai la struttura del costo: da cosa è composto, cosa si dimentica sempre e come capire se il numero che ti hanno dato è caro o economico per quello che stai chiedendo.
+Il costo dello staff dipende da cinque variabili: quante persone servono per ruolo, quante ore reali copre ognuna dalla convocazione allo smontaggio, quanto vale quel ruolo, cosa aggiunge la fascia oraria e quante persone in più metti per coprire le assenze. Il compenso di ogni persona va scritto nella proposta che riceve, insieme a ruolo, data e orari.
+
+Qui non trovi una tabella di tariffe. Spieghiamo da cosa è composto il costo, quali voci di solito si dimenticano e come confrontare due preventivi per capire se il numero è ragionevole per quello che chiedi.
 
 ## Le cinque variabili del costo
 
@@ -30,7 +32,7 @@ Ogni preventivo per lo staff, da qualunque parte arrivi, nasce da qui:
 
 1. **Quante persone per ruolo.** L'organico, calcolato sui punti di servizio e non sul numero di partecipanti ([qui c'è il calcolo](/it/blog/quanto-staff-serve-per-un-evento)).
 2. **Quante ore reali copre ognuna.** Dalla convocazione allo smontaggio.
-3. **Quanto vale quel ruolo.** Un facchino non è un rigger né un tecnico del suono.
+3. **Quanto vale quel ruolo.** Un facchino e un tecnico del suono non hanno lo stesso valore.
 4. **Cosa aggiunge la fascia oraria.** Notte fonda, festivi, evento fuori città.
 5. **Che margine lasci per le assenze.** Le persone in più che metti perché un'assenza non lasci un punto vuoto.
 
@@ -42,9 +44,7 @@ L'errore più caro del settore è mettere a preventivo la durata dell'evento inv
 
 Un evento di quattro ore quasi mai è un turno di quattro ore. C'è la convocazione una o due ore prima, il briefing, l'evento e poi una chiusura che si allunga. La persona è a disposizione molto prima che arrivi il primo invitato e se ne va parecchio dopo l'ultimo.
 
-Moltiplica quella differenza per venti persone ed ecco il divario tra quello che hai preventivato e quello che hai pagato.
-
-**Quota sempre le ore di disponibilità, non le ore di spettacolo.**
+Se moltiplichi quella differenza per venti persone, ottieni la distanza tra quello che hai preventivato e quello che hai pagato. Per questo conviene quotare le ore in cui la persona è a disposizione, dalla convocazione all'uscita.
 
 ## Cosa fa valere un ruolo più di un altro
 
@@ -65,12 +65,12 @@ E che si pagano lo stesso, quasi sempre con il tuo margine:
 1. **Lo smontaggio.** Si preventiva il montaggio e ci si dimentica dell'uscita, che è di notte e con meno gente disponibile.
 2. **I cambi.** Pasti e pause. Se non li conti, li togli alla stessa squadra e restano postazioni vuote nel picco.
 3. **Rimborsi e trasferimenti.** Un evento che finisce quando non ci sono mezzi pubblici ha un costo di ritorno, che tu lo metta nel foglio o no.
-4. **Il pasto dello staff.** Esiste. Sempre.
-5. **Il coordinamento.** Qualcuno deve gestire lo staff occasionale il giorno dell'evento. Se quel qualcuno sei tu, non è gratis: è l'ora in cui non stai producendo.
+4. **Il pasto dello staff.** Va previsto in ogni turno lungo.
+5. **Il coordinamento.** Qualcuno deve gestire lo staff occasionale il giorno dell'evento. Se lo fai tu, sono ore che togli al resto della produzione.
 
-## Cosa stai pagando davvero
+## Cosa guardare in un preventivo oltre al prezzo
 
-Quando confronti due preventivi per lo staff, non stai confrontando persone. Stai confrontando **quanta incertezza ti togli di dosso**:
+Quando confronti due preventivi per lo staff, conviene guardare anche quanta parte del rischio resta a carico tuo. Queste quattro cose fanno la differenza:
 
 - Che i profili siano verificabili prima di confermare, non un nome su un foglio.
 - Che la conferma sia esplicita e per iscritto, con importo, date e orari dentro.
@@ -79,13 +79,11 @@ Quando confronti due preventivi per lo staff, non stai confrontando persone. Sta
 
 Un preventivo più economico che non include nessuna di queste quattro cose ti lascia quel rischio, e spesso finisce per costare uguale.
 
-## Il margine: il conto che quasi nessuno fa bene
+## Come si calcola il margine
 
-Il margine è semplice: **quello che fai pagare al cliente meno quello che ti costa lo staff confermato**.
+Il margine è quello che fai pagare al cliente meno quello che ti costa lo staff confermato. Conviene contare solo le persone che hanno accettato la proposta: se fai il conto sulle proposte inviate includi gente che magari non verrà, mentre le offerte accettate sono denaro già impegnato e posti coperti.
 
-La trappola sta in quel "confermato". Se calcoli il costo sulle proposte che hai inviato, stai misurando un'intenzione. Solo l'accettato è denaro impegnato, e solo l'accettato è un posto coperto.
-
-Su LABURO quel conto è un dato: inserisci l'incasso del cliente quando crei l'evento (non viene condiviso con lo staff) e il pannello Redditività ti mostra l'importo impegnato nelle offerte **accettate**, il tasso di accettazione e il margine rispetto a quell'incasso. Senza fogli di calcolo paralleli.
+Su LABURO inserisci l'incasso del cliente quando crei l'evento (non viene condiviso con lo staff) e il pannello Redditività ti mostra l'importo impegnato nelle offerte **accettate**, il tasso di accettazione e il margine rispetto a quell'incasso, senza bisogno di un foglio di calcolo a parte.
 
 ## Come chiedere un preventivo che puoi confrontare
 

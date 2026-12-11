@@ -15,14 +15,18 @@ faqs:
   - q: "Quando si monta uno stand in un centro commerciale?"
     a: "Quasi sempre fuori dall'orario di apertura al pubblico, prima dell'apertura o dopo la chiusura, perché il carico e scarico nei corridoi con la gente è limitato. L'orario esatto, l'accesso di servizio e il montacarichi li decide ogni centro commerciale, quindi vanno chiesti per iscritto prima di convocare la squadra di montaggio."
   - q: "Quali regole del centro commerciale devo conoscere prima dell'attivazione?"
-    a: "Ogni centro ha il suo regolamento: orari di carico, accessi di servizio, materiali permessi, uso dell'elettricità, se si possono distribuire cibo o bevande e fino a dove si può avvicinare la gente fuori dallo spazio contrattato. Chiedilo per iscritto alla direzione e passalo alla squadra prima del primo giorno, non allo stand."
+    a: "Ogni centro ha il suo regolamento: orari di carico, accessi di servizio, materiali permessi, uso dell'elettricità, se si possono distribuire cibo o bevande e fino a dove si può avvicinare la gente fuori dallo spazio contrattato. Chiedilo per iscritto alla direzione e passalo alla squadra prima del primo giorno."
   - q: "Come organizzo i turni se il centro commerciale resta aperto molte ore?"
     a: "Dividi la giornata in turni e non chiedere alla stessa persona di coprire dall'apertura alla chiusura. Sovrapponi i cambi di qualche minuto perché chi entra riceva stand, materiale e novità da chi esce, e lascia scritte le pause perché lo spazio non resti mai vuoto."
   - q: "Come convoco staff per un'attivazione in un centro commerciale con LABURO?"
     a: "Crei gratis l'account e carichi l'attivazione con i ruoli (Promotor/a, Sampling / degustación, Montaje y desmontaje). Pubblichi la ricerca, le persone del pool della tua città si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orario del suo turno, la accetta con un clic dal telefono e risulta confermata."
 ---
 
-Un'attivazione in un centro commerciale sembra facile da produrre: il pubblico c'è già, c'è luce, c'è un tetto e c'è la sicurezza. Ma il centro commerciale ha i suoi orari e le sue regole, e la squadra lavora giornate lunghe in piedi in un corridoio. Questa guida ripassa che persone servono, come si monta lo stand e come si organizzano i turni perché l'ultimo giorno sia come il primo.
+## Che staff serve per un'attivazione in un centro commerciale?
+
+Di solito servono promoter che seguono il pubblico, persone per sampling o degustazione se si distribuisce un prodotto e una squadra che monta e smonta lo stand fuori dall'orario di apertura. Nelle attivazioni di più giorni si aggiunge qualcuno che coordini i turni, e prima di convocare conviene avere per iscritto il regolamento del centro, con gli orari di carico e la lista di chi entra dal servizio.
+
+Il centro commerciale ha i suoi orari e le sue regole, e la squadra lavora giornate lunghe in piedi in un corridoio. Questa guida ripassa che persone servono, come si monta lo stand e come si organizzano i turni perché l'ultimo giorno sia come il primo.
 
 ## Che squadra serve
 
@@ -40,7 +44,7 @@ Il numero di persone dipende dalla dimensione dello spazio, da quanta gente pass
 
 Nella maggior parte dei centri commerciali il carico e scarico non si fa con il pubblico dentro. Si entra da un accesso di servizio, in un orario fissato dal centro, e spesso con un montacarichi condiviso da più negozi. Questo ha conseguenze per la squadra di montaggio:
 
-- **L'orario lo decide il centro, non tu.** Prima di convocare, chiedi per iscritto il giorno e la fascia di carico, l'accesso da usare e se bisogna prenotare il montacarichi.
+- **L'orario lo decide il centro.** Prima di convocare, chiedi per iscritto il giorno e la fascia di carico, l'accesso da usare e se bisogna prenotare il montacarichi.
 - **Lista di chi entra.** Molti centri chiedono in anticipo nomi e documenti di chi entrerà dal servizio. Se qualcuno non è in lista, non entra, anche se lo stand è montato a metà.
 - **Orario all'alba o di notte.** Offrilo come tale, con ora di inizio e di fine, e pensa a come torna a casa ogni persona.
 - **Anche lo smontaggio è fuori orario.** Se l'attivazione finisce una domenica alla chiusura, lo smontaggio può essere quella stessa notte o all'alba successiva. Deve essere nell'offerta fin dall'inizio.
@@ -58,11 +62,11 @@ Ogni centro commerciale ha il suo regolamento per le attivazioni e non ce ne son
 - **Audio.** Se sono permessi musica o microfono e a che volume.
 - **Divisa e comportamento.** Alcuni centri hanno regole per il personale che lavora nei loro corridoi.
 
-La regola pratica è una: **chiedi il regolamento per iscritto** alla direzione del centro, conservalo e passalo alla squadra prima del primo turno. Discutere una regola in corridoio, con il brand che guarda, è la cosa peggiore che possa capitare a un'attivazione.
+Conviene **chiedere il regolamento per iscritto** alla direzione del centro, conservarlo e passarlo alla squadra prima del primo turno. Così si evita di dover discutere una regola in corridoio con il brand che guarda.
 
 ## Turni lunghi con cambi
 
-Un centro commerciale resta aperto molte ore di fila, tutti i giorni. Nessuno può stare dall'apertura alla chiusura con la stessa energia, e l'attivazione si nota quando la squadra è stanca. Per questo:
+Un centro commerciale resta aperto molte ore di fila, tutti i giorni. Nessuno può stare dall'apertura alla chiusura con la stessa energia, e il pubblico si accorge quando la squadra è stanca. Per questo:
 
 1. **Dividi la giornata in turni** e copri ogni postazione dello stand con una griglia, non con nomi sparsi.
 2. **Sovrapponi i cambi.** Chi entra arriva qualche minuto prima, riceve il materiale, le scorte di prodotto e le novità del turno precedente.

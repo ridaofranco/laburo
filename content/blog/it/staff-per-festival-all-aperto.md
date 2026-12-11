@@ -17,40 +17,44 @@ faqs:
   - q: "Cosa bisogna prevedere per il caldo in un festival di giorno?"
     a: "Acqua per la squadra per tutta la giornata, ombra in ogni postazione fissa, pause e rotazione delle postazioni più esposte al sole. Il Ministero della Salute argentino raccomanda di non esporsi al sole diretto tra le 10 e le 16 e di usare vestiti larghi, leggeri e di colori chiari. Chi coordina deve conoscere i sintomi di allarme del colpo di calore."
   - q: "Cosa si fa con lo staff se piove durante un festival all'aperto?"
-    a: "Si decide prima, non sul momento: quali postazioni si rinforzano, quali si coprono o si spostano e dove si ripara la squadra. Conviene avvisare nella convocazione che l'evento è all'aperto perché ognuno venga preparato. E pulizie e accessi di solito hanno bisogno di più mani dopo una pioggia."
+    a: "Si decide prima dell'evento: quali postazioni si rinforzano, quali si coprono o si spostano e dove si ripara la squadra. Conviene avvisare nella convocazione che l'evento è all'aperto perché ognuno venga preparato. E pulizie e accessi di solito hanno bisogno di più mani dopo una pioggia."
   - q: "Come convoco staff per un festival con LABURO?"
     a: "Crei gratis l'account da organizzatore e carichi l'evento con l'organico per ruolo. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 profili, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari e la accetta dal telefono. Il giorno dell'evento lo staff confermato può timbrare entrata e uscita dal cellulare."
 ---
 
-Un festival all'aperto ha tutto il difficile di un grande evento e ci aggiunge il clima: molte ore, un'area estesa, sole o pioggia e una squadra distribuita in punti che non si vedono tra loro. Questa guida ripassa le postazioni che servono quasi sempre, come organizzare i turni e cosa prevedere perché la squadra arrivi intera alla fine.
+## Che staff serve per un festival all'aperto?
+
+Un festival all'aperto ha bisogno quasi sempre di persone per controllo accessi e accrediti, bar, pulizie, runner e montaggio e smontaggio, organizzate in turni che si sovrappongono nei cambi. Per il caldo e la pioggia si decidono prima l'acqua per la squadra, l'ombra, le pause e cosa si fa se il tempo cambia.
+
+In un festival le ore sono tante, l'area è estesa e la squadra lavora in punti che non si vedono tra loro. Questa guida ripassa le postazioni, i turni e cosa prevedere per il clima.
 
 ## Le postazioni che non mancano quasi mai
 
 La lista viene dalla mappa dell'area. Ogni ingresso, ogni bar e ogni settore è una postazione che qualcuno deve coprire per tutte le ore in cui è aperta.
 
 - **Controllo accessi e accrediti.** Lettura dei biglietti, braccialetti, accrediti per stampa, artisti e fornitori. È il primo contatto con il pubblico e il picco di ingresso è il momento più teso. Se c'è anche personale di ammissione e permanenza, in Argentina vale la legge nazionale che spieghiamo nella [guida sulla Legge 26.370 per il personale alla porta](/it/blog/legge-26370-controllo-accessi-argentina).
-- **Bar.** Barman e aiuto bar, con rifornimento costante di ghiaccio, bicchieri e bevande. In un'area grande, è il rifornimento a decidere se il bar vende o aspetta.
+- **Bar.** Barman e aiuto bar, con rifornimento costante di ghiaccio, bicchieri e bevande. In un'area grande, se il rifornimento non arriva in tempo il bar resta fermo.
 - **Pulizie.** Prima, durante e dopo. In un festival il «durante» è quello che pesa di più: bidoni che si riempiono, bagni, zone del cibo. Il dettaglio è in [il personale delle pulizie in un evento](/it/blog/personale-pulizie-per-eventi).
 - **Runner.** Portano e riportano quello che manca tra i settori: materiali, radio, resto, un cavo. In un'area estesa sono loro a evitare che qualcuno abbandoni la sua postazione per andare a prendere qualcosa. Guarda [cosa fa un runner in un evento](/it/blog/cosa-fa-un-runner-negli-eventi).
 - **Montaggio e smontaggio.** Comincia giorni o ore prima dell'apertura e finisce quando se ne va l'ultimo camion. È lavoro fisico e all'aperto. Come proteggersi è spiegato in [montaggio e smontaggio degli eventi](/it/blog/montaggio-smontaggio-eventi-sicurezza).
 
 ## Turni lunghi: la griglia per postazione
 
-Un festival può avere dodici ore di porte aperte più montaggio e smontaggio. Nessuno rende all'undicesima ora come alla prima, e una postazione che resta vuota durante il cambio è una postazione che salta.
+Un festival può avere dodici ore di porte aperte più montaggio e smontaggio. Nessuno rende all'undicesima ora come alla prima, e durante i cambi una postazione rischia di restare vuota.
 
 1. **Prepara la griglia per postazione, non per persona.** Prima quante postazioni sono aperte in ogni fascia; poi chi le copre.
 2. **Sovrapponi i cambi.** Chi entra arriva prima che esca chi va via, per passargli quello che è successo.
-3. **Separa la convocazione dall'apertura.** La squadra deve essere nella sua postazione prima che entri il pubblico, non quando si aprono le porte.
+3. **Separa la convocazione dall'apertura.** La squadra deve essere nella sua postazione prima che entri il pubblico.
 4. **Che nessuno faccia doppio turno** senza che sia pensato e concordato.
 
 Tutto questo è sviluppato in [come organizzare turni e orari dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 
 ## Caldo: acqua, ombra e pause
 
-In un festival di giorno, il sole è un rischio per la squadra, non solo per il pubblico. Cosa si risolve prima:
+In un festival di giorno il sole è un rischio anche per la squadra. Cosa si risolve prima:
 
 - **Acqua per lo staff** per tutta la giornata, con un punto dedicato, separato dai bar del pubblico. Nessuno deve comprare l'acqua per lavorare.
-- **Ombra in ogni postazione fissa.** Accessi e bar di solito sono al sole: un gazebo o un telo ombreggiante cambiano la giornata.
+- **Ombra in ogni postazione fissa.** Accessi e bar di solito sono al sole: basta un gazebo o un telo ombreggiante.
 - **Pause e rotazione.** Le postazioni più esposte ruotano con altre più riparate.
 - **Vestiti e protezione.** Se la maglietta la dà l'organizzazione, che sia leggera e chiara. Avvisa nella convocazione di portare cappellino e crema solare.
 

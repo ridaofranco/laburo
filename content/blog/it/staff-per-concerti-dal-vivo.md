@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis l'account da organizzatore, carichi lo spettacolo con l'organico per ruolo e pubblichi la ricerca di ciò che ti manca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono. Il giorno dello spettacolo, lo staff confermato timbra entrata e uscita dal cellulare."
 ---
 
-Un concerto o uno spettacolo dal vivo concentra tanto in poche ore: il pubblico arriva quasi tutto insieme, la band ha un orario che non si sposta e la tecnica ha bisogno di spazio per caricare e scaricare senza che nessuno si incroci. Questa guida ripassa le postazioni che servono quasi sempre, come calcolarle sul ritmo misurato e come si organizza la comunicazione perché la squadra non si perda in sala. Se il tuo evento è di giorno e all'aperto, ti serve anche [staff per un festival all'aperto](/it/blog/staff-per-festival-all-aperto).
+## Che staff serve per un concerto?
+
+Un concerto o uno spettacolo dal vivo ha bisogno quasi sempre di persone per ingresso e controllo biglietti, sala e corridoi, bar, camerini e produzione, runner e carico e scarico con la tecnica. Il numero si calcola sui due picchi della serata, l'ingresso e l'uscita, misurando il ritmo reale di ogni postazione, e la squadra si coordina con radio per settori e un punto di ritrovo fisso.
+
+In un concerto il pubblico arriva quasi tutto insieme, la band ha un orario che non si sposta e la tecnica ha bisogno di spazio per caricare e scaricare. Questa guida ripassa le postazioni, il calcolo e la comunicazione. Se il tuo evento è di giorno e all'aperto, ti serve anche [staff per un festival all'aperto](/it/blog/staff-per-festival-all-aperto).
 
 ## Le postazioni di uno spettacolo
 
@@ -37,12 +41,12 @@ La lista viene dalla mappa della sala e dall'orario dello spettacolo. Ogni porta
 
 ## I due picchi: ingresso e uscita
 
-Uno spettacolo ha due momenti che definiscono tutta l'organizzazione.
+Uno spettacolo ha due momenti su cui si organizza tutta la squadra.
 
 1. **L'ingresso.** Il pubblico arriva concentrato nell'ultima ora prima dello spettacolo. Se l'ingresso non basta, la coda è ancora fuori quando la band ha già cominciato, ed è la prima lamentela della serata. Aprire le porte con anticipo e separare le code per tipo di biglietto distribuisce il picco.
 2. **L'uscita.** Alla fine se ne vanno quasi tutti insieme. Corridoi, guardaroba se c'è e porte devono essere coperti finché non esce l'ultima persona. Se c'è il guardaroba, si dimensiona sull'uscita: è spiegato in [il guardaroba in un evento](/it/blog/guardaroba-per-eventi-organizzazione).
 
-L'errore più comune è pensare la squadra sulla media della serata. La media non esiste: ci sono picchi e tempi morti.
+L'errore più comune è dimensionare la squadra sulla media della serata, mentre in realtà ci sono picchi e tempi morti.
 
 ## Come calcolare sul ritmo misurato
 
@@ -57,7 +61,7 @@ Fai lo stesso con il bar nelle pause e con l'uscita. La logica completa, con tur
 
 ## Comunicazione: radio e punto di ritrovo
 
-In uno spettacolo c'è rumore, poca luce e gente dappertutto. La comunicazione si risolve prima di aprire le porte.
+In uno spettacolo c'è rumore, poca luce e gente dappertutto. Per questo la comunicazione si organizza prima di aprire le porte.
 
 - **Radio per settori.** Chi ha la radio, su che canale parla ogni settore e chi ascolta tutto. Non serve che tutti ne abbiano una: basta un referente per settore che comunichi con la produzione.
 - **Parole brevi e concordate.** Per chiedere rinforzi, avvisare che un settore è pieno o che qualcuno ha bisogno di assistenza. Si ripassano nel briefing.

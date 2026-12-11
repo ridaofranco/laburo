@@ -22,7 +22,11 @@ faqs:
     a: "Crei l'account gratuito come agenzia o azienda e inserisci l'evento. Food truck e catering li trovi nell'elenco dei servizi e chiedi loro un preventivo tramite modulo. Per lo staff (runner, pulizie, controllo accessi) pubblichi la ricerca e si candidano le persone del pool, che conta più di 1.200 candidati. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-Un food truck risolve il cibo di un evento senza montare una cucina, dà movimento allo spazio e di solito piace. Ma porta con sé cose che un catering non porta: un veicolo che deve entrare, energia, acqua, rifiuti e una fila che si forma da sola se hai sbagliato i conti. Questa guida è per agenzie, aziende e organizzatori che pensano di aggiungerne uno o più: quando conviene, quanti metterne, che documenti chiedere, cosa concordare con il luogo e come chiedere il preventivo.
+## Come si ingaggia un food truck per un evento?
+
+Per ingaggiare un food truck si calcola quanti ne servono in base a quanta gente mangia nell'ora più carica, si chiedono per iscritto autorizzazione comunale, tesserini da alimentarista, estintori e assicurazione, e si concordano con il luogo accesso, energia, acqua e rifiuti. Conviene soprattutto negli eventi all'aperto o in aree grandi, dove la gente si muove invece di stare seduta.
+
+Rispetto a un catering, con un food truck c'è un veicolo che deve entrare, servono energia e acqua, restano rifiuti da gestire e la fila cresce in fretta se i conti sono sbagliati. Questa guida è per agenzie, aziende e organizzatori che pensano di aggiungerne uno o più.
 
 ## Quando conviene e quando no
 
@@ -41,7 +45,7 @@ Conviene pensarci due volte quando:
 
 ## Quanti food truck mettere
 
-Come per il bar o il valet, non comanda il totale degli invitati ma **quanti mangiano nello stesso momento**. Ti servono tre dati:
+Come per il bar o il valet, il numero si calcola su **quanti mangiano nello stesso momento** più che sul totale degli invitati. Ti servono tre dati:
 
 1. **Quanta gente mangia.** Non sempre è tutta la lista: in un evento con aperitivo prima, una parte della gente arriva già sazia.
 2. **La fascia più carica.** In che ora si concentra la maggior parte degli ordini. In una festa di solito è appena aprono; in un festival, tra un gruppo e l'altro.
@@ -86,7 +90,7 @@ Se aggiungi più truck, prepara una piantina semplice con la posizione di ognuno
 
 ## La formula: prezzo chiuso o vendita al pubblico
 
-Ci sono due modi di lavorare con un food truck, e cambiano tutto:
+Ci sono due modi di lavorare con un food truck, e cambiano sia chi paga sia cosa va concordato:
 
 - **Prezzo chiuso.** Paghi tu, a persona o per un numero di piatti, e l'invitato mangia senza pagare. È la formula abituale nei matrimoni e negli eventi aziendali. Concorda quanti piatti a persona, cosa succede se avanza o manca, e come il truck controlla quello che consegna (gettoni, braccialetti, lista).
 - **Vendita al pubblico.** L'invitato paga quello che mangia e il truck incassa direttamente. È la formula abituale in fiere e festival. Lì di solito si concorda un canone o una percentuale sul venduto per l'organizzazione, e conviene avere per iscritto i prezzi che applicherà e i metodi di pagamento che accetta.

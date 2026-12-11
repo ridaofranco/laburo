@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli (Animador/a, Recepcionista, Host / Anfitrión, Personal de limpieza). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
-Un evento per bambini grande (un compleanno con molto pubblico, una giornata di un brand per famiglie, una festa di fine anno di una scuola o di un club) ha una regola che mette in ordine tutto il resto: **ogni bambino che entra deve uscire con la persona giusta.** Animazione, cibo e decorazioni contano, ma lo staff si organizza intorno a questa regola. Questa guida ripassa i ruoli, cosa conviene decidere prima e come scegliere le persone.
+## Di che staff ha bisogno un evento per bambini?
+
+Un evento per bambini ha bisogno di un'accoglienza con lista che controlli chi ritira ogni bambino, di animazione, di una persona che sorvegli lo spazio e i bagni e della squadra di cibo e bevande; negli eventi grandi si aggiunge un coordinamento. Quante persone servono per ruolo dipende da quanti bambini ci sono, dalla loro età e dal fatto che gli adulti restino o li lascino.
+
+Lo staff si organizza perché ogni bambino esca con la persona registrata per ritirarlo. Questa guida vale per eventi per bambini grandi, come un compleanno con molto pubblico, una giornata di un brand per famiglie o la festa di fine anno di una scuola o di un club.
 
 Se l'evento è una festa dei 15 anni (in Argentina la «fiesta de 15» è una grande celebrazione), gli invitati sono adolescenti e l'organizzazione è un'altra: è in [staff per una festa dei 15 anni](/it/blog/staff-per-festa-dei-15-anni).
 
@@ -55,7 +59,7 @@ Cosa passare all'animazione: età, numero di bambini, durata, spazio disponibile
 
 ## Sicurezza dello spazio
 
-Qui non si tratta di sicurezza privata, ma di guardare il posto con gli occhi di un bambino:
+Qui non parliamo di sicurezza privata. Si tratta di guardare il posto pensando a dove può arrivare un bambino:
 
 - **Sopralluogo** con la sala: scale, piscine, porte che danno sulla strada, cavi, vetri, tavoli con spigoli.
 - **Zone chiuse** o presidiate da qualcuno della squadra: cucina, magazzino, uscita dei fornitori, piscina.
@@ -92,8 +96,8 @@ Se l'organizzazione ha requisiti propri (un certificato, un attestato, una forma
 
 - **Non definire se gli adulti restano** fino al giorno dell'evento.
 - **Accoglienza che distribuisce anche il cibo o anima.** Quando arriva il ritiro, nessuno guarda la lista.
-- **Consegnare un bambino «perché lo conosceva».** La regola è la lista, sempre.
-- **Chiudere lo staff con l'ultimo gioco.** Il ritiro è la fine del lavoro, e l'accoglienza è l'ultima postazione ad andarsene.
+- **Consegnare un bambino «perché lo conosceva».** Si consegna solo a chi è nella lista.
+- **Chiudere lo staff con l'ultimo gioco.** Il lavoro finisce quando è stato ritirato l'ultimo bambino, e l'accoglienza resta fino a quel momento.
 
 Per il conto per ruolo e sul ritmo, la logica completa è in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 

@@ -13,7 +13,7 @@ faqs:
   - q: "Conviene ingaggiare staff del posto o portare persone per un evento al mare?"
     a: "Dipende dalla postazione. Le persone del posto conoscono la città, non hanno bisogno di alloggio e risolvono in fretta una sostituzione, ma in stagione di solito sono già occupate. Le persone in trasferta ti danno ruoli che non trovi sul posto o persone di fiducia, in cambio di dover risolvere alloggio, viaggio e pasti. Spesso la risposta migliore è un mix."
   - q: "Cosa bisogna chiarire quando si convoca staff in trasferta?"
-    a: "Tutto quello che non è il compenso del turno: se c'è l'alloggio e dove, com'è il viaggio di andata e ritorno, se ci sono rimborsi spese e per cosa, chi paga i pasti e quali giorni sono inclusi. Deve essere scritto nell'offerta prima che la persona accetti, non concordato dopo."
+    a: "Tutto quello che non è il compenso del turno: se c'è l'alloggio e dove, com'è il viaggio di andata e ritorno, se ci sono rimborsi spese e per cosa, chi paga i pasti e quali giorni sono inclusi. Deve essere scritto nell'offerta prima che la persona accetti."
   - q: "Come organizzare i turni dello staff con il caldo?"
     a: "Facendo ruotare le postazioni più esposte al sole con altre all'ombra, con acqua per la squadra per tutta la giornata e pause pianificate. Il Ministero della Salute argentino raccomanda di evitare l'esposizione diretta al sole tra le 10 e le 16 e di usare vestiti larghi, leggeri e di colori chiari."
   - q: "Con quanto anticipo prenotare lo staff per un evento estivo?"
@@ -22,11 +22,15 @@ faqs:
     a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli. Pubblichi la ricerca e si candidano le persone che sono già sulla costa e anche chi ha indicato di poter viaggiare, e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso, orari e cosa è incluso, e la accetta dal telefono."
 ---
 
-Un evento estivo al mare ha tutto quello che ha qualsiasi evento, più tre complicazioni: la città è piena, le persone che sanno lavorare hanno già impegnato la stagione e il clima decide più che in qualsiasi sala. Questa guida è per chi ingaggia: come formare la squadra, cosa risolvere se le persone viaggiano e cosa lasciare deciso prima. In Argentina l'estate va da dicembre a marzo e la costa atlantica (Mar del Plata e le località della provincia di Buenos Aires) si riempie di eventi. Se fai parte dello staff e vuoi lavorare sulla costa, la guida per te è [lavorare negli eventi d'estate al mare](/it/blog/lavoro-estivo-eventi-al-mare).
+## Come si forma lo staff per un evento estivo al mare?
 
-## Una città di villeggiatura non è la tua città
+Lo staff per un evento al mare si cerca prima del solito, perché in alta stagione le persone con esperienza sono già impegnate, e si decide postazione per postazione chi si prende sul posto e chi arriva in trasferta. A chi viaggia si scrive nella proposta cosa è incluso (alloggio, viaggio, pasti, rimborsi), e per tutti si prevedono turni con il caldo e un piano pioggia.
 
-La prima cosa è accettare che non ingaggerai come in una grande città in un mese tranquillo:
+Questa guida è per chi ingaggia. In Argentina l'estate va da dicembre a marzo e la costa atlantica (Mar del Plata e le località della provincia di Buenos Aires) si riempie di eventi. Se fai parte dello staff e vuoi lavorare sulla costa, la guida per te è [lavorare negli eventi d'estate al mare](/it/blog/lavoro-estivo-eventi-al-mare).
+
+## Cosa cambia in una città di villeggiatura
+
+In alta stagione non si ingaggia come in una grande città in un mese tranquillo:
 
 - **Le persone disponibili sono occupate.** Bar, stabilimenti balneari, hotel e altri eventi cercano gli stessi profili nelle stesse settimane.
 - **Tutto richiede più tempo.** Spostamenti, fornitori e alloggi si risolvono con più anticipo.
@@ -34,7 +38,7 @@ La prima cosa è accettare che non ingaggerai come in una grande città in un me
 
 ## Persone del posto o persone in trasferta
 
-Non è l'una o l'altra cosa. La cosa utile è deciderlo postazione per postazione.
+Conviene deciderlo postazione per postazione.
 
 **Persone del posto**
 - Conoscono la città, gli accessi e gli orari del luogo.
@@ -49,9 +53,9 @@ Non è l'una o l'altra cosa. La cosa utile è deciderlo postazione per postazion
 
 Un mix che di solito funziona: coordinamento e ruoli chiave in trasferta, e il resto della squadra formato con persone che sono già in zona.
 
-## Alloggio, viaggi e rimborsi: detti chiaramente
+## Alloggio, viaggi e rimborsi
 
-Quello che crea problemi in un evento con persone in trasferta quasi mai è il compenso del turno. È tutto il resto. Prima di mandare l'offerta, scrivi:
+In un evento con persone in trasferta i problemi nascono quasi sempre da quello che sta intorno al compenso del turno. Prima di mandare l'offerta, scrivi:
 
 - **Alloggio.** Se lo mette la produzione, dov'è, da che notte a che mattina e se è condiviso.
 - **Viaggio.** Come si arriva in città e come si torna, chi compra il biglietto e in che data.
@@ -59,7 +63,7 @@ Quello che crea problemi in un evento con persone in trasferta quasi mai è il c
 - **Rimborsi e pasti.** Se ci sono, a cosa servono e quali giorni coprono. Se non ci sono, dillo comunque.
 - **Giorni di viaggio.** Se si pagano o no.
 
-Non serve che l'importo sia lo stesso per tutti, ma che nessuno scopra in città qualcosa che non era nell'offerta. Per la parte dei pagamenti, guarda [come organizzare i pagamenti dello staff di un evento](/it/blog/organizzare-i-pagamenti-dello-staff).
+Le condizioni possono cambiare da persona a persona; l'importante è che nessuno scopra in città qualcosa che non era nell'offerta. Per la parte dei pagamenti, guarda [come organizzare i pagamenti dello staff di un evento](/it/blog/organizzare-i-pagamenti-dello-staff).
 
 ## Turni con il caldo
 
@@ -102,7 +106,7 @@ LABURO ha un pool di più di 1.200 profili, e per formare la squadra per la cost
 3. **Disponibilità nel weekend** e **mezzo proprio**, se l'evento è nel fine settimana o la sede è lontana.
 4. **Ruolo**, con il catalogo dei mestieri.
 
-Tu carichi l'evento con i ruoli e passi la richiesta al team. Ogni persona riceve l'offerta con compenso, orari e cosa è incluso, e la accetta dal telefono.
+Tu carichi l'evento con i ruoli e pubblichi la ricerca; le persone si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso, orari e cosa è incluso, e la accetta dal telefono.
 
 ## Fonti (in spagnolo)
 

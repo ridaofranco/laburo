@@ -13,7 +13,7 @@ faqs:
   - q: "Quando mi serve un generatore per un evento?"
     a: "Quando il luogo non ha la rete elettrica, quando quella che ha non basta per quello che collegherai, o quando un blackout fermerebbe l'evento e non puoi permettertelo. In aree all'aperto, piazze, campi e spiagge di solito è l'unica fonte. Nelle sale con rete propria si usa come riserva per le cose critiche."
   - q: "Come so che potenza di generatore chiedere?"
-    a: "Non tirarla a indovinare: fai un elenco di tutto quello che verrà collegato (audio, luci, schermi, catering, bar, tensostrutture, illuminazione dei percorsi) con la potenza che compare su ogni apparecchio o che ti dà ogni fornitore tecnico, e in che orario funziona. Quell'elenco lo dai al fornitore del generatore, che calcola la macchina e il margine. Gli apparecchi con motore o con spunto forte, come frigoriferi e celle frigorifere, richiedono più potenza all'accensione che a regime: segnalalo."
+    a: "Fai un elenco di tutto quello che verrà collegato (audio, luci, schermi, catering, bar, tensostrutture, illuminazione dei percorsi) con la potenza che compare su ogni apparecchio o che ti dà ogni fornitore tecnico, e in che orario funziona. Quell'elenco lo dai al fornitore del generatore, che calcola la macchina e il margine. Gli apparecchi con motore o con spunto forte, come frigoriferi e celle frigorifere, richiedono più potenza all'accensione che a regime: segnalalo."
   - q: "Dove si posiziona il generatore in un evento?"
     a: "All'aperto, lontano dal pubblico, dalle tensostrutture, dai camerini e da qualsiasi presa d'aria, con lo scarico rivolto dove non c'è gente. I generatori a benzina o gasolio possono produrre monossido di carbonio, come avverte il Ministero della Salute della provincia argentina di Río Negro, quindi mai dentro una tensostruttura o uno spazio chiuso. Aggiungi transenne intorno e un estintore vicino."
   - q: "Chi gestisce il generatore durante l'evento?"
@@ -22,7 +22,11 @@ faqs:
     a: "Crei l'account gratuito come agenzia o azienda e inserisci l'evento con i ruoli che ti servono (per esempio pulizie o elettricista); la ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari e la accetta dal telefono. I fornitori (bagni chimici, generatori) li trovi nell'elenco dei servizi e chiedi loro un preventivo tramite modulo. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-Un generatore che si spegne nel mezzo dello spettacolo lascia al buio il palco, taglia l'audio e ferma i bar tutto insieme. Quasi mai è colpa della macchina: è un calcolo di potenza fatto a occhio, un serbatoio che non bastava o una ciabatta di troppo sul quadro. Questa guida è per agenzie, aziende e organizzatori che noleggeranno un generatore: quando serve, come passare al fornitore quello che ti serve, dove metterlo e chi lo segue durante l'evento.
+## Quando serve un generatore e che potenza chiedere?
+
+Un generatore serve quando il luogo non ha rete elettrica, quando quella che c'è non basta per tutto quello che collegherai o quando un blackout fermerebbe l'evento. La potenza non si sceglie a occhio: si passa al fornitore l'elenco di tutto quello che si collega, con il consumo e l'orario di ogni apparecchio, e lui calcola la macchina e il margine.
+
+Quando un generatore si spegne a metà evento, di solito la causa è un calcolo di potenza fatto a occhio, un serbatoio che non bastava o una ciabatta di troppo sul quadro. Questa guida è per agenzie, aziende e organizzatori che noleggeranno un generatore: quando serve, come passare al fornitore quello che ti serve, dove metterlo e chi lo segue durante l'evento.
 
 ## Quando serve
 
@@ -32,7 +36,7 @@ Tre situazioni:
 - **La rete non basta.** Il luogo ha la corrente, ma il quadro non regge audio, luci, schermi e catering insieme. Chiedi al luogo che potenza ha disponibile e su quale quadro, per iscritto.
 - **Non puoi restare senza corrente.** Anche se c'è la rete, un blackout fermerebbe l'evento. Lì il generatore fa da riserva per le cose critiche: luci dei percorsi e delle uscite, audio del palco, casse e controllo accessi.
 
-Se sei in dubbio tra rete e generatore, chiedi il dato al luogo prima di chiedere il preventivo. Risparmia andate e ritorni.
+Se sei in dubbio tra rete e generatore, chiedi il dato al luogo prima di chiedere il preventivo, così non devi rifare la richiesta.
 
 ## Come passare la potenza al fornitore
 
@@ -44,7 +48,7 @@ L'errore più comune è chiedere "un generatore grande". Il fornitore ha bisogno
 4. **Cosa parte con lo spunto.** Frigoriferi, celle frigorifere, pompe e apparecchi con motore chiedono di più all'accensione che a regime. Segnalali nell'elenco.
 5. **Cosa è critico.** Quello che non si può spegnere mai, per separarlo su un circuito proprio o su una macchina di riserva.
 
-Con quell'elenco il fornitore calcola la macchina e il margine corretto. Non mettere tu un numero: dagli i consumi e fatti restituire la proposta con il calcolo. Se audio e luci li porta un fornitore a parte, coordinati con lui; come lavora quel settore è spiegato in [service audio e luci: come trovare clienti](/it/blog/service-audio-luci-trovare-clienti).
+Con quell'elenco il fornitore calcola la macchina e il margine corretto. Invece di dare tu un numero, passagli i consumi e chiedi che la proposta includa il calcolo. Se audio e luci li porta un fornitore a parte, coordinati con lui; come lavora quel settore è spiegato in [service audio e luci: come trovare clienti](/it/blog/service-audio-luci-trovare-clienti).
 
 ## Riserva
 

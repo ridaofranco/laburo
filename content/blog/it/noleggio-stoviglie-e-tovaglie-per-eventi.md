@@ -22,9 +22,13 @@ faqs:
     a: "Nell'elenco dei fornitori di LABURO puoi filtrare per la categoria stoviglie e tovagliato, vedere la scheda di ogni fornitore e chiedergli un preventivo con il modulo della sua pagina. Se ti servono anche camerieri o aiuto cucina per un evento in Argentina, pubblichi la ricerca su LABURO e le persone del pool si candidano."
 ---
 
-Stoviglie e tovaglie passano inosservate quando sono giuste e si notano molto quando mancano. Se a metà del cocktail finiscono i bicchieri puliti, se le tovaglie non arrivano a terra su tavoli che si vedono da ogni lato o se il dolce esce senza cucchiaini, l'invitato se ne accorge anche senza sapere perché. Questa guida è per agenzie, aziende e organizzatori che devono noleggiare stoviglie, bicchieri e tovaglie per un evento: quali dati dare, cosa chiedere e a cosa fare attenzione quando si confrontano i preventivi.
+## Cosa chiedere al fornitore di stoviglie e tovaglie?
 
-## Parti dal menù, non dall'elenco dei pezzi
+Al fornitore si mandano il menù portata per portata con le bevande, il numero di invitati, il tipo di servizio, i tavoli con forma e misura e gli orari di consegna e ritiro. Poi gli si chiede quanta scorta consiglia, se il lavaggio è incluso, come si addebitano le rotture e se la sua squadra veste i tavoli o consegna soltanto.
+
+Se a metà del cocktail finiscono i bicchieri puliti o il dolce esce senza cucchiaini, gli invitati se ne accorgono. Questa guida è per agenzie, aziende e organizzatori che devono noleggiare stoviglie, bicchieri e tovaglie per un evento: quali dati dare, cosa chiedere e a cosa fare attenzione quando si confrontano i preventivi.
+
+## Si parte dal menù
 
 L'errore più comune è chiedere "stoviglie per 150 persone". Così il fornitore deve indovinare, e ognuno indovina in modo diverso. Quello che definisce cosa serve è il menù e il tipo di servizio.
 
@@ -57,7 +61,7 @@ Chiedi anche come va restituito tutto. Alcuni fornitori ritirano le stoviglie sp
 
 In un evento qualcosa si rompe o sparisce sempre. Quello che conviene sapere prima di confermare è come viene addebitato: quanto costa la sostituzione di ogni pezzo, se chiedono una cauzione e come si fa il conteggio al ritiro.
 
-La cosa più sana è che il conteggio si faccia con qualcuno della tua squadra presente, sia alla consegna sia al ritiro. Se il fornitore lascia le casse alle otto del mattino e nessuno conta, dopo resta il suo numero contro la tua memoria.
+La cosa più sana è che il conteggio si faccia con qualcuno della tua squadra presente, sia alla consegna sia al ritiro. Se il fornitore lascia le casse alle otto del mattino e nessuno conta, dopo hai solo il suo conteggio e non hai come contestarlo.
 
 ## Consegna, ritiro e chi allestisce
 

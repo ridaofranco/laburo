@@ -22,15 +22,19 @@ faqs:
     a: "Crei l'account gratuito da agenzia e inserisci l'evento con il ruolo Personal de limpieza. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta con un clic dal telefono. Se cerchi un'impresa di pulizie o bagni chimici, nell'elenco dei servizi filtri i fornitori per categoria e provincia. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-Le pulizie sono il ruolo che nessuno guarda quando funziona e che tutti notano quando manca: un bagno senza carta all'ora del brindisi, un bancone appiccicoso, un sacco rotto in corridoio. Questa guida è per chi ingaggia e per chi fa questo lavoro: cosa succede prima, durante e dopo, quali sono i punti critici e come calcolare la squadra senza inventarsi una regola.
+## Come si organizzano le pulizie di un evento?
+
+Le pulizie di un evento si organizzano in tre momenti: prima dell'apertura si prepara il luogo e si concorda con location e catering chi pulisce cosa, durante l'evento ogni persona fa giri regolari nella sua zona, e alla chiusura si portano via i rifiuti e si lascia lo spazio come lo chiede la location. I punti critici sono bagni, ristorazione e rifiuti, e la squadra si calcola sui giri misurati sul posto.
+
+Un bagno senza carta all'ora del brindisi o un sacco rotto in corridoio si notano subito. Questa guida è per chi ingaggia e per chi fa questo lavoro.
 
 ## Prima dell'evento
 
-Le pulizie iniziano con l'allestimento, non quando entra la gente.
+Le pulizie iniziano già durante l'allestimento.
 
 - **Percorri il luogo con la piantina.** Segna bagni, bar, zona ristoro, ingresso, camerini, retro e punti di raccolta rifiuti. Questo definisce i giri.
 - **Chiedi alla location cosa include.** Ci sono location che consegnano lo spazio pulito e chiedono di restituirlo uguale; altre hanno personale proprio per alcune zone. Che resti per iscritto cosa fa ognuno.
-- **Concorda con il catering chi pulisce cosa.** Stoviglie, tavoli del buffet, cucina e rifiuti della ristorazione di solito sono loro, ma non sempre. Quello che non si concorda resta a metà.
+- **Concorda con il catering chi pulisce cosa.** Stoviglie, tavoli del buffet, cucina e rifiuti della ristorazione di solito sono loro, ma non sempre. Se non lo concordi, qualcosa resta a metà.
 - **Prepara il magazzino dei materiali:** carta, sapone, sacchi di ogni misura, guanti, panni, tergipavimenti, carrello. Vicino ai bagni e con una persona responsabile del rifornimento.
 - **Pulizia di fino dopo il montaggio.** L'allestimento lascia polvere, nastro, cartone e fascette. Quel passaggio si fa a montaggio finito e prima di aprire le porte.
 
@@ -40,17 +44,17 @@ Il lavoro è fatto di **giri**: ogni persona ha una zona e un percorso che ripet
 
 - **Bagni.** È il punto più critico. Rifornire, asciugare i pavimenti, svuotare i cestini e avvisare se qualcosa si rompe. Si sporcano nei picchi: all'apertura, nelle pause e alla fine dello spettacolo.
 - **Ristorazione e bar.** Togliere bicchieri e piatti abbandonati, pulire subito le cose rovesciate (sono scivoloni) e svuotare i cestini della zona prima che si riempiano.
-- **Corridoi e ingresso.** La prima cosa che si vede arrivando e l'ultima andando via.
+- **Corridoi e ingresso.** Sono la prima cosa che il pubblico vede quando arriva.
 - **Retro e camerini.** Meno pubblico, ma se si trascura, a soffrirne è la squadra di lavoro.
 
-Due regole che mettono ordine in tutto:
+Due regole aiutano molto:
 
 1. **I sacchi si cambiano prima che si riempiano,** non quando traboccano.
-2. **Una cosa rovesciata si segnala subito** e si pulisce appena possibile. È una questione di sicurezza, non di estetica.
+2. **Una cosa rovesciata si segnala subito** e si pulisce appena possibile, perché ci si può scivolare.
 
 ## Rifiuti e raccolta differenziata
 
-I rifiuti si gestiscono con **punti fissi e segnalati**, non con cestini sparsi.
+I rifiuti si gestiscono con **punti fissi e segnalati**.
 
 - **Mettili dove si produce la spazzatura:** bar, cibo, ingresso e retro.
 - **Un contenitore per tipo,** con cartello chiaro, se l'evento fa la differenziata.
@@ -75,7 +79,7 @@ Non esiste un numero di persone ogni tot partecipanti che vada bene per tutti gl
 3. **Misura quanto ci mette una persona** a fare il giro completo di una zona, camminando e risolvendo le cose normali, nella prova o in un evento precedente.
 4. **Dividi:** se il giro richiede più tempo della frequenza che vuoi, quella zona ha bisogno di più di una persona.
 
-**Esempio, con numeri ipotetici solo per vedere il meccanismo:** se nel picco vuoi che qualcuno passi dai bagni ogni 15 minuti e il giro di quella zona richiede 30 minuti, ti servono 2 persone lì. Quei 15 e quei 30 sono inventati: i tuoi li misuri tu.
+**Esempio, con numeri ipotetici solo per vedere il meccanismo:** se nel picco vuoi che qualcuno passi dai bagni ogni 15 minuti e il giro di quella zona richiede 30 minuti, ti servono 2 persone lì. Quei 15 e 30 minuti sono solo un esempio: i tuoi tempi li misuri sul posto.
 
 Aggiungi una persona che rifornisca i materiali e faccia da referente, e pensa ai turni: allestimento, evento e smontaggio non sono sempre le stesse persone. La logica generale è in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento) e quella dei cambi in [turni e orari dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 

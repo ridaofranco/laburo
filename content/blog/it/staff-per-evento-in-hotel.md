@@ -13,7 +13,7 @@ faqs:
   - q: "Che personale mette l'hotel in un evento?"
     a: "Di solito l'hotel copre quello che riguarda il suo servizio banchetti: cucina, camerieri, maître o capo sala e, in molti casi, la sicurezza dell'edificio. Ogni hotel lo definisce in modo diverso, quindi deve essere scritto nella proposta dell'ufficio eventi prima che tu formi la tua squadra."
   - q: "Che staff porta di solito la produzione a un evento in hotel?"
-    a: "Quello che è proprio dell'evento e non dell'edificio: accrediti, hostess e accoglienza, runner, coordinamento, promoter se ci sono brand, e la tecnica che non fornisce l'hotel o un fornitore ingaggiato a parte. La regola pratica è che l'hotel segue le sue sale e la produzione segue il suo evento."
+    a: "Quello che è proprio dell'evento e non dell'edificio: accrediti, hostess e accoglienza, runner, coordinamento, promoter se ci sono brand, e la tecnica che non fornisce l'hotel o un fornitore ingaggiato a parte. In genere l'hotel si occupa delle sue sale e del servizio, e la produzione di tutto quello che riguarda l'evento."
   - q: "Posso portare camerieri o barman miei in un hotel?"
     a: "Dipende dall'hotel. Molti hotel non permettono la ristorazione esterna nelle loro sale o la permettono solo a certe condizioni. Chiedilo all'ufficio eventi per iscritto prima di convocare qualcuno, perché è una delle cose che cambiano di più da una struttura all'altra."
   - q: "Come si fa un montaggio notturno in un hotel?"
@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis l'account da organizzatore e carichi l'evento con i ruoli. Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve un'offerta con compenso e orari, compreso quello di ingresso dal servizio, la accetta con un clic dal telefono e risulta confermata per quell'evento."
 ---
 
-Un evento in hotel ha un vantaggio e una trappola. Il vantaggio: ci sono cucina, sale, bagni, personale proprio e qualcuno che conosce l'edificio. La trappola: l'hotel è una casa con le sue regole e i suoi ospiti, e se non è chiaro chi fa cosa, il giorno dell'evento compaiono buchi (nessuno agli accrediti) o scontri (i tuoi camerieri e quelli dell'hotel nella stessa sala). Questa guida mette in ordine cosa mette di solito l'hotel, cosa porta di solito la produzione e come coordinarsi perché non ci siano sorprese.
+## Che staff serve per un evento in hotel?
+
+In un evento in hotel la struttura di solito copre banchetti, cucina, camerieri, bar e sicurezza dell'edificio, mentre la produzione porta accrediti, hostess e accoglienza, runner, coordinamento e la tecnica che l'hotel non fornisce. Quello che fa ognuno cambia da un hotel all'altro, quindi va scritto con l'ufficio eventi prima di convocare la squadra.
+
+L'hotel ha cucina, sale, personale proprio e qualcuno che conosce l'edificio, ma ha anche le sue regole e i suoi ospiti. Se non è chiaro chi fa cosa, il giorno dell'evento può restare scoperto un compito, come gli accrediti, oppure due squadre si ritrovano a fare lo stesso lavoro nella stessa sala.
 
 ## Cosa mette di solito l'hotel
 
@@ -49,8 +53,8 @@ Tutto quello che è dell'evento e non dell'edificio:
 
 L'ufficio eventi (o banchetti) è il tuo interlocutore. Prima di convocare una sola persona, chiudi con loro:
 
-1. **Chi fa cosa, per iscritto.** Una lista semplice a due colonne: cosa mette l'hotel e cosa mette la produzione. Quello che non è in nessuna colonna è un buco.
-2. **Un contatto per il giorno dell'evento.** Non il commerciale che ti ha venduto la sala: la persona che sarà in hotel quel giorno, con il suo telefono.
+1. **Chi fa cosa, per iscritto.** Una lista semplice a due colonne: cosa mette l'hotel e cosa mette la produzione. Quello che non compare in nessuna colonna resta senza responsabile.
+2. **Un contatto per il giorno dell'evento.** Serve il nome e il telefono della persona che sarà in hotel quel giorno, che spesso non è il commerciale che ti ha venduto la sala.
 3. **Orari della struttura.** Da quando si può entrare a montare, fino a quando bisogna smontare e se c'è un altro evento prima o dopo nella stessa sala.
 4. **Quante persone esterne entreranno.** L'hotel di solito chiede una lista con nome e documento dello staff e dei fornitori.
 5. **Dove mangia e dove si cambia la tua squadra.** Non tutti gli hotel offrono pasti o spogliatoi allo staff esterno. Se non ci sono, avvisa la tua gente prima.

@@ -19,8 +19,10 @@ faqs:
   - q: "Quali documenti servono a un adolescente per lavorare a un evento?"
     a: "L'autorizzazione dei genitori, responsabili o tutori (presunta se vive in modo indipendente), il certificato di frequenza scolastica e un certificato medico di idoneità. Inoltre, come qualsiasi lavoratore, deve essere regolarmente registrato."
   - q: "Vale anche per un'agenzia straniera che organizza un evento in Argentina?"
-    a: "Sì. Il diritto del lavoro locale si applica allo staff assunto per il tuo evento in Argentina, qualunque sia il paese del marchio o dell'agenzia. Il partner di produzione locale deve controllare età e orari quando forma la squadra."
+    a: "Sì. Il diritto del lavoro locale si applica allo staff assunto per il tuo evento in Argentina, qualunque sia il paese del marchio o dell'agenzia. Chi ingaggia lo staff in Argentina deve controllare età e orari prima di confermare ogni persona."
 ---
+
+## Un minorenne può lavorare nello staff di un evento?
 
 Sì, in Argentina chi ha 16 o 17 anni può lavorare negli eventi. Il problema è l'orario: la legge non permette a un minore di 18 anni di lavorare tra le 20 e le 6, e la maggior parte degli eventi si svolge proprio lì. In più la giornata non può superare le 6 ore, non ci sono straordinari e servono l'autorizzazione dei genitori, il certificato scolastico e un certificato medico. Quindi feste, matrimoni e concerti sono esclusi, e quello che resta è lavoro di giorno, come un'attivazione nel pomeriggio, una fiera o un evento sportivo al mattino.
 
@@ -28,7 +30,7 @@ Se sei un'agenzia o un marchio straniero che porta un evento in Argentina, rigua
 
 ## L'età minima
 
-La [legge 26.390](https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141792/norma.htm) ha alzato l'età minima di ammissione al lavoro a 16 anni e vieta il lavoro dei minori di 16 in qualsiasi forma. Quindi nessuna eccezione per «solo una sera». Dai 16 ai 17 anni compresi la legge parla di lavoro adolescenziale e lo permette con restrizioni.
+La [legge 26.390](https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141792/norma.htm) ha alzato l'età minima di ammissione al lavoro a 16 anni e vieta il lavoro dei minori di 16 in qualsiasi forma. Non ci sono eccezioni nemmeno per una sola sera. Dai 16 ai 17 anni compresi la legge parla di lavoro adolescenziale e lo permette con restrizioni.
 
 La [pagina del governo argentino sul lavoro minorile e adolescenziale](https://www.argentina.gob.ar/trabajo/orientacion/trabajo-infantil) dice lo stesso: il lavoro adolescenziale è permesso con tutele speciali, e quello vietato del tutto è il lavoro pericoloso, faticoso o insalubre.
 

@@ -19,10 +19,14 @@ faqs:
   - q: "La persona vede la nota o il voto che le do?"
     a: "No. Note, preferiti e voti sono privati della tua casa di produzione: la persona che ha lavorato non li vede mai. Per questo, se vuoi che riceva un feedback, devi darglielo tu con il tuo canale abituale."
   - q: "Come do un feedback a qualcuno dello staff?"
-    a: "In privato, presto e con esempi concreti: cosa ha fatto bene, cosa deve cambiare e cosa ti aspetti la prossima volta. Se lo richiamerai, diglielo: è il segnale migliore che il feedback serve a migliorare e non a mandarlo via."
+    a: "In privato, presto e con esempi concreti: cosa ha fatto bene, cosa deve cambiare e cosa ti aspetti la prossima volta. Se lo richiamerai, diglielo, così capisce che il feedback serve a migliorare."
 ---
 
-L'evento è finito, si è smontato tutto e la casa di produzione sta già pensando alla data successiva. È proprio il momento in cui si perde l'informazione più preziosa: chi ha lavorato bene, chi è arrivato tardi, chi ha risolto un problema senza che nessuno glielo chiedesse. Questa guida è per chi ingaggia staff e vuole che ogni evento lasci qualcosa di annotato per il successivo.
+## Come si valuta lo staff dopo un evento?
+
+Lo staff si valuta lo stesso giorno o la mattina dopo, annotando per ogni persona un fatto concreto di puntualità, presenza o iniziativa e se la richiameresti. Quelle note servono a decidere chi convocare per la data successiva e a dare a ognuno un feedback utile.
+
+Appena finito un evento la casa di produzione pensa già alla data successiva, e in quei giorni si perde il ricordo di chi ha lavorato bene e di chi è arrivato tardi. Questa guida è per chi ingaggia staff e vuole che ogni evento lasci qualcosa di annotato per il successivo.
 
 ## Perché valutare lo stesso giorno
 
@@ -32,17 +36,17 @@ Se la squadra è grande, appoggiati a chi l'ha coordinata sul posto. Il coordina
 
 ## Cosa guardare: tre cose che si vedono
 
-Valutare non è dare un'opinione. È registrare quello che si può osservare e che serve a decidere se richiamare qualcuno.
+Valutare vuol dire registrare quello che si può osservare e che serve a decidere se richiamare qualcuno.
 
 - **Puntualità.** Se è arrivato all'orario di convocazione, non a quello di apertura delle porte. Se ha avvisato per tempo quando ha avuto un problema. Se è rimasto fino alla fine del turno o se n'è andato prima.
 - **Presenza.** Se aveva l'abbigliamento richiesto, se era attento al pubblico e alla sua postazione. Se sembrava disponibile o stava guardando il telefono. Nei ruoli a contatto con il pubblico (reception, promoter, bar) questo pesa di più.
-- **Iniziativa.** Se ha risolto piccole cose senza che glielo chiedessero: rifornire, avvisare che mancava qualcosa, aiutare un collega nel picco, restare a smontare. È ciò che separa qualcuno che fa il minimo da qualcuno a cui puoi dare più responsabilità.
+- **Iniziativa.** Se ha risolto piccole cose senza che glielo chiedessero: rifornire, avvisare che mancava qualcosa, aiutare un collega nel picco, restare a smontare. Chi lo fa è di solito la persona a cui puoi dare più responsabilità la volta successiva.
 
 A questo aggiungi una domanda di base: **ha rispettato le indicazioni del brief?** Se il brief non diceva chiaramente cosa ci si aspettava, l'errore può essere tuo e non della persona. In [cosa guardare prima di ingaggiare personale per un evento](/it/blog/cosa-controllare-prima-di-ingaggiare-staff) ripassiamo cosa conviene lasciare scritto prima.
 
 ## Come registrarlo appena finisce
 
-La regola più utile: **fatti, non aggettivi.** «È arrivata 20 minuti prima e ha montato da sola il tavolo dell'accredito» si capisce tra sei mesi. «Bravissima» non dice per quale postazione né perché.
+Conviene annotare fatti invece di aggettivi. «È arrivata 20 minuti prima e ha montato da sola il tavolo dell'accredito» si capisce tra sei mesi. «Bravissima» non dice per quale postazione né perché.
 
 Uno schema semplice per ogni persona:
 
@@ -60,16 +64,16 @@ Se convochi tramite LABURO, la valutazione resta attaccata al profilo di ogni pe
 - **Preferita con nota privata.** Nello stesso profilo puoi segnarla come preferita e lasciarle una nota generale («ideale per l'accredito, non per il bar»).
 - **Sezione Favoritos.** Tutte le persone che hai segnato restano insieme in una lista, con la loro esperienza e disponibilità, e un accesso diretto al profilo per mandare la proposta successiva.
 
-Tutto questo è **privato della tua casa di produzione**: la persona non vede né la nota né le stelle, e nemmeno un'altra casa di produzione. È la tua memoria della squadra, non una recensione pubblica.
+Tutto questo è **privato della tua casa di produzione**: la persona non vede né la nota né le stelle, e nemmeno un'altra casa di produzione. Le note servono solo a te per ricordare come ha lavorato ognuno.
 
 Se oggi convochi su WhatsApp e tieni tutto in un foglio di calcolo, il principio è lo stesso: l'importante è che le note esistano e siano legate alla persona e all'evento.
 
 ## Come costruire la tua lista di fiducia per la data successiva
 
-Con le note aggiornate, la lista di fiducia si costruisce da sola. Qualche idea perché serva davvero:
+Con le note aggiornate, mettere insieme la lista di fiducia è facile. Qualche idea perché serva davvero:
 
 - **Ordina per postazione, non solo per persona.** Qualcuno eccellente alla reception può non rendere allo stesso modo al bar. La nota del preferito è il posto dove chiarirlo.
-- **Abbi dei sostituti.** Una lista di fiducia con una sola persona per postazione non è una lista: è un rischio. Quando qualcuno manca all'ultimo minuto, quello che salva l'evento è avere qualcuno da chiamare. Lo raccontiamo in [se uno dello staff ti manca il giorno dell'evento](/it/blog/se-manca-uno-staff-il-giorno-evento).
+- **Abbi dei sostituti.** Se per una postazione hai una sola persona di fiducia, il giorno in cui non può venire resti scoperto. Quando qualcuno manca all'ultimo minuto, serve avere un'altra persona da chiamare. Lo raccontiamo in [se uno dello staff ti manca il giorno dell'evento](/it/blog/se-manca-uno-staff-il-giorno-evento).
 - **Rivedila ogni tanto.** Le persone cambiano disponibilità, si trasferiscono o smettono di lavorare negli eventi. Togli dalle preferite chi non c'entra più e aggiungi chi ha lavorato bene nell'ultimo evento.
 - **Convoca prima la tua lista.** Per la data successiva, manda le proposte alle tue preferite prima di aprire la ricerca a persone nuove. Così il nucleo della squadra conosce già il tuo modo di lavorare.
 
@@ -78,7 +82,7 @@ Con le note aggiornate, la lista di fiducia si costruisce da sola. Qualche idea 
 La nota privata serve a te. La persona che ha lavorato non la vede, quindi se vuoi che migliori, devi dirglielo.
 
 - **In privato e presto.** Un messaggio o una telefonata nei giorni successivi, non davanti al resto della squadra.
-- **Con un esempio concreto.** «Nel picco dell'uscita hai lasciato il guardaroba senza avvisare» è qualcosa che si può correggere. «Ti è mancato impegno» no.
+- **Con un esempio concreto.** «Nel picco dell'uscita hai lasciato il guardaroba senza avvisare» è qualcosa che si può correggere. «Ti è mancato impegno» invece non dice cosa cambiare.
 - **Anche il positivo.** Dire a qualcuno che ha lavorato bene e che lo richiamerai è il modo più economico perché continui a scegliere di lavorare con te.
 - **Con quello che ti aspetti la prossima volta.** Se c'è qualcosa da cambiare, che sia chiaro cosa e per quando.
 

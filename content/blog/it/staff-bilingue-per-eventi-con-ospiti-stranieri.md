@@ -19,10 +19,14 @@ faqs:
   - q: "Lo staff bilingue sostituisce un interprete?"
     a: "No. Lo staff bilingue accoglie, orienta e risolve le cose del momento; l'interpretazione di un intervento, una trattativa o una conferenza è il lavoro di un interprete professionista. Se all'evento ci sono interventi in un'altra lingua che il pubblico deve capire, si organizza a parte, con interpreti e impianto di traduzione simultanea."
   - q: "LABURO può aiutare con staff bilingue per un evento in Argentina?"
-    a: "LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires, e il suo bacino conta più di 1.100 candidati. Ogni ricerca ha un campo per gli altri requisiti in cui indichi la lingua e cosa deve saper fare la persona in quella lingua, così chi si candida lo sa dall'inizio. L'app è in spagnolo, quindi dall'estero la via più semplice è scrivere al team su WhatsApp."
+    a: "LABURO è la piattaforma di staff per eventi creata da SOMOS DER a Buenos Aires. Pubblichi una ricerca per ogni ruolo e nel campo degli altri requisiti indichi la lingua e cosa deve saper fare la persona in quella lingua; le persone del pool si candidano sapendolo dall'inizio e scegli tu chi ingaggiare. L'app è in spagnolo, quindi dall'estero la via più semplice è scrivere al team su WhatsApp."
 ---
 
-Quando a un evento arrivano ospiti da altri paesi, la prima domanda di chi produce è se lo staff deve parlare inglese. La risposta breve è che alcuni ruoli sì e la maggior parte no, e che conta soprattutto chiedere la lingua dove serve e al livello che il ruolo richiede davvero. Questa guida è per società di produzione, agenzie e aziende che formano la squadra di un congresso, una convention, una fiera, un viaggio incentive o un evento di marca con pubblico straniero.
+## Lo staff di un evento con ospiti stranieri deve parlare inglese?
+
+Devono parlare un'altra lingua solo i ruoli in cui l'ospite chiede qualcosa e aspetta una risposta: accrediti, accoglienza, guardaroba, punto informazioni, chi segue i relatori e il coordinamento. Negli altri basta una persona bilingue per settore, e conviene chiedere la lingua che parlano davvero gli ospiti, al livello che serve a ogni ruolo, verificandola con una breve conversazione prima di confermare.
+
+Questa guida è per società di produzione, agenzie e aziende che formano la squadra di un congresso, una convention, una fiera, un viaggio incentive o un evento di marca con pubblico straniero.
 
 ## In quali ruoli serve la lingua
 
@@ -30,7 +34,7 @@ La lingua serve dove l'ospite chiede qualcosa e si aspetta una risposta. In un e
 
 Al bar, nel servizio ai tavoli, nelle pulizie o nell'allestimento non serve che tutti parlino un'altra lingua. Funziona avere una persona bilingue per settore, che gli altri sappiano chi è e che le passino qualsiasi domanda che non riescono a risolvere con un sorriso e un gesto. Un cameriere che non parla inglese può servire benissimo una cena per ospiti stranieri; quello che non può fare è restare senza nessuno da chiamare quando gli chiedono un piatto senza glutine.
 
-Chiedere la lingua in tutti i ruoli restringe molto la ricerca, rende la squadra più cara e raramente viene sfruttato. Meglio fare l'elenco dei ruoli, segnare quali hanno a che fare con il pubblico straniero e chiedere la lingua solo lì. Come dimensionare il resto della squadra è spiegato in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
+Chiedere la lingua in tutti i ruoli restringe molto la ricerca e raramente serve. Conviene fare l'elenco dei ruoli, segnare quali hanno a che fare con il pubblico straniero e chiedere la lingua solo lì. Come dimensionare il resto della squadra è spiegato in [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 
 ## Quale lingua e quale livello chiedere
 
@@ -40,7 +44,7 @@ Con il livello succede lo stesso. «Inglese avanzato» dice poco, perché ognuno
 
 ## Come verificare la lingua prima di confermare
 
-Quello che qualcuno scrive nel profilo o nel curriculum è un punto di partenza, non una garanzia. Il modo più semplice per verificarlo è una breve conversazione in quella lingua prima di confermare la persona, al telefono o con un messaggio vocale.
+Quello che qualcuno scrive nel profilo o nel curriculum è un punto di partenza da verificare. Il modo più semplice per verificarlo è una breve conversazione in quella lingua prima di confermare la persona, al telefono o con un messaggio vocale.
 
 Non serve un esame. Bastano due o tre situazioni dell'evento: come spiegherebbe a un ospite dove ritirare il badge, cosa direbbe se il suo nome non è in lista, come indicherebbe la strada per la sala dove inizia l'intervento. In cinque minuti si capisce se la persona si muove con disinvoltura o si blocca sulle cose di base.
 
@@ -50,7 +54,7 @@ Un errore frequente è preparare lo staff bilingue solo nella lingua locale. La 
 
 Aiuta darle un foglio con le frasi e le informazioni che si ripeteranno di più: il nome delle sale, gli orari, dove si trova il guardaroba, il wifi, chi chiamare se c'è un problema. Se l'organizzatore usa nomi in inglese per le sale o le attività, lo staff deve impararli esattamente come compaiono nel programma. Su come preparare la squadra, vedi [il briefing dello staff prima dell'evento](/it/blog/briefing-dello-staff-prima-evento).
 
-## Staff bilingue e interprete non sono la stessa cosa
+## Staff bilingue o interprete
 
 Lo staff bilingue accoglie, orienta e risolve quello che succede sul momento. Se all'evento ci sono interventi, panel o riunioni in un'altra lingua che il pubblico deve capire, non basta una hostess che parla inglese: serve un interprete professionista e, in genere, cabine e impianto di traduzione simultanea. Sono due ingaggi diversi, con profili e tempi di preparazione diversi. Cosa fa ciascuno e quando serve è spiegato in [interpreti e traduttori per congressi](/it/blog/interpreti-e-traduttori-per-congressi).
 

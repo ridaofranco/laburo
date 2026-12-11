@@ -22,7 +22,11 @@ faqs:
     a: "Crei l'account gratuito come agenzia o brand e inserisci l'azione con il ruolo Sampling / degustación (o Promotor/a e Brand ambassador, secondo il caso). Pubblichi la ricerca, le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta dal telefono e resta confermata per quella data. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-Un'azione di sampling sembra semplice: qualcuno con un vassoio e un sorriso. In pratica è un'operazione con scorte, ritmo, messaggio e resoconto. Se la squadra è ben organizzata, il brand sa a fine giornata quante unità sono uscite, dove e cosa ha detto la gente. Se è organizzata male, avanzano scatole in un punto, mancano in un altro e nessuno sa cosa sia successo. Questa guida è per agenzie e brand che devono mettere in piedi quella squadra.
+## Come si organizza una squadra di sampling?
+
+Una squadra di sampling o degustazione si organizza calcolando quante persone servono in ogni punto in base al ritmo di consegna, scegliendo persone che sappiano avvicinarsi alla gente e ripetere il messaggio del brand, e chiedendo un resoconto uguale in tutti i punti. Se si distribuiscono cibo o alcol, in Argentina bisogna anche controllare il tesserino da alimentarista e scrivere nel brief la regola sull'età.
+
+Con una squadra ben organizzata il brand sa a fine giornata quante unità sono uscite, dove e cosa ha detto la gente. Questa guida è per agenzie e brand che devono mettere in piedi quella squadra.
 
 ## Cosa fa la squadra
 
@@ -30,13 +34,13 @@ Tre compiti, in quest'ordine di importanza:
 
 - **Offrire il prodotto.** Avvicinarsi, invitare ad assaggiare, consegnare il campione nella dose definita dal brand. Non inseguire nessuno e non regalare più del dovuto.
 - **Raccontare il messaggio.** Una o due frasi scelte dal brand (cos'è, cosa ha di diverso, dove si trova). La squadra non improvvisa benefici né promette cose che non sono nel brief.
-- **Registrare il consegnato.** Unità all'inizio, rifornimenti, unità alla chiusura e scarti. È il dato che il brand userà per misurare l'azione, e se non si annota sul momento, dopo si inventa.
+- **Registrare il consegnato.** Unità all'inizio, rifornimenti, unità alla chiusura e scarti. È il dato che il brand userà per misurare l'azione, e se non si annota sul momento alla fine i numeri non tornano.
 
 Intorno a questo: tenere pulita la postazione, rispettare la catena del freddo se il prodotto lo richiede, rifornire prima di restare a zero e avvisare il coordinamento quando qualcosa esce dal piano.
 
 ## Quante persone mettere
 
-Il conto viene dal ritmo, non dal picco immaginato. Ti servono tre dati per ogni punto:
+Il numero si calcola sul ritmo di consegna. Ti servono tre dati per ogni punto:
 
 1. **Quanta gente passa** nell'ora di maggior movimento (te lo dice il luogo, un sopralluogo o l'esperienza di azioni precedenti in quel punto).
 2. **Quante consegne all'ora fa una persona** con il tuo prodotto. Dare una bustina non è come servire una dose, spiegare e pulire.
@@ -68,7 +72,7 @@ In Argentina il riferimento è la **Ley 24.788**, la legge nazionale contro l'al
 - **Articolo 6, comma a:** vieta la pubblicità rivolta ai minori di 18 anni.
 - **Articolo 7:** vieta i concorsi o gli eventi che richiedono di bere alcolici snaturando i principi della degustazione.
 
-Tradotto per la squadra: la regola sull'età deve essere scritta nel brief (come si chiede, che documento vale, cosa si fa se qualcuno non lo mostra), la dose di assaggio deve essere una sola e nota a tutti, e nessuno della squadra propone giochi alcolici né serve più del dovuto. Conviene anche che la squadra sappia fermare con gentilezza chi ha già bevuto abbastanza, e chi chiamare se la situazione si fa tesa.
+Per la squadra questo vuol dire che la regola sull'età deve essere scritta nel brief (come si chiede, che documento vale, cosa si fa se qualcuno non lo mostra), la dose di assaggio deve essere una sola e nota a tutti, e nessuno della squadra propone giochi alcolici né serve più del dovuto. Conviene anche che la squadra sappia fermare con gentilezza chi ha già bevuto abbastanza, e chi chiamare se la situazione si fa tesa.
 
 ## Cosa riportare a fine giornata
 

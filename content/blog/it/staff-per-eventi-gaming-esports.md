@@ -22,7 +22,11 @@ faqs:
     a: "Crei gratis l'account come società di produzione o agenzia e carichi l'evento con i ruoli che ti servono, per esempio Acreditador/a, Control de accesos, Runner e Técnico/a de video / LED. La ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari e la accetta dal telefono."
 ---
 
-Un evento di gaming o esports somiglia insieme a una fiera, a un concerto e a uno studio televisivo. C'è pubblico che arriva a ondate, postazioni di gioco che non possono fallire, una diretta e, spesso, bambini e adolescenti con le loro famiglie. Questa guida è per società di produzione, agenzie e brand che devono formare quella squadra: quali postazioni coprire, come pensare l'accesso con un pubblico giovane e come reggere giornate lunghe.
+## Che staff serve per un evento di gaming o esports?
+
+Un evento di gaming o esports ha bisogno di persone per accrediti e controllo accessi, alle postazioni di gioco, alla tecnica di audio, video e trasmissione, di runner e di qualcuno che coordini. Se arrivano minorenni, prima dell'evento vanno scritte le regole sull'età per settore, sugli adulti accompagnatori, sull'alcol e sulle immagini.
+
+In questi eventi il pubblico arriva a ondate, le postazioni di gioco devono funzionare tutto il giorno e spesso c'è una diretta. Questa guida è per società di produzione, agenzie e brand che devono formare la squadra.
 
 ## Le postazioni che non possono mancare
 
@@ -34,7 +38,7 @@ Un evento di gaming o esports somiglia insieme a una fiera, a un concerto e a un
 
 **Tecnica.** Audio, schermi e trasmissione sono il cuore dell'evento. I ruoli sono **Técnico/a de sonido**, **Técnico/a de video / LED**, **Operador/a de switcher** e **Streaming / transmisión** (tecnico audio, tecnico video e ledwall, operatore di regia video e streaming). Se ci sono caster o telecronisti, aggiungi **Locución / cabina**. Questa squadra si forma con anticipo e si conferma con la prova tecnica il giorno prima.
 
-**Runner.** Portano un joystick di ricambio, un cavo, acqua alla cabina, una lista stampata all'ingresso. In un evento con molte postazioni, senza runner tutto si ferma. Cosa fanno e come si organizzano è spiegato in [cosa fa un runner in un evento](/it/blog/cosa-fa-un-runner-negli-eventi).
+**Runner.** Portano un joystick di ricambio, un cavo, acqua alla cabina, una lista stampata all'ingresso. In un evento con molte postazioni evitano che qualcuno lasci la sua per andare a cercare quello che manca. Cosa fanno e come si organizzano è spiegato in [cosa fa un runner in un evento](/it/blog/cosa-fa-un-runner-negli-eventi).
 
 **Palco e pubblico.** **Animador/a** o **Host / Anfitrión** per presentare le partite e reggere i tempi morti, e **Community manager en vivo** se il brand vuole i social durante l'evento.
 
@@ -42,7 +46,7 @@ Un evento di gaming o esports somiglia insieme a una fiera, a un concerto e a un
 
 ## Pubblico giovane e minori: la regola va scritta
 
-Molti eventi di gaming hanno partecipanti minorenni. Questo non complica l'evento, ma obbliga a definire prima quello che in un altro evento si risolve alla porta:
+Molti eventi di gaming hanno partecipanti minorenni, e per questo bisogna definire prima alcune cose che in un altro evento si risolvono alla porta:
 
 - **Età per settore.** Quali zone sono per tutti e quali no. Se un torneo o una zona ha un'età minima, deve essere indicata all'ingresso e sul cartello.
 - **Minori da soli o accompagnati.** Se è richiesto un adulto responsabile, come si identifica (braccialetto dello stesso colore, badge collegato) e cosa succede se si separano.
@@ -50,11 +54,11 @@ Molti eventi di gaming hanno partecipanti minorenni. Questo non complica l'event
 - **Bar con alcolici.** In Argentina la Legge 24.788 vieta in tutto il paese la vendita di bevande alcoliche ai minori di 18 anni (articolo 1). Se c'è un bar, il badge deve distinguere chi può comprare e la squadra del bar deve potersi rifiutare senza discutere. In altri paesi l'età e le regole cambiano: verificale con l'autorità locale.
 - **Immagine.** La Legge argentina 26.061 riconosce il diritto di bambini e adolescenti a essere rispettati nella propria immagine e vieta di diffondere immagini che li identifichino contro la loro volontà e quella dei genitori quando ne ledano la dignità o la reputazione (articolo 22). In un evento con trasmissione, avvisa al momento dell'iscrizione che ci saranno telecamere e fai in modo che la squadra di streaming sappia cosa fare se una famiglia chiede di non comparire.
 
-La squadra all'ingresso non decide queste regole: le applica. Per questo devono essere nel brief, uguali per tutti i turni. Se l'evento è proprio per bambini, guarda anche la guida sullo [staff per feste per bambini](/it/blog/staff-per-feste-per-bambini).
+Queste regole le decide l'organizzazione e la squadra all'ingresso le applica. Per questo devono essere nel brief, uguali per tutti i turni. Se l'evento è proprio per bambini, guarda anche la guida sullo [staff per feste per bambini](/it/blog/staff-per-feste-per-bambini).
 
 ## Quante persone mettere
 
-Si calcola sul ritmo, non a intuito. Comandano tre dati:
+Si calcola sul ritmo, con tre dati:
 
 1. **Quanta gente arriva nell'ora di apertura** e nelle ore delle finali. È lì che si forma la coda.
 2. **Quante postazioni di gioco aperte contemporaneamente.** Ogni zona demo con coda ha bisogno di almeno una persona che la gestisca.
@@ -64,7 +68,7 @@ Si calcola sul ritmo, non a intuito. Comandano tre dati:
 
 ## Turni lunghi e finali che si allungano
 
-Un torneo non finisce all'ora indicata in griglia: ci sono partite che si allungano, pause tecniche e finali che slittano. Tre cose aiutano:
+Un torneo finisce spesso dopo l'ora indicata in griglia, perché ci sono partite che si allungano, pause tecniche e finali che slittano. Tre cose aiutano:
 
 - **Turni con cambio** nelle postazioni che non possono restare vuote: ingresso, postazioni di gioco, cabina tecnica.
 - **Orario di fine scritto** nell'offerta, e cosa succede se l'evento si prolunga.
