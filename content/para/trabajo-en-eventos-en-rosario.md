@@ -12,7 +12,7 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Hay trabajo en eventos en Rosario a través de LABURO?"
-    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Santa Fe se está armando: hoy hay 24 fichas en Rosario y 29 en toda la provincia. No te prometemos una cantidad de eventos; lo que sí te decimos es que, si te sumás ahora, cuando haya un evento en Rosario vas a tener menos gente con quien compartir las ofertas."
+    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Santa Fe se está armando: al 11 de diciembre de 2026 hay 45 fichas en Rosario y 60 en toda la provincia, y todavía no se publicaron búsquedas en Santa Fe. No te prometemos una cantidad de eventos; lo que sí te decimos es que, si te sumás ahora, cuando haya un evento en Rosario vas a tener menos gente con quien compartir las ofertas."
   - q: "¿Sirve si vivo en el Gran Rosario o en otra ciudad de Santa Fe?"
     a: "Sí. En tu perfil cargás tu ciudad, y las búsquedas se publican por puesto y ciudad. Vale para Rosario, Villa Gobernador Gálvez, Capitán Bermúdez, la ciudad de Santa Fe o cualquier otra localidad de la provincia."
   - q: "¿Cuánto cuesta estar en LABURO?"
@@ -29,11 +29,19 @@ Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy anotada
 
 ## Dónde estamos en Rosario, con números reales
 
-LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos, para armar eventos con staff, proveedores y salones. En todo el país ya hay más de 1.200 fichas de gente que trabaja en eventos. En Santa Fe el pool está empezando: **hoy hay 24 fichas en Rosario y 29 en toda la provincia**.
+LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos, para armar eventos con staff, proveedores y salones. En todo el país hay alrededor de 2.000 fichas de gente que trabaja en eventos. En Santa Fe el pool está empezando: **al 11 de diciembre de 2026 hay 45 fichas en Rosario y 60 en toda la provincia**.
 
 Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en Rosario vas a competir con pocos postulantes.
 
 Estamos armando el pool de Rosario y Santa Fe, y si te sumás ahora sos de los primeros. Podés hacerlo en [/sumate](/sumate).
+
+## Qué puestos tienen más y menos gente en Rosario
+
+Antes de marcar tus puestos conviene saber dónde hay más gente anotada, porque en esos puestos vas a competir con más postulantes cuando aparezca una búsqueda. En Santa Fe la mayoría se anotó para la atención y la puerta: 24 personas marcaron recepción, 19 control de accesos, 17 promoción y 14 pulseras y credenciales. En el salón hay 12 mozos.
+
+Donde casi no hay gente es en la barra, con 2 bartenders en toda la provincia, en técnica (sonido, luces, video) y en montaje y desmontaje, que marcaron 4 personas. Si sabés hacer alguno de esos trabajos, marcalo: cuando alguien busque ese puesto en Rosario, tu perfil va a ser de los pocos que aparezcan.
+
+Si sos productora o agencia y buscás gente en Rosario, las páginas son [personal de acreditación en Rosario](/para/personal-de-acreditacion-en-rosario) y [mozos para eventos en Rosario](/para/mozos-para-eventos-en-rosario).
 
 ## Rosario, el Gran Rosario y el resto de la provincia
 
@@ -100,6 +108,7 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 - [Trabajo en eventos en Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata)
 - [Trabajo en eventos en Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca)
 - [Trabajo en eventos en Córdoba](/para/trabajo-en-eventos-en-cordoba)
+- [Trabajo en eventos en Mendoza](/para/trabajo-en-eventos-en-mendoza)
 - [Trabajo en eventos en Posadas y Misiones](/para/trabajo-en-eventos-en-posadas-y-misiones)
 - [Trabajo en eventos en Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes)
 - [Trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa)

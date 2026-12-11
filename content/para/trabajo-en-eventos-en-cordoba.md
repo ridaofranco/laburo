@@ -12,9 +12,9 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Hay trabajo en eventos en Córdoba a través de LABURO?"
-    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Córdoba recién se está armando: hoy hay unas 25 fichas en toda la provincia. Por eso no te prometemos una cantidad de eventos; lo que sí te decimos es que, si te sumás ahora, cuando haya un evento en Córdoba vas a tener menos gente con quien compartir las ofertas."
+    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Córdoba se está armando: al 11 de diciembre de 2026 hay 76 fichas en toda la provincia, y todavía no se publicaron búsquedas en Córdoba. Por eso no te prometemos una cantidad de eventos; lo que sí te decimos es que, si te sumás ahora, cuando haya un evento en Córdoba vas a tener menos gente con quien compartir las ofertas."
   - q: "¿Sirve si vivo en el interior de Córdoba y no en la capital?"
-    a: "Sí. En tu perfil cargás tu ciudad, y las búsquedas se publican por puesto y ciudad. De hecho, hoy la mayoría de las fichas de la provincia son de San Francisco, no de la capital. Vale para Córdoba capital, Villa Allende o cualquier otra localidad."
+    a: "Sí. En tu perfil cargás tu ciudad, y las búsquedas se publican por puesto y ciudad. Hoy hay 52 fichas en Córdoba capital y alrededores, 16 en San Francisco y unas pocas en Río Cuarto, Villa Carlos Paz y las sierras. Vale para Córdoba capital, Villa Allende o cualquier otra localidad."
   - q: "¿Cuánto cuesta estar en LABURO?"
     a: "Nada. Cargar tu perfil es gratis y no pagás por recibir ofertas. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
   - q: "¿Cómo me llega una oferta?"
@@ -29,11 +29,19 @@ Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy anotada
 
 ## Dónde estamos en Córdoba, con números reales
 
-LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos, para armar eventos con staff, proveedores y salones. En todo el país ya hay más de 1.200 fichas de gente que trabaja en eventos. En Córdoba, en cambio, el pool recién empieza: **hoy hay unas 25 fichas en toda la provincia**, y la mayoría son de **San Francisco**. En Córdoba capital hay pocas todavía.
+LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos, para armar eventos con staff, proveedores y salones. En todo el país hay alrededor de 2.000 fichas de gente que trabaja en eventos. En Córdoba el pool está empezando: **al 11 de diciembre de 2026 hay 76 fichas en toda la provincia**, 52 en **Córdoba capital** y alrededores y 16 en **San Francisco**.
 
 Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en Córdoba vas a competir con pocos postulantes.
 
 Estamos armando el pool de Córdoba, y si te sumás ahora sos de los primeros. Podés hacerlo en [/sumate](/sumate).
+
+## Qué puestos tienen más y menos gente en Córdoba
+
+Antes de marcar tus puestos conviene saber dónde hay más gente anotada, porque en esos puestos vas a competir con más postulantes cuando aparezca una búsqueda. En Córdoba la mayoría se anotó para la puerta y la atención: 33 personas marcaron control de accesos, 29 recepción, 26 pulseras y credenciales, 21 escáner de entradas y 17 acreditación. En la barra hay 14 ayudantes y 10 bartenders, y mozos hay 8.
+
+Donde hay muy poca gente es en técnica (sonido, luces, video), en montaje y desmontaje, que marcaron 8 personas, y en cocina. Si sabés hacer alguno de esos trabajos, marcalo: cuando alguien busque ese puesto en Córdoba, tu perfil va a ser de los pocos que aparezcan.
+
+Si sos productora o agencia y buscás gente en Córdoba, las páginas son [personal de acreditación en Córdoba](/para/personal-de-acreditacion-en-cordoba) y [bartenders y mozos en Córdoba](/para/bartenders-y-mozos-en-cordoba).
 
 ## Capital e interior
 
@@ -100,6 +108,7 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 - [Trabajo en eventos en Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata)
 - [Trabajo en eventos en Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca)
 - [Trabajo en eventos en Rosario y Santa Fe](/para/trabajo-en-eventos-en-rosario)
+- [Trabajo en eventos en Mendoza](/para/trabajo-en-eventos-en-mendoza)
 - [Trabajo en eventos en Posadas y Misiones](/para/trabajo-en-eventos-en-posadas-y-misiones)
 - [Trabajo en eventos en Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes)
 - [Trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa)
