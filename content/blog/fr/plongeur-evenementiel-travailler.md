@@ -11,7 +11,7 @@ order: 107
 lang: fr
 faqs:
   - q: "Que fait un plongeur lors d'un événement ?"
-    a: "Il lave les assiettes, les couverts, la verrerie et les ustensiles de cuisine pendant tout le service, pour que la cuisine et les serveurs ne manquent jamais d'assiettes ni de verres. Il range aussi ce qui est propre, met de côté ce qui est cassé et, à la fin, laisse la vaisselle comptée et prête à être rendue si elle est louée. Sur un grand événement, c'est le poste qui tient le rythme de la cuisine sans que personne ne le voie."
+    a: "Il lave les assiettes, les couverts, la verrerie et les ustensiles de cuisine pendant tout le service, pour que la cuisine et les serveurs aient toujours des assiettes et des verres propres. Il range aussi ce qui est propre, met de côté ce qui est cassé et, à la fin, laisse la vaisselle comptée et prête à être rendue si elle est louée."
   - q: "Faut-il de l'expérience pour être plongeur en événementiel ?"
     a: "Pas toujours. C'est l'un des postes par lesquels beaucoup de gens entrent dans la restauration événementielle, parce qu'il s'apprend dès le premier service si quelqu'un vous explique comment la plonge est organisée. Ce qui compte dès le premier jour, c'est l'endurance physique, l'ordre et la ponctualité. Si vous avez déjà fait la plonge dans un restaurant ou un bar, dites-le dans votre profil."
   - q: "Que faut-il emporter pour travailler à la plonge d'un événement ?"
@@ -19,14 +19,16 @@ faqs:
   - q: "Quels sont les horaires d'un plongeur en événementiel ?"
     a: "Vous arrivez avant le service pour installer la plonge et laver ce qui vient de l'entrepôt, et vous partez après tout le monde, parce que la dernière chose à laver est ce qui revient à la fermeture. Le coup de feu arrive après chaque débarrassage et à la fin, quand tout revient en même temps. Demandez toujours l'heure de fin estimée, pas seulement celle de l'événement."
   - q: "Est-ce que cela s'applique si je ne suis pas en Argentine ?"
-    a: "Le fonctionnement d'une plonge événementielle est semblable presque partout, donc l'essentiel de ce guide reste valable. LABURO est une plateforme de personnel événementiel qui opère en Argentine, et les offres qu'elle envoie concernent des événements là-bas."
+    a: "Le fonctionnement d'une plonge événementielle est semblable presque partout, donc l'essentiel de ce guide reste valable. LABURO est une plateforme de personnel événementiel qui fonctionne en Argentine : les recherches que les organisateurs y publient concernent des événements là-bas."
 ---
 
-Lors d'un dîner de trois cents personnes, chaque invité utilise plusieurs assiettes, couverts et verres au fil de la soirée. Il y a rarement assez de vaisselle pour tous les plats sans laver entre deux, et même quand il y en a, tout doit repartir propre à la fin. C'est le travail du plongeur ou de la plongeuse : personne ne le voit depuis la salle, et c'est le poste que tout le monde remarque quand il prend du retard, parce qu'une plonge lente laisse la cuisine sans assiettes et les serveurs sans verres.
+## Que fait un plongeur sur un événement ?
 
-Ce guide s'adresse à ceux qui veulent travailler à la plonge dans l'événementiel : où l'on travaille, ce qu'on fait pendant le service, ce qu'on vous demandera et ce qu'il faut vérifier avant d'accepter.
+Le plongeur ou la plongeuse lave la vaisselle, les couverts, les verres et les ustensiles de cuisine pendant tout le service, pour que la cuisine et les serveurs aient toujours du propre sous la main. Lors d'un dîner de trois cents personnes, chaque invité utilise plusieurs assiettes et plusieurs verres, et il y a rarement assez de vaisselle pour tous les plats sans laver entre deux ; si la plonge prend du retard, la cuisine attend des assiettes et les serveurs attendent des verres.
 
-## Où s'installe la plonge
+Ce guide explique où l'on travaille, ce qu'on fait avant, pendant et après le service, ce qu'on vous demandera et ce qu'il faut vérifier avant d'accepter.
+
+## Où s'installe la plonge sur un événement ?
 
 Dans un restaurant, la plonge est fixe et tout est à portée de main. Dans un événement, c'est rarement le cas. Parfois la salle dispose d'une cuisine avec des bacs et un lave-vaisselle industriel, et parfois la plonge se monte de zéro dans une cour ou derrière une tente, avec des bacs mobiles, des tuyaux et des bassines. Le travail change beaucoup selon le cas :
 
@@ -34,9 +36,9 @@ Dans un restaurant, la plonge est fixe et tout est à portée de main. Dans un �
 - **Domaines, estancias ou lieux sans cuisine**, où le traiteur installe une cuisine de campagne et tout se lave à la main.
 - **Salons et festivals**, où parfois seul le matériel de cuisine est lavé et le public utilise de la vaisselle jetable.
 
-Demandez avant d'y aller quel type de plonge vous aurez. Huit heures à charger un lave-vaisselle, ce n'est pas la même chose que huit heures les mains dans un bac.
+Demandez avant d'y aller quel type de plonge vous aurez, parce que charger un lave-vaisselle pendant huit heures fatigue beaucoup moins que laver à la main dans un bac pendant le même temps.
 
-## Ce que vous faites pendant le service
+## Comment se passe le service à la plonge ?
 
 **Avant le service.** Vous arrivez, repérez la plonge et installez votre poste : où va le sale, où ça s'égoutte, où s'empile le propre. Souvent la vaisselle arrive de l'entrepôt du loueur et doit être lavée avant usage. Si quelque chose ne marche pas (pas d'eau chaude, pas de produit, évacuation bouchée), prévenez tout de suite le chef de cuisine ou le responsable.
 
@@ -44,15 +46,15 @@ Demandez avant d'y aller quel type de plonge vous aurez. Huit heures à charger 
 
 **À la fermeture.** C'est la partie la plus longue. Toute la vaisselle revient de la salle, elle est lavée, séchée et, si elle est louée, comptée et rangée dans les caisses du loueur. Ce qui est cassé est mis de côté et signalé. Pour finir, on nettoie la plonge et le sol.
 
-## Ce qu'on vous demandera le plus
+## Qu'attend-on d'un plongeur ?
 
-- **De l'endurance.** Beaucoup d'heures debout, les mains mouillées, à porter des caisses. C'est un travail physique et mieux vaut le savoir avant.
-- **De l'ordre.** Une plonge rangée lave plus vite. Le propre ne se mélange jamais au sale, et chaque chose retourne à sa place.
-- **Du soin avec le verre.** Les verres cassent facilement, et un verre brisé dans un bac plein de mousse est dangereux. Si quelque chose casse, retirez-le avec précaution et signalez-le.
-- **De la coordination avec la cuisine et les serveurs.** Le plongeur écoute ce dont la cuisine aura besoin et prévient le responsable si quelque chose va manquer, sans attendre qu'on le lui demande.
-- **De l'hygiène.** Vous lavez ce qui servira ensuite à servir de la nourriture. En Argentine, beaucoup d'événements avec restauration demandent un certificat de manipulateur d'aliments ; [formation hygiène alimentaire pour l'événementiel](/fr/blog/formation-hygiene-alimentaire-evenementiel) explique de quoi il s'agit.
+C'est un travail physique : vous passez beaucoup d'heures debout, les mains mouillées, à porter des caisses, et mieux vaut le savoir avant d'accepter.
 
-## Ce qu'il faut demander avant d'accepter
+On vous demandera de l'ordre, parce qu'une plonge rangée lave plus vite. Le propre ne se mélange pas au sale et chaque chose retourne à sa place. Faites attention au verre : un verre brisé dans un bac plein de mousse peut vous couper, donc si quelque chose casse, retirez-le avec précaution et signalez-le.
+
+Le plongeur suit aussi ce dont la cuisine aura besoin pour le plat suivant et prévient le responsable s'il voit que quelque chose va manquer. Enfin, comme vous lavez ce qui servira à servir de la nourriture, l'hygiène compte. En Argentine, beaucoup d'événements avec restauration demandent un certificat de manipulateur d'aliments ; [formation hygiène alimentaire pour l'événementiel](/fr/blog/formation-hygiene-alimentaire-evenementiel) explique de quoi il s'agit.
+
+## Que demander avant d'accepter ?
 
 Avant de dire oui, demandez qu'on vous précise :
 
@@ -64,17 +66,17 @@ Avant de dire oui, demandez qu'on vous précise :
 
 Pour l'essentiel sur la rémunération et les horaires, voir [travailler dans l'événementiel et la rémunération](/fr/blog/travailler-dans-evenementiel-remuneration).
 
-## Prendre soin de vous
+## Comment prendre soin de vous à la plonge ?
 
-Le sol de la plonge est presque toujours mouillé, donc des chaussures fermées et antidérapantes ne sont pas un détail. Prévoyez une tenue de rechange, car vous finirez mouillé même avec un tablier. Si les produits de nettoyage vous irritent la peau, portez des gants et dites-le. Et buvez de l'eau pendant le service : il fait chaud dans une cuisine d'événement et on oublie facilement.
+Le sol de la plonge est presque toujours mouillé, donc venez avec des chaussures fermées et antidérapantes. Prévoyez une tenue de rechange, car vous finirez mouillé même avec un tablier. Si les produits de nettoyage vous irritent la peau, portez des gants et dites-le. Et buvez de l'eau pendant le service : il fait chaud dans une cuisine d'événement et on oublie facilement.
 
 Pensez aussi au retour. La plonge ferme tard, quand l'événement est déjà fini. Si c'est en pleine nuit, prévoyez à l'avance comment rentrer : [rentrer chez soi après un événement de nuit](/fr/blog/rentrer-chez-soi-apres-evenement-nuit) donne des idées concrètes. Et pour ne rien oublier, [quoi emporter pour travailler sur un événement](/fr/blog/quoi-emporter-travailler-evenement).
 
-## De la plonge à la cuisine ou à la salle
+## Peut-on passer de la plonge à la cuisine ou à la salle ?
 
 Beaucoup commencent à la plonge puis passent commis de cuisine, parce qu'ils connaissent déjà le fonctionnement d'une cuisine d'événement et les gens qui y travaillent. Si ce chemin vous intéresse, lisez [cuisinier et commis de cuisine en événementiel](/fr/blog/cuisinier-commis-cuisine-evenementiel). D'autres préfèrent la salle et deviennent serveurs : [serveur en événementiel](/fr/blog/serveur-evenementiel-travailler).
 
-## Comment remplir votre profil sur LABURO
+## Comment remplir votre profil de plongeur sur LABURO ?
 
 1. **Inscrivez-vous et téléversez votre CV.** Une bonne partie du formulaire se remplit seule ; ensuite vous relisez et corrigez ce qui est faux.
 2. **Cochez Bachero/a (plongeur).** Si vous êtes aussi commis de cuisine, runner ou serveur, ajoutez-les : on peut choisir plusieurs métiers.
@@ -83,7 +85,7 @@ Beaucoup commencent à la plonge puis passent commis de cuisine, parce qu'ils co
 
 Plus de détails dans [profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel).
 
-Quand un organisateur publie une recherche pour un plongeur dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec le rôle, les dates, les horaires et la rémunération avant d'accepter, et vous répondez depuis votre téléphone. Vous êtes dans un vivier de plus de 1 100 candidats : ce qui vous distingue, c'est un profil complet et clair.
+Quand un organisateur publie une recherche pour un plongeur dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec le rôle, les dates, les horaires et la rémunération avant d'accepter, et vous répondez depuis votre téléphone. Le vivier compte plus de 1 200 candidats, et un profil complet aide l'organisateur à comprendre ce que vous savez faire quand il lit votre candidature.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 

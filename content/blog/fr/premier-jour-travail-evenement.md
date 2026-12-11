@@ -15,99 +15,68 @@ faqs:
   - q: "Comment fonctionne le pointage d'arrivée et de départ sur un événement ?"
     a: "Sur les événements où c'est activé, vous ouvrez votre espace personnel depuis votre téléphone et enregistrez votre arrivée en arrivant et votre départ en partant. Pour que ce soit enregistré, vous devez autoriser la localisation dans le navigateur : sans localisation, le pointage ne peut pas se faire. Si vous êtes loin du site, vous pouvez quand même pointer, mais la distance est enregistrée. Vos horaires sont conservés et visibles ensuite dans votre historique, avec les heures pointées de chaque événement."
   - q: "À quelle heure faut-il arriver pour travailler sur un événement ?"
-    a: "À l'heure de convocation indiquée dans votre offre, qui n'est presque jamais l'heure d'ouverture de l'événement : on convoque avant justement pour que tout soit prêt quand le public arrive. Arriver à l'heure de convocation, et pas quelques minutes après, est ce qui pèse le plus pour être rappelé."
+    a: "À l'heure de convocation indiquée dans votre offre, qui n'est presque jamais l'heure d'ouverture de l'événement : on convoque le personnel avant pour que tout soit prêt quand le public arrive. Arrivez à l'heure de convocation : l'organisateur le regarde quand il choisit qui rappeler."
   - q: "Quand suis-je payé pour mon premier travail sur un événement ?"
     a: "Sur LABURO, le montant, le délai et le mode de paiement sont déjà écrits dans l'offre acceptée, ils ne sont donc ni fixés ni ajustés après l'événement."
 ---
 
-Vous avez accepté votre première offre. Vient maintenant la partie que personne ne vous raconte : comment se passe la journée, à quelle heure on arrive vraiment, quoi apporter et comment votre horaire est enregistré.
+## Comment se passe le premier jour de travail sur un événement ?
 
-Ce guide, c'est cela, dans l'ordre chronologique.
+Vous arrivez à l'heure de convocation écrite dans l'offre, qui tombe avant l'ouverture au public, vous pointez votre arrivée depuis le téléphone, vous recevez le briefing et vous prenez votre poste. À la fin, vous pointez votre départ, et le paiement suit ce qui était écrit dans l'offre que vous avez acceptée.
 
-## Avant : relisez l'offre
+Ce guide reprend la journée dans l'ordre : ce qu'il faut relire la veille, à quelle heure arriver, quoi apporter, comment fonctionne le pointage et quand vous êtes payé.
 
-L'offre acceptée contient déjà presque tout ce que vous devez savoir : **le poste, l'événement, la date, le lieu, la rémunération et les conditions**.
+## Que relire la veille ?
 
-Ce dernier champ, les conditions, est celui qu'on saute le plus et celui qui évite le plus de problèmes. C'est là que le producteur précise ce qui est propre à cet événement : tenue, ce qu'il faut apporter, tout détail qui n'entre pas dans les autres lignes. Lisez-le la veille, pas dans le bus.
+L'offre acceptée contient presque tout ce que vous devez savoir : **le poste, l'événement, la date, le lieu, la rémunération et les conditions**.
 
-Si quelque chose n'est pas clair, demandez avant. Poser une question la veille est normal ; la poser à la porte, avec l'événement qui démarre, est trop tard pour tout le monde.
+Le champ des conditions est celui qu'on saute le plus souvent, et c'est pourtant là que l'organisateur précise ce qui est propre à cet événement : la tenue, ce qu'il faut apporter et tout détail qui n'entre pas dans les autres lignes. Lisez-le la veille, tranquillement.
 
-## Le rappel : votre filet de sécurité
+Si quelque chose n'est pas clair, posez la question la veille. À la porte, avec l'événement qui démarre, personne n'aura le temps de vous répondre.
 
-La veille ou le jour même, vous recevez un **rappel de votre vacation** par e-mail, avec le poste, l'événement et l'horaire.
+## À quoi sert le rappel que vous recevez ?
 
-Cet e-mail dit quelque chose d'important : s'il s'est passé quelque chose et que vous ne pourrez pas venir, prévenez tout de suite par WhatsApp.
+La veille ou le jour même, vous recevez par e-mail un **rappel de votre vacation**, avec le poste, l'événement et l'horaire. Cet e-mail vous demande aussi de prévenir tout de suite par WhatsApp s'il vous arrive quelque chose et que vous ne pourrez pas venir.
 
-Prenez-le au sérieux, car c'est la différence entre un problème et une catastrophe. **Un avertissement donné quelques heures avant se compense.** La même absence découverte portes ouvertes laisse un poste vide et gâche l'événement de quelqu'un d'autre. Personne ne vous punira pour avoir prévenu ; ce qui vous écarte des futures convocations, c'est de disparaître.
+Si vous prévenez quelques heures avant, l'organisateur a le temps de trouver quelqu'un d'autre. Si personne ne sait que vous ne venez pas, le poste reste vide à l'ouverture. Prévenir ne vous pénalise pas ; ne pas venir sans rien dire, en revanche, compte quand l'organisateur choisit qui rappeler.
 
-## Les horaires : convocation n'est pas ouverture
+## À quelle heure faut-il arriver ?
 
-L'horaire indiqué dans votre offre est celui de la **convocation**, et il ne correspond presque jamais à l'heure d'ouverture de l'événement. On convoque avant exprès : pour le briefing, pour installer, pour que tout fonctionne quand le public arrive.
+À l'heure de **convocation** indiquée dans votre offre, qui ne correspond presque jamais à l'heure d'ouverture de l'événement. On convoque le personnel avant pour le briefing et l'installation, afin que tout fonctionne quand le public arrive.
 
-Trois choses à avoir en tête pour un premier événement :
+Pour un premier événement, gardez en tête que les portes ouvrent à l'heure annoncée, donc arriver quelques minutes en retard laisse un poste vide au mauvais moment. Les vacations peuvent être longues et, dans beaucoup de postes, on reste debout tout le temps. Si votre poste est au montage ou au démontage, votre travail se fait avant l'arrivée du public ou après son départ, souvent tard dans la nuit.
 
-- **Arrivez à l'heure, pas quelques minutes après.** Sur un événement, il n'y a pas de marge : si les portes ouvrent à 20 h, à 20 h il faut quelqu'un.
-- **Les vacations peuvent être longues**, et dans beaucoup de postes on reste debout tout le temps.
-- **Le montage et le démontage existent.** Si votre poste est au montage ou au démontage, votre travail se fait avant l'arrivée du public ou après son départ, souvent au petit matin.
+Un conseil qui vient du métier : réglez le retour avant d'y aller. Un démontage qui finit à 5 heures du matin dans une zone sans transports pose problème si vous n'y avez pas pensé avant. Le guide [rentrer chez soi après un événement de nuit](/fr/blog/rentrer-chez-soi-apres-evenement-nuit) donne des idées concrètes.
 
-Et une recommandation pratique qui ne vient pas de LABURO mais du métier : **réglez le retour avant d'y aller.** Un démontage qui finit à 5 heures du matin dans une zone sans transports devient un problème si vous n'y pensez qu'à 5 heures du matin.
+## Que faut-il apporter ?
 
-## Quoi apporter
+Apportez votre pièce d'identité, qu'on peut vous demander à l'entrée ou à la production, et votre téléphone chargé, puisque le pointage se fait depuis le téléphone ; une batterie externe aide sur une longue vacation. Gardez l'offre sous la main avec l'horaire et l'adresse, et apportez ce que demandent les conditions (tenue, chaussures, outils). Si rien n'est précisé, venez avec des chaussures confortables, car vous resterez debout plus longtemps que vous ne le pensez. La liste complète est dans [quoi emporter pour travailler sur un événement](/fr/blog/quoi-emporter-travailler-evenement).
 
-- **Votre pièce d'identité.** On peut vous la demander à l'entrée ou à la production.
-- **Votre téléphone chargé.** Le pointage se fait depuis le téléphone. Un chargeur ou une batterie externe ne sont pas de trop sur une longue vacation.
-- **L'offre sous la main**, avec l'horaire et l'adresse.
-- **Ce que disent les conditions** de votre offre : tenue, chaussures, outils.
-- **Des chaussures confortables**, si rien d'autre n'est précisé. Vous resterez debout plus longtemps que vous ne le pensez.
-
-## Comment y aller
+## Comment trouver le lieu ?
 
 Dans votre espace personnel, vous voyez votre **prochain événement confirmé**, votre agenda des prochains événements et un lien **itinéraire** qui ouvre l'emplacement sur la carte. On accède à l'espace avec son e-mail et son mot de passe, ou avec Google ; si c'est la première fois ou si vous l'avez oublié, vous demandez un lien par e-mail pour le créer.
 
-Si vous ne connaissez pas le lieu, regardez-le la veille. Les sites événementiels ont souvent plusieurs accès, et celui du personnel n'est pas celui du public.
+Si vous ne connaissez pas le lieu, regardez-le la veille. Les sites événementiels ont souvent plusieurs accès, et celui du personnel est rarement celui du public.
 
-## Le pointage : arrivée et départ
+## Comment fonctionne le pointage d'arrivée et de départ ?
 
-Sur les événements où c'est activé, votre horaire ne dépend de la mémoire de personne : c'est vous qui l'enregistrez.
+Sur les événements où il est activé, c'est vous qui enregistrez votre horaire. En arrivant, vous ouvrez votre espace personnel depuis le téléphone et vous touchez **arrivée**. Votre position est relevée à ce moment pour montrer que vous étiez sur place, donc **vous devez autoriser la localisation dans le navigateur, sinon le pointage ne peut pas se faire**. Si vous êtes loin du site, vous pouvez quand même pointer, mais la distance est enregistrée.
 
-Ça fonctionne ainsi : vous ouvrez votre espace personnel depuis votre téléphone et **en arrivant, vous touchez arrivée**. À ce moment, votre position est relevée pour attester que vous étiez sur place, donc **vous devez autoriser la localisation dans le navigateur : sans cela, le pointage ne peut pas se faire**. Si vous êtes loin du site, vous pouvez quand même pointer, mais la distance est enregistrée.
+À la fin, vous touchez **départ**, ce qui clôt votre journée et enregistre votre horaire réel. N'oubliez pas ce deuxième pointage, car c'est lui qui fixe le nombre d'heures travaillées. Votre historique reste ensuite visible dans votre espace, avec les missions effectuées, les heures pointées et les gains cumulés. S'il y a un jour une différence sur les heures, on en discute avec ces données sous les yeux.
 
-À la fin, **vous touchez départ**. Cela clôt votre journée et enregistre votre horaire réel.
+## Que demander en arrivant ?
 
-Deux choses importantes :
+En arrivant, demandez qui est votre référent, c'est-à-dire à qui poser vos questions et qui prévenir s'il se passe quelque chose. Demandez aussi où vous vous placez et ce que vous faites exactement : si on vous dit seulement « personnel de soutien », demandez qu'on vous précise la tâche. Enfin, demandez comment fonctionnent les pauses et les repas, et qui vous relève.
 
-- **Pointez le départ.** C'est aussi important que l'arrivée : c'est ce qui définit combien d'heures vous avez travaillé.
-- **Votre historique reste visible.** Dans votre espace s'accumulent les missions effectuées, avec les heures pointées et les gains cumulés.
+Pendant la journée, si vous ne savez pas quelque chose, demandez tôt. Une erreur se corrige facilement avant l'ouverture et beaucoup moins à 23 h avec le bar plein.
 
-Cet enregistrement est ce qui justifie votre paiement. S'il y a un jour une différence, on en discute avec les données sous les yeux au lieu de discuter de mémoire.
+## Quand êtes-vous payé ?
 
-## Pendant : les trois questions du premier jour
+**Le montant, le délai et le mode de paiement figurent dans l'offre que vous acceptez.** Ils sont écrits avant que vous disiez oui et ne sont pas fixés après l'événement. Pour le détail, lisez [travailler dans l'événementiel et la rémunération](/fr/blog/travailler-dans-evenementiel-remuneration).
 
-Dès votre arrivée, réglez ces trois points et la journée devient bien plus simple :
+## Est-ce qu'on vous rappellera pour d'autres événements ?
 
-1. **Qui est mon référent ?** À qui poser des questions et qui prévenir s'il se passe quelque chose.
-2. **Quel est exactement mon poste ?** Où je me tiens et ce que je fais. « Personnel de soutien » n'est pas un poste : demandez qu'on vous le définisse.
-3. **Comment fonctionnent les pauses et les repas ?** Quand et avec qui je suis relevé.
-
-Et une règle générale pour un premier événement : si vous ne savez pas quelque chose, demandez tôt. Sur un événement, une erreur corrigée à 19 h n'existe pas ; la même erreur à 23 h, avec le bar plein, si.
-
-## Après : quand êtes-vous payé
-
-La question directe, avec la réponse directe :
-
-> **Le délai et le mode de paiement figurent dans la proposition que vous acceptez.**
-
-Le montant était déjà écrit dans l'offre acceptée, avant que vous disiez oui. Il n'est pas fixé après l'événement ni ajusté en cours de route.
-
-## Ce qui fait qu'il y a un deuxième événement
-
-Accepter une offre signifie que **vous êtes confirmé pour cet événement**. Ce n'est pas un emploi fixe et aucun nombre d'événements n'est garanti.
-
-Mais vous contrôlez tout ce qui fait qu'on vous rappelle, et c'est plus simple qu'il n'y paraît : **arriver à l'heure, bien faire votre travail, pointer l'arrivée et le départ, et prévenir dès que vous savez que vous ne pourrez pas venir.**
-
-Dans un milieu où la plupart des problèmes viennent de gens qui ne se présentent pas, être fiable est votre meilleur atout.
-
-Tout cela se passe dans n'importe quelle agence sérieuse. Nous l'écrivons depuis [SOMOS DER](https://somosder.com/fr/), qui produit des événements et recrute du personnel ponctuel chaque semaine : c'est ce que vous trouverez de l'autre côté le jour venu.
+Accepter une offre veut dire que vous êtes confirmé pour cet événement. Ce n'est pas un emploi fixe et aucun nombre d'événements n'est garanti. Pour les recherches suivantes, l'organisateur choisit parmi les personnes qui postulent, et il regarde comment s'est passé votre travail : si vous êtes arrivé à l'heure, si vous avez pointé l'arrivée et le départ et si vous avez prévenu à temps quand vous ne pouviez pas venir. Le guide [être rappelé souvent dans l'événementiel](/fr/blog/etre-rappele-souvent-evenementiel) en parle plus en détail.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
