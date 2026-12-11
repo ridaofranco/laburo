@@ -11,18 +11,20 @@ order: 1
 lang: en
 faqs:
   - q: "How many staff do I need for an event of 500 people?"
-    a: "There is no number that depends only on the guest count. Staffing comes from four variables: how many service points must be covered at the same time, how fast each point has to serve, how many shifts the event's duration requires, and how much buffer you keep for no-shows. Two events of 500 people can need very different teams depending on whether there is a bar, on-site check-in and a long setup."
+    a: "The guest count alone won't give you the number. Staffing comes from four variables: how many service points must be covered at the same time, how fast each point has to serve, how many shifts the event's duration requires, and how much buffer you keep for no-shows. Two events of 500 people can need very different teams depending on whether there is a bar, on-site check-in and a long setup."
   - q: "How do I calculate how many people I need at the entrance?"
     a: "With three numbers of your own: how many people have to get in, in how many minutes you want them in, and how many people one check-in point can process per minute. Divide people by minutes to get the people per minute you must process, then divide that by the rate of one point. The result is the number of check-in points you need working at once. Measure the rate at your own events: scanning a QR code is much faster than looking up a name on a list."
   - q: "Why doesn't it work to calculate staff by number of attendees?"
-    a: "Because the guest count doesn't tell you how many physical points need someone or how many hours the operation lasts. Staff don't serve a crowd in the abstract: they cover specific points (a door, a bar, a till) during a specific time slot. A three-hour event for a thousand people and a twelve-hour one with its own setup have nothing in common in staffing."
+    a: "Because the guest count doesn't tell you how many physical points need someone or how many hours the operation lasts. Staff cover specific points (a door, a bar, a till) during a specific time slot, so a three-hour event for a thousand people and a twelve-hour event with its own setup need very different teams."
   - q: "How much buffer should I leave for no-shows?"
-    a: "You decide it based on how critical each role is, but the rule is that critical roles (entrance, till, bar) never run with the exact headcount. What helps is having the required headcount written down by role and being able to see how many of those spots are actually confirmed, so the count is a fact and not a feeling."
+    a: "You decide it based on how critical each role is, but the rule is that critical roles (entrance, till, bar) never run with the exact headcount. What helps is having the required headcount written down by role and being able to see how many of those spots are actually confirmed, so you count real confirmations."
 ---
 
-"How many staff do I need for an event of 500 people?" is the question we always get, and the honest answer is that the number of guests is the least useful figure of all.
+## How many staff do you need for an event?
 
-We are not going to make up a ratio. We'll give you the calculation that does work, with the four variables behind it. The numbers in the examples are yours to fill in: what matters here is the arithmetic, not the figure.
+You work it out from the number of service points that need someone at the same time, how fast each point has to serve, how many shifts the event's length requires and a buffer for no-shows. The guest count helps, but on its own it can't tell you the number, because two events of 500 people can need very different teams.
+
+It is the question we get most often at SOMOS DER. Below is the calculation step by step, with the entrance and bar maths. The figures in the examples only show the method; you fill in your own.
 
 ## The four variables
 
@@ -33,18 +35,18 @@ Every staffing plan comes from multiplying and adding these:
 3. **Shifts.** How many times you need to rotate people to cover the whole duration.
 4. **Buffer.** How many extra people you add so a no-show doesn't leave a point empty.
 
-If one of the four is missing, the number you get will be wrong. The one people forget most is the third.
+If you leave one out, the number will be wrong. The one people forget most is shifts.
 
 ## Step 1: split the event into moments
 
-The first mistake is thinking of staff as one block. It isn't: it's four different operations that overlap.
+It helps to stop thinking of staff as one block, because an event has four operations that overlap.
 
 - **Setup.** Load-in, build, technical crew. Usually the day before or early morning.
 - **Check-in and doors.** The shortest and most visible peak.
 - **During.** Bars, catering, guest service, cleaning, technical booth.
 - **Close and teardown.** Almost always late at night, almost always understaffed.
 
-Each moment has its own headcount, its own call time and often its own people. Calculate each one separately and then add them up. A well-planned team doesn't have everyone on site from the morning.
+Each moment has its own headcount, its own call time and often its own people. Calculate each one separately and then add them up, so you don't have everyone on site from the morning.
 
 ## Step 2: count points, not guests
 
@@ -54,7 +56,7 @@ That list is your floor. Then add how many people each point needs to run withou
 
 ## Step 3: the entrance math
 
-Check-in is the one moment of the event you can calculate precisely, and it's worth doing, because it's where a bad estimate is visible from the street.
+Check-in is the one moment of the event you can calculate precisely, and it's worth doing because a queue at the door is the first thing guests see.
 
 You need three numbers:
 
@@ -66,23 +68,21 @@ The math: people ÷ minutes = people per minute you must process. Then: people p
 
 Example, just to see the mechanics: if 800 people have to get in within 40 minutes, you need to process 20 per minute. If one point validates 4 per minute, you need 5 points working in parallel.
 
-**The rate per point is yours, not ours.** Scanning a QR code is not the same as looking up a surname on a printed list, and neither is the same as also handing out a wristband. Measure it once at your own event and that number will serve you for good.
+**Measure the rate per point yourself.** Scanning a QR code is much faster than looking up a surname on a printed list, and handing out a wristband adds time to both. Measure it once at one of your events and you can reuse the number.
 
 The same logic applies to the bar: estimate how many drinks are served per hour at the peak and divide it by what one bar position serves per hour. You supply both numbers.
 
 ## Step 4: multiply by shifts
 
-This is where most calculations fall apart. **The number of people working at once is not the number of people you need to hire.**
+This is where most calculations fall apart, because **the number of people working at once is lower than the number you need to hire**.
 
-If you need 5 check-in points and the event has a single 40-minute opening, you hire for that slot. But if you need 6 people behind the bar and the event lasts ten hours, that's not 6 people: it's 6 positions covered for ten hours, and nobody performs the same in hour nine as in hour two.
+If you need 5 check-in points and the event has a single 40-minute opening, you hire for that slot. But if you need 6 people behind the bar and the event lasts ten hours, you need 6 positions covered for ten hours, and nobody works as well in hour nine as in hour two, so you need more than 6 people.
 
 Add the **relief staff** for meals and breaks. If you don't count them, they come out of the same team and you get empty positions right at the peak.
 
 ## Step 5: the buffer
 
-Someone won't show up. That's a fact of the trade, not an accident.
-
-You set the buffer, but with a clear criterion: **critical roles never run with the exact headcount.** Entrance, till and bar are the three places where a missing person is noticed in thirty seconds. In cleaning or general service you have more room.
+At most events someone doesn't turn up. You decide the buffer, with one criterion: **critical roles should never run with the exact headcount.** At the entrance, the till and the bar a missing person is noticed within a minute, while in cleaning or general service there is more room.
 
 ## Write the headcount down before you look for people
 
@@ -90,7 +90,7 @@ The calculation is useless if it lives in your head. Before you send the first m
 
 That's exactly what you enter in LABURO when you create an event: the required headcount by role. From there, the board shows **how many of those spots are covered and how many are missing** for each event.
 
-That distinction is what saves the most money. An offer that was **sent** is not a confirmed person. An offer that was **seen** isn't either. Each offer has its real status (sent, seen, accepted, declined or expired) and only accepted ones count as a covered spot. Declined and expired offers go back to being open spots, which is the only way to find out in time that you're short.
+Only count people who accepted. An offer that was **sent** or **seen** doesn't mean the person is coming. Each offer has its status (sent, seen, accepted, declined or expired) and only accepted ones count as a covered spot. Declined and expired offers go back to being open spots, so you find out in time that you're short.
 
 ## The checklist
 
@@ -102,7 +102,7 @@ That distinction is what saves the most money. An offer that was **sent** is not
 - Do I have the headcount written down by role and quantity?
 - Do I know how many of those spots are truly confirmed?
 
-This is the method [SOMOS DER](https://somosder.com) uses when quoting events. If your bottleneck is the entrance, before adding people look at the check-in system: with [PASE](https://pase.somosder.ar) a queue that needed four people can be handled by two.
+This is the method [SOMOS DER](https://somosder.com) uses when quoting events. If your bottleneck is the entrance, look at the check-in system before adding people; scanning QR codes with [PASE](https://pase.somosder.ar), our check-in software, raises the rate per point.
 
 If the details of the roles are what you need next, read [event staff roles and positions](/en/blog/event-staff-roles-and-positions).
 
