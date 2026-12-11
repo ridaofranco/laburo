@@ -128,9 +128,9 @@ export default function BlogIndexPage() {
               Blog // Guías de eventos
             </span>
             <h1 className="font-[family-name:var(--font-syne)] font-extrabold uppercase tracking-tighter leading-[0.9] text-[clamp(44px,10vw,120px)] mt-6">
-              Cómo se arma
+              Guías de staff
               <br />
-              un equipo.
+              para eventos.
             </h1>
             <p className="text-[17px] md:text-[20px] leading-[1.7] text-[#8a8a8a] max-w-[620px] mt-10">
               Lo que aprendimos armando el staff de nuestras propias

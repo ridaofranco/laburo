@@ -49,7 +49,7 @@ export const TEXTOS: Record<IdiomaTraduccion, TextosBlog> = {
     indiceDescripcion:
       "Practical guides to plan and staff an event, hire temporary event staff and work at events, written from the real operations of SOMOS DER in Argentina.",
     indiceEyebrow: "Blog // Event staffing",
-    indiceH1: ["How a team", "comes together."],
+    indiceH1: ["Event staffing", "guides."],
     indiceBajada:
       "What we learned staffing our own events, in short guides: which roles you need, how many people, what to check before confirming someone and what the job looks like from the other side.",
     lectura: "read",
@@ -75,7 +75,7 @@ export const TEXTOS: Record<IdiomaTraduccion, TextosBlog> = {
     indiceDescripcion:
       "Guias práticos para dimensionar e montar a equipe de um evento, contratar staff temporário e trabalhar em eventos, escritos a partir da operação real da SOMOS DER.",
     indiceEyebrow: "Blog // Equipe para eventos",
-    indiceH1: ["Como se monta", "uma equipe."],
+    indiceH1: ["Guias de equipe", "para eventos."],
     indiceBajada:
       "O que aprendemos montando a equipe das nossas próprias operações, em guias curtos: quais funções fazem falta, quantas pessoas, o que verificar antes de confirmar alguém e como é o trabalho do outro lado.",
     lectura: "de leitura",
@@ -101,7 +101,7 @@ export const TEXTOS: Record<IdiomaTraduccion, TextosBlog> = {
     indiceDescripcion:
       "Guides pratiques pour dimensionner le personnel d'un événement, recruter des extras et travailler dans l'événementiel, écrits depuis les opérations réelles de SOMOS DER.",
     indiceEyebrow: "Blog // Personnel événementiel",
-    indiceH1: ["Comment on monte", "une équipe."],
+    indiceH1: ["Guides du personnel", "événementiel."],
     indiceBajada:
       "Ce que nous avons appris en montant les équipes de nos propres opérations, en guides courts : quels postes prévoir, combien de personnes, quoi vérifier avant de confirmer quelqu'un et à quoi ressemble le travail de l'autre côté.",
     lectura: "de lecture",
@@ -127,7 +127,7 @@ export const TEXTOS: Record<IdiomaTraduccion, TextosBlog> = {
     indiceDescripcion:
       "Guide pratiche per dimensionare e organizzare lo staff di un evento, assumere personale temporaneo e lavorare negli eventi, scritte dall'operatività reale di SOMOS DER.",
     indiceEyebrow: "Blog // Staff per eventi",
-    indiceH1: ["Come si costruisce", "una squadra."],
+    indiceH1: ["Guide allo staff", "per eventi."],
     indiceBajada:
       "Quello che abbiamo imparato organizzando lo staff delle nostre operazioni, in guide brevi: quali ruoli servono, quante persone, cosa verificare prima di confermare qualcuno e com'è il lavoro dall'altra parte.",
     lectura: "di lettura",
