@@ -22,30 +22,30 @@ faqs:
     a: "Vous vous inscrivez gratuitement, cochez animateur, votre zone et vos disponibilités, et rejoignez le vivier de plus de 1 200 candidats. Quand un organisateur publie une recherche pour ce poste dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec les dates, les horaires et la rémunération, et vous décidez depuis votre téléphone si vous l'acceptez ou la refusez."
 ---
 
-Animer des enfants lors d'un anniversaire de quartier et animer un grand événement pour enfants se ressemblent, mais ce n'est pas la même chose. Lors d'un événement avec beaucoup de public, d'une journée de marque pour les familles ou d'une fête de fin d'année d'école ou de club, vous faites partie d'une équipe avec des règles, un déroulé et des responsables. Ce guide s'adresse à ceux qui veulent travailler comme animateur ou animatrice d'événements pour enfants : ce qu'on va vous demander, le déroulé de la journée et quoi mettre dans votre profil pour être appelé.
+## Que fait un animateur sur un événement pour enfants ?
 
-## Ce que fait l'animateur sur un événement pour enfants
+Il organise les jeux et les activités selon l'âge du groupe, marque les moments du déroulé, comme le repas, le gâteau ou la fin, et surveille les enfants en permanence pendant qu'il anime. Sur un grand événement, une journée de marque pour les familles ou la fête de fin d'année d'une école ou d'un club, il travaille dans une équipe qui a des responsables, un déroulé écrit et des règles qu'il doit suivre.
 
-L'animateur tient le rythme. Cela comprend :
+Ce guide s'adresse à ceux qui veulent travailler comme animateur ou animatrice d'événements pour enfants. Il explique ce qu'on vous demandera, comment se passe la journée et ce qu'il faut mettre dans votre profil.
 
-- **Des jeux, ateliers ou activités** pensés pour l'âge des enfants présents. Un groupe de 4 ans n'est pas un groupe de 10 ans.
+Le travail de l'animateur comprend en général :
+
+- **Des jeux, ateliers ou activités** pensés pour l'âge des enfants présents, parce qu'un jeu qui marche avec des enfants de 10 ans ne marche pas avec ceux de 4 ans.
 - **Accompagner le spectacle d'un prestataire**, si l'événement en a un : entrer avant pour rassembler le groupe, maintenir l'attention pendant les transitions et organiser la sortie.
-- **Marquer les moments du déroulé** : le repas, le gâteau, la photo de groupe, la fin. Que les enfants arrivent à chaque moment sans chaos dépend beaucoup de vous.
+- **Marquer les moments du déroulé** : le repas, le gâteau, la photo de groupe, la fin. C'est vous qui rassemblez le groupe et l'amenez à chaque moment.
 - **Surveiller le groupe en permanence.** Pendant que vous animez, vous comptez les têtes. Si un enfant s'écarte, pleure ou se dirige vers une zone fermée, vous prévenez.
 
-Ce qui ne vous revient pas : l'accueil et le contrôle de la sortie. Ce sont des postes à part, et il vaut mieux qu'ils le restent. Si on vous demande de faire les deux en même temps, demandez qui regarde la liste quand vous êtes avec le groupe.
+L'accueil et le contrôle de la sortie ne font pas partie de votre poste : ce sont des postes à part, et il vaut mieux qu'ils le restent. Si on vous demande de faire les deux en même temps, demandez qui regarde la liste quand vous êtes avec le groupe.
 
-## Ce qu'on vous demande
+## Que demande-t-on à un animateur d'événements pour enfants ?
 
-**De l'expérience avec les enfants.** C'est la première chose que regarde celui qui monte l'équipe. Pas besoin d'avoir travaillé sur de grands événements, mais il faut avoir eu des groupes en charge : anniversaires, centres de loisirs, ateliers, catéchisme, clubs, écoles.
+La première chose que regarde celui qui monte l'équipe, c'est votre expérience avec des enfants. Il n'est pas nécessaire d'avoir travaillé sur de grands événements, mais il faut avoir eu des groupes en charge, que ce soit dans des anniversaires, des centres de loisirs, des ateliers, des clubs ou des écoles.
 
-**Une énergie qui dure.** Un événement pour enfants peut comporter trois ou quatre heures d'animation. Celui qui démarre à fond et n'en peut plus au bout d'une heure, cela se voit. Dosez : alternez jeux animés et jeux plus calmes.
+Un événement pour enfants peut comporter trois ou quatre heures d'animation, et il faut garder de l'énergie jusqu'à la fin. Pour tenir, alternez les jeux animés avec des jeux plus calmes. Il faut aussi vous faire entendre sans crier en permanence ; s'il y a un micro, demandez avant l'événement qui le gère et si quelqu'un s'occupe du son.
 
-**Voix et présence.** Être entendu sans crier tout le temps. S'il y a un micro, demandez avant qui le gère et s'il y a quelqu'un au son.
+Apportez plus d'activités que vous ne pensez en utiliser, pour pouvoir changer de jeu sur le moment quand le groupe s'ennuie.
 
-**Un plan B.** Si un jeu ne prend pas, vous devez pouvoir le changer sur le moment. Apportez plus d'activités que vous ne pensez en utiliser.
-
-**Suivre les règles même sous pression.** Lors d'un événement avec des enfants, certaines règles ne se discutent pas, et celui qui recrute veut savoir que vous les respecterez. Les plus courantes :
+Enfin, lors d'un événement avec des enfants, certaines règles ne se discutent pas, et celui qui recrute veut savoir que vous les respecterez même quand il y a du monde et de la pression. Les plus courantes :
 
 - **Jamais seul avec un enfant** hors de la vue du reste de l'équipe. Cette règle protège les enfants et vous protège aussi.
 - **Les toilettes à deux** ou avec quelqu'un de l'équipe à la porte, selon ce qui a été convenu.
@@ -53,11 +53,11 @@ Ce qui ne vous revient pas : l'accueil et le contrôle de la sortie. Ce sont des
 - **La sortie relève de l'accueil.** Si un adulte vous demande d'emmener un enfant, vous l'orientez vers l'accueil, même si vous le connaissez.
 - **Les allergies.** Si vous animez un moment avec de la nourriture, demandez avant s'il y a des enfants avec des restrictions.
 
-## Le déroulé de la journée
+## Comment se déroule la journée ?
 
-1. **Arriver en avance.** Avant les enfants. Vous parcourez l'espace avec votre responsable : où vous allez animer, où sont les toilettes, quelles zones sont fermées (cuisine, piscine, réserve, sortie sur la rue).
+1. **Arriver en avance.** Vous arrivez avant les enfants et parcourez l'espace avec votre responsable : où vous allez animer, où sont les toilettes, quelles zones sont fermées (cuisine, piscine, réserve, sortie sur la rue).
 2. **L'installation.** Matériel, musique si vous en utilisez, l'espace de jeu. Si vous apportez vos propres affaires, que ce soit dans l'offre.
-3. **Revoir le déroulé.** Quand on mange, quand on coupe le gâteau, quand il y a un spectacle, quand commence la sortie. Demandez aussi que faire si un enfant est introuvable : qui prévient et qui.
+3. **Revoir le déroulé.** Quand on mange, quand on coupe le gâteau, quand il y a un spectacle, quand commence la sortie. Demandez aussi ce qu'on fait si un enfant est introuvable : qui donne l'alerte et à qui.
 4. **L'accueil des enfants.** Pendant qu'ils arrivent, un jeu de bienvenue qui n'exige pas que tout le monde soit là.
 5. **L'animation par blocs.** En suivant le déroulé, avec des pauses pour le repas et le spectacle.
 6. **La fin et la sortie.** Le dernier jeu doit pouvoir s'arrêter à tout moment, car les enfants partent un par un. Vous restez avec le groupe jusqu'au départ du dernier ou jusqu'à ce que votre responsable vous libère.
@@ -65,9 +65,9 @@ Ce qui ne vous revient pas : l'accueil et le contrôle de la sortie. Ce sont des
 
 L'organisation du reste de l'équipe d'un événement pour enfants (accueil, contrôle de la sortie, toilettes, repas) est décrite dans [le personnel d'un événement pour enfants](/fr/blog/personnel-evenement-enfants). La lire vous aide à comprendre ce qu'attend celui qui vous recrute.
 
-## Avant d'accepter une offre
+## Que vérifier avant d'accepter une offre ?
 
-Que ce soit clair :
+Avant d'accepter, vérifiez que l'offre précise les points suivants :
 
 - **L'âge et le nombre d'enfants.**
 - **La durée et l'horaire complet**, avec l'arrivée pour installer et la fin de la sortie.
@@ -75,9 +75,9 @@ Que ce soit clair :
 - **Ce que vous devez apporter** (matériel, tenue, maquillage, sonorisation) et ce que fournit l'événement.
 - **La rémunération** et les modalités de paiement.
 
-Si l'un de ces points manque, demandez avant d'accepter. Si vous avez déjà accepté et ne pouvez pas venir, prévenez au plus vite : [se désister d'un événement déjà accepté](/fr/blog/se-desister-evenement-deja-accepte) explique comment faire sans vous griller.
+Si l'un de ces points manque, demandez avant d'accepter. Si vous avez déjà accepté et ne pouvez pas venir, prévenez au plus vite : [se désister d'un événement déjà accepté](/fr/blog/se-desister-evenement-deja-accepte) explique comment faire sans abîmer votre réputation auprès de l'organisateur.
 
-## Quoi préparer dans votre profil LABURO
+## Que mettre dans votre profil LABURO ?
 
 1. **Déposez votre CV.** Une bonne partie du formulaire se remplit seule ; ensuite, vous relisez et corrigez.
 2. **Cochez animateur.** Si vous le faites aussi, ajoutez hôte ou animateur commercial : on peut cocher plusieurs métiers.

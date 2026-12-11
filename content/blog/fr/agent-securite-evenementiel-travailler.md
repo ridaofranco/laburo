@@ -22,19 +22,23 @@ faqs:
     a: "Vous parlez court, dites qui vous appelez et d'où, et attendez la réponse avant de continuer. Vous n'occupez pas le canal avec des bavardages et ne donnez pas par radio de données personnelles du public. Si la radio tombe en panne, vous allez au point de rencontre convenu avant l'ouverture des portes."
 ---
 
-À la porte d'un événement, il y a plusieurs métiers, et ils ne sont pas tous équivalents au regard de la loi. Scanner un billet, décider qui entre dans une discothèque et protéger une personne sont des tâches différentes, avec des règles différentes. Ce guide organise les postes de contrôle existants, ce qu'on vous demande et comment travailler avec le public et la radio. La partie juridique résume deux guides déjà rédigés avec le texte officiel sous les yeux, et concerne l'Argentine, où opère LABURO. Ailleurs, les règles dépendent de votre pays.
+## Comment travailler dans la sécurité ou le contrôle d'un événement ?
+
+Il faut d'abord savoir quel poste on vise, parce qu'à la porte d'un événement on trouve trois tâches que la loi argentine traite de façon différente : le contrôle d'accès, qui ne demande pas d'habilitation propre, le contrôle d'admission, qui exige la carte de la loi 26.370, et la sécurité privée, réservée aux agents d'entreprises autorisées. Pour les trois, on vous demande d'arriver avant l'ouverture, d'appliquer les mêmes règles à tout le monde et de savoir vous servir de la radio.
+
+Ce guide reprend chaque poste, ce qu'on exige pour l'occuper et la façon de travailler avec le public. La partie juridique résume deux guides rédigés avec le texte officiel sous les yeux et concerne l'Argentine, où fonctionne LABURO. Ailleurs, les règles dépendent de votre pays.
 
 > **Précision :** ceci est une information générale pour vous orienter, pas un conseil juridique. Pour votre cas, consultez la norme en vigueur dans votre juridiction.
 
-## Trois choses qu'on confond
+## Quelle différence entre accès, admission et sécurité privée ?
 
 - **Contrôle d'accès et accréditation.** Valider les billets, scanner un QR code, remettre bracelets ou badges, organiser la file et orienter. C'est la plus grande partie du travail de porte dans les congrès, salons et événements d'entreprise. Ce n'est ni de la sécurité privée ni du contrôle d'admission.
 - **Contrôle d'admission et de présence.** Le personnel qui décide qui entre et qui reste lors d'événements et de spectacles musicaux, artistiques et de divertissement. En Argentine, il est encadré par la **loi nationale 26.370**, réglementée par le **décret 1824/2009**, avec carte et badge propres. C'est expliqué dans [le guide sur la loi 26.370](/fr/blog/loi-26370-controle-acces-argentine).
 - **La sécurité privée.** Surveillance, garde et protection des personnes et des biens. Dans la ville de Buenos Aires, elle est assurée par une entreprise autorisée, avec des agents inscrits au registre. Nous la détaillons dans [la sécurité privée lors des événements à Buenos Aires](/fr/blog/securite-privee-evenements-buenos-aires).
 
-Si la même personne doit scanner des billets et contenir une situation, elle fera mal les deux. C'est pourquoi chaque tâche doit être précisée dans l'offre.
+Une personne qui scanne des billets pendant le pic d'entrée n'a pas le temps de s'occuper en plus d'un incident. C'est pourquoi l'offre doit préciser quelle tâche on attend à chaque poste.
 
-## Ce que dit la loi argentine, en bref
+## Que demande la loi argentine ?
 
 Ce qui suit vient de ces deux guides, qui citent le texte officiel.
 
@@ -44,7 +48,7 @@ Ce qui suit vient de ces deux guides, qui citent le texte officiel.
 
 Au-delà de cela, nous ne donnons pas d'exigences : si quelqu'un vous dit qu'il vous habilite pour quelque chose, demandez-lui de vous montrer la norme.
 
-## Les postes de contrôle sur LABURO
+## Quels postes de contrôle existent sur LABURO ?
 
 Dans le catalogue de LABURO, dans la famille **accueil et accréditation**, figurent :
 
@@ -57,40 +61,29 @@ Dans le catalogue de LABURO, dans la famille **accueil et accréditation**, figu
 
 Et dans **santé et sécurité** figurent médecin, infirmier, pompier et secouriste.
 
-Une précision importante : **cocher un poste dans votre profil ne vous habilite à rien.** Si la tâche relève du contrôle d'admission, ou de la surveillance dans la ville de Buenos Aires, l'habilitation est délivrée par l'autorité. Si vous l'avez, indiquez-la dans votre profil : pour les postes de sécurité, une habilitation ou une carte ne sont pas des ornements. LABURO ne propose pas de sécurité privée parmi son personnel ; les entreprises de sécurité apparaissent comme prestataires dans l'annuaire des services.
+Une précision importante : **cocher un poste dans votre profil ne vous habilite à rien.** Si la tâche relève du contrôle d'admission, ou de la surveillance dans la ville de Buenos Aires, l'habilitation est délivrée par l'autorité. Si vous l'avez, indiquez-la dans votre profil, parce que pour ces postes l'entreprise qui recrute la regarde en premier. LABURO ne propose pas de sécurité privée parmi son personnel ; les entreprises de sécurité apparaissent comme prestataires dans l'annuaire des services.
 
-## Ce qu'on vous demande en général
+## Qu'attend-on de vous à un poste de contrôle ?
 
-Au-delà des papiers, sur n'importe quel poste de contrôle, on apprécie les mêmes choses :
+Au-delà des papiers, on attend d'abord que vous arriviez à l'heure, parce que la porte s'organise avant l'ouverture : on fait la visite, le briefing et on décide qui se place à chaque accès. Ensuite, on attend que vous sachiez dire non, ou dire qu'il faut attendre, sans hausser le ton et sans entrer dans la discussion.
 
-- **La ponctualité.** La porte s'organise avant l'ouverture : visite, briefing, qui est à chaque accès.
-- **Une fermeté aimable.** Dire non, ou qu'il faut attendre, sans hausser le ton et sans discuter.
-- **Une attention soutenue.** Le pic d'entrée exige du rythme ; le reste de la soirée, d'observer sans être distrait par le téléphone.
-- **Connaître le lieu.** Sorties de secours, emplacement du poste de secours, qui appeler pour chaque chose.
-- **Rester jusqu'à la fin.** La porte est l'un des derniers postes à fermer, et cela doit figurer dans l'horaire de l'offre.
+Pendant le pic d'entrée, il faut tenir le rythme, et le reste de la soirée il faut rester attentif sans regarder son téléphone. Il est utile de connaître le lieu : les sorties de secours, l'emplacement du poste de secours et la personne à appeler selon le problème. Enfin, la porte est souvent l'un des derniers postes à fermer, et l'offre doit donc indiquer l'heure de fin réelle.
 
-## Le contact avec le public
+## Comment se comporter avec le public ?
 
-La loi argentine 26.370 exige un **traitement égal et respectueux** et que le droit d'admission repose sur des **critères objectifs**, ni discriminatoires ni arbitraires. En pratique :
+La loi argentine 26.370 exige un traitement égal et respectueux, et que le droit d'admission repose sur des critères objectifs, ni discriminatoires ni arbitraires. En pratique, cela veut dire appliquer à chaque personne la règle que vous avez appliquée à la précédente et expliquer le motif en une phrase, par exemple « la capacité est atteinte » ou « sans billet, je ne peux pas vous laisser entrer », sans prolonger la discussion.
 
-- **Les mêmes règles pour tous.** Ce qui vaut pour l'un vaut pour le suivant.
-- **Expliquez le motif,** brièvement et sans entrer dans la discussion : « la capacité est atteinte », « sans billet, je ne peux pas vous laisser entrer ».
-- **Ne réglez pas seul ce qui vous dépasse.** Une personne agressive, quelqu'un qui fait un malaise, une bagarre : vous appelez le référent, la sécurité ou le poste de secours.
-- **Protégez les données.** Ce que vous voyez sur une liste ou une pièce d'identité ne se commente pas.
+Quand la situation vous dépasse, qu'il s'agisse d'une personne agressive, d'un malaise ou d'une bagarre, vous appelez le référent, la sécurité ou le poste de secours au lieu de la régler seul. Et ce que vous voyez sur une liste ou une pièce d'identité reste pour vous.
 
-## La communication par radio
+## Comment utiliser la radio ?
 
-Sur beaucoup d'événements, la porte se coordonne par radio. L'essentiel :
+Sur beaucoup d'événements, la porte se coordonne par radio. Avant l'ouverture, confirmez le canal de votre secteur, le nom de votre référent et le point de rencontre prévu si la radio tombe en panne.
 
-- **Avant l'ouverture,** confirmez quel canal utilise votre secteur, qui est votre référent et quel est le point de rencontre si la radio tombe en panne.
-- **Parlez court :** qui vous appelez, qui vous êtes, d'où et ce qui se passe. Attendez la réponse avant de continuer.
-- **N'occupez pas le canal** avec des bavardages. Quelqu'un attend peut-être pour signaler une urgence.
-- **Ne donnez pas par radio de données personnelles** du public.
-- **Surveillez la batterie** et prévenez avant qu'elle s'épuise, pas après.
+Quand vous parlez, dites qui vous appelez, qui vous êtes, d'où vous parlez et ce qui se passe, puis attendez la réponse avant de continuer. Le canal ne sert pas à bavarder, parce que quelqu'un attend peut-être pour signaler une urgence, et on n'y donne jamais de données personnelles du public. Surveillez aussi la batterie et prévenez le référent quand elle commence à baisser.
 
 La répartition des radios par secteur lors d'un spectacle est décrite dans [le personnel d'un concert ou d'un spectacle live](/fr/blog/personnel-concert-spectacle-live).
 
-## Si vous recrutez
+## Si vous recrutez du personnel de contrôle
 
 Distinguez dans la demande ce qui relève des accès, de l'admission et de la sécurité. Pour l'accréditation, voyez [les missions de l'hôte d'accréditation](/fr/blog/hote-accreditation-congres-missions).
 
