@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué hace un runner en un evento?"
     a: "Hace los mandados del evento: lleva y trae materiales, busca lo que falta, repone el catering de camarines, acompaña a artistas u oradores y le da una mano a técnica y al stage manager. Es la persona que resuelve lo chico para que el resto no se mueva de su puesto. Según el evento, puede trabajar más cerca de producción, del escenario o de la barra."
   - q: "¿Hace falta experiencia para trabajar de runner?"
-    a: "En general no: es uno de los puestos donde más gente arranca en eventos. Lo que se pide es moverse rápido, ser puntual, tener el celular con batería y entender una indicación a la primera. Si ya trabajaste en atención al público, gastronomía o logística, sumalo al perfil."
+    a: "En general no hace falta, porque es uno de los puestos donde más gente arranca en eventos. Lo que se pide es moverse rápido, ser puntual, tener el celular con batería y entender una indicación a la primera. Si ya trabajaste en atención al público, gastronomía o logística, sumalo al perfil."
   - q: "¿Qué tiene que llevar un runner a un evento?"
     a: "El celular cargado y una batería externa, calzado cómodo, la ropa que te pidan y algo para anotar. Ayuda tener a mano el cronograma del día y el contacto de tu referente. Lo demás (handy, credencial, llaves de depósitos) te lo da producción."
   - q: "¿A qué puestos puede llevar el trabajo de runner?"
@@ -22,7 +22,9 @@ faqs:
     a: "Creás tu perfil gratis en /sumate y marcás Runner entre tus puestos (en el catálogo figura dentro de Bar y gastronomía). Si te interesa el lado de producción, marcá también Asistente de producción o Montaje y desmontaje. Las ofertas te llegan con el pago y el horario antes de decidir."
 ---
 
-En casi todos los eventos hay alguien que no tiene un puesto fijo y, sin embargo, está en todos lados: busca la caja que quedó en el depósito, sube agua al camarín, lleva un cable al escenario, acompaña a un orador hasta la sala. Esa persona es el runner. No es el puesto más visible, pero es de los que más enseñan, y por eso es una de las mejores formas de entrar al rubro.
+## ¿Qué hace un runner en un evento?
+
+El runner hace los mandados del evento: lleva y trae materiales, busca lo que falta, repone el catering de camarines, acompaña a artistas u oradores y le da una mano a técnica y al stage manager. No tiene un puesto fijo y pasa por todas las áreas, por eso es uno de los puestos donde más se aprende y una buena forma de entrar al rubro sin experiencia.
 
 ## Qué hace un runner
 
@@ -38,14 +40,14 @@ Hay eventos donde el runner trabaja pegado a producción y otros donde está asi
 
 ## Qué se espera de un runner
 
-El puesto no pide un saber técnico, pero sí una forma de trabajar:
+El puesto no pide conocimientos técnicos, pero sí una forma de trabajar:
 
 - **Moverse rápido y sin perderse.** Un mandado que tarda el doble frena a quien lo pidió.
 - **Celular con batería todo el día.** Te van a escribir y a llamar. Llevá batería externa y cable.
-- **Conocer el lugar.** Apenas llegás, recorré: entradas, depósito, camarines, escenario, baños, salida de emergencia, zona de carga. El runner que sabe dónde está cada cosa vale el doble.
+- **Conocer el lugar.** Apenas llegás, recorré: entradas, depósito, camarines, escenario, baños, salida de emergencia, zona de carga. Si sabés dónde está cada cosa, cada mandado te lleva la mitad de tiempo.
 - **Entender a la primera y confirmar.** Repetí el pedido en una frase («te traigo dos aguas al camarín 3») y avisá cuando está hecho.
-- **Discreción en camarines.** Ves de cerca a artistas, oradores y clientes. No se sacan fotos, no se pide nada, no se comenta lo que pasa adentro, ni en el momento ni después en redes.
-- **Saber decir «no sé, pregunto».** Mejor una consulta que un mandado equivocado.
+- **Discreción en camarines.** Ves de cerca a artistas, oradores y clientes. No se sacan fotos ni se pide nada, y lo que pasa adentro no se comenta, tampoco después en redes.
+- **Saber decir «no sé, pregunto»**, que es mejor que hacer un mandado equivocado.
 
 ## Un día típico, antes, durante y después
 
@@ -63,7 +65,7 @@ En el desarme, el runner vuelve a ser parte de la logística: vaciar camarines, 
 
 ## Por qué es la mejor puerta de entrada
 
-El runner ve el evento entero. En una sola jornada pasa por producción, escenario, técnica, catering y accesos, y conoce a la gente de cada área. Eso no lo da casi ningún otro puesto de entrada.
+El runner ve el evento entero. En una sola jornada pasa por producción, escenario, técnica, catering y accesos, y conoce a la gente de cada área. Casi ningún otro puesto de entrada te permite ver tanto.
 
 Además, el runner que responde bien se hace notar rápido: es a quien producción le pide «la próxima venite vos». Si nunca trabajaste en eventos, en [cómo trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia) está cómo armar el primer perfil.
 
@@ -78,11 +80,11 @@ Los puestos de esas familias están en [trabajar en montaje, técnica y producci
 
 ## Cómo aparecer como runner en LABURO
 
-En el catálogo de puestos de LABURO, Runner figura dentro de Bar y gastronomía. Si te interesa también el lado de producción, marcá además Asistente de producción, Montaje y desmontaje o Carga y descarga, que están en Producción y logística. Así te pueden encontrar para cualquiera de esos puestos mientras sumás experiencia.
+En el catálogo de puestos de LABURO, Runner figura dentro de Bar y gastronomía. Si te interesa también el lado de producción, marcá además Asistente de producción, Montaje y desmontaje o Carga y descarga, que están en Producción y logística. Así te podés postular a las búsquedas de cualquiera de esos puestos que publiquen las productoras de tu zona mientras sumás experiencia.
 
 En la experiencia, contá en concreto qué hiciste: qué tipo de evento, de qué tamaño y en qué área estabas. Y marcá bien tu zona y tu disponibilidad. Si estás en Capital o el Gran Buenos Aires, en [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires) está cómo se mueve la zona.
 
-## Sumate
+## Para empezar
 
 Si querés arrancar como runner o usar ese puesto para llegar a producción, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, y las ofertas te llegan con el pago y el horario antes de decidir.
 

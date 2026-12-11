@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué hace el personal de limpieza en un evento?"
     a: "Deja el lugar listo antes de abrir, mantiene baños, pasillos y zonas de comida durante el evento, y retira residuos y deja el espacio como lo pide el salón al cerrar. Durante el evento el trabajo es de recorridos: pasar por los mismos puntos cada cierto tiempo y resolver lo que aparece."
   - q: "¿Cuánto personal de limpieza necesito para un evento?"
-    a: "No hay una regla fija de personas por asistente que sirva para todos. Se calcula con los puntos que hay que mantener, cuánto tarda una persona en hacer cada recorrido completo y cada cuánto tiene que volver a pasar. Esos tiempos se miden caminando el lugar en la prueba previa o tomándolos de un evento anterior."
+    a: "Se calcula con los puntos que hay que mantener, cuánto tarda una persona en hacer cada recorrido completo y cada cuánto tiene que volver a pasar. Esos tiempos se miden caminando el lugar en la prueba previa o tomándolos de un evento anterior."
   - q: "¿Cuáles son los puntos críticos de limpieza en un evento?"
     a: "Los baños, la zona de gastronomía y barras, y los puntos de residuos. Los baños se ensucian rápido en los picos (cortes, final del show) y son lo que más se nota. En gastronomía hay que coordinar con el catering quién limpia qué para que nada quede en el medio."
   - q: "¿Cómo se organiza la separación de residuos en un evento?"
@@ -22,15 +22,17 @@ faqs:
     a: "Creás la cuenta gratis de productora y cargás el evento con el rol Personal de limpieza. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta con un click desde el teléfono. Si buscás una empresa de limpieza o baños químicos, en Servicios filtrás proveedores por rubro y provincia."
 ---
 
-La limpieza es el puesto que nadie mira cuando funciona y todos notan cuando falla: un baño sin papel a la hora del brindis, una barra pegajosa, una bolsa reventada en el pasillo. Esta nota es para quien contrata y para quien trabaja de esto: qué pasa antes, durante y después, cuáles son los puntos críticos y cómo calcular el equipo sin inventar una regla.
+## ¿Qué hace el personal de limpieza en un evento?
+
+El personal de limpieza deja el lugar listo antes de abrir, mantiene baños, pasillos y zonas de comida durante el evento con recorridos que se repiten, y al cerrar retira los residuos y deja el espacio como lo pide el salón. La cantidad de gente se calcula por los puntos a mantener y el tiempo que lleva cada recorrido. Esta nota es para quien contrata y para quien trabaja de esto.
 
 ## Antes del evento
 
-La limpieza empieza en el armado, no cuando entra la gente.
+La limpieza empieza en el armado, antes de que entre la gente.
 
 - **Recorré el lugar con el plano.** Marcá baños, barras, zona de comida, ingreso, camarines, back y puntos de residuos. Eso define los recorridos.
 - **Preguntale al salón qué incluye.** Hay salones que entregan el espacio limpio y piden que se devuelva igual; otros tienen personal propio para algunas zonas. Que quede por escrito qué hace cada uno.
-- **Acordá con el catering quién limpia qué.** Vajilla, mesas de comida, cocina y residuos de gastronomía suelen ser de ellos, pero no siempre. Lo que no se acuerda queda en el medio.
+- **Acordá con el catering quién limpia qué.** Vajilla, mesas de comida, cocina y residuos de gastronomía suelen ser de ellos, pero no siempre. Si no se acuerda, algo queda sin que nadie lo limpie.
 - **Armá el depósito de insumos:** papel, jabón, bolsas de cada tamaño, guantes, trapos, secadores, carro. Cerca de los baños y con alguien responsable de reponer.
 - **Limpieza fina después del montaje.** El armado deja polvo, cinta, cartón y precintos. Esa pasada se hace con el montaje terminado y antes de abrir puertas.
 
@@ -45,12 +47,12 @@ El trabajo es de **recorridos**: cada persona tiene una zona y un circuito que r
 
 Dos reglas que ordenan todo:
 
-1. **Las bolsas se cambian antes de que se llenen,** no cuando rebalsan.
-2. **Un derrame se señaliza enseguida** y se limpia apenas se puede. Es una cuestión de seguridad, no de estética.
+1. **Las bolsas se cambian antes de que se llenen.**
+2. **Un derrame se señaliza enseguida** y se limpia apenas se puede. Es una cuestión de seguridad, porque alguien se puede resbalar.
 
 ## Residuos y separación
 
-Los residuos se resuelven con **puntos fijos y señalizados**, no con cestos sueltos.
+Los residuos se resuelven con **puntos fijos y señalizados** en lugar de cestos sueltos.
 
 - **Ubicalos donde se genera la basura:** barras, comida, ingreso y back.
 - **Un contenedor por tipo,** con cartel claro, si el evento separa.
@@ -68,7 +70,7 @@ Qué se separa y cómo se entrega depende del municipio y del salón. **Consulta
 
 ## Cómo calcular cuántas personas hacen falta
 
-No hay una cantidad de personas cada tantos asistentes que sirva para todos los eventos. Depende del lugar, de la cantidad de baños y barras, de las distancias y de lo que hace el catering. Lo que sí se puede hacer es **medir recorridos** y hacer la cuenta.
+La cantidad de personas depende del lugar, de la cantidad de baños y barras, de las distancias y de lo que hace el catering. Por eso conviene **medir los recorridos** y hacer la cuenta.
 
 1. **Listá los puntos a mantener** (cada bloque de baños, cada barra, cada zona).
 2. **Definí cada cuánto tiene que pasar alguien** por cada punto en los picos.
@@ -86,7 +88,7 @@ Sumale una persona que reponga insumos y haga de referencia, y pensá los turnos
 - **Trabajá con discreción:** limpiar sin interrumpir a la gente es parte del oficio.
 - **Confirmá el horario de cierre.** El desarme y la limpieza final suelen ser lo último, y eso tiene que estar en la oferta.
 
-Si es tu primera fecha, [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento) te ordena lo básico. Cargá tu perfil en [LABURO](/sumate) y elegí el rol.
+Si es tu primera fecha, [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento) te ordena lo básico. Cargá tu perfil en [LABURO](/sumate), elegí el rol y postulate a las búsquedas de tu zona.
 
 ## Cómo se cubre en LABURO
 
@@ -98,7 +100,7 @@ En LABURO, **Personal de limpieza**, **Mantenimiento** y **Sanitarios** son role
 
 Si necesitás una empresa, en [Servicios](/servicios) filtrás proveedores por rubro (Limpieza, Baños químicos) y provincia. Para el equipo completo de un evento de empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos), y si producís seguido, [staff para eventos: productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás tu evento y publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar.
 

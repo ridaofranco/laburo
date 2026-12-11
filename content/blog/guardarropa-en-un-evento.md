@@ -15,36 +15,38 @@ faqs:
   - q: "¿Cuánta gente necesito en el guardarropa?"
     a: "Depende de cuánta gente quiere retirar sus cosas en el pico de salida y de cuántas entregas por minuto hace cada puesto con tu armado. Ese ritmo se mide cronometrando entregas reales en la prueba previa o en un evento anterior. Con el ritmo y el pico calculás cuántos puestos tienen que trabajar a la vez para que la fila no supere la espera que querés."
   - q: "¿Por qué el pico de salida es más difícil que el de entrada?"
-    a: "Porque a la entrada la gente llega escalonada y a la salida se va casi toda junta, al terminar el show o cuando se apaga la música. Además, buscar una prenda entre cientos lleva más tiempo que colgarla. Si el guardarropa está dimensionado solo para la entrada, la fila de salida es la última imagen que la gente se lleva del evento."
+    a: "Porque a la entrada la gente llega escalonada y a la salida se va casi toda junta, al terminar el show o cuando se apaga la música. Además, buscar una prenda entre cientos lleva más tiempo que colgarla. Si el guardarropa está pensado solo para la entrada, a la salida se arma la fila más larga de la noche."
   - q: "¿Qué cosas no se reciben en un guardarropa?"
-    a: "Lo habitual es no recibir objetos de valor: dinero, documentos, celulares, notebooks, joyas o llaves sueltas. Lo define quien organiza el evento y tiene que estar escrito en un cartel visible antes de que la persona llegue al mostrador, para que nadie discuta en la fila."
+    a: "Lo habitual es no recibir objetos de valor: dinero, documentos, celulares, notebooks, joyas o llaves sueltas. Lo define quien organiza el evento y tiene que estar escrito en un cartel visible antes de que la persona llegue al mostrador, así nadie se entera recién en la fila."
   - q: "¿Cómo contrato personal de guardarropa en LABURO?"
     a: "Creás la cuenta gratis y cargás el evento con los puestos de guardarropa. Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios, la acepta con un click desde el teléfono y queda confirmada para ese evento."
 ---
 
-El guardarropa parece el puesto más simple de un evento hasta que, a la salida, todos quieren su abrigo al mismo tiempo. Esta nota explica cómo se organiza, cómo calcular cuánta gente hace falta y qué hacer cuando algo se pierde. Al final hay una sección para quien trabaja de esto.
+## ¿Cómo se organiza el guardarropa de un evento?
+
+El guardarropa funciona con un ticket numerado en dos partes: una mitad queda con la prenda en un lugar con el mismo número y la otra se la lleva la persona, que la presenta para retirar. La cantidad de gente se calcula por el pico de salida, que es cuando todos quieren su abrigo a la vez. Abajo va cómo hacer la cuenta, qué hacer si algo se pierde y una sección para quien trabaja de esto.
 
 ## Cómo funciona un guardarropa
 
-La lógica es una sola: **cada cosa que entra tiene un número, y ese número lo tiene la persona en la mano.**
+La lógica es que **cada cosa que entra tiene un número, y ese mismo número lo tiene la persona en la mano**.
 
 - **Ticket numerado en dos partes.** Una mitad va con la prenda (abrochada, colgada de la percha o pegada a la bolsa) y la otra se la lleva la persona. Los números tienen que ser correlativos y no repetirse en todo el evento.
-- **Percheros y perchas numerados.** Si la percha tiene número fijo y el perchero está ordenado por tramos (del 1 al 100, del 101 al 200), encontrar una prenda es ir a una dirección, no buscar.
+- **Percheros y perchas numerados.** Si la percha tiene número fijo y el perchero está ordenado por tramos (del 1 al 100, del 101 al 200), para encontrar una prenda alcanza con ir al tramo que corresponde.
 - **Bolsas para lo que no se cuelga.** Mochilas, paraguas, bolsas de compras, cascos. Una bolsa con el mismo número evita que se mezclen cosas chicas.
 - **Objetos que no se reciben.** Dinero, documentos, celulares, computadoras, joyas, llaves sueltas, medicamentos. La lista la define quien organiza, se escribe en un cartel y el guardarropa la aplica sin excepciones. Si una prenda tiene algo en los bolsillos, se le pide a la persona que lo saque antes de entregarla.
 
 ## El pico de entrada y, sobre todo, el de salida
 
-A la entrada, la gente llega escalonada y colgar es rápido. A la salida se va casi toda junta, cuando termina el show o se prende la luz, y entregar lleva más tiempo que recibir: leer el número, ir hasta el lugar, descolgar y volver. Por eso **el guardarropa se dimensiona por la salida, no por la entrada.**
+A la entrada, la gente llega escalonada y colgar es rápido. A la salida se va casi toda junta, cuando termina el show o se prende la luz, y entregar lleva más tiempo que recibir: leer el número, ir hasta el lugar, descolgar y volver. Por eso **el guardarropa se calcula por la salida**.
 
-Dos cosas bajan ese pico:
+Hay dos cosas que bajan ese pico:
 
 1. **Abrir el retiro antes del final.** Si se avisa que se entrega desde antes del cierre, el pico se reparte.
 2. **Separar quién busca de quién atiende.** Una persona en el mostrador recibe tickets y entrega, y otra va al perchero. Si cada uno hace todo, el mostrador queda vacío la mitad del tiempo.
 
 ## Cómo calcular cuántos puestos hacen falta
 
-No hay un número de prendas por persona que sirva para todos los eventos. Depende del armado (perchas numeradas o no), de la distancia entre el mostrador y los percheros, de la experiencia del equipo y de cuánta gente deja algo. Lo que sí se puede hacer es **medir el ritmo** y hacer la cuenta.
+La cantidad de prendas que atiende una persona cambia según el armado (perchas numeradas o no), de la distancia entre el mostrador y los percheros, de la experiencia del equipo y de cuánta gente deja algo. Por eso conviene **medir el ritmo** y hacer la cuenta.
 
 1. **Estimá cuánta gente va a dejar algo.** Invierno y verano no son lo mismo; si tenés registros de un evento parecido, usalos.
 2. **Definí en cuántos minutos querés que se vacíe el pico de salida.**
@@ -67,15 +69,15 @@ A eso sumale una persona que ordene la fila y, en eventos grandes, una referenci
 
 Conviene tener el procedimiento decidido antes:
 
-- **Ticket perdido:** se atiende aparte, no en la fila principal. Se le pide a la persona que describa la prenda y lo que tiene adentro, y se le entrega al final, cuando quedan pocas prendas y es fácil identificarla. Quién autoriza esa entrega lo define la organización, no el guardarropa.
+- **Ticket perdido:** se atiende aparte de la fila principal. Se le pide a la persona que describa la prenda y lo que tiene adentro, y se le entrega al final, cuando quedan pocas prendas y es fácil identificarla. Quién autoriza esa entrega lo define la organización.
 - **Prenda equivocada o faltante:** se anota número, descripción y contacto, y se pasa a coordinación.
 - **Lo que queda sin retirar:** se hace una lista con número y descripción, y se entrega a quien organiza al cerrar. Nadie del equipo se lleva nada.
 
 ## Errores comunes
 
-- **Dimensionar por la entrada.** El equipo que alcanza para colgar no alcanza para devolver.
-- **Ticket que no queda pegado a la prenda o percheros sin tramos numerados.** Cada entrega se vuelve una búsqueda.
-- **No avisar qué no se recibe.** La discusión en el mostrador cuesta más que el cartel.
+- **Calcular el equipo por la entrada**, cuando el que alcanza para colgar no alcanza para devolver.
+- **Ticket que no queda pegado a la prenda o percheros sin tramos numerados.** Así cada entrega lleva mucho más tiempo.
+- **No avisar qué no se recibe**, y tener que explicarlo en el mostrador con la fila esperando.
 - **Cerrar el guardarropa con el resto del staff.** Tiene que quedar abierto hasta que se va el último invitado.
 
 ## Si trabajás de guardarropa
@@ -87,7 +89,7 @@ Es un puesto de orden, memoria y trato. Lo que más se valora:
 - **Firmeza amable** para decir que un objeto no se recibe o que sin ticket hay que esperar al final.
 - **Llegar antes** para armar el mostrador y **quedarte hasta el final**: es de los últimos puestos en cerrar, y eso tiene que estar en el horario que te ofrecen.
 
-Si querés trabajar de esto, cargá tu perfil en [LABURO](/sumate) y elegí el rol.
+Si querés trabajar de esto, cargá tu perfil en [LABURO](/sumate), elegí el rol y postulate a las búsquedas de tu zona.
 
 ## Cómo se cubre en LABURO
 
@@ -99,6 +101,6 @@ En LABURO, Guardarropa es uno de los roles del catálogo, dentro de accesos y ac
 
 Si estás armando la puerta completa, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion). Si es parte de un equipo para una empresa, está [staff para eventos corporativos](/para/staff-para-eventos-corporativos), y si se trata de la fiesta de diciembre, en [fiesta de fin de año de empresa: cómo armar el staff](/blog/fiesta-de-fin-de-ano-de-empresa-como-armar-el-staff) está el equipo entero.
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si contratás staff para eventos, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento, publicás la búsqueda de lo que te falta y se postula la gente del pool.
