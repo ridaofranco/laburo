@@ -24,6 +24,8 @@ import { OfferStatusList, type OfferRow } from "./offer-status";
 import { FavoriteNote } from "./favorite-note";
 import { Rating, type RatingGig } from "./rating";
 import { sinOrgAlPanel } from "@/lib/portal-sin-org";
+import { eventosTrabajados } from "@/lib/historial-laburo";
+import { fmtFecha } from "@/lib/dates";
 
 const PROFILE_COLUMNS =
   "id,nombre,apellido,oficios,oficios_otro,provincia,ciudad,experiencia,anios_experiencia,eventos_trabajados,experiencia_detalle,disponibilidad_finde,disponibilidad_viajar,movilidad_propia,disponibilidad_aviso,estado,cv_url,portfolio_url,linkedin_url,telefono,email,documento,fecha_nacimiento,situacion_legal,donde_trabajar,pais_residencia,motivacion,cv_data";
@@ -169,6 +171,18 @@ export default async function ProfilePage({
     const f = o.gig_id ? fechasGig.get(o.gig_id) : undefined;
     return { ...o, gig_starts_at: f?.starts_at ?? null, gig_ends_at: f?.ends_at ?? null };
   });
+  // Lo que ya trabajó con esta productora por LABURO (11/12, lib/historial-laburo.ts):
+  // propuestas aceptadas de eventos terminados, con lo que fichó.
+  const trabajados = await eventosTrabajados(
+    supabase,
+    id,
+    offersSinFechas.map((o) => {
+      const f = o.gig_id ? fechasGig.get(o.gig_id) : undefined;
+      return { ...o, gig_starts_at: f?.starts_at ?? null, gig_ends_at: f?.ends_at ?? null };
+    }),
+    orgId,
+  );
+  const fichados = trabajados.filter((e) => e.fichoEntrada).length;
 
   let qNote = supabase
     .from("staff_app_candidate_notes")
@@ -322,8 +336,9 @@ export default async function ProfilePage({
           {!verContacto && (
             <Section title="Contacto">
               <p className="text-body text-fg-muted">
-                El contacto de esta persona se coordina por SOMOS DER. En la ficha se
-                muestran su experiencia y su formación; el teléfono y el mail no.
+                Con tu rol en el equipo no se ven el teléfono ni el mail de las personas,
+                que son datos suyos. En la ficha tenés su experiencia y su formación, y
+                para hablar con ella le podés mandar una propuesta desde el botón de arriba.
               </p>
             </Section>
           )}
@@ -342,6 +357,58 @@ export default async function ProfilePage({
               <InfoRow label="Detalle" value={p.experiencia_detalle} />
             </Section>
           )}
+
+          {/* Eventos por LABURO (11/12): lo que trabajó con esta productora con
+              propuestas aceptadas acá, separado de lo que cargó al anotarse. */}
+          <Section title="Eventos por LABURO">
+            {trabajados.length === 0 ? (
+              <p className="text-[16px] leading-[1.6] text-[#cfc4c5]">
+                Todavía no trabajó en eventos de ustedes con una propuesta de LABURO.
+                {hasExperiencia
+                  ? " La experiencia de arriba es la que cargó al anotarse."
+                  : ""}
+              </p>
+            ) : (
+              <>
+                <p className="text-[16px] leading-[1.6] text-[#e5e2e1]">
+                  {trabajados.length === 1
+                    ? "Trabajó en un evento de ustedes con una propuesta que aceptó por LABURO."
+                    : `Trabajó en ${trabajados.length} eventos de ustedes con propuestas que aceptó por LABURO.`}
+                  {fichados > 0
+                    ? fichados === trabajados.length
+                      ? trabajados.length === 1
+                        ? " Fichó la entrada desde el teléfono al llegar."
+                        : " En todos fichó la entrada desde el teléfono al llegar."
+                      : ` En ${fichados} fichó la entrada desde el teléfono al llegar.`
+                    : ""}
+                  {hasExperiencia
+                    ? " La experiencia de arriba es la que cargó al anotarse."
+                    : ""}
+                </p>
+                <ul className="flex flex-col">
+                  {trabajados.map((e) => (
+                    <li
+                      key={e.gigId}
+                      className="flex flex-col gap-1 py-4 border-b border-[#1A1A1A]"
+                    >
+                      <span className="label-tech text-[11px] text-[#cfc4c5]">
+                        {fmtFecha(e.fecha, { day: "numeric", month: "long", year: "numeric" }) ?? "Sin fecha"}
+                      </span>
+                      <span className="text-[16px] text-[#e5e2e1] [overflow-wrap:anywhere]">
+                        {e.rol ?? "Sin rol cargado"}
+                        {e.titulo ? ` en ${e.titulo}` : ""}
+                      </span>
+                      {e.fichoEntrada && (
+                        <span className="text-[14px] text-[#cfc4c5]">
+                          {e.fichoSalida ? "Fichó la entrada y la salida" : "Fichó la entrada"}
+                        </span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </Section>
 
           {hasDisponibilidad && (
             <Section title="Disponibilidad">
@@ -427,16 +494,24 @@ export default async function ProfilePage({
           {/* Métricas */}
           <section className="flex flex-col gap-4">
             <h2 className="label-tech text-[12px] text-[#cfc4c5]">Métricas</h2>
-            <div className="grid grid-cols-2 gap-2">
-              <div className="bg-[#0A0A0A] border border-[#1A1A1A] p-6 flex flex-col gap-1">
+            <div className="flex flex-wrap gap-2">
+              <div className="flex-1 min-w-[140px] bg-[#0A0A0A] border border-[#1A1A1A] p-6 flex flex-col gap-1">
                 <span className="t-stat-sm text-[#e5e2e1]">
                   {eventosCount}
                 </span>
                 <span className="label-tech text-[11px] text-[#cfc4c5]">
-                  {eventosCount === 1 ? "Evento" : "Eventos"}
+                  {eventosCount === 1 ? "Evento que cargó" : "Eventos que cargó"}
                 </span>
               </div>
-              <div className="bg-[#0A0A0A] border border-[#1A1A1A] p-6 flex flex-col gap-1">
+              <div className="flex-1 min-w-[140px] bg-[#0A0A0A] border border-[#1A1A1A] p-6 flex flex-col gap-1">
+                <span className="t-stat-sm text-[#e5e2e1]">
+                  {trabajados.length}
+                </span>
+                <span className="label-tech text-[11px] text-[#cfc4c5]">
+                  Con ustedes por LABURO
+                </span>
+              </div>
+              <div className="flex-1 min-w-[140px] bg-[#0A0A0A] border border-[#1A1A1A] p-6 flex flex-col gap-1">
                 {avgRating ? (
                   <span className="t-stat-sm text-[#e5e2e1]">{avgRating.toFixed(1)}</span>
                 ) : (
