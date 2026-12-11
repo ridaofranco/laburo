@@ -17,20 +17,24 @@ faqs:
   - q: "Do promo staff need training on the product?"
     a: "Yes. At a launch, promo staff are the first face of the product and they'll be asked how it works, how much it costs and where to get it. The brand has to give them material covering what they can and can't say, and some practice time with the product in hand before the doors open."
   - q: "What is the rehearsal before a launch for?"
-    a: "So each role knows where they stand, what they do at each moment of the schedule and who they report to. The rehearsal tests the technical changes, speakers' entrances and the product presentation. Whatever isn't rehearsed gets improvised with the press watching."
+    a: "So each role knows where they stand, what they do at each moment of the schedule and who they report to. The rehearsal tests the technical changes, speakers' entrances and the product presentation. Anything left unrehearsed ends up being improvised in front of the press."
   - q: "How do I hire launch staff through LABURO?"
     a: "LABURO operates in Argentina and the app is only in Spanish. If your launch is in Argentina, write to us on WhatsApp with the roles you need. The search is posted, people from the pool in your area apply and the company that posted it chooses who to hire. Each person chosen receives an offer with pay, hours and conditions, including the rehearsal time, accepts it with one click and is confirmed."
 ---
 
-A product launch is short and has a lot of people watching: press, the brand's guests, sometimes content creators streaming live. There's no second take. That's why launch staff are put together differently from a party's: fewer people serving and more people who need to know exactly what to say, where to stand and who to refer people to. This guide covers each role, the brief and the rehearsal.
+## What staff do you need for a product launch?
+
+A product launch usually needs registration staff for press and guests, reception hostesses, promo staff trained on the product, runners and a sound, lighting and video crew, with one coordinator holding the schedule. Compared with a party there are fewer people serving and more who need to know exactly what to say, where to stand and who to send journalists to, so a written brief and a full rehearsal matter as much as the headcount.
+
+A launch is short and has press, brand guests and sometimes creators streaming live, so mistakes are hard to fix. Below is each role, who talks to the press, the brief and the rehearsal.
 
 ## Press and guest registration
 
 Registration is the first contact and sets how the event begins.
 
-- **Two lists, two desks if possible.** Press on one side and guests on the other. Press tend to arrive with equipment, ask for materials and want to get set up quickly; guests, on the other hand, want to say hello and go in.
+- **Two lists, two desks if possible.** Press tend to arrive with equipment, ask for materials and want to get set up quickly, while guests want to say hello and go in.
 - **What each one receives.** Badge, press kit, product kit. Registration should have it all sorted by list before opening.
-- **Anyone not on the list.** Referred to a person from the brand; the desk doesn't decide.
+- **Anyone not on the list** is referred to a person from the brand, since the desk can't decide.
 
 [What conference registration staff do](/en/blog/conference-registration-staff-role) explains how to measure the desk's pace at the arrival peak, and the logic is the same.
 
@@ -42,25 +46,25 @@ Hostesses welcome, direct and escort: they take press to their spot, guide guest
 
 ## Promo staff trained on the product
 
-At a launch, promo staff don't hand out flyers: they show the product to people who don't know it yet, sometimes to journalists. They'll be asked how it works, how it's different, how much it costs and when it reaches the shops.
+At a launch, promo staff show the product to people who don't know it yet, sometimes to journalists. They'll be asked how it works, how it's different, how much it costs and when it reaches the shops.
 
 For that they need:
 
 1. **Material from the brand** with what they can say, what they can't (unconfirmed prices, dates, comparisons with competitors) and answers to the most likely questions.
-2. **Time with the product in hand** before the doors open. Reading a fact sheet isn't enough.
+2. **Time with the product in hand** before the doors open, because a fact sheet alone doesn't prepare anyone.
 3. **A rule for what they don't know:** "the brand team can answer that for you", and refer.
 
 How to write all that is in [how to write a brand activation brief for promo staff](/en/blog/brand-activation-brief-for-promo-staff).
 
 ## Runners
 
-Runners move whatever needs moving: restocking kits at registration, taking the product to the stage, finding a speaker, walking a lost guest. At a launch with a tight schedule, they're what stops someone from coordination having to leave their post. Everything about the role is in [what does an event runner do](/en/blog/what-does-an-event-runner-do).
+Runners move whatever needs moving: restocking kits at registration, taking the product to the stage, finding a speaker, walking a lost guest. At a launch with a tight schedule, they mean the coordinator never has to leave their post. Everything about the role is in [what does an event runner do](/en/blog/what-does-an-event-runner-do).
 
 ## Technical crew
 
-Sound, lighting and video (screens or LED). At a launch, tech isn't decoration: the product presentation usually depends on a video, a lighting change or a microphone that has to work first time.
+Sound, lighting and video (screens or LED). At a launch, the product presentation usually depends on a video, a lighting change or a microphone that has to work first time.
 
-Ask for the technical team to be at the full rehearsal, not just the setup, and for one person to call the changes during the presentation.
+Ask for the technical team to be at the full rehearsal as well as the setup, and for one person to call the changes during the presentation.
 
 ## Who talks to the press
 
@@ -70,7 +74,7 @@ This rule is decided beforehand and written down:
 - **Hired staff don't give statements** or share opinions about the product with a journalist, even if they know it well. If asked, they refer.
 - **All staff know who that person is** and how to find them during the event. A runner can be the one who goes to get them.
 
-It seems obvious, but an enthusiastic promo staff member who answers a question about the price can end up in a news story with a figure the brand hadn't confirmed.
+It sounds obvious, but a keen promo staff member who answers a question about the price can end up quoted in a news story with a figure the brand hadn't confirmed.
 
 ## The brief
 
@@ -85,7 +89,7 @@ A single document for all staff, with a common section and a section per role:
 
 ## The rehearsal
 
-The rehearsal is when the brief becomes real. It should be at the venue, with the tech working and the whole staff present:
+The rehearsal should be at the venue, with the tech working and the whole staff present:
 
 1. Walk the venue, everyone at their position.
 2. Run through the full schedule, with the lighting and video changes.
@@ -99,7 +103,7 @@ The rehearsal is work and has to be included in the hours and pay in the offer. 
 - **Hiring promo staff the day before** and expecting them to know the product.
 - **Not deciding who talks to the press.**
 - **Rehearsing without the tech** or without the full staff.
-- **A different brief for each role** with no common section: everyone knows their part and nobody knows the schedule.
+- **A different brief for each role** with no common section, so everyone knows their part and nobody knows the schedule.
 
 If the launch is inside a trade fair, add what's in [trade show booth staff](/en/blog/trade-show-booth-staff).
 
