@@ -49,7 +49,7 @@ Il n'y a pas de nombre de personnes à partir duquel il devient obligatoire. Mai
 5. **L'événement est long.** Plus d'heures, c'est plus de pauses, de repas et de fatigue à gérer. La logique est dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
 6. **Votre dernier événement a connu ceci :** des postes vides sans que personne ne s'en rende compte, toute l'équipe partie manger en même temps, des questions qui vous arrivaient par dizaines.
 
-Si vous vous reconnaissez dans deux ou trois de ces points, le coordinateur n'est pas un coût en plus : c'est ce qui vous évite de payer une équipe qui travaille à moitié.
+Si vous vous reconnaissez dans deux ou trois de ces points, le coordinateur vous évite de payer une équipe qui travaille à moitié.
 
 ## Comment organiser la chaîne de commandement
 

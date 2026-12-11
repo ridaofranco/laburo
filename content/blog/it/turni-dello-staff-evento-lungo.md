@@ -71,7 +71,7 @@ Per questo il sistema manda un promemoria automatico alla squadra confermata pri
 
 ## Settimo: che nessuno sia impegnato due volte
 
-In alta stagione l'errore più caro non è che manchi gente: è confermare la stessa persona in due eventi che si sovrappongono e scoprirlo il giorno dell'evento.
+In alta stagione uno degli errori più cari è confermare la stessa persona in due eventi che si sovrappongono e scoprirlo il giorno dell'evento.
 
 Questo non si risolve con la memoria. Si risolve tenendo tutto in un solo posto:
 
@@ -83,7 +83,7 @@ Questo non si risolve con la memoria. Si risolve tenendo tutto in un solo posto:
 
 Alla fine dell'evento devi poter dire, senza discussioni, chi c'era e in quale orario. Su LABURO lo staff timbra entrata e uscita dal cellulare il giorno dell'evento, e le ore restano registrate. Se hai caricato l'indirizzo della struttura, il sistema salva anche a che distanza dal luogo è stata fatta la timbratura: non blocca niente, te lo segnala perché decida tu.
 
-È la differenza tra pagare con i dati e pagare a memoria.
+Così si paga con i dati e non a memoria.
 
 ## La checklist della griglia
 

@@ -67,7 +67,7 @@ Per capire meglio come funzionano di solito paga e orari, leggi [lavorare negli 
 
 ## Come tutelarti
 
-La cassa è l'unico ruolo dell'evento in cui un errore si vede in un numero. Per questo conviene che resti tutto registrato: il fondo contato all'apertura, gli storni annotati sul momento, il conteggio finale fatto con qualcuno accanto. Non è sfiducia: è quello che permette di sapere perché, se manca o avanza qualcosa.
+La cassa è l'unico ruolo dell'evento in cui un errore si vede in un numero. Per questo conviene che resti tutto registrato: il fondo contato all'apertura, gli storni annotati sul momento, il conteggio finale fatto con qualcuno accanto. È quello che permette di capire perché, se manca o avanza qualcosa.
 
 E pensa al ritorno. Molte casse chiudono tardi, a evento finito. Se è notte fonda, organizza prima come torni: in [tornare a casa dopo un evento notturno](/it/blog/tornare-a-casa-dopo-evento-notturno) trovi idee concrete.
 

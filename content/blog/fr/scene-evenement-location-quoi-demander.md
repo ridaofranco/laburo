@@ -61,7 +61,7 @@ Avec deux ou trois devis en main, posez les questions qui ne sont souvent pas é
 
 ## Monter et descendre de scène en sécurité
 
-Ce qu'on oublie le plus, ce n'est pas la scène : c'est la façon d'y monter et d'en descendre.
+Ce qu'on oublie le plus souvent, c'est la façon de monter sur la scène et d'en descendre.
 
 - **Un escalier stable avec main courante**, placé là où il ne gêne ni le public ni les câbles.
 - **Une rampe** si une personne en fauteuil roulant doit monter ou si du matériel lourd monte sur un chariot.

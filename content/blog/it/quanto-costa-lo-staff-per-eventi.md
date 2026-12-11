@@ -77,7 +77,7 @@ Quando confronti due preventivi per lo staff, non stai confrontando persone. Sta
 - Che tu possa vedere, prima del giorno dell'evento, quante postazioni sono coperte davvero e quante sono aperte.
 - Che resti traccia di chi c'era e in che orario, così la liquidazione non si fa a memoria.
 
-Un preventivo più economico che non ti dà nessuna di queste quattro cose non è più economico: è lo stesso prezzo, con il rischio dalla tua parte.
+Un preventivo più economico che non include nessuna di queste quattro cose ti lascia quel rischio, e spesso finisce per costare uguale.
 
 ## Il margine: il conto che quasi nessuno fa bene
 

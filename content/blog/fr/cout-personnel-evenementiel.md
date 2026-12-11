@@ -77,7 +77,7 @@ Quand vous comparez deux devis de personnel, vous ne comparez pas des personnes.
 - La possibilité de voir, avant le jour de l'événement, combien de postes sont vraiment couverts et combien restent ouverts.
 - Une trace de qui était présent et à quel horaire, pour que la paie ne se fasse pas de mémoire.
 
-Un devis moins cher qui ne vous apporte aucun de ces quatre points n'est pas moins cher : c'est le même prix, avec le risque de votre côté.
+Un devis moins cher qui n'inclut aucun de ces quatre points vous laisse ce risque, et finit souvent par coûter autant.
 
 ## La marge : le calcul que presque personne ne fait bien
 

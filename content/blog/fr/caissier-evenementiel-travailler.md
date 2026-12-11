@@ -67,7 +67,7 @@ Pour en savoir plus sur la rémunération et les horaires en général, voyez [t
 
 ## Comment vous protéger
 
-La caisse est le seul poste d'un événement où une erreur se traduit en chiffre. D'où l'intérêt de tout garder par écrit : le fond compté à l'ouverture, les annulations notées sur le moment, le comptage final fait avec quelqu'un à côté. Ce n'est pas de la méfiance : c'est ce qui permet de savoir pourquoi, s'il manque ou s'il y a trop.
+La caisse est le seul poste d'un événement où une erreur se traduit en chiffre. D'où l'intérêt de tout garder par écrit : le fond compté à l'ouverture, les annulations notées sur le moment, le comptage final fait avec quelqu'un à côté. C'est ce qui permet de comprendre pourquoi, s'il manque de l'argent ou s'il y en a trop.
 
 Et pensez au retour. Beaucoup de caisses ferment tard, une fois l'événement terminé. Si c'est en pleine nuit, prévoyez votre trajet à l'avance : [rentrer chez soi après un événement de nuit](/fr/blog/rentrer-chez-soi-apres-evenement-nuit) donne des idées concrètes.
 

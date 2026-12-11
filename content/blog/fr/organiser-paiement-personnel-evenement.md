@@ -22,7 +22,7 @@ faqs:
     a: "Non. Sur LABURO, vous envoyez des offres avec le montant et les conditions, et la personne les accepte depuis son téléphone. C'est vous qui payez, par le moyen convenu. LABURO vous aide à tout mettre par écrit, à mesurer les heures avec le pointage et à voir dans l'écran Paiements ce qui est engagé envers chaque personne confirmée."
 ---
 
-Presque toutes les discussions avec le personnel après un événement portent sur l'argent, et presque aucune ne vient de la mauvaise foi. Elles viennent de choses qui n'ont pas été dites : si le repas était compris, si le démontage se payait à part, à partir de quelle heure commençaient les heures supplémentaires. Ce guide s'adresse à ceux qui recrutent et veulent clore l'événement avec un calcul clair, pas avec un groupe WhatsApp en colère.
+Presque toutes les discussions avec le personnel après un événement portent sur l'argent, et presque aucune ne vient de la mauvaise foi. Elles viennent de choses qui n'ont pas été dites : si le repas était compris, si le démontage se payait à part, à partir de quelle heure commençaient les heures supplémentaires. Ce guide s'adresse à ceux qui recrutent et veulent clore l'événement avec un calcul clair que tout le monde peut vérifier.
 
 Nous ne vous donnerons pas de montants : ils dépendent du poste, de la zone et de l'événement. Pour une référence, lisez [combien coûte le personnel événementiel](/fr/blog/cout-personnel-evenementiel). Ici, c'est la méthode.
 

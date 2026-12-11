@@ -24,7 +24,7 @@ faqs:
 
 La moitié des problèmes d'une vacation n'ont rien à voir avec le travail : le téléphone qui s'éteint en pleine soirée, les chaussures qui blessent à la troisième heure, le froid du petit matin quand vous avez enlevé la veste pour la photo. Ce guide est la liste de ce qu'il vaut mieux avoir prêt avant de partir, l'essentiel pour tous les postes et ce qui s'ajoute selon le poste.
 
-Ce n'est pas une liste pour tout emporter : c'est pour choisir quoi mettre dans le sac selon l'événement.
+Cette liste sert à choisir quoi mettre dans le sac selon l'événement, sans tout emporter.
 
 ## D'abord : relisez l'offre
 

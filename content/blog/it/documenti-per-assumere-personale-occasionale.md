@@ -32,7 +32,7 @@ Sembra ovvio e salta di continuo: devi sapere **chi è ogni persona**, con un do
 - Data di nascita, che è quella che ti permette di verificare la maggiore età prima di assegnare qualcuno a una postazione.
 - Paese e città di residenza.
 
-Su LABURO questi campi si compilano al momento della registrazione e il produttore li vede nel profilo del candidato prima di inviargli qualsiasi cosa. Non è burocrazia: è la differenza tra sapere chi stai mettendo all'ingresso e supporlo.
+Su LABURO questi campi si compilano al momento della registrazione e il produttore li vede nel profilo del candidato prima di inviargli qualsiasi cosa. È quello che ti permette di sapere chi stai mettendo all'ingresso invece di supporlo.
 
 ## 2. La situazione della persona per lavorare
 
@@ -90,7 +90,7 @@ Queste tre risposte non te le dà nessun software, e conviene averle chiare prim
 
 Se di qualcuno non puoi aprire quella cartella, quella persona non dovrebbe essere nella tua griglia.
 
-Questa è la cartella che prepara [SOMOS DER](https://somosder.com/it/) prima di ogni evento. Non è un consiglio teorico: è quello che bisogna poter mostrare se arriva un'ispezione o se qualcuno si fa male lavorando.
+Questa è la cartella che prepara [SOMOS DER](https://somosder.com/it/) prima di ogni evento. È quello che bisogna poter mostrare se arriva un'ispezione o se qualcuno si fa male lavorando.
 
 Per capire come si dimensiona la squadra prima di convocare, leggi [quanto staff serve per un evento](/it/blog/quanto-staff-serve-per-un-evento).
 

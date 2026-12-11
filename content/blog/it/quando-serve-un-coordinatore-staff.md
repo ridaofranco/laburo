@@ -49,7 +49,7 @@ Non c'è un numero di persone oltre il quale sia obbligatorio. Ci sono però seg
 5. **L'evento è lungo.** Più ore significano pause, pasti e stanchezza che qualcuno deve gestire. La logica è in [turni e orari dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 6. **All'ultimo evento ti è successo questo:** postazioni vuote senza che nessuno se ne accorgesse, gente uscita a mangiare tutta insieme, domande che ti arrivavano dieci alla volta.
 
-Se ti riconosci in due o tre, il coordinatore non è un costo in più: è ciò che evita di pagare una squadra che lavora a metà.
+Se ti riconosci in due o tre, il coordinatore ti evita di pagare una squadra che lavora a metà.
 
 ## Come si costruisce la catena di comando
 

@@ -22,7 +22,7 @@ faqs:
     a: "No. Su LABURO mandi offerte con importo e condizioni, e la persona le accetta dal telefono. Il pagamento lo fai tu, con il mezzo concordato. LABURO ti aiuta a lasciare tutto per iscritto, a misurare la giornata con la timbratura e a vedere nella schermata Pagos quanto hai impegnato con ogni persona confermata."
 ---
 
-Quasi tutte le discussioni con lo staff dopo un evento sono per soldi, e quasi nessuna è in malafede. Nascono da cose non dette: se il pasto era incluso, se lo smontaggio si pagava a parte, da che ora partiva lo straordinario. Questa guida è per chi ingaggia e vuole chiudere l'evento con un conto chiaro, non con un gruppo WhatsApp arrabbiato.
+Quasi tutte le discussioni con lo staff dopo un evento sono per soldi, e quasi nessuna è in malafede. Nascono da cose non dette: se il pasto era incluso, se lo smontaggio si pagava a parte, da che ora partiva lo straordinario. Questa guida è per chi ingaggia e vuole chiudere l'evento con un conto chiaro che tutti possono verificare.
 
 Non ti daremo importi: dipendono dal ruolo, dalla zona e dall'evento. Qui c'è il metodo.
 

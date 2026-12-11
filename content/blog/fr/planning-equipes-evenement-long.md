@@ -71,7 +71,7 @@ C'est pourquoi le système envoie un rappel automatique à l'équipe confirmée 
 
 ## Septièmement : que personne ne soit en double emploi
 
-En haute saison, l'erreur la plus coûteuse n'est pas le manque de personnel : c'est de confirmer la même personne sur deux événements qui se chevauchent et de l'apprendre le jour J.
+En haute saison, l'une des erreurs les plus coûteuses est de confirmer la même personne sur deux événements qui se chevauchent et de l'apprendre le jour J.
 
 Cela ne se règle pas de mémoire. Cela se règle en ayant tout au même endroit :
 

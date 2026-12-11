@@ -61,7 +61,7 @@ Con due o tre preventivi in mano, chiedi quello che di solito non è scritto:
 
 ## Salire e scendere dal palco in sicurezza
 
-La cosa che si dimentica di più non è il palco: è come si sale e si scende.
+La cosa che si dimentica più spesso è come si sale sul palco e come si scende.
 
 - **Scala stabile con corrimano**, in un punto dove non intralcia il pubblico né i cavi.
 - **Rampa** se deve salire una persona in sedia a rotelle o se l'attrezzatura pesante sale su un carrello.

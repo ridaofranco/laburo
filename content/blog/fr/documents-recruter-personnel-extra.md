@@ -26,13 +26,13 @@ Ce qui suit est autre chose : le **dossier opérationnel minimum** que vous deve
 
 ## 1. Identité et âge
 
-Cela paraît évident et ça échoue tout le temps : vous devez savoir **qui est chaque personne**, avec un document, pas avec un prénom et un téléphone.
+Ça paraît évident, mais c'est souvent ce qui manque : vous devez savoir **qui est chaque personne**, avec un document, pas avec un prénom et un téléphone.
 
 - Document : pièce d'identité, numéro fiscal ou passeport (en Argentine, DNI ou CUIT).
 - Date de naissance, qui permet de vérifier la majorité avant d'affecter quelqu'un à un poste.
 - Pays et ville de résidence.
 
-Sur LABURO, ces champs sont renseignés à l'inscription et le producteur les voit sur le profil du candidat avant de lui envoyer quoi que ce soit. Ce n'est pas de la bureaucratie : c'est la différence entre savoir qui vous mettez à la porte et le supposer.
+Sur LABURO, ces champs sont renseignés à l'inscription et le producteur les voit sur le profil du candidat avant de lui envoyer quoi que ce soit. C'est ce qui vous permet de savoir qui vous mettez à la porte au lieu de le supposer.
 
 ## 2. La situation de la personne pour travailler
 
@@ -88,7 +88,7 @@ Aucun logiciel ne répond à ces trois questions, et mieux vaut les avoir régl�
 
 Si vous ne pouvez pas ouvrir ce dossier pour quelqu'un, cette personne ne devrait pas figurer dans votre planning.
 
-C'est le dossier que monte [SOMOS DER](https://somosder.com/fr/) avant chaque événement. Ce n'est pas un conseil théorique : c'est ce qu'il faut pouvoir montrer en cas d'inspection ou si quelqu'un se blesse en travaillant.
+C'est le dossier que monte [SOMOS DER](https://somosder.com/fr/) avant chaque événement. C'est ce qu'il faut pouvoir montrer en cas d'inspection ou si quelqu'un se blesse en travaillant.
 
 ## Vous organisez un événement en Argentine ?
 
