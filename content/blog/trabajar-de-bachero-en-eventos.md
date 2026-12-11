@@ -83,4 +83,4 @@ Mucha gente arranca en la bacha y después pasa a ayudante de cocina, porque ya 
 
 Más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 
-Cuando hay un evento que pide bachero o bachera en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Además, en [/empleos](/empleos) están las búsquedas abiertas que publican productoras y empresas, y si ya tenés perfil te postulás desde ahí. Estás en un pool de más de 1.100 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando hay un evento que pide bachero o bachera en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Además, en [/empleos](/empleos) están las búsquedas abiertas que publican productoras y empresas, y si ya tenés perfil te postulás desde ahí. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).

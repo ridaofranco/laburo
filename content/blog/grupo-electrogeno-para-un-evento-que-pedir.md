@@ -19,7 +19,7 @@ faqs:
   - q: "¿Quién opera el generador durante el evento?"
     a: "Una persona capacitada que se quede todo el evento: controla el combustible, mira la carga, resuelve un disparo de protección y coordina con los técnicos de sonido y luces. El Decreto 351/79 de higiene y seguridad pide que los trabajos de mantenimiento eléctrico los haga exclusivamente personal capacitado. Preguntá si el proveedor deja un operador o si lo ponés vos con un electricista."
   - q: "¿Cómo consigo un electricista para el evento en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con los roles que necesitás (por ejemplo, limpieza o electricista); publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores (baños químicos, generadores) los encontrás en el directorio /servicios y les pedís precio por formulario."
+    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con los roles que necesitás (por ejemplo, limpieza o electricista); publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores (baños químicos, generadores) los encontrás en el directorio /servicios y les pedís precio por formulario."
 ---
 
 Un generador que se apaga en medio del show deja a oscuras el escenario, corta el sonido y frena las barras al mismo tiempo. Casi nunca es culpa del equipo: es un cálculo de potencia hecho a ojo, un tanque que no alcanzaba o una zapatilla de más en el tablero. Esta nota es para productoras, empresas y organizadores que van a alquilar un grupo electrógeno: cuándo hace falta, cómo pasarle al proveedor lo que necesitás, dónde ponerlo y quién lo cuida durante el evento.
@@ -103,7 +103,7 @@ Pedí todo por escrito y compará sobre la misma lista de consumos. Cómo armar 
 
 ## Armá el equipo
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con los roles que necesitás (por ejemplo, limpieza o electricista) y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores de generadores los encontrás en el directorio [/servicios](/servicios) y les pedís precio por formulario. Para el resto de la operación, mirá la página de [seguridad, limpieza y servicios de operación para eventos](/para/seguridad-limpieza-y-servicios-de-operacion-para-eventos-publicar).
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con los roles que necesitás (por ejemplo, limpieza o electricista) y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Los proveedores de generadores los encontrás en el directorio [/servicios](/servicios) y les pedís precio por formulario. Para el resto de la operación, mirá la página de [seguridad, limpieza y servicios de operación para eventos](/para/seguridad-limpieza-y-servicios-de-operacion-para-eventos-publicar).
 
 ## Fuentes
 

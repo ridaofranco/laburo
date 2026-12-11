@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo se registran las llaves en un valet parking?"
     a: "Cada auto recibe un número: una mitad del ticket va al invitado y la otra a la llave. En una planilla se anota número, patente, hora de entrada, lugar donde quedó estacionado y observaciones del estado del auto. Las llaves quedan en un tablero o caja a cargo de una sola persona, que es la única que las entrega."
   - q: "¿Cómo armo el equipo de valet parking en LABURO?"
-    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con el rol Valet parking, la zona y los horarios de llegada y salida. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
+    a: "Creás la cuenta gratis como productora o empresa y cargás el evento con el rol Valet parking, la zona y los horarios de llegada y salida. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
 El valet parking es lo primero que ve un invitado al llegar y lo último cuando se va. Si funciona, nadie lo nota. Si falla, la fila de autos en la calle, la llave que no aparece o el auto con un raspón son lo que el invitado se lleva del evento. Esta nota es para productoras, empresas y organizadores que van a sumar valet a un casamiento, una gala, un lanzamiento o un evento corporativo: qué hace, cuántas personas poner, cómo cuidar las llaves y qué papeles pedir.
@@ -96,7 +96,7 @@ Si el evento es en un hotel, el hotel puede tener su propio servicio: aclaralo a
 
 ## Armá el equipo
 
-Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Valet parking, la zona y los horarios de llegada y salida y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
+Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Valet parking, la zona y los horarios de llegada y salida y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
 
 ## Fuentes
 

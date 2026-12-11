@@ -84,4 +84,4 @@ Muchos que trabajan en caja también hacen barra, venta de merchandising o atenc
 
 Más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y una mirada general en [trabajo en eventos](/para/trabajo-en-eventos).
 
-Cuando una productora publica una búsqueda de cajero o cajera en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.100 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de cajero o cajera en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
