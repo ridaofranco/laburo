@@ -22,7 +22,9 @@ faqs:
     a: "Cuánto es la seña, cuándo se paga, desde cuándo la fecha queda confirmada, qué pasa si el cliente cancela según la anticipación, cuándo se paga el resto y qué se cobra aparte. Si alquilás a particulares, la Ley 24.240 de Defensa del Consumidor te obliga a informar las condiciones de comercialización en forma cierta, clara y detallada."
 ---
 
-Cuando alguien te pregunta cuánto sale el salón, la respuesta no puede ser un número que inventás en el momento. Si cobrás de menos, el evento te cuesta plata; si cobrás de más sin explicar qué incluye, la consulta se va al salón siguiente. Esta nota es para dueños de salones, quintas y espacios para eventos: un método para armar la tarifa, qué incluir, cómo variarla por fecha, qué dejar por escrito y cómo contestar cuando te piden precio. No hay precios de mercado acá: los números los ponés vos con tus costos.
+## ¿Cómo se calcula cuánto cobrar por el alquiler de un salón?
+
+Se parte de lo que cuesta abrir el salón para un evento (limpieza, personal, servicios, insumos) más la parte de los gastos fijos del mes que le toca a cada fecha, y arriba de ese piso va la ganancia. Después se elige si se cobra por evento, por hora o por persona y se ajusta por temporada, día de la semana y lo que incluye cada propuesta. Esta nota es para dueños de salones, quintas y espacios para eventos, y no tiene precios de mercado: los números los ponés vos con tus costos.
 
 ## Empezá por tus costos
 
@@ -41,17 +43,17 @@ El piso de tu tarifa es lo que te cuesta abrir el salón para un evento. Separal
 - **Seguro** del lugar.
 - Mantenimiento, sueldos fijos, contador.
 
-Para saber cuánto le toca a cada fecha, dividí los costos fijos del mes por la cantidad de eventos que hacés de verdad en un mes normal, no en el mejor. Sumá eso al costo de cada evento y tenés lo mínimo que tenés que cobrar para no perder. Arriba va tu ganancia.
+Para saber cuánto le toca a cada fecha, dividí los costos fijos del mes por la cantidad de eventos que hacés en un mes normal, sin tomar el mejor. Sumá eso al costo de cada evento y tenés lo mínimo que tenés que cobrar para no perder. Arriba va tu ganancia.
 
 ## Elegí cómo cobrar
 
 Hay tres formas, y podés combinarlas:
 
 - **Por evento.** Un precio por la fecha y una franja horaria fija. Es lo más simple de entender para casamientos, cumpleaños de 15 o fiestas.
-- **Por hora.** Sirve para usos cortos: reuniones de empresa, capacitaciones, producciones audiovisuales. Fijá un mínimo de horas, porque armar y limpiar lleva lo mismo para dos horas que para seis.
-- **Por persona.** Funciona si incluís servicios que crecen con los invitados (vajilla, mobiliario, personal de salón). Combinalo con un **mínimo de personas**: si no, un evento chico te cuesta casi lo mismo que uno grande y cobrás mucho menos.
+- **Por hora.** Sirve para usos cortos: reuniones de empresa, capacitaciones, producciones audiovisuales. Fijá un mínimo de horas, porque armar y limpiar lleva el mismo tiempo para dos horas que para seis.
+- **Por persona.** Funciona si incluís servicios que crecen con los invitados (vajilla, mobiliario, personal de salón). Combinalo con un **mínimo de personas**, porque un evento chico te cuesta casi lo mismo que uno grande.
 
-Elegí una forma principal y usala siempre igual. Dos clientes que comparan tus presupuestos tienen que poder entenderlos.
+Elegí una forma principal y usala siempre igual, así tus presupuestos se entienden.
 
 ## Qué incluye y qué no
 
@@ -67,14 +69,14 @@ Antes de poner un número, escribí la lista de lo que entra en ese precio:
 | Limpieza | Si la final está incluida |
 | Personal | Encargado, seguridad, baños |
 
-Lo que no está en la lista se cobra aparte o lo pone el cliente. Si alguien pregunta "¿y esto está incluido?" y la respuesta es "depende", te falta escribirlo. Cómo contarlo en la ficha está en [cómo describir tu salón para que te encuentren](/blog/como-describir-tu-salon-para-que-te-encuentren).
+Lo que no está en la lista se cobra aparte o lo pone el cliente. Si alguien pregunta «¿y esto está incluido?» y tenés que contestar «depende», conviene escribirlo. Cómo contarlo en la ficha está en [cómo describir tu salón para que te encuentren](/blog/como-describir-tu-salon-para-que-te-encuentren).
 
 ## Hacé variar el precio por fecha
 
 Con el precio base armado, definí de antemano cómo cambia:
 
 - **Temporada alta y baja.** Marcá en el calendario qué meses son de mayor demanda en tu zona. Si tenés quinta con pileta, el verano manda; si trabajás con empresas, fin de año. Lo que conviene preparar para esa temporada está en [salón de eventos en temporada de fin de año](/blog/salon-de-eventos-temporada-de-fin-de-ano).
-- **Día de la semana.** El sábado a la noche no vale lo mismo que un martes al mediodía. Una tarifa distinta para los días de menos demanda te ayuda a llenarlos.
+- **Día de la semana.** El sábado a la noche se pide mucho más que un martes al mediodía, y una tarifa distinta para los días de menos demanda te ayuda a llenarlos.
 - **Turno.** Si alquilás mediodía y noche, cada turno tiene su precio y su horario de salida.
 - **Horas extra.** Precio por hora o fracción, avisado antes, con una hora tope que no se pasa por el vecindario o la habilitación. Si tu salón está en CABA, lo que dice la habilitación está en [habilitación de un salón de eventos en CABA](/blog/habilitacion-de-salon-de-eventos-en-caba).
 
@@ -82,7 +84,7 @@ Con todo esto en una grilla a mano, cada cotización te lleva pocos minutos y le
 
 ## Seña y cancelación, por escrito
 
-La forma de reservar es parte del precio. Dejá por escrito, en el mismo mail donde cotizás:
+Dejá por escrito, en el mismo mail donde cotizás:
 
 - **Cuánto es la seña**, cuándo se paga y desde cuándo la fecha queda confirmada.
 - **Qué pasa si el cliente cancela**, y si cambia según la anticipación.
@@ -117,7 +119,7 @@ Si te falta un dato para cotizar (horario, cantidad, si traen catering), pregunt
 
 ## Errores comunes
 
-- **Cotizar sin saber tus costos** y descubrir en el evento que perdiste plata.
+- **Cotizar sin saber tus costos**, y enterarte después de que el evento te dejó en pérdida.
 - **Un precio distinto cada vez** para la misma fecha y el mismo servicio.
 - **No decir qué incluye** y discutirlo después.
 - **Cobrar por persona sin mínimo.**
@@ -125,7 +127,7 @@ Si te falta un dato para cotizar (horario, cantidad, si traen catering), pregunt
 
 Para saber cuántos eventos por mes necesita tu salón para cubrir los costos fijos, con un ejemplo, está [el punto de equilibrio de un salón de eventos](https://hito.agency/blog/punto-de-equilibrio-de-un-salon-de-eventos/), una nota de hito.agency. Y si querés probar números de un evento, su [calculadora de margen](https://hito.agency/acompanamiento/calculadora-de-margen/) te muestra cuánto te queda; es gratis y no guarda nada.
 
-## Publicá tu salón
+## Para empezar
 
 Publicar tu salón en LABURO es gratis, cargás el máximo de personas, la zona, para qué se alquila y qué tiene, y las consultas te llegan a tu mail. Empezá desde [/registrar-salon](/registrar-salon) y mirá qué conviene cargar en [publicar tu salón para eventos](/para/publicar-salon-para-eventos).
 
