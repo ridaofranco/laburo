@@ -42,23 +42,23 @@ Los oficios que más se repiten en Misiones, según lo que marcó cada persona:
 
 Una misma persona puede marcar más de un oficio, por eso los números no suman el total. Los números son de octubre de 2026 y cambian a medida que se suma gente.
 
-Lo que dice esta tabla es útil para planificar: en Posadas hay base para cubrir puerta, acreditación, atención y barra de un evento mediano. Los roles técnicos (sonido, luces, video) y la producción tienen menos gente, así que si tu evento depende de ellos, buscalos primero y con más anticipación.
+Con estos números, en Posadas hay base para cubrir puerta, acreditación, atención y barra de un evento mediano. Los roles técnicos (sonido, luces, video) y la producción tienen menos gente, así que si tu evento depende de ellos, buscalos primero y con más anticipación.
 
 ## Cuánta gente pedir
 
-La cantidad de asistentes es el dato menos útil para dimensionar. Lo que importa es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
+Para dimensionar el equipo, la cantidad de asistentes ayuda poco. Lo que conviene contar es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 Cuando el pool de una ciudad es más chico que el de Buenos Aires, el margen importa más. En puerta, caja y barra no vayas con la dotación justa: si alguien falta, no hay un banco de reemplazos a diez cuadras. El plan para ese caso está en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 
 ## Si producís desde otra provincia
 
-Producir a distancia tiene dos riesgos concretos. El primero es confirmar de palabra: un "dale" por WhatsApp de alguien que no conocés no es una confirmación. El segundo es no saber quién llegó hasta que alguien te manda una foto.
+Producir a distancia tiene dos riesgos concretos. El primero es dar por confirmada a una persona que no conocés porque contestó «dale» por WhatsApp. El segundo es no saber quién llegó hasta que alguien te manda una foto.
 
-Lo que funciona:
+Lo que más ayuda es esto:
 
 - **Una oferta escrita con todo adentro.** Rol, fecha, lugar, horario de convocatoria y pago. Y una aceptación explícita de la persona.
 - **Un responsable en el lugar.** Aunque el equipo sea chico, alguien del staff tiene que ser el punto de contacto para los demás el día del evento. Si en el pool hay alguien con experiencia de coordinación, ofrecele ese rol.
-- **El briefing antes, no en la puerta.** Mandá el horario, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación.
+- **El briefing con días de anticipación.** Mandá el horario, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación.
 
 Si estás armando la carpeta para contratar personal eventual, está explicada en [qué documentación mirar al contratar personal eventual](/blog/documentacion-para-contratar-personal-eventual). Con qué figura contratás a cada persona lo define tu asesor según tu caso.
 
@@ -81,7 +81,7 @@ Si querés ver punto por punto qué cambia frente a la planilla y el grupo de Wh
 
 ## Si vivís en Misiones y trabajás en eventos
 
-Del otro lado de esta página estás vos. Cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
+Si lo que buscás es trabajar en eventos, cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 
 ¿Vivís en la zona y querés trabajar en eventos? Tu página es [trabajo en eventos en Posadas y Misiones](/para/trabajo-en-eventos-en-posadas-y-misiones).
 

@@ -42,17 +42,17 @@ Los oficios que más se repiten en Bariloche, según lo que marcó cada persona:
 
 Una misma persona puede marcar más de un oficio, por eso los números no suman el total. Los números son de octubre de 2026 y cambian a medida que se suma gente.
 
-Lo que dice la tabla: en Bariloche hay base para cubrir la gastronomía, la puerta y buena parte de la producción de un evento con gente de la ciudad. Hay menos perfiles de técnica (sonido, luces) y de coordinación, así que si tu evento depende de ellos, buscalos primero o definí cuáles viajan con vos.
+Con estos números, en Bariloche hay base para cubrir la gastronomía, la puerta y buena parte de la producción de un evento con gente de la ciudad. Hay menos perfiles de técnica (sonido, luces) y de coordinación, así que si tu evento depende de ellos, buscalos primero o definí cuáles viajan con vos.
 
 ## Qué traer y qué contratar en la ciudad
 
 Una forma práctica de pensarlo: viaja quien tiene que tomar decisiones y conoce a tu cliente (producción general, coordinación, a veces la técnica), y se contrata en Bariloche todo lo que se puede brifear con anticipación: puerta, acreditación, barra, mozos, runners, atención y montaje. Cada persona que contratás en la ciudad es un pasaje y una noche de hotel menos.
 
-Para que funcione, el equipo local tiene que llegar sabiendo lo mismo que el que viaja. Mandá el horario de convocatoria, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación, no en la puerta.
+Para que funcione, el equipo local tiene que llegar sabiendo lo mismo que el que viaja. Mandá el horario de convocatoria, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación, para que nadie se entere de lo importante recién al llegar.
 
 ## Cuánta gente pedir
 
-La cantidad de asistentes es el dato menos útil para dimensionar. Lo que importa es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
+Para dimensionar el equipo, la cantidad de asistentes ayuda poco. Lo que conviene contar es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 En una ciudad con un pool más chico que el de Buenos Aires, dejá margen en puerta, caja y barra. Si alguien falta, el reemplazo no está a diez cuadras. El plan para ese caso está en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento), y si el evento dura varios días, mirá [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
@@ -75,7 +75,7 @@ Si querés ver punto por punto qué cambia frente a la planilla y el grupo de Wh
 
 ## Si vivís en Bariloche y trabajás en eventos
 
-Del otro lado de esta página estás vos. Cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
+Si lo que buscás es trabajar en eventos, cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 
 ¿Vivís en la zona y querés trabajar en eventos? Tu página es [trabajo en eventos en Bariloche](/para/trabajo-en-eventos-en-bariloche).
 

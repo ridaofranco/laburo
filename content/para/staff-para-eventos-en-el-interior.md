@@ -1,6 +1,6 @@
 ---
-title: "Staff para eventos en el interior: en qué ciudades hay gente de verdad en LABURO"
-description: "¿Producís fuera de Buenos Aires? En qué ciudades el pool de LABURO tiene gente que vive ahí, con números reales, y cómo pedir el equipo."
+title: "Staff para eventos en el interior: en qué ciudades hay gente en LABURO"
+description: "En qué ciudades fuera de Buenos Aires el pool de LABURO tiene gente que vive ahí, con números reales, y cómo publicar la búsqueda de staff."
 metaTitle: "Staff para Eventos en el Interior | LABURO"
 slug: "staff-para-eventos-en-el-interior"
 canonical: "https://laburo.somosder.ar/para/staff-para-eventos-en-el-interior"
@@ -13,8 +13,8 @@ audiencia: contrata
 faqs:
   - q: "¿En qué ciudades del interior tiene gente LABURO?"
     a: "Donde más hay es en Posadas (más de 100 fichas) y en Bariloche (alrededor de 100). Después vienen Catamarca, Bahía Blanca, Rosario y Formosa, con entre 20 y 35 fichas cada una, y La Plata, San Francisco (Córdoba), Resistencia, Corrientes, Tandil y Mar del Plata, con entre 9 y 17. Son los números del 30 de octubre de 2026."
-  - q: "¿Me arman el staff en una ciudad donde hay pocas fichas?"
-    a: "Lo intentamos, pero no te lo prometemos. Con 10 o 20 personas en una ciudad, un equipo chico de accesos o de recepción puede salir; uno grande de barra o de técnica, probablemente no. Por eso esta página te dice los números: para que sepas antes de cargar el evento dónde estás parado."
+  - q: "¿Consigo staff en una ciudad donde hay pocas fichas?"
+    a: "Depende del puesto y de cuánta gente necesitás. Con 10 o 20 personas en una ciudad, un equipo chico de accesos o de recepción puede salir, y uno grande de barra o de técnica probablemente no. Por eso mostramos los números de cada ciudad, para que los veas antes de cargar el evento."
   - q: "¿Qué pasa si en la ciudad de mi evento no hay suficiente gente?"
     a: "Hay dos caminos: completar con gente de una ciudad cercana que marcó que puede viajar, o llevar parte del equipo desde Buenos Aires con viáticos claros. Las dos cosas se cargan en la oferta, así cada persona sabe antes de aceptar qué cubre el evento."
   - q: "¿Cuánto cuesta usar LABURO para un evento en el interior?"
@@ -46,11 +46,11 @@ LABURO tiene **más de 1.200 fichas** de gente que trabaja en eventos en todo el
 | Tandil | 10 | Atención, accesos, ventas |
 | Mar del Plata | 9 | Accesos, acreditación, guardarropa |
 
-Te lo mostramos así porque te conviene saberlo antes de cargar el evento:
+Con esos números, esto es lo que se puede esperar en cada lugar:
 
-- **Posadas y Bariloche** tienen pool para armar equipos de verdad, también grandes. Tienen página propia: [staff para eventos en Misiones](/para/staff-para-eventos-en-misiones) y [staff para eventos en Bariloche](/para/staff-para-eventos-en-bariloche).
+- **Posadas y Bariloche** tienen gente para armar equipos medianos y también grandes. Tienen página propia: [staff para eventos en Misiones](/para/staff-para-eventos-en-misiones) y [staff para eventos en Bariloche](/para/staff-para-eventos-en-bariloche).
 - **Catamarca y Formosa** también tienen la suya: [Catamarca](/para/staff-para-eventos-en-catamarca) y [Formosa](/para/staff-para-eventos-en-formosa). Un equipo chico o mediano puede salir con gente local.
-- **En el resto**, con 10 a 25 personas, un equipo chico (accesos, acreditación, recepción) puede salir; uno grande de barra o de técnica, probablemente no. No te vamos a decir otra cosa.
+- **En el resto**, con 10 a 25 personas, un equipo chico (accesos, acreditación, recepción) puede salir; uno grande de barra o de técnica probablemente no.
 
 Son los números de hoy: a medida que se suma gente en cada ciudad, los vamos a actualizar.
 
@@ -78,13 +78,13 @@ Lo que cambia en el interior es el margen. Con un pool chico, si una persona se 
 4. **Cada persona recibe la oferta** con el pago, la fecha y los horarios escritos, y la acepta o la rechaza desde el teléfono.
 5. **Queda registrado** quién aceptó, para qué y en qué condiciones, y desde Pagos llevás lo que le debés a cada uno.
 
-LABURO no garantiza cobertura total: cada persona decide si acepta la oferta. Lo que sí te da es no depender de conocer a alguien en la ciudad, y que todo quede por escrito.
+LABURO no garantiza cobertura total: cada persona decide si acepta la oferta. Lo que te resuelve es no depender de conocer a alguien en la ciudad, con todo por escrito.
 
 Si además necesitás dónde hacerlo o quién te provea, los [salones](/salones) y los [proveedores](/servicios) se publican en LABURO con su zona.
 
 ## Si vivís en una de estas ciudades y trabajás en eventos
 
-Cada ciudad con pool tiene su página para quien trabaja, con lo que hay que cargar para que te lleguen las ofertas. Por ejemplo, [Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca), [La Plata](/para/trabajo-en-eventos-en-la-plata), [Rosario](/para/trabajo-en-eventos-en-rosario), [Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes) o [Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata). Sumarse es gratis, en [/sumate](/sumate).
+Cada ciudad con pool tiene su página para quien trabaja, con lo que conviene cargar en el perfil para postularte a las búsquedas. Por ejemplo, [Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca), [La Plata](/para/trabajo-en-eventos-en-la-plata), [Rosario](/para/trabajo-en-eventos-en-rosario), [Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes) o [Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata). Sumarse es gratis, en [/sumate](/sumate).
 
 ## Cargá tu evento en el interior
 

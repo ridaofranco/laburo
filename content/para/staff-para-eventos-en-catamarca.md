@@ -47,31 +47,31 @@ Una misma persona puede marcar más de un oficio, por eso los números no suman 
 
 ## Un pool chico, y lo que eso significa
 
-Vamos a ser claros: el pool de Catamarca es chico. Esa es también su fortaleza. La gente que encontrás acá **vive en la provincia**: no tenés que pagar pasajes ni hotel, conoce la ciudad, sabe cómo llegar al lugar y cómo volver.
+El pool de Catamarca es chico, aunque tiene una ventaja: la gente que encontrás acá **vive en la provincia**, así que no tenés que pagar pasajes ni hotel, conoce la ciudad, sabe cómo llegar al lugar y cómo volver.
 
 Lo que sí tenés que saber antes de planificar:
 
 - **Para un evento chico o mediano**, la tabla muestra base para cubrir puerta, acreditación, barra y algo de producción.
-- **Para una dotación grande**, no alcanza con el pool local. Lo que funciona es combinarlo con gente de provincias vecinas que acepte viajar, y dejar el viaje y el alojamiento resueltos en la oferta. Cómo se organiza eso está en [staff para un evento en otra provincia](/blog/staff-para-un-evento-en-otra-provincia).
-- **LABURO no garantiza cobertura total.** Te muestra quién hay y te deja mandarle la oferta; si la acepta o no, lo decide cada persona.
+- **Para una dotación grande** el pool local no alcanza solo, y conviene combinarlo con gente de provincias vecinas que acepte viajar, y dejar el viaje y el alojamiento resueltos en la oferta. Cómo se organiza eso está en [staff para un evento en otra provincia](/blog/staff-para-un-evento-en-otra-provincia).
+- **LABURO no garantiza cobertura total.** Tu búsqueda la ve la gente de la provincia, se postula quien puede y elegís vos, y después cada persona decide si acepta la oferta.
 
 Los roles técnicos (sonido, luces, video) y la fotografía tienen pocas fichas, así que si tu evento depende de ellos, buscalos primero y con más anticipación.
 
 ## Cuánta gente pedir
 
-La cantidad de asistentes es el dato menos útil para dimensionar. Lo que importa es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
+Para dimensionar el equipo, la cantidad de asistentes ayuda poco. Lo que conviene contar es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 Cuando el pool de una ciudad es chico, el margen importa más. En puerta, caja y barra no vayas con la dotación justa: si alguien falta, no hay un banco de reemplazos a diez cuadras. El plan para ese caso está en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 
 ## Si producís desde otra provincia
 
-Producir a distancia tiene dos riesgos concretos. El primero es confirmar de palabra: un "dale" por WhatsApp de alguien que no conocés no es una confirmación. El segundo es no saber quién llegó hasta que alguien te manda una foto.
+Producir a distancia tiene dos riesgos concretos. El primero es dar por confirmada a una persona que no conocés porque contestó «dale» por WhatsApp. El segundo es no saber quién llegó hasta que alguien te manda una foto.
 
-Lo que funciona:
+Lo que más ayuda es esto:
 
 - **Una oferta escrita con todo adentro.** Rol, fecha, lugar, horario de convocatoria y pago. Y una aceptación explícita de la persona.
 - **Un responsable en el lugar.** Aunque el equipo sea chico, alguien del staff tiene que ser el punto de contacto para los demás el día del evento. Si en el pool hay alguien con experiencia en producción, ofrecele ese rol.
-- **El briefing antes, no en la puerta.** Mandá el horario, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación.
+- **El briefing con días de anticipación.** Mandá el horario, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación.
 - **La vuelta pensada.** Si el lugar queda fuera de la capital o el evento termina tarde, pedí gente con movilidad propia o resolvé el traslado de antemano.
 
 Si estás armando la carpeta para contratar personal eventual, está explicada en [qué documentación mirar al contratar personal eventual](/blog/documentacion-para-contratar-personal-eventual). Con qué figura contratás a cada persona lo define tu asesor según tu caso.
@@ -95,7 +95,7 @@ Si querés ver punto por punto qué cambia frente a la planilla y el grupo de Wh
 
 ## Si vivís en Catamarca y trabajás en eventos
 
-Del otro lado de esta página estás vos. Cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
+Si lo que buscás es trabajar en eventos, cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 
 ¿Vivís en la provincia y querés trabajar en eventos? Tu página es [trabajo en eventos en Catamarca](/para/trabajo-en-eventos-en-catamarca).
 

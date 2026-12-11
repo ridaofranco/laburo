@@ -48,11 +48,11 @@ Los oficios que más se repiten entre la gente de CABA y Provincia, según lo qu
 
 Una misma persona puede marcar más de un oficio, por eso los números no suman el total. Son de octubre de 2026 y cambian a medida que se suma gente. Casi todas las fichas del AMBA marcan disponibilidad para fines de semana, y una parte declara movilidad propia, un dato que pesa cuando el predio queda lejos del transporte público.
 
-La lectura para planificar: en Buenos Aires hay base de sobra para puerta, acreditación, recepción y producción. Gastronomía y técnica tienen menos gente en proporción, así que si tu evento depende de mozos, barra o sonido, buscalos primero.
+Con estos números, en Buenos Aires hay mucha base para puerta, acreditación, recepción y producción. Gastronomía y técnica tienen menos gente en proporción, así que si tu evento depende de mozos, barra o sonido, buscalos primero.
 
-## Pensar por zonas, no por ciudad
+## Pensar por zonas del AMBA
 
-El AMBA no se contrata como una sola ciudad. Para un evento conviene pensar en anillos alrededor del predio:
+En el AMBA la gente vive muy repartida, así que para cada evento conviene pensar en anillos alrededor del predio:
 
 - **Zona norte.** Muchos predios y quintas para eventos sociales y corporativos. Lo crítico es la conexión con el sur y el oeste, que puede ser larga.
 - **Zona oeste.** Salones, polideportivos y predios grandes. Hay gente en el pool en varios partidos del oeste; conviene buscar ahí antes que traer a todos desde la Ciudad.
@@ -68,7 +68,7 @@ Los dos momentos que más rompen un equipo en Buenos Aires son la entrada tempra
 
 **La convocatoria.** Los eventos corporativos suelen citar temprano y el montaje puede ser el día anterior o de madrugada. Antes de mandar la oferta, preguntate si alguien que vive lejos puede llegar a esa hora con transporte público. Si la respuesta es dudosa, priorizá gente cercana o con movilidad propia.
 
-**La vuelta.** Fiestas, casamientos y recitales terminan de madrugada. A esa hora el transporte es más espaciado y hay menos opciones. Lo que funciona:
+**La vuelta.** Fiestas, casamientos y recitales terminan de madrugada. A esa hora el transporte es más espaciado y hay menos opciones. Lo que más ayuda es esto:
 
 1. Poner el horario de salida en la oferta, no solo el de entrada.
 2. Preguntar cómo vuelve cada persona, sobre todo si vive en otra zona.
@@ -91,7 +91,7 @@ Si el evento es en un hotel, hay una guía específica en [staff para un evento 
 
 ## Cuánta gente pedir
 
-El número de invitados es el dato menos útil para dimensionar. Lo que importa es cuántos puntos tenés que atender al mismo tiempo (cada acceso, cada barra, cada puesto de acreditación), a qué ritmo despacha cada uno y cuántos turnos cubre el evento. En Buenos Aires, además, sumá margen en los roles que dependen de gente que viene de lejos: si alguien se demora en el viaje, el puesto queda vacío. La cuenta está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento) y el plan para un faltazo, en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
+Para dimensionar el equipo, la cantidad de asistentes ayuda poco. Lo que conviene contar es cuántos puntos tenés que atender al mismo tiempo (cada acceso, cada barra, cada puesto de acreditación), a qué ritmo despacha cada uno y cuántos turnos cubre el evento. En Buenos Aires, además, sumá margen en los roles que dependen de gente que viene de lejos: si alguien se demora en el viaje, el puesto queda vacío. La cuenta está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento) y el plan para un faltazo, en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 
 ## Otras ciudades
 
@@ -115,6 +115,6 @@ Si no querés armar el equipo vos, el evento entero (staff incluido) lo puede ll
 
 ## Si trabajás en eventos en Buenos Aires
 
-Del otro lado de esta página estás vos. Qué puestos hay, cómo es el trabajo y cómo cargar tu perfil gratis está en [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires).
+Si lo que buscás es trabajar en eventos, qué puestos hay, cómo es el trabajo y cómo cargar tu perfil gratis está en [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires).
 
 Para arrancar a contratar, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)) y cargá tu evento. Todas las páginas por público están en [/para](/para).

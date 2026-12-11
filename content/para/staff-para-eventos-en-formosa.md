@@ -47,9 +47,9 @@ Una misma persona puede marcar más de un oficio, por eso los números no suman 
 
 ## Cuánta gente hay en Formosa
 
-Formosa no es Buenos Aires y no vamos a decir lo contrario. Con este pool podés cubrir con gente de la ciudad la puerta, la acreditación y parte de la producción de un evento chico o mediano. No alcanza, por sí solo, para una dotación grande ni para un evento con muchas posiciones de barra o de servicio de mesa.
+El pool de Formosa es chico comparado con el de Buenos Aires. Con gente de la ciudad podés cubrir la puerta, la acreditación y parte de la producción de un evento chico o mediano. No alcanza, por sí solo, para una dotación grande ni para un evento con muchas posiciones de barra o de servicio de mesa.
 
-La fortaleza es otra: **es gente de ahí**. No hay pasajes, no hay hotel, no hay viáticos de traslado desde otra provincia, y conocen la ciudad, los accesos y las distancias. Para una productora que viene de afuera, tener dos o tres personas locales confirmadas ya cambia el día del evento.
+A cambio, **es gente que vive ahí**, así que no hay que pagar pasajes, hotel ni viáticos, y conocen la ciudad, los accesos y las distancias. Para una productora que viene de afuera, tener dos o tres personas locales confirmadas ayuda mucho el día del evento.
 
 Lo que conviene hacer:
 
@@ -61,17 +61,17 @@ LABURO no garantiza cobertura total: cada persona decide si acepta la oferta. Lo
 
 ## Cuánta gente pedir
 
-La cantidad de asistentes es el dato menos útil para dimensionar. Lo que importa es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento), y el plan para cuando alguien no llega, en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
+Para dimensionar el equipo, la cantidad de asistentes ayuda poco. Lo que conviene contar es cuántos puntos tenés que atender al mismo tiempo (cada puerta, cada posición de barra, cada caja), a qué ritmo despacha cada uno y cuántos turnos cubre la duración del evento. Partí el evento en momentos (montaje, apertura, operación y desmontaje) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento), y el plan para cuando alguien no llega, en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 
 ## Si producís desde otra provincia
 
-Producir a distancia tiene dos riesgos concretos. El primero es confirmar de palabra: un "dale" por WhatsApp de alguien que no conocés no es una confirmación. El segundo es no saber quién llegó hasta que alguien te manda una foto.
+Producir a distancia tiene dos riesgos concretos. El primero es dar por confirmada a una persona que no conocés porque contestó «dale» por WhatsApp. El segundo es no saber quién llegó hasta que alguien te manda una foto.
 
-Lo que funciona:
+Lo que más ayuda es esto:
 
 - **Una oferta escrita con todo adentro.** Rol, fecha, lugar, horario de convocatoria y pago. Y una aceptación explícita de la persona.
 - **Un responsable en el lugar.** Aunque el equipo sea chico, alguien tiene que ser el punto de contacto para los demás. Cuándo hace falta esa figura está en [cuándo hace falta un coordinador de staff](/blog/cuando-hace-falta-un-coordinador-de-staff).
-- **El briefing antes, no en la puerta.** Mandá el horario, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación.
+- **El briefing con días de anticipación.** Mandá el horario, la vestimenta, la ubicación exacta y a quién se presentan con días de anticipación.
 
 El resto de la logística de producir lejos de tu base está en [staff para un evento en otra provincia](/blog/staff-para-un-evento-en-otra-provincia). Si estás armando la carpeta para contratar personal eventual, mirá [qué documentación mirar al contratar personal eventual](/blog/documentacion-para-contratar-personal-eventual). Con qué figura contratás a cada persona lo define tu asesor según tu caso.
 
@@ -94,6 +94,6 @@ Si querés ver punto por punto qué cambia frente a la planilla y el grupo de Wh
 
 ## Si vivís en Formosa y trabajás en eventos
 
-Del otro lado de esta página estás vos. Cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y tu página es [trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa).
+Si lo que buscás es trabajar en eventos, cargar tu perfil en LABURO es gratis y lo hacés una vez desde [sumate](/sumate): tus oficios, tu zona y tu disponibilidad. Qué conviene poner está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y tu página es [trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa).
 
 Para arrancar a contratar, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)) y cargá tu evento en Formosa. Todas las páginas por público están en [/para](/para).
