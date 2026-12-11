@@ -11,20 +11,24 @@ order: 85
 lang: it
 faqs:
   - q: "Cosa fa un sommelier in un evento?"
-    a: "Dipende dal formato. In una cena a portate si occupa che ogni vino esca con il suo piatto, alla temperatura giusta e nel calice corretto, e guida i camerieri che servono. In una degustazione o in uno stand presenta i vini al pubblico e spiega ogni etichetta. In entrambi i casi il vino e la carta sono già decisi da chi organizza: il tuo lavoro è servirli e raccontarli bene."
+    a: "Dipende dal formato. In una cena a portate si occupa che ogni vino esca con il suo piatto, alla temperatura giusta e nel calice corretto, e guida i camerieri che servono. In una degustazione o in uno stand presenta i vini al pubblico e spiega ogni etichetta. In entrambi i casi il vino e la carta li ha già decisi chi organizza, e il sommelier li serve e li presenta."
   - q: "Cosa cambia tra fare il sommelier in un ristorante e in un evento?"
     a: "In un ristorante hai una cantina che conosci e consigli in base a quello che chiede ogni tavolo. In un evento la selezione è corta, l'ha scelta qualcun altro (una cantina, un marchio o chi organizza) e si serve a tutta la sala in blocco. Pesa di più la logistica: quante bottiglie aprire, quando raffreddare, quanti calici per invitato e come coordinarsi con il maître."
   - q: "Posso servire vino a un minore di 18 anni in una degustazione?"
     a: "No. In Argentina la Legge 24.788 vieta in tutto il paese la vendita di qualsiasi tipo di bevanda alcolica ai minori di diciotto anni, e questo non cambia perché sia una degustazione o perché non si paghi. Se hai dubbi sull'età di qualcuno, non servi e avvisi il tuo responsabile."
   - q: "Cosa dice la legge sulle gare a chi beve di più in un evento?"
-    a: "In Argentina l'articolo 7 della Legge 24.788 vieta su tutto il territorio nazionale concorsi, tornei o eventi che richiedano di bere bevande alcoliche snaturando la degustazione o l'assaggio. Una degustazione è assaggiare e conoscere un prodotto, non vedere chi beve di più. Se ti chiedono di organizzare qualcosa del genere, avvisa e non farlo."
+    a: "In Argentina l'articolo 7 della Legge 24.788 vieta su tutto il territorio nazionale concorsi, tornei o eventi che richiedano di bere bevande alcoliche snaturando la degustazione o l'assaggio. In una degustazione si assaggia per conoscere un prodotto. Se ti chiedono di organizzare una gara a chi beve di più, avvisa il tuo responsabile e non farla."
   - q: "Come si trova lavoro da sommelier negli eventi con LABURO?"
     a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Sommelier e, se lo fa anche, Cameriere o Bartender, e completa zona e disponibilità. Entra nel bacino di oltre 1.200 candidati. Quando un'azienda pubblica una ricerca per quel ruolo nella sua zona, lui si candida dal profilo e, se viene scelto, riceve la proposta con date, orari e paga, che accetta o no dal telefono."
 ---
 
-In un evento il vino non si sceglie tavolo per tavolo: l'ha scelto qualcuno prima, arriva in casse e deve uscire ben servito in centinaia di calici nello stesso momento. Lì entra il sommelier. Questa guida è per chi conosce il vino e vuole lavorare negli eventi: quali formati troverai, cosa cambia rispetto a un ristorante, cosa dice la legge argentina e come compilare il profilo perché ti arrivino date.
+## Cosa fa un sommelier in un evento?
 
-## Cosa fa un sommelier in un evento
+In una cena a portate il sommelier fa uscire ogni vino con il suo piatto, alla temperatura giusta e nel calice corretto, e guida i camerieri che servono; in una degustazione o in uno stand presenta i vini al pubblico e spiega ogni etichetta. La selezione l'ha già decisa una cantina, un marchio o chi organizza, e si serve a tutta la sala nello stesso momento.
+
+Questa guida è per chi conosce il vino e vuole lavorare negli eventi. Spiega quali formati troverai, cosa cambia rispetto a un ristorante, cosa dice la legge argentina e come compilare il profilo.
+
+## I formati
 
 Il ruolo cambia parecchio a seconda del tipo di evento. I formati che vedrai di più:
 
@@ -34,29 +38,29 @@ Matrimoni, cene di gala, cene aziendali. Ogni portata ha il suo vino e il tuo la
 
 - **Temperatura.** Sapere quando togliere i bianchi dal fresco e quando aprire i rossi.
 - **Calici.** Quale calice va con ogni vino e quanti ne servono per invitato.
-- **Quantità.** Quante bottiglie aprire per portata per non restare corto né lasciare bottiglie aperte di troppo.
-- **Camerieri.** Molte volte non servi tu ogni calice: indichi ai camerieri come servire, quanto e da che lato. Lavori accanto al maître, che dà i tempi della sala (lo raccontiamo in [lavorare come maître negli eventi](/it/blog/lavorare-come-maitre-negli-eventi)).
+- **Quantità.** Quante bottiglie aprire per ogni portata, senza restare corto e senza lasciarne troppe aperte.
+- **Camerieri.** Molte volte i calici li servono i camerieri, e tu indichi loro come servire, quanto e da che lato. Lavori accanto al maître, che dà i tempi della sala (lo raccontiamo in [lavorare come maître negli eventi](/it/blog/lavorare-come-maitre-negli-eventi)).
 
 ### Degustazione o stand di una cantina
 
-In una fiera, un lancio o un'attivazione, il sommelier presenta i vini al pubblico. Qui conta più raccontare che servire: spiegare ogni etichetta in poche parole, rispondere alle domande e tenere il tavolo in ordine anche con la fila. Come si forma una squadra di questo tipo, dal punto di vista di chi ingaggia, è spiegato in [squadra di sampling e degustazione](/it/blog/squadra-sampling-e-degustazione).
+In una fiera, un lancio o un'attivazione, il sommelier presenta i vini al pubblico. Qui si tratta soprattutto di spiegare ogni etichetta in poche parole, rispondere alle domande e tenere il tavolo in ordine anche con la fila. Come si forma una squadra di questo tipo, dal punto di vista di chi ingaggia, è spiegato in [squadra di sampling e degustazione](/it/blog/squadra-sampling-e-degustazione).
 
 ### Bar dei vini
 
-Alcuni eventi aggiungono un bar solo di vini o di spumanti. È simile a un bar di cocktail: picchi di pubblico, rifornimento, ordine. La differenza è che ti chiederanno cosa stai servendo.
+Alcuni eventi aggiungono un bar solo di vini o di spumanti. Funziona come un bar di cocktail, con picchi di pubblico e rifornimento, e in più la gente ti chiede cosa stai servendo.
 
 ## Cosa cambia rispetto a un ristorante
 
-- **La selezione non è tua.** La decide una cantina, un marchio o chi organizza. Il tuo lavoro è conoscerla a memoria e servirla bene.
-- **Tutto esce in blocco.** Non consigli tavolo per tavolo: l'intera sala beve lo stesso vino nella stessa portata.
-- **La logistica pesa quanto il palato.** Ghiaccio, freddo, calici puliti, stappatura in tempo, bottiglie vuote da ritirare.
+- **La selezione la decide qualcun altro**, cioè una cantina, un marchio o chi organizza, e tu la conosci a memoria e la servi.
+- **Tutto esce in blocco.** L'intera sala beve lo stesso vino nella stessa portata, quindi non si consiglia tavolo per tavolo.
+- **La logistica conta molto.** Bisogna pensare a ghiaccio, freddo, calici puliti, stappatura in tempo e bottiglie vuote da ritirare.
 - **Il luogo è nuovo.** Chiedi prima dove si conserva il vino, se c'è freddo disponibile e chi rifornisce i calici.
 - **Il turno è quello dell'evento.** Comprende arrivare prima per preparare e restare per la chiusura, se così si è concordato.
 
 ## Cosa ti chiedono
 
 - **Conoscere la selezione prima dell'evento.** Se ti mandano la lista, studiala: vitigno, zona, come si presenta ogni etichetta.
-- **Parlare semplice.** Il pubblico di un evento non sempre conosce il vino. Due frasi chiare valgono più di una scheda tecnica.
+- **Parlare semplice.** Il pubblico di un evento non sempre conosce il vino, e due frasi chiare gli servono più di una scheda tecnica.
 - **Presenza curata** e l'abbigliamento indicato da chi ingaggia. Confermalo prima.
 - **Coordinamento con sala e bar.** Il maître dà i tempi e il bar può condividere calici e freddo con te.
 - **Criterio con l'alcol.** Servire dosi da degustazione quando il formato è una degustazione, e fermarti quando serve.
@@ -68,7 +72,7 @@ Se nel tuo lavoro tocchi alimenti (formaggi, pane, assaggi in abbinamento), conv
 La Legge 24.788 di Lotta contro l'Alcolismo ha due articoli che ti riguardano direttamente:
 
 - **Articolo 1.** Vieta su tutto il territorio nazionale la vendita di qualsiasi tipo di bevanda alcolica ai minori di diciotto anni. Non cambia perché sia una degustazione gratuita né perché l'evento sia privato. Se hai dubbi sull'età di qualcuno, non servi e avvisi il tuo responsabile.
-- **Articolo 7.** Vieta concorsi, tornei o eventi di qualsiasi natura che richiedano di bere bevande alcoliche snaturando la degustazione o l'assaggio. Una degustazione è assaggiare, non gareggiare a chi beve di più. Se qualcuno ti propone qualcosa del genere, di' di no e avvisa.
+- **Articolo 7.** Vieta concorsi, tornei o eventi di qualsiasi natura che richiedano di bere bevande alcoliche snaturando la degustazione o l'assaggio. Se qualcuno ti propone una gara a chi beve di più, di' di no e avvisa il tuo responsabile.
 
 La stessa legge vieta di bere alcol all'interno degli stadi durante attività di massa, salvo nei luoghi e negli orari autorizzati dall'autorità (articolo 4). Se ti convocano per un evento in uno stadio, chiedi cosa è autorizzato. Se lavori in un altro paese, le regole sull'alcol dipendono dalla tua città: chiedi all'ente locale.
 
@@ -89,7 +93,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 3. **Racconta nel testo libero** cosa hai fatto: cene con abbinamento, degustazioni, stand di cantine, per quante persone. Se hai una formazione, nominala esattamente come compare nel tuo certificato.
 4. **Segna la tua zona e la tua disponibilità.**
 
-Quando un'azienda pubblica una ricerca per un sommelier nella tua zona, ti candidi dal profilo e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga. La accetti o no dal telefono. Ci sono oltre 1.200 candidati, e quello che ti distingue è un profilo completo. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per un sommelier nella tua zona, ti candidi dal profilo e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga. La accetti o no dal telefono. Ci sono oltre 1.200 candidati, quindi conviene avere un profilo completo. Iscriversi è gratis.
 
 ## Fonti
 
