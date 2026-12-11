@@ -223,11 +223,14 @@ export async function createAndSendOffer(
         venue: lugar,
         expiresText: formatWhen(res.expires_at),
         paymentText: pagoTexto(org.nombre),
+        productora: org.nombre,
       }),
     );
     mail = await sendMail({
       to,
-      subject: `Tenés una propuesta de laburo${
+      subject: `${
+        org.nombre?.trim() ? `${org.nombre.trim()} te manda una propuesta de laburo` : "Tenés una propuesta de laburo"
+      }${
         input.gigTitle?.trim() ? ` · ${input.gigTitle.trim()}` : ""
       }`,
       html,

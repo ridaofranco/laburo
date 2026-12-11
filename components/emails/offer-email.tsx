@@ -47,6 +47,12 @@ export interface OfferEmailProps {
   venue?: string | null;
   expiresText?: string | null;
   paymentText?: string | null;
+  /**
+   * La productora o agencia que manda la propuesta (11/12). Antes su nombre
+   * aparecía solo en la línea del pago, abajo de todo: la persona leía el rol
+   * y el evento sin saber con quién iba a trabajar.
+   */
+  productora?: string | null;
 }
 
 // Tokens de marca (espejo de app/globals.css @theme — Radical Minimalist).
@@ -85,13 +91,15 @@ export function OfferEmail({
   venue,
   expiresText,
   paymentText,
+  productora,
 }: OfferEmailProps) {
+  const quien = productora?.trim() || null;
   const gigLine = `${role} · ${gigTitle}${whenText ? ` · ${whenText}` : ""}`;
 
   return (
     <Html lang="es">
       {/* Lo que se lee debajo del asunto en la bandeja (antes, en todos: «LABURO STAFF PARA EVENTOS · SOMOS DER»). */}
-      <Preview>{`${role?.trim() ? `${role.trim()}${gigTitle?.trim() ? ` en ${gigTitle.trim()}` : ""}` : "Tenés una propuesta"}. Mirá el pago y contestá desde el link.`}</Preview>
+      <Preview>{`${quien ? `${quien}: ` : ""}${role?.trim() ? `${role.trim()}${gigTitle?.trim() ? ` en ${gigTitle.trim()}` : ""}` : "Tenés una propuesta"}. Mirá el pago y contestá desde el link.`}</Preview>
       <Body
         style={{
           margin: 0,
@@ -127,7 +135,9 @@ export function OfferEmail({
                 color: FG,
               }}
             >
-              Hola {firstName}, tenés una propuesta de laburo
+              {quien
+                ? `Hola ${firstName}, ${quien} te manda una propuesta de laburo`
+                : `Hola ${firstName}, tenés una propuesta de laburo`}
             </Heading>
 
             <Text
