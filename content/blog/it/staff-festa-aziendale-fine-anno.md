@@ -11,37 +11,41 @@ order: 32
 lang: it
 faqs:
   - q: "Con quanto anticipo conviene ingaggiare lo staff per una festa aziendale di fine anno?"
-    a: "Conviene chiudere prima la location, poi i fornitori e solo allora lo staff, ma senza lasciare lo staff all'ultima settimana. A novembre e dicembre molte aziende festeggiano nelle stesse poche serate, e le persone con esperienza si impegnano con chi le conferma per primo. Mandare le offerte con compenso e orario appena hai data e location chiuse è il modo più semplice per non restare con quello che avanza."
+    a: "Conviene chiudere prima la location, poi i fornitori e solo allora lo staff, ma senza lasciare lo staff all'ultima settimana. A novembre e dicembre molte aziende festeggiano nelle stesse poche serate, e le persone con esperienza si impegnano con chi le conferma per primo. Conviene pubblicare le ricerche con compenso e orario appena hai chiuso data e location, così puoi scegliere tra più persone."
   - q: "Perché è così difficile trovare camerieri e barman a dicembre?"
-    a: "Perché la domanda si concentra: le feste aziendali, le chiusure d'anno e gli eventi privati cadono nelle stesse settimane, e quasi tutti vogliono un giovedì, venerdì o sabato prima di Natale. Il pool di persone con esperienza non cresce allo stesso ritmo, quindi la stessa persona riceve più offerte per la stessa sera e ne sceglie una. Chi conferma tardi si contende quelli rimasti liberi."
+    a: "Perché la domanda si concentra: le feste aziendali, le chiusure d'anno e gli eventi privati cadono nelle stesse settimane, e quasi tutti vogliono un giovedì, venerdì o sabato prima di Natale. Il pool di persone con esperienza non cresce allo stesso ritmo, quindi la stessa persona riceve più offerte per la stessa sera e ne accetta una. Chi conferma tardi trova meno persone disponibili."
   - q: "Quali ruoli servono in una festa aziendale di fine anno?"
-    a: "Quasi sempre ci sono accoglienza o accrediti all'ingresso, guardaroba se la location lo richiede, camerieri per il servizio, bar (barman e aiuto barman), lavapiatti se c'è una cucina o stoviglie proprie, personale all'ingresso e tecnica audio, luci o video. A seconda del formato si aggiunge il coordinamento ospiti. La quantità di ognuno nasce da quanti punti bisogna servire contemporaneamente, non dal numero totale di invitati."
+    a: "Quasi sempre ci sono accoglienza o accrediti all'ingresso, guardaroba se la location lo richiede, camerieri per il servizio, bar (barman e aiuto barman), lavapiatti se c'è una cucina o stoviglie proprie, personale all'ingresso e tecnica audio, luci o video. A seconda del formato si aggiunge il coordinamento ospiti. La quantità di ognuno si calcola su quanti punti bisogna servire nello stesso momento, più che sul numero totale di invitati."
   - q: "Come preparo un piano B se qualcuno dello staff si ritira a dicembre?"
-    a: "Lasciando margine nei ruoli critici (ingresso, bar e servizio), tenendo una lista breve di persone che hanno già lavorato con te e contando come coperti solo quelli che hanno accettato l'offerta per iscritto. In alta stagione la sostituzione dell'ultimo minuto è più difficile che nel resto dell'anno, quindi la lista dei sostituti deve essere pronta prima della data, non lo stesso giorno."
+    a: "Lasciando margine nei ruoli critici (ingresso, bar e servizio), tenendo una lista breve di persone che hanno già lavorato con te e contando come coperti solo quelli che hanno accettato l'offerta per iscritto. In alta stagione la sostituzione dell'ultimo minuto è più difficile che nel resto dell'anno, quindi la lista dei sostituti va preparata prima della data."
   - q: "Quali festivi ci sono a novembre e dicembre 2026 in Argentina?"
     a: "Secondo il calendario ufficiale di argentina.gob.ar, nel 2026 sono festivi lunedì 9 novembre (visita di Papa Leone XIV), lunedì 23 novembre (Giorno della Sovranità Nazionale, spostato dal 20), martedì 8 dicembre (Immacolata Concezione) e venerdì 25 dicembre (Natale). Lunedì 7 dicembre è giorno non lavorativo a fini turistici. Inoltre il 10 novembre è festivo a Córdoba e nella Città di Buenos Aires (CABA), e l'11 nella provincia di Buenos Aires. Conviene controllare la fonte ufficiale prima di fissare la data, perché il calendario può cambiare per decreto."
 ---
 
-La festa di fine anno di un'azienda sembra un evento come un altro, ma cade nel periodo peggiore per mettere insieme una squadra: tutti vogliono festeggiare nelle stesse settimane, nelle stesse sere e con le stesse persone brave. Questa guida è per chi la organizza in Argentina (agenzia, produttore o ufficio del personale) e vuole arrivare a dicembre con lo staff confermato. Tieni presente che lì dicembre è piena estate.
+## Come si organizza lo staff per una festa aziendale di fine anno?
+
+Lo staff per una festa aziendale di fine anno si organizza a ritroso dalla data: prima la location, poi i fornitori e, appena sai cosa portano loro, le ricerche per ogni ruolo con compenso e orario. Di solito servono accoglienza, camerieri, bar, ingresso e tecnica, e conviene muoversi presto perché a novembre e dicembre molte aziende cercano le stesse persone per le stesse sere.
+
+Questa nota è per chi organizza la festa in Argentina, che sia un'agenzia, un produttore o l'ufficio del personale dell'azienda. Lì dicembre è piena estate.
 
 ## Perché novembre e dicembre sono diversi
 
-Non serve nessuna statistica per capirlo, basta la logica del calendario:
+Lo si capisce guardando il calendario:
 
 - **Le date si accavallano.** Quasi tutte le aziende vogliono festeggiare prima di Natale, e quasi tutte preferiscono giovedì, venerdì o sabato. Restano poche serate possibili per moltissimi eventi.
 - **Competono tipi di evento diversi.** Nelle stesse settimane convivono feste aziendali, chiusure d'anno, eventi privati e lanci di stagione. Tutti chiedono camerieri, bar e ingresso.
-- **Il pool di persone con esperienza non si moltiplica.** Un buon barman può lavorare a una sola festa per sera. Se riceve tre offerte per lo stesso venerdì, ne sceglie una, e di solito sceglie quella arrivata prima e con condizioni chiare.
+- **Il pool di persone con esperienza non si moltiplica.** Un buon barman può lavorare a una sola festa per sera. Se riceve tre offerte per lo stesso venerdì ne accetta una, e di solito è quella arrivata prima e con condizioni chiare.
 - **I festivi spostano il calendario.** Un ponte cambia quali sere vuole l'azienda e chi è disponibile a lavorare.
 
-La conclusione pratica è una sola: in alta stagione, confermare prima vale più che in qualsiasi altro momento dell'anno.
+Per questo in alta stagione conviene confermare le persone prima che nel resto dell'anno.
 
 ## Il calendario a ritroso
 
-Il modo più sicuro per non arrivare tardi è costruire il calendario partendo dalla data della festa e andando all'indietro. L'ordine conta, perché ogni passo dipende dal precedente.
+Il calendario si costruisce partendo dalla data della festa e andando all'indietro, perché ogni passo dipende dal precedente.
 
 ### 1. Prima data e location
 
-Senza data e senza location non puoi chiedere un prezzo a nessuno né sapere quante persone ti servono. Scegli la sera guardando il calendario dei festivi (più in basso) e chiudi la location in base alla capienza reale, non al "ci stanno tutti". Le basi per sceglierla sono in [come scegliere la location di un evento in base alla capienza](/it/blog/scegliere-location-eventi-per-capienza).
+Senza data e senza location non puoi chiedere un prezzo a nessuno né sapere quante persone ti servono. Scegli la sera guardando il calendario dei festivi (più in basso) e chiudi la location in base alla capienza reale per il formato che vuoi fare. Le basi per sceglierla sono in [come scegliere la location di un evento in base alla capienza](/it/blog/scegliere-location-eventi-per-capienza).
 
 ### 2. Poi i fornitori
 
@@ -49,7 +53,7 @@ Con la location confermata sai già cosa include e cosa no: se ha cucina, bar fi
 
 ### 3. Lo staff, appena hai il resto
 
-Con location e fornitori chiusi puoi già scrivere l'organico: quante persone per ruolo e in che orario. È quello il momento di mandare le offerte, non la settimana prima. A dicembre, ogni giorno che aspetti è un giorno in cui un'altra azienda conferma la stessa persona.
+Con location e fornitori chiusi puoi già scrivere l'organico, cioè quante persone per ruolo e in che orario. A quel punto pubblichi le ricerche, perché a dicembre le persone con esperienza vengono confermate presto da altre aziende.
 
 ### 4. La settimana prima
 
@@ -60,9 +64,9 @@ Ripassa chi ha accettato e chi no, manda il brief finale (orario di convocazione
 La lista cambia a seconda del formato (cena con spettacolo, cocktail, festa con DJ), ma quasi sempre compaiono questi ruoli:
 
 - **Accoglienza e accrediti.** Ricevono gli invitati, controllano la lista e orientano.
-- **Guardaroba.** D'estate sembra inutile, ma arrivano borse, zaini di chi viene dall'ufficio e regali. Se la location non lo copre, aggiungilo.
+- **Guardaroba.** Anche d'estate arrivano borse, zaini di chi viene dall'ufficio e regali. Se la location non lo copre, aggiungilo.
 - **Camerieri.** Servizio al tavolo o a vassoio, secondo il formato. La quantità dipende da se è una cena servita o un cocktail.
-- **Bar.** Barman e aiuto barman. Il bar è il punto in cui la mancanza di personale si nota di più: una fila lunga si vede da tutta la pista. La guida su [come ingaggiare barman per un evento aziendale](/it/blog/barman-per-evento-aziendale) ha i dettagli.
+- **Bar.** Barman e aiuto barman. Al bar la mancanza di personale si nota subito, perché la fila si vede da tutta la sala. La guida su [come ingaggiare barman per un evento aziendale](/it/blog/barman-per-evento-aziendale) ha i dettagli.
 - **Lavapiatti,** se c'è una cucina o stoviglie da lavare durante l'evento.
 - **Ingresso.** Personale di sicurezza all'ingresso e per il controllo durante la serata.
 - **Tecnica.** Audio, luci e video, soprattutto se ci sono discorsi, presentazione dell'azienda o spettacolo.
@@ -90,21 +94,21 @@ Cosa guardare quando scegli la sera:
 - **La settimana del 21 dicembre** finisce con Natale di venerdì. Una festa quella settimana compete con le feste in famiglia.
 - **Il calendario può cambiare per decreto.** Controlla la pagina ufficiale prima di chiudere la data.
 
-Se organizzi in un altro paese, festivi e periodi di alta stagione sono diversi: il ragionamento sul calendario a ritroso però resta lo stesso.
+Se organizzi in un altro paese, i festivi e i periodi di alta stagione sono diversi, ma il calendario a ritroso si costruisce allo stesso modo.
 
 ## Il piano B per le defezioni
 
-In alta stagione le defezioni pesano di più, perché sostituire qualcuno nella stessa settimana è più difficile che a marzo. Tre cose che aiutano:
+In alta stagione le defezioni pesano di più, perché sostituire qualcuno nella stessa settimana è più difficile che a marzo. Aiuta:
 
-1. **Conta come coperti solo quelli che hanno accettato.** Un'offerta inviata o vista non è una persona confermata.
-2. **Lascia margine nei ruoli critici:** ingresso, bar e servizio.
-3. **Tieni una lista breve di sostituti** con persone che hanno già lavorato con te, e avvisale prima che potrebbero essere chiamate.
+1. **Contare come coperti solo quelli che hanno accettato.** Un'offerta inviata o vista non conferma ancora nessuno.
+2. **Lasciare margine nei ruoli critici,** come ingresso, bar e servizio.
+3. **Tenere una lista breve di sostituti** con persone che hanno già lavorato con te, avvisandole prima che potrebbero essere chiamate.
 
 Il passo per passo per quando la defezione è già successa è in [cosa fare se ti manca uno dello staff il giorno dell'evento](/it/blog/se-manca-uno-staff-il-giorno-evento).
 
 ## Come si organizza su LABURO
 
-Su LABURO inserisci l'evento con l'organico per ruolo (camerieri, barman, accrediti, guardaroba, sicurezza all'ingresso, tecnica), e la ricerca viene pubblicata: le persone del pool, che conta più di 1.200 schede, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e il pannello ti mostra quanti posti sono coperti e quanti mancano. Le persone che hanno già lavorato con te puoi segnarle come preferite, per averle a portata di mano quando ti serve un sostituto.
+Su LABURO inserisci l'evento con l'organico per ruolo (camerieri, barman, accrediti, guardaroba, sicurezza all'ingresso, tecnica) e pubblichi la ricerca. Le persone del pool, che conta più di 1.200 schede, si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari, la accetta con un clic dal telefono e il pannello ti mostra quanti posti sono coperti e quanti mancano. Le persone che hanno già lavorato con te puoi segnarle come preferite, per averle a portata di mano quando ti serve un sostituto.
 
 ## Fonti
 
