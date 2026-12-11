@@ -23,7 +23,7 @@ faqs:
     a: "Sí, sobre todo en una zona donde hay eventos en distintas localidades. Si tenés auto o moto, marcalo en tu perfil. Hoy 10 de las 25 fichas de Bahía Blanca lo tienen cargado, y es un dato que pesa cuando el evento queda lejos del centro o termina tarde."
 ---
 
-Si vivís en Bahía Blanca, en Punta Alta, en Ingeniero White o en cualquier ciudad del sudoeste bonaerense y querés trabajar en eventos (fiestas, congresos, casamientos, recitales, ferias, eventos de empresa), esta página es para vos. Te contamos cómo funciona LABURO y en qué punto está el pool de la zona hoy, sin inflarlo.
+Si vivís en Bahía Blanca, en Punta Alta, en Ingeniero White o en cualquier ciudad del sudoeste bonaerense y querés trabajar en eventos (fiestas, congresos, casamientos, recitales, ferias, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona y cuánta gente hay hoy en la zona.
 
 ## Dónde estamos en Bahía Blanca, con números reales
 

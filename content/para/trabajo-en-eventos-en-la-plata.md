@@ -23,7 +23,7 @@ faqs:
     a: "Nada. Cargar tu perfil es gratis y no pagás por recibir ofertas. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
 ---
 
-Si vivís en La Plata, Berisso, Ensenada o cualquier punto del Gran La Plata y querés trabajar en eventos (congresos, recitales, fiestas, casamientos, ferias, eventos de empresa o de la facultad), esta página es para vos. Te contamos cómo funciona LABURO, qué tenés que cargar y en qué punto está el pool de La Plata hoy, sin inflarlo.
+Si vivís en La Plata, Berisso, Ensenada o cualquier punto del Gran La Plata y querés trabajar en eventos (congresos, recitales, fiestas, casamientos, ferias, eventos de empresa o de la facultad), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy en La Plata.
 
 ## Dónde estamos en La Plata, con números reales
 

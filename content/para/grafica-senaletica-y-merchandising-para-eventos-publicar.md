@@ -23,7 +23,7 @@ faqs:
     a: "Te llega un link por mail. Lo abrís sin cuenta, cargás tu precio, qué incluye, qué no y hasta cuándo vale. Si el pedido viene en ítems, cotizás cada uno y marcás los que no hacés. Tu precio lo ve solo quien te invitó."
 ---
 
-Si tenés una imprenta, hacés señalética, ploteo, banners, credenciales, corpóreos o productos con logo para eventos, esta página es para vos. Te contamos cómo publicarte gratis en el directorio de proveedores de LABURO y cómo te llegan los pedidos de presupuesto.
+Si tenés una imprenta, hacés señalética, ploteo, banners, credenciales, corpóreos o productos con logo para eventos, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail. Acá está cómo se hace.
 
 ## Un rubro que todo evento necesita
 

@@ -23,7 +23,7 @@ faqs:
     a: "No siempre. Hay puestos que se aprenden trabajando, como ayudante de barra, runner, acreditación o montaje. Lo importante es marcar bien tus puestos, tu ciudad y tu disponibilidad, y contar con precisión lo que hiciste antes, aunque sea en gastronomía o atención al público."
 ---
 
-Si vivís en Córdoba y querés trabajar en eventos (fiestas, congresos, casamientos, recitales, ferias, eventos de empresa), esta página es para vos. Te contamos cómo funciona LABURO, qué tenés que cargar y, sobre todo, en qué punto está el pool de Córdoba hoy, sin inflarlo.
+Si vivís en Córdoba y querés trabajar en eventos (fiestas, congresos, casamientos, recitales, ferias, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy en Córdoba.
 
 ## Dónde estamos en Córdoba, con números reales
 

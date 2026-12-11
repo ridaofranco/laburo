@@ -24,7 +24,7 @@ faqs:
     a: "Sí. Al registrarte te llega por mail un link para entrar a tu panel, desde donde podés editar tus datos y tus servicios o sacar la publicación cuando quieras."
 ---
 
-Si tenés una empresa de sonido, un catering, un servicio de seguridad, estructuras, pantallas, fotografía o cualquier cosa que un evento necesita, esta página es para vos. Te contamos cómo funciona el directorio de proveedores de LABURO, qué cargás y cómo te llegan los pedidos de presupuesto.
+Si tenés una empresa de sonido, un catering, un servicio de seguridad, estructuras, pantallas, fotografía o cualquier cosa que un evento necesita, podés publicar tu servicio gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail. Abajo está qué se carga y cómo llegan.
 
 ## Qué es el directorio de proveedores
 

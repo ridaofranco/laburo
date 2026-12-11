@@ -23,7 +23,7 @@ faqs:
     a: "No siempre. Hay puestos que se aprenden trabajando, como control de accesos, acreditación, ayudante de barra, runner o montaje. Lo importante es marcar bien tus puestos, tu ciudad y tu disponibilidad, y contar con precisión lo que hiciste antes, aunque sea en un comercio o en gastronomía."
 ---
 
-Si vivís en Resistencia, en Corrientes o en cualquier localidad de Chaco o de Corrientes y querés trabajar en eventos (fiestas, casamientos, recitales, congresos, ferias, eventos de empresa), esta página es para vos. Te contamos cómo funciona LABURO, qué tenés que cargar y en qué punto está el pool de las dos provincias hoy, sin inflarlo.
+Si vivís en Resistencia, en Corrientes o en cualquier localidad de Chaco o de Corrientes y querés trabajar en eventos (fiestas, casamientos, recitales, congresos, ferias, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy en las dos provincias.
 
 ## Dónde estamos en Resistencia y Corrientes, con números reales
 

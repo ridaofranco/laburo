@@ -23,7 +23,7 @@ faqs:
     a: "Sí. Al publicarlo te llega por mail un link para entrar a tu panel, desde donde editás los datos, subís fotos, ves las consultas o sacás el salón del directorio cuando quieras."
 ---
 
-Si tenés un salón, una quinta, un espacio para eventos o un lugar que se alquila para fiestas o eventos de empresa, esta página es para vos. Te contamos cómo funciona el directorio de salones de LABURO, qué conviene cargar para que te encuentren y cómo te llegan las consultas.
+Si tenés un salón, una quinta, un espacio para eventos o un lugar que se alquila para fiestas o eventos de empresa, podés publicarlo gratis en el directorio de salones de LABURO y recibir las consultas en tu mail. Abajo está qué conviene cargar para que te encuentren y cómo llegan las consultas.
 
 ## Qué es el directorio de salones
 

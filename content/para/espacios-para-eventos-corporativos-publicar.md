@@ -23,7 +23,7 @@ faqs:
     a: "Nada. Publicar en el directorio es gratis y no hace falta crear una cuenta. La consulta te llega a tu mail y arreglás directo con la empresa."
 ---
 
-Si tenés un auditorio, una terraza, un coworking con sala de eventos, un hotel con salones o un restaurante con salón privado, y querés recibir lanzamientos, capacitaciones, after office y fiestas de fin de año de empresas, esta página es para vos. Te contamos qué mira una empresa antes de consultar y en qué parte de tu ficha de LABURO se contesta cada cosa.
+Si tenés un auditorio, una terraza, un coworking con sala de eventos, un hotel con salones o un restaurante con salón privado, y querés recibir lanzamientos, capacitaciones, after office y fiestas de fin de año de empresas, podés publicarlo gratis en LABURO. Abajo está qué mira una empresa antes de consultar y en qué parte de tu ficha se contesta cada cosa.
 
 ## Por qué una empresa busca distinto
 

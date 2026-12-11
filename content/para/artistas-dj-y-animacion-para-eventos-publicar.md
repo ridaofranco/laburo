@@ -23,7 +23,7 @@ faqs:
     a: "Quien arma un evento entra a tu ficha y te manda una consulta por formulario, sin crear cuenta. Te llega por mail y la ves en tu panel. Si una productora te invita a cotizar un pedido, te llega un link para cargar tu precio, qué incluye y qué no, sin necesidad de registrarte."
 ---
 
-Si sos DJ, tocás en una banda, hacés un show en vivo o trabajás de animador en fiestas, esta página es para vos. Te contamos cómo publicarte gratis en el directorio de proveedores de LABURO, en qué rubro conviene cargarte y cómo te llegan los pedidos de presupuesto.
+Si sos DJ, tocás en una banda, hacés un show en vivo o trabajás de animador en fiestas, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail. Abajo está en qué rubro conviene cargarte y cómo llegan los pedidos.
 
 ## Por qué existe un lugar para lo artístico
 

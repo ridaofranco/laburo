@@ -23,7 +23,7 @@ faqs:
     a: "Sí. Cargá tu ciudad real, marcá Mar del Plata entre las zonas donde querés trabajar y aclará en tu experiencia desde y hasta cuándo vas a estar. Así no te llegan ofertas para fechas que no podés tomar."
 ---
 
-Si vivís en Mar del Plata, o pensás pasar ahí la temporada, y querés trabajar en eventos (recitales, congresos, fiestas, casamientos, activaciones de marca, eventos de empresa), esta página es para vos. Te contamos cómo funciona LABURO y en qué punto está el pool de la ciudad hoy, sin inflarlo.
+Si vivís en Mar del Plata, o pensás pasar ahí la temporada, y querés trabajar en eventos (recitales, congresos, fiestas, casamientos, activaciones de marca, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona y cuánta gente hay hoy en la ciudad.
 
 ## Dónde estamos en Mar del Plata, con números reales
 
