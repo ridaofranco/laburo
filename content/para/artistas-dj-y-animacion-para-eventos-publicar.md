@@ -87,7 +87,7 @@ Lo que no te vamos a prometer: una cantidad de fechas. Depende de que haya event
 
 ## Si trabajás de staff en eventos
 
-Publicarte como artista es distinto de sumarte al pool de staff. El directorio es para tu show o tu servicio, que el cliente contrata y te paga a vos. El pool de staff (más de 1.200 personas) es para trabajar por jornada en eventos que arma el equipo de LABURO: mozos, técnicos, promotoras, montaje. Si además hacés eso, cargá tu perfil en [/sumate](/sumate).
+Publicarte como artista es distinto de sumarte al pool de staff. El directorio es para tu show o tu servicio, que el cliente contrata y te paga a vos. El pool de staff (más de 1.200 personas) es para trabajar por jornada en eventos de productoras que publican búsquedas: mozos, técnicos, promotoras, montaje. Si además hacés eso, cargá tu perfil en [/sumate](/sumate).
 
 ## Antes de la temporada alta
 

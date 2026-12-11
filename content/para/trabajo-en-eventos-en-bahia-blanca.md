@@ -18,7 +18,7 @@ faqs:
   - q: "¿Cuánto cuesta estar en LABURO?"
     a: "Nada. Cargar tu perfil es gratis y no pagás por recibir ofertas. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
   - q: "¿Cómo me llega una oferta?"
-    a: "Cuando un evento pide tu rol en tu zona, el equipo de LABURO arma el staff y te llega un link con el pago, la fecha y los horarios escritos. La aceptás o la rechazás desde el celular, sin crear una contraseña. Lo que aceptaste queda registrado."
+    a: "Cuando una productora publica una búsqueda de tu rol en tu zona, te postulás desde la bolsa de trabajo. Si te elige, te llega un link con el pago, la fecha y los horarios escritos, y la oferta la aceptás o la rechazás desde el celular, sin crear una contraseña. Lo que aceptaste queda registrado."
   - q: "¿Sirve tener movilidad propia?"
     a: "Sí, sobre todo en una zona donde hay eventos en distintas localidades. Si tenés auto o moto, marcalo en tu perfil. Hoy 10 de las 25 fichas de Bahía Blanca lo tienen cargado, y es un dato que pesa cuando el evento queda lejos del centro o termina tarde."
 ---
@@ -81,7 +81,7 @@ Si vas a cocina o catering, tené en cuenta el [carnet de manipulador de aliment
 ## Cómo funciona, paso a paso
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): tus puestos, tu ciudad, tu disponibilidad y tu experiencia. Podés subir tu CV para completar más rápido.
-2. **Cuando un evento pide tu rol en tu zona**, el equipo de LABURO arma el staff y te llega una oferta con el pago, la fecha y los horarios escritos.
+2. **Cuando una productora publica una búsqueda de tu rol en tu zona**, te postulás desde la [bolsa de trabajo](/empleos). Si te elige, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás o la rechazás desde el celular**, con un click. No hace falta crear una contraseña para responder.
 4. **Queda registrado** qué aceptaste, para qué evento y en qué condiciones.
 

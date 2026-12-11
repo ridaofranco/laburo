@@ -85,7 +85,7 @@ Si terminás tarde, pensá de antemano cómo volvés: [volver a casa después de
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos de Buenos Aires, para armar eventos con staff, proveedores y salones. Del otro lado hay productoras, agencias y organizadores que cargan sus eventos, y el staff de cada uno se arma por **rol, zona y experiencia**.
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): los puestos que sabés hacer, tu ciudad, tu disponibilidad y tu experiencia. Podés subir tu CV para completar más rápido.
-2. **Cuando alguien carga un evento en Formosa** que necesita tu rol, te puede mandar una oferta con el pago, la fecha y los horarios.
+2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás con un click desde el teléfono.** No hace falta crear una contraseña para responder.
 4. **Todo queda registrado**: qué aceptaste, para qué evento y en qué condiciones. El día del evento podés fichar entrada y salida desde el celular.
 

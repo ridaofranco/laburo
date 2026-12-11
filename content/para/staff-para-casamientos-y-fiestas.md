@@ -90,7 +90,7 @@ Crear la cuenta es gratis, sirva para una sola fiesta o para una temporada enter
 
 1. **Cargás el evento** con fecha y lugar.
 2. **Declarás la dotación por rol**: por ejemplo, 2 en recepción, 2 en guardarropa, 10 mozos, 3 en barra, 1 coordinación, 4 en montaje. El tablero muestra cuántos lugares están cubiertos y cuántos faltan.
-3. **LABURO te arma el equipo** con gente del pool de tu zona: el staff anotado lo coordina el equipo de LABURO, y vos le contás qué necesita la fiesta.
+3. **Publicás una búsqueda por puesto**, por ejemplo dos mozos y un bartender, con el pago y el horario. Se postula gente del pool de tu zona, mirás los perfiles y elegís vos.
 4. **Cada persona recibe la oferta** con pago, fecha y horarios y la acepta con un click desde el celular. Solo las aceptadas cubren un lugar.
 5. **El día de la fiesta**, el staff ficha entrada y salida desde el celular y las horas quedan registradas.
 

@@ -12,13 +12,13 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Qué diferencia hay entre una agencia de promotoras y una plataforma de staff?"
-    a: "La agencia te entrega el equipo resuelto: elige a las personas, las capacita, muchas veces pone el uniforme y un coordinador, y te factura todo junto. Con una plataforma la convocatoria pasa por una herramienta: cada persona recibe la oferta con pago y horario, la acepta desde el teléfono y ves quién confirmó. En LABURO, además, el equipo de LABURO te arma el equipo con gente de su pool según tu pedido. Una compra un servicio cerrado; la otra te ordena el proceso y te deja todo por escrito."
+    a: "La agencia te entrega el equipo resuelto: elige a las personas, las capacita, muchas veces pone el uniforme y un coordinador, y te factura todo junto. Con una plataforma la convocatoria pasa por una herramienta: cada persona recibe la oferta con pago y horario, la acepta desde el teléfono y ves quién confirmó. En LABURO publicás la búsqueda por puesto, se postula la gente del pool que hace ese trabajo y elegís vos a quién contratar. Con la agencia comprás el servicio terminado; con la plataforma la elección y la coordinación siguen siendo tuyas y todo queda por escrito."
   - q: "¿Cuándo conviene contratar una agencia de promotoras?"
     a: "Cuando no tenés a nadie que pueda dedicarle tiempo a seleccionar y coordinar, cuando la acción necesita capacitación de producto, uniforme y supervisión en el lugar, o cuando tu empresa necesita un solo proveedor que facture y responda por todo el equipo. En esos casos estás pagando por tiempo y por responsabilidad que no querés asumir."
   - q: "¿Cuándo conviene convocar el staff con una plataforma?"
     a: "Cuando ya tenés un coordinador o una productora que sabe armar equipos, cuando hacés eventos seguido y querés construir tu propia lista de gente de confianza, o cuando necesitás ver a cada persona antes de convocarla. También cuando el equipo cambia por fecha y querés saber en todo momento cuántos lugares están cubiertos."
   - q: "¿LABURO es una agencia?"
-    a: "No es una agencia clásica. LABURO es la plataforma de SOMOS DER para armar eventos: creás tu cuenta gratis, cargás el evento con los roles que te faltan, y el equipo de LABURO te arma el staff con gente de un pool de más de 1.200 fichas. Cada persona recibe la oferta con rol, horario y pago y la acepta con un click desde el teléfono. Para pedir el equipo, escribí por WhatsApp o dejá la consulta desde la home."
+    a: "No es una agencia clásica. LABURO es la plataforma de SOMOS DER para armar eventos: creás tu cuenta gratis, cargás el evento y publicás una búsqueda por cada puesto que te falta. Se postula gente de un pool de más de 1.200 fichas, mirás los perfiles y elegís vos. Cada persona que elegís recibe la oferta con rol, horario y pago y la acepta desde el teléfono. Ni LABURO ni SOMOS DER eligen, contratan ni intermedian. Si tenés dudas antes de empezar, escribinos por WhatsApp o dejá la consulta desde la portada."
   - q: "¿Se pueden combinar las dos cosas?"
     a: "Sí, y es bastante común. Muchas producciones dejan en una agencia la acción de marca con capacitación y supervisión, y convocan por su cuenta los roles operativos que ya conocen, como acreditación, runners o guardarropa. Lo importante es que cada rol tenga un único responsable de cubrirlo."
 ---
@@ -38,14 +38,14 @@ Si tenés que poner promotoras, azafatas o staff en un evento, hay dos caminos: 
 
 Qué incluye exactamente cambia de agencia a agencia: pedilo por escrito antes de cerrar.
 
-**Con una plataforma comprás control.** La coordinación en el lugar es tuya (o de tu productora), y la convocatoria queda ordenada en una herramienta: cada persona recibe la oferta por escrito y sabés en todo momento quién confirmó. En LABURO, el equipo de LABURO arma la convocatoria con gente de su pool según lo que pediste.
+**Con una plataforma comprás control.** La coordinación en el lugar es tuya (o de tu productora), y la convocatoria queda ordenada en una herramienta: cada persona recibe la oferta por escrito y sabés en todo momento quién confirmó. En LABURO la convocatoria es la búsqueda que publicás: la ve la gente del pool, se postula quien hace ese trabajo y vos elegís.
 
 ## Punto por punto
 
 | Tema | Agencia de promotoras o staff | Plataforma de staff |
 |---|---|---|
-| Quién elige a las personas | La agencia | Vos, viendo cada perfil (en LABURO, el equipo de LABURO con tu pedido) |
-| Tiempo que te lleva | Poco: pasás el brief | Menos que armarlo a mano: pasás el pedido y seguís las confirmaciones |
+| Quién elige a las personas | La agencia | Vos, viendo el perfil de cada persona que se postula |
+| Tiempo que te lleva | Poco: pasás el brief | Menos que armarlo a mano: publicás la búsqueda, elegís y seguís las confirmaciones |
 | Capacitación y uniforme | Suele estar incluido | Lo organizás vos |
 | Coordinación en el lugar | Suele haber un supervisor de la agencia | Tu coordinador |
 | Bajas | Las cubre la agencia | Ves la baja en el tablero y pedís reemplazo |
@@ -72,10 +72,10 @@ Antes de convocar a alguien nuevo, repasá [qué mirar antes de contratar person
 
 ## Cómo se hace en LABURO
 
-LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar eventos, y queda a mitad de camino: el staff anotado lo coordina el equipo de LABURO, y vos seguís todo desde tu cuenta. Esto es lo que hace hoy:
+LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar eventos, y funciona como plataforma: la búsqueda la publicás vos, elegís vos y seguís todo desde tu cuenta. Ni LABURO ni SOMOS DER eligen, contratan ni intermedian. Esto es lo que hace hoy:
 
 1. **Cargás el evento y la dotación**: qué roles y cuántas personas de cada uno.
-2. **Le pedís el equipo a LABURO.** El staff anotado lo coordina el equipo de LABURO: con tu dotación a la vista arma el equipo con gente del pool de tu zona, un pool de más de 1.200 fichas.
+2. **Publicás una búsqueda por puesto** con la cantidad, el pago y el horario. Aparece en la [bolsa de trabajo](/empleos), la ve un pool de más de 1.200 fichas y se postula quien hace ese trabajo en tu zona. Mirás los perfiles y elegís.
 3. **Cada persona recibe la oferta** con rol, horario y pago. La abre en un link propio y la acepta o la rechaza con un click desde el teléfono, sin crear contraseña.
 4. **Mirás el tablero**: cuántos lugares están cubiertos sobre el total. Lo rechazado o vencido vuelve a quedar abierto, con un botón para buscar reemplazo.
 5. **Guardás favoritos con una nota privada**, para la próxima fecha.

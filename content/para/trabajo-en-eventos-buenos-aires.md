@@ -71,7 +71,7 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora 
 El recorrido es este:
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate). Elegís los puestos que sabés hacer, tu zona y tu disponibilidad, y contás tu experiencia. Podés subir tu CV para completar más rápido.
-2. **Cuando un evento necesita tu rol en tu zona**, te llega una oferta con el pago, la fecha y los horarios escritos.
+2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás con un click desde el teléfono.** El link te llega a vos; no hace falta crear una contraseña para responder.
 4. **Todo queda registrado**: qué aceptaste, para qué evento y en qué condiciones.
 

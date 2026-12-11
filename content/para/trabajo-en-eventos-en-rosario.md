@@ -70,7 +70,7 @@ Marcá lo que sabés hacer de verdad, no veinte oficios. Si querés ver qué pue
 ## Cómo funciona, paso a paso
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): tus puestos, tu ciudad, tu disponibilidad y tu experiencia. Podés subir tu CV para completar más rápido.
-2. **Cuando un evento necesita tu rol en tu zona**, te llega una oferta con el pago, la fecha y los horarios escritos.
+2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás o la rechazás desde el celular**, con un click. No hace falta crear una contraseña para responder.
 4. **Queda registrado** qué aceptaste, para qué evento y en qué condiciones.
 

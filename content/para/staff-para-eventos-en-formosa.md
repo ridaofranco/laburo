@@ -18,7 +18,7 @@ faqs:
   - q: "¿LABURO me garantiza cubrir toda la dotación en Formosa?"
     a: "No. LABURO no garantiza cobertura total: el pool de Formosa es chico y cada persona decide si acepta la oferta. Para dotaciones grandes, combiná la gente de la ciudad con perfiles de provincias vecinas que acepten viajar, y dejá margen en los roles críticos."
   - q: "¿Cómo contrato staff en Formosa si mi productora es de otra provincia?"
-    a: "Cargás el evento en LABURO con el lugar en Formosa y cuánta gente necesitás por rol. El equipo de LABURO coordina el pool y te arma el equipo con gente de la ciudad. Cada persona recibe una oferta con el pago, la fecha y los horarios, y la acepta con un click desde el teléfono."
+    a: "Cargás el evento en LABURO con el lugar en Formosa y cuánta gente necesitás por rol. Publicás una búsqueda por puesto, se postula gente de la ciudad y elegís vos. Cada persona que elegís recibe una oferta con el pago, la fecha y los horarios, y la acepta con un click desde el teléfono."
   - q: "¿Cuánto cuesta usar LABURO para contratar staff en Formosa?"
     a: "Crear la cuenta y usar LABURO es gratis. El pago al staff lo definís vos en cada oferta."
 ---
@@ -57,7 +57,7 @@ Lo que conviene hacer:
 - **Para lo que falte, buscá en provincias vecinas** a quien acepte viajar, y dejalo claro en la oferta (horario de convocatoria, traslado, dónde se presenta).
 - **No vayas con la dotación justa.** Si alguien falta, no hay un banco de reemplazos a diez cuadras.
 
-LABURO no garantiza cobertura total: cada persona decide si acepta la oferta. Lo que hace es que el equipo de LABURO convoque por rol y zona a gente que vive ahí, y que la confirmación quede por escrito.
+LABURO no garantiza cobertura total: cada persona decide si acepta la oferta. Lo que hace es que tu búsqueda la vea gente de ese rol que vive ahí, y que la confirmación quede por escrito.
 
 ## Cuánta gente pedir
 
@@ -85,7 +85,7 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar event
 
 1. **Cargás el evento** con la fecha y el lugar en Formosa.
 2. **Declarás la dotación por rol**, con cantidad. El tablero muestra cuántos lugares están cubiertos y cuántos faltan.
-3. **Le pedís el equipo a LABURO.** El staff anotado lo coordina el equipo de LABURO, que te arma el equipo con gente de la provincia que marcó los roles que te faltan.
+3. **Publicás una búsqueda por puesto.** La ve la gente de la provincia que marcó esos roles, se postula quien puede y vos elegís mirando cada perfil.
 4. **Cada persona recibe la oferta** con pago y horarios y la acepta con un click desde el teléfono. Solo las aceptadas cuentan como lugar cubierto.
 5. **Antes del turno**, a quien está confirmado le llega un recordatorio. El día del evento, el staff puede fichar entrada y salida desde el celular, así sabés quién llegó aunque no estés ahí.
 6. **Después**, marcás como favoritos a quienes rindieron, para tener tu lista de confianza en Formosa para el próximo evento.

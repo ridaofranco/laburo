@@ -58,7 +58,7 @@ Para un trabajo fijo o de temporada larga, un portal general es un buen lugar.
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar eventos. Esto es lo que hace hoy para vos:
 
 1. **Te sumás una vez.** Subís tu CV, elegís los puestos a los que aplicás, tu zona y tu disponibilidad. Está en [sumate](/sumate).
-2. **Te tienen en cuenta.** Cuando una productora pide staff, el equipo de LABURO arma el equipo con gente del pool (más de 1.200 postulantes) según rol, provincia y ciudad.
+2. **Te postulás a las búsquedas.** Cuando una productora necesita gente, publica una búsqueda por puesto en la [bolsa de trabajo](/empleos). Si tenés el perfil cargado, te postulás con un toque, y si aceptaste los avisos te llega un mail cuando se publica una búsqueda de tu oficio y tu zona.
 3. **Te llega la oferta** con el rol, las fechas, el horario y el pago, en un link propio. La aceptás o la rechazás con un click.
 4. **Ves las búsquedas abiertas** en la pantalla de trabajos disponibles y tocás «Me postulo» en las que te interesan.
 5. **El día del evento fichás** entrada y salida desde el celular.

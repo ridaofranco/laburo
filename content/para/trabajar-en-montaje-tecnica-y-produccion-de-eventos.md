@@ -100,7 +100,7 @@ Tenés la guía completa en [qué poner en tu perfil para trabajar en eventos](/
 ## Cómo te llegan las ofertas en LABURO
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): puestos, zona, disponibilidad, movilidad y experiencia. Podés subir tu CV para completar más rápido.
-2. **Cuando un evento necesita tu rol**, te llega una oferta con el pago, la fecha y los horarios escritos.
+2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás con un click desde el teléfono**, sin crear contraseña para responder.
 4. **Queda registrado** qué aceptaste y en qué condiciones.
 

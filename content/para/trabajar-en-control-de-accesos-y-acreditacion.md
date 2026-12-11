@@ -86,7 +86,7 @@ Si nunca trabajaste en eventos, contá lo que sí hiciste: caja en un comercio, 
 ## Cómo te llegan las ofertas en LABURO
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): roles, zona, disponibilidad, experiencia y CV si lo tenés.
-2. **Cuando un evento necesita tu rol en tu zona**, te llega una oferta con el pago, la fecha y los horarios escritos.
+2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás con un click desde el teléfono.** Queda registrado qué aceptaste y en qué condiciones.
 4. **El día del evento**, según cómo lo arme quien contrata, podés fichar entrada y salida desde el celular y tus horas quedan guardadas.
 

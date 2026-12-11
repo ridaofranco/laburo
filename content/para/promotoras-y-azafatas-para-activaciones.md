@@ -89,7 +89,7 @@ Crear la cuenta en LABURO es gratis. Así se arma una activación:
 
 1. **Cargás el evento** con fecha, lugar y qué falta.
 2. **Declarás la dotación por rol:** por ejemplo, 4 promotoras, 2 de sampling, 1 brand ambassador. El tablero muestra cuántos lugares están cubiertos y cuántos faltan.
-3. **LABURO te arma el equipo.** Las promotoras anotadas las coordina el equipo de LABURO: le pasás la dotación y elige gente del pool de tu zona, con experiencia en activaciones.
+3. **Publicás la búsqueda.** Cuántas promotoras o azafatas, el pago, el horario y lo que tienen que hacer en la activación. Se postula gente del pool de tu zona y vos elegís mirando la experiencia de cada perfil.
 4. **Cada persona recibe la oferta** con pago y horarios y la acepta con un click desde el teléfono, sin crear contraseña. Ves el estado de cada oferta: enviada, vista, aceptada, rechazada o vencida.
 5. **Antes del turno** le llega un recordatorio. El día de la acción puede fichar entrada y salida desde el celular.
 6. **Después** marcás como favoritas a las que rindieron, con una nota, para la próxima fecha.

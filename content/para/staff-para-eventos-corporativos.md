@@ -87,7 +87,7 @@ Crear la cuenta es gratis. El recorrido:
 
 1. **Cargás el evento** con fecha, lugar y lo que falta.
 2. **Declarás la dotación por rol**: por ejemplo, 5 acreditadores, 3 hosts, 8 mozos, 1 técnico de sonido. El tablero muestra cuántos lugares están cubiertos y cuántos faltan.
-3. **LABURO te arma el equipo** con gente del pool de más de 1.200 fichas. El staff anotado lo coordina el equipo de LABURO: le contás qué necesitás y elige a cada persona por rol, zona y experiencia.
+3. **Publicás una búsqueda por puesto** con la cantidad de personas, el pago y el horario. La ve la gente del pool, que tiene más de 1.200 fichas, y se postula quien hace ese trabajo. Mirás los perfiles y elegís vos.
 4. **Cada persona recibe la oferta** con pago y horarios y la acepta con un click desde el teléfono. Cada oferta tiene estado (enviada, vista, aceptada, rechazada o vencida) y solo las aceptadas cubren un lugar. Si una oferta está por vencer, a la persona le llega un aviso.
 5. **El día del evento** el staff puede fichar entrada y salida desde el celular, y las horas quedan guardadas.
 

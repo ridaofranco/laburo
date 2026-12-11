@@ -18,9 +18,9 @@ faqs:
   - q: "¿Puedo publicar también otros servicios que da mi productora?"
     a: "Sí. Si además tenés sonido, estructuras o acreditación propios, cargalos como servicios aparte, cada uno con su rubro. Así aparecés en cada búsqueda por separado."
   - q: "¿Puedo usar LABURO para conseguir staff para mis propios eventos?"
-    a: "Sí, con otra cuenta, también gratis: la de productora, en /registrar-productora. Cargás el evento y la dotación por rol, y el equipo de LABURO te arma el staff con gente del pool, que tiene más de 1.200 personas anotadas. Cada persona acepta la oferta desde el teléfono."
+    a: "Sí, con otra cuenta, también gratis: la de productora, en /registrar-productora. Cargás el evento y publicás una búsqueda por cada puesto. Se postula gente del pool, que tiene más de 1.200 personas anotadas, y vos elegís. Cada persona acepta la oferta desde el teléfono."
   - q: "¿Puedo elegir yo a la gente del pool de staff?"
-    a: "No buscás ni filtrás el pool por tu cuenta. Le contás al equipo de LABURO roles, zona y fecha, y el equipo elige a cada persona por experiencia. Después del evento podés marcar como favoritos a quienes rindieron, para tenerlos a mano la próxima vez."
+    a: "Al pool se llega publicando una búsqueda: la ve la gente que hace ese trabajo, se postula quien puede y vos elegís mirando la experiencia de cada perfil. Después del evento podés marcar como favoritos a quienes rindieron, para tenerlos a mano la próxima vez."
 ---
 
 En eventos, casi ninguna productora hace todo sola. Una agencia de Buenos Aires gana un evento en Córdoba, en Mendoza o en Salta, y necesita a alguien en esa ciudad que conozca los salones, los proveedores, los permisos y la gente. Esa parte la subcontrata a una productora local. Si sos esa productora, esta página te cuenta cómo publicarte gratis en LABURO para que te encuentren.
@@ -73,7 +73,7 @@ No te prometemos una cantidad de pedidos: depende de que haya eventos en tu zona
 
 La misma productora que se publica como proveedora también arma sus propios eventos. Para eso LABURO tiene otra cuenta, gratis: la de productora, en [/registrar-productora](/registrar-productora).
 
-Cargás el evento con fecha y lugar, declarás la dotación por rol y **el equipo de LABURO te arma el staff** con gente del pool, que tiene más de 1.200 personas anotadas. Vos no buscás ni filtrás el pool: contás roles, zona y fecha, y el equipo elige por experiencia. Cada persona recibe la oferta con pago y horario y la acepta desde el teléfono. Desde esa cuenta también les pedís presupuesto a otros proveedores.
+Cargás el evento con fecha y lugar, publicás una búsqueda por cada puesto con la cantidad de lugares, el pago y el horario. La búsqueda aparece en la bolsa de trabajo, se postula gente del pool (hay más de 1.200 personas anotadas) y vos mirás los perfiles y elegís. Cada persona que elegís recibe la oferta con pago y horario y la acepta desde el teléfono. Desde esa cuenta también les pedís presupuesto a otros proveedores.
 
 El recorrido completo está en [staff para eventos para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias). Si el evento es lejos de tu base, sirve [staff para un evento en otra provincia](/blog/staff-para-un-evento-en-otra-provincia).
 

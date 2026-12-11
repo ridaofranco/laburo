@@ -20,7 +20,7 @@ faqs:
   - q: "¿Cuánto cuesta usar LABURO para un evento en el interior?"
     a: "Crear la cuenta y cargar el evento es gratis, en cualquier ciudad. El pago a cada persona lo definís vos en la oferta, y si hay viáticos o traslado, van escritos ahí."
   - q: "¿Cómo pido el staff para un evento fuera de Buenos Aires?"
-    a: "Creás la cuenta gratis como productora o empresa, cargás el evento con la ciudad y los roles que te faltan, y el equipo de LABURO arma el staff con gente de su pool que vive en esa zona. Cada persona recibe la oferta con el pago, la fecha y los horarios, y la acepta desde el teléfono."
+    a: "Creás la cuenta gratis como productora o empresa, cargás el evento con la ciudad y publicás una búsqueda por cada rol que te falta. Se postula gente del pool que vive en esa zona y elegís vos. Cada persona que elegís recibe la oferta con el pago, la fecha y los horarios, y la acepta desde el teléfono."
 ---
 
 Producir un evento fuera de Buenos Aires tiene un problema que en la capital casi no existe: armar el equipo sin conocer a nadie en la ciudad. Lo habitual es preguntar en un grupo de WhatsApp, esperar que alguien conozca a alguien, o llevar a toda la gente desde Buenos Aires, con pasajes, hotel y viáticos.
@@ -74,7 +74,7 @@ Lo que cambia en el interior es el margen. Con un pool chico, si una persona se 
 
 1. **Creás tu cuenta gratis** como productora, agencia o empresa en [/registrar-productora](/registrar-productora).
 2. **Cargás el evento**: la ciudad, el lugar, la fecha, los horarios y los roles que te faltan, con cuántas personas por rol y el pago.
-3. **El equipo de LABURO arma el staff** con gente de su pool que vive en esa zona, y si no alcanza, con gente cercana que puede viajar.
+3. **Publicás una búsqueda por puesto.** Se postula gente del pool que vive en esa zona. Si no alcanza, en la búsqueda podés aclarar si cubrís el traslado, y así se suma gente de ciudades cercanas.
 4. **Cada persona recibe la oferta** con el pago, la fecha y los horarios escritos, y la acepta o la rechaza desde el teléfono.
 5. **Queda registrado** quién aceptó, para qué y en qué condiciones, y desde Pagos llevás lo que le debés a cada uno.
 
@@ -88,4 +88,4 @@ Cada ciudad con pool tiene su página para quien trabaja, con lo que hay que car
 
 ## Cargá tu evento en el interior
 
-Si producís en Posadas, Bariloche, Catamarca, Bahía Blanca, Rosario o cualquier otra ciudad, el primer paso es el mismo: [creá tu cuenta gratis](/registrar-productora), cargá el evento con la ciudad y los roles, y el equipo de LABURO te arma el staff con la gente que vive ahí. Si preferís que lo veamos juntos antes, [dejanos tu consulta](/#productores).
+Si producís en Posadas, Bariloche, Catamarca, Bahía Blanca, Rosario o cualquier otra ciudad, el primer paso es el mismo: [creá tu cuenta gratis](/registrar-productora), cargá el evento con la ciudad y publicá una búsqueda por cada rol: la ve la gente que vive ahí y elegís entre quienes se postulan. Si preferís que lo veamos juntos antes, [dejanos tu consulta](/#productores).

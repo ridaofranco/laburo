@@ -62,7 +62,7 @@ Cuando se arma un equipo de promotoras o azafatas para un evento, se filtra prim
 4. **Experiencia concreta.** Qué tipo de evento, qué tamaño, qué hacías exactamente.
 5. **Idiomas.** En congresos y eventos con invitados de afuera, inglés o portugués suman mucho. Si los hablás, decilo en tu experiencia.
 
-Del lado de quien contrata, funciona igual que en cualquier otro puesto: carga el evento con los roles que necesita y el equipo de LABURO arma el staff por rol, zona y experiencia. Si querés ver cómo lo piensa la otra parte, está en [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones).
+Del lado de quien contrata, funciona igual que en cualquier otro puesto: carga el evento, publica una búsqueda por puesto y elige entre quienes se postulan, mirando el rol, la zona y la experiencia de cada perfil. Si querés ver cómo lo piensa la otra parte, está en [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones).
 
 ## Cómo escribir tu experiencia
 
@@ -79,7 +79,7 @@ Tenés más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/
 ## Cómo te llegan las ofertas en LABURO
 
 1. **Cargás tu perfil una vez** en [/sumate](/sumate): puestos, zona, disponibilidad, experiencia y CV si lo tenés.
-2. **Cuando un evento necesita tu rol en tu zona**, te llega una oferta con el pago, la fecha y los horarios escritos.
+2. **Te postulás a las búsquedas de tu rol y tu zona** en la [bolsa de trabajo](/empleos). Si la productora te elige, o si te convoca directo porque ya te conoce, te llega una oferta con el pago, la fecha y los horarios escritos.
 3. **La aceptás con un click desde el teléfono**, sin crear contraseña para responder.
 4. **Queda registrado** qué aceptaste y en qué condiciones.
 

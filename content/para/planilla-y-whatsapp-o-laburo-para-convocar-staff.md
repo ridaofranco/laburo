@@ -62,16 +62,16 @@ Los problemas aparecen cuando convocás seguido, con gente que va rotando y con 
 | Cuántos faltan | Contar a mano | «X de Y cubiertos» por evento |
 | Datos personales | Todos ven el teléfono de todos | Cada persona recibe su oferta en un link propio |
 | Bajas | Te enterás cuando te avisan | La oferta rechazada o vencida vuelve a ser un lugar abierto, con botón para buscar reemplazo |
-| Gente que se superpone | Revisar planillas de otros eventos | Lo mira el equipo de LABURO al armarte el equipo |
+| Gente que se superpone | Revisar planillas de otros eventos | El buscador de reemplazo oculta a quien ya recibió oferta |
 | Historial | En la cabeza del coordinador | Favoritos con nota privada |
 | Flexibilidad | Total | La que da la plataforma |
 
 ## Cómo se resuelve en LABURO
 
-LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar eventos. Crear la cuenta es gratis y el staff anotado lo coordina el equipo de LABURO. Esto es lo que hace hoy, sin promesas de más:
+LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar eventos. Crear la cuenta es gratis, la búsqueda la publicás vos y la elección es tuya. Esto es lo que hace hoy:
 
 1. **Cargás el evento y la dotación requerida**: filas de rol y cantidad. Esa es la cuenta contra la que se mide la cobertura.
-2. **Le pedís el staff a LABURO.** La gente anotada en LABURO, más de 1.200 fichas, la coordina el equipo de LABURO: le contás qué roles te faltan y te arma el equipo con gente de tu zona.
+2. **Publicás una búsqueda por cada rol que te falta.** La ve la gente anotada en LABURO, que son más de 1.200 fichas, y se postula quien hace ese trabajo en tu zona. Vos mirás los perfiles y elegís.
 3. **Cada persona recibe su oferta** con el rol, el horario y el pago en un link propio: la abre y la acepta o la rechaza con un click desde el teléfono, sin crear contraseña. Esa página muestra la oferta y el evento, no los datos de los demás.
 4. **Mirás el tablero.** Cada oferta tiene su estado y el evento muestra cuántos lugares están cubiertos sobre el total. Solo cuenta como cubierto quien aceptó. Lo rechazado o vencido aparece como abierto, con un botón para buscar reemplazo que oculta a quienes ya recibieron oferta.
 5. **Recordatorios por mail.** A quien tiene una oferta a punto de vencer le llega un aviso, y a quien tiene un turno confirmado, un recordatorio el día anterior o el mismo día.
@@ -102,7 +102,7 @@ Conviene cambiar cuando aparece gente nueva en cada fecha, cuando producís vari
 
 ## Para arrancar
 
-Si querés probarlo con tu próximo evento, [creá tu cuenta gratis](/registrar-productora), cargá la dotación y pedile el equipo a LABURO. Para ver el recorrido completo de cómo arman el staff las productoras, está [staff para eventos para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
+Si querés probarlo con tu próximo evento, [creá tu cuenta gratis](/registrar-productora), cargá el evento y publicá una búsqueda por cada rol que te falta. Para ver el recorrido completo de cómo arman el staff las productoras, está [staff para eventos para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
 
 ## Fuentes
 
