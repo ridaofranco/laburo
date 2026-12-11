@@ -25,7 +25,7 @@ faqs:
     a: "Al 30 de octubre de 2026, más de 50 fichas del pool tienen marcado Montaje y desmontaje o Carga y descarga. Sumando stagehand, rigger, runner y pañolero son más de 70, y más de 140 marcaron Asistente de producción. Con una cuenta gratis cargás el evento y publicás una búsqueda por puesto: esa gente la ve, se postula quien puede y vos elegís."
 ---
 
-Un montaje que sale bien no se nota: el público entra y todo está en su lugar. Uno que sale mal se nota a las siete de la mañana, cuando falta gente para descargar el camión, o a las tres de la madrugada, cuando el desarme lo hacen cuatro personas que ya llevan dieciséis horas trabajando.
+Para el montaje de un evento se piden armadores, ayudantes de montaje, gente de carga y descarga y runners, con horarios escritos para el armado y para el desarme. Cuando falta gente, se nota a las siete de la mañana con el camión sin descargar, o a las tres de la madrugada, cuando el desarme lo hacen cuatro personas que ya llevan dieciséis horas trabajando.
 
 Esta página es para productoras, agencias y proveedores (sonido, estructuras, mobiliario, escenografía, stands) que necesitan armadores, ayudantes de montaje y desarme, carga y descarga o runners de producción. Cómo escribir los horarios, cómo armar los turnos, qué pedir en el perfil y cómo confirmarlos.
 

@@ -23,7 +23,7 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis. El pago a cada persona lo definís vos en cada oferta, junto con la fecha y el horario, y la persona lo ve antes de aceptar."
 ---
 
-Organizar una feria o una exposición no es lo mismo que tener un stand. El expositor se ocupa de sus metros; el organizador se ocupa de todo lo demás: que los expositores puedan entrar a armar, que el visitante se acredite rápido, que encuentre el pabellón que busca, que haya dónde comer y que el predio quede limpio para el día siguiente. Y todo eso durante varios días seguidos.
+Quien organiza una feria o una exposición necesita acreditadores, orientadores, control de accesos, guardarropa y limpieza durante varios días. El expositor se ocupa de sus metros y el organizador de todo lo demás: que los expositores puedan entrar a armar, que el visitante se acredite rápido, que encuentre el pabellón que busca, que haya dónde comer y que el predio quede limpio para el día siguiente. Y todo eso durante varios días seguidos.
 
 Esta página es para quien organiza la feria completa (una cámara, una asociación, una productora, un municipio o una empresa que arma su propia exposición): qué bloques de staff hay, cómo dimensionarlos y cómo sostener a la gente varios días. Si lo que tenés es un stand, la guía es otra: [staff para un stand en una feria o exposición](/blog/staff-para-stand-en-feria-o-exposicion).
 

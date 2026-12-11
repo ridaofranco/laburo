@@ -23,7 +23,7 @@ faqs:
     a: "Según el artículo 29 bis de la Ley de Contrato de Trabajo, quien ocupa trabajadores a través de una empresa de servicios eventuales habilitada es solidariamente responsable con ella por las obligaciones laborales. Es un dato para tener en cuenta al elegir proveedor. La figura concreta para tu caso la define tu asesor legal o contable."
 ---
 
-Un evento corporativo no se mide por cuánta gente entra sino por cómo se ve todo desde adentro. Un lanzamiento con la recepción desbordada, un congreso donde nadie sabe en qué sala es la charla o un coffee break que se termina a los diez minutos le quedan pegados a la marca que invita, no al proveedor.
+Un evento corporativo suele llevar recepción y acreditación, orientación a salas, atención del coffee break y técnica, y lo que la empresa mira es cómo funciona cada uno de esos puntos. Un lanzamiento con la recepción desbordada, un congreso donde nadie sabe en qué sala es la charla o un coffee break que se termina a los diez minutos le quedan pegados a la marca que invita, no al proveedor.
 
 Esta página es para quien organiza eventos dentro de una empresa (marketing, recursos humanos, comunicación interna, el área comercial) o para la agencia que los produce: qué perfiles pedir, cuántos, cómo confirmarlos y cómo coordinarlos el día.
 

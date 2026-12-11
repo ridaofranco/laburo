@@ -23,7 +23,7 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis, tanto para una wedding planner que hace varias fiestas por mes como para una familia que organiza una sola. El pago al staff lo definís vos en cada oferta."
 ---
 
-En una fiesta el staff no se ve cuando funciona y se ve muchísimo cuando falla. El guardarropa con fila a la salida, la barra que se queda sin gente justo cuando arranca el baile o el plato principal que llega frío a la mitad de las mesas son lo que los invitados recuerdan, y lo que la familia le recuerda a quien organizó.
+Un casamiento o una fiesta de 15 lleva mozos, barra, recepción, guardarropa, coordinación y montaje, y la cantidad de cada puesto se piensa por momento de la fiesta. El guardarropa con fila a la salida, la barra que se queda sin gente justo cuando arranca el baile o el plato principal que llega frío a la mitad de las mesas son lo que los invitados recuerdan, y lo que la familia le recuerda a quien organizó.
 
 Esta página es para quien arma casamientos, fiestas de 15, aniversarios y otros eventos sociales: wedding planners, organizadoras, salones que necesitan reforzar su equipo y familias que organizan la fiesta por su cuenta. Qué roles pedir, cuánta gente en cada momento, qué escribir en el brief y cómo confirmar.
 
