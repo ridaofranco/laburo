@@ -22,45 +22,45 @@ faqs:
     a: "Desde tu cuenta armás un pedido de precio: contás qué necesitás, sumás las preguntas del desglose y, si querés, los ítems que se cotizan por separado. Pegás los mails de los proveedores, a cada uno le llega un link para cotizar, y los presupuestos te quedan en una tabla para comparar y elegir."
 ---
 
-Pedir presupuesto parece lo fácil del armado de un evento. Mandás un mensaje, esperás, y elegís el más barato. En la práctica, la mitad de las respuestas que llegan no son precios: son preguntas. "¿Para cuánta gente?", "¿a qué hora se puede entrar a montar?", "¿el escenario lo ponen ustedes?". Y cuando por fin tenés tres números, no se pueden comparar, porque cada proveedor cotizó una cosa distinta.
+## ¿Cómo se pide presupuesto a proveedores de eventos para poder compararlos?
 
-Esta guía es para evitar las dos cosas: que el pedido genere repreguntas y que los presupuestos lleguen imposibles de comparar.
+Mandándoles a todos el mismo texto con fecha, lugar, cantidad de personas, horarios del evento y del montaje y qué querés que esté incluido, pidiendo el precio desagregado por renglón y poniendo una fecha de cierre. Si falta algún dato, la mitad de las respuestas llegan como preguntas («¿para cuánta gente?», «¿a qué hora se puede montar?») y los precios que llegan no se pueden comparar porque cada uno cotizó otra cosa.
 
 ## Los datos que tiene que tener cualquier pedido
 
 Sea sonido, catering, estructuras o transporte, hay datos que todo proveedor necesita para darte un precio en serio:
 
 - **Fecha**, y si es más de un día, todos los días.
-- **Lugar**, con dirección. No es lo mismo un salón con montacargas que un primer piso por escalera.
+- **Lugar**, con dirección, porque un salón con montacargas y un primer piso por escalera cambian el trabajo.
 - **Cantidad de personas.** Para catering define todo; para sonido o estructuras define el tamaño.
 - **Horario del evento**, de inicio a fin.
 - **Horario de montaje y desmontaje.** Cuándo se puede entrar a armar y hasta cuándo hay que haber sacado todo. Muchas veces es lo que más mueve el precio.
 - **Qué querés que esté incluido.** Flete, técnico, personal de servicio, vajilla.
 
-Si falta alguno, el proveedor tiene dos opciones: preguntarte (y perdés días) o suponer (y te cotiza algo que no es lo que necesitás). Las dos son peores que escribirlo bien la primera vez.
+Si falta alguno, el proveedor te pregunta y perdés días, o supone y te cotiza algo que no es lo que necesitás.
 
 ## Pedile lo mismo a todos
 
-Parece obvio y es lo que más se rompe. Al primero le mandás el brief completo, al segundo un audio, al tercero "lo mismo que hablamos". Después comparás tres precios que responden a tres pedidos distintos.
+Parece obvio, pero es lo que más falla. Al primero le mandás el brief completo, al segundo un audio, al tercero "lo mismo que hablamos". Después comparás tres precios que responden a tres pedidos distintos.
 
-La regla es simple: **un texto, el mismo, para todos.** Si después de mandarlo te das cuenta de que faltaba un dato, se lo agregás a todos, no solo al que preguntó.
+Conviene mandar **el mismo texto a todos**. Si después te das cuenta de que faltaba un dato, se lo agregás a todos, también a los que no preguntaron.
 
 Y un pedido, un trabajo. Si el cliente te pidió dos cosas distintas (por ejemplo, dos activaciones en lugares diferentes), conviene pedirlas por separado: los proveedores de una no siempre son los de la otra, y dos trabajos metidos en un mismo total no se comparan contra nada.
 
 ## Pedí el precio desagregado
 
-Un paquete cerrado no deja mover nada. Si el cliente recorta una cena o saca una pantalla, con un paquete tenés que volver a pedir todo.
+Con un paquete cerrado es difícil mover algo: si el cliente recorta una cena o saca una pantalla, con un paquete tenés que volver a pedir todo.
 
 Cuando lo que pedís tiene partes (cada comida, cada día, cada servicio), pedí un precio por renglón. Eso te da dos ventajas:
 
 1. Comparás renglón contra renglón, y ves quién es más barato **en qué**.
-2. El proveedor que hace solo una parte puede cotizar esa parte, en vez de no contestar.
+2. El proveedor que hace solo una parte puede cotizar esa parte.
 
-Ojo con una trampa: el total más bajo no siempre es el más barato. Si un presupuesto no incluye uno de los renglones, su total cubre menos trabajo. Compará siempre contra un presupuesto que cubra todo lo que pediste.
+Cuidado con el total más bajo, que no siempre es el más barato. Si un presupuesto no incluye uno de los renglones, su total cubre menos trabajo. Compará siempre contra un presupuesto que cubra todo lo que pediste.
 
 ## Compará en la misma moneda
 
-Es habitual que algunos proveedores coticen en pesos y otros en dólares. Ordenar esos números en una misma lista da cualquier cosa: 22.200 parece más barato que 21.000.000 si no mirás el símbolo.
+Es habitual que algunos proveedores coticen en pesos y otros en dólares. Si los ponés en una misma lista sin mirar el símbolo, 22.200 parece más barato que 21.000.000.
 
 Antes de comparar, llevá todo a la misma moneda con un tipo de cambio que definas vos (y anotá cuál usaste), o compará cada moneda por separado. Lo mismo con IVA: fijate si el precio lo incluye o no, y comparalos en las mismas condiciones.
 
@@ -82,11 +82,11 @@ Y después, las de cada rubro. Algunos ejemplos:
 
 La pregunta de la cocina en catering merece atención: si el servicio necesita cocinar en el lugar y la sede no tiene cocina, el evento se complica y el precio cambia.
 
-Un detalle: preguntá, no excluyas. Si escribís "solo cotizar si tienen X", vas a perder presupuestos que quizás te servían igual. Mejor preguntalo y decidí vos al comparar.
+Conviene preguntar en lugar de excluir. Si escribís «solo cotizar si tienen X», podés perder presupuestos que te servían igual, así que preguntalo y decidí al comparar.
 
 ## Poné fecha de cierre
 
-Sin fecha, cotizar es algo para mañana. Decí en el pedido hasta cuándo recibís presupuestos, y que sea una fecha concreta, con hora. Así las respuestas llegan juntas y comparás todo de una vez, en vez de ir eligiendo con lo que va apareciendo.
+Sin fecha, el proveedor lo deja para después. Decí en el pedido hasta cuándo recibís presupuestos, y que sea una fecha concreta, con hora. Así las respuestas llegan juntas y comparás todo de una vez.
 
 ## Cómo se hace en LABURO
 
@@ -99,4 +99,4 @@ En LABURO, el pedido de precio está armado para resolver justo esto:
 - **Invitás por mail.** Pegás la lista de mails (sale de una planilla tal cual) y a cada proveedor le llega un link para cotizar. Los repetidos se avisan antes de mandar.
 - **Comparás y elegís.** Los presupuestos quedan en una tabla, separados por moneda cuando hay pesos y dólares. Elegís con un botón y se avisa a los que participaron.
 
-Si sos proveedor y querés que te encuentren, podés [publicar tu servicio gratis](/para/proveedores-para-eventos-publicar-servicio) y aparecer en [/servicios](/servicios). Y si además del proveedor te falta la gente, está la guía de [staff para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias). Para estimar cuánta gente necesitás, mirá [esta cuenta](/blog/cuanta-gente-necesito-para-mi-evento).
+Si sos proveedor y querés que te encuentren, podés [publicar tu servicio gratis](/para/proveedores-para-eventos-publicar-servicio) y aparecer en [/servicios](/servicios). Y si además del proveedor te falta la gente, está la guía de [staff para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias). Para la cuenta del personal, mirá [cuánta gente necesito para mi evento](/blog/cuanta-gente-necesito-para-mi-evento).
