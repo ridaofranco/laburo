@@ -13,7 +13,7 @@ faqs:
   - q: "When does it make sense to hire food trucks for an event?"
     a: "When the event is outdoors or on a large site, when people move around instead of sitting at tables and when you want variety without setting up a kitchen. For a served dinner with assigned tables, or a venue with nowhere to park a vehicle, traditional catering is usually the better option."
   - q: "How many food trucks do I need for my event?"
-    a: "It comes from how many people eat in the busiest time slot and how many dishes per hour each truck serves with its menu. You ask each supplier for that second figure when quoting. With both numbers you know how many trucks it takes for the queue not to swallow the night."
+    a: "It comes from how many people eat in the busiest time slot and how many dishes per hour each truck serves with its menu. You ask each supplier for that second figure when quoting. Dividing the first figure by the second gives you how many trucks you need to keep the queues reasonable."
   - q: "What paperwork should I ask a food truck for?"
     a: "A current municipal licence, the food handler certificate of everyone working inside, fire extinguishers with up-to-date charge and insurance. In Buenos Aires City, Law 5,707 requires a general licence issued by the Government Control Agency, valid for one year. Elsewhere, ask the local council what it requires."
   - q: "What does a food truck need from the event venue?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the platform is in Spanish. Food trucks and caterers are listed in its services directory and you request a price through a form. For the staff around them (runners, cleaning, access control) you post the search and people from the pool, which has more than 1,200 applicants, apply. Write to us on WhatsApp to find out how to get started."
 ---
 
-A food truck solves an event's food without setting up a kitchen, brings movement to the space and people usually like it. But it brings things catering doesn't: a vehicle that has to get in, power, water, waste and a queue that forms by itself if you got the numbers wrong. This guide is for production companies, businesses and organisers thinking of adding one or several: when it makes sense, how many to book, what paperwork to ask for, what to agree with the venue and how to get quotes.
+## How do you hire food trucks for an event?
+
+Work out how many people will eat in the busiest hour, ask each truck how many dishes per hour it serves with its menu, and book enough trucks to cover that peak. Before confirming, ask for the municipal licence, the food handler certificates and the insurance, and check with the venue that the vehicle can get in and has power, water and somewhere to leave its waste.
+
+This guide is for production companies, businesses and organisers thinking of adding one or several trucks. It covers when they suit an event, how many to book, what paperwork to ask for (with the Buenos Aires City rules), what to agree with the venue, the two usual arrangements and what to ask when quoting.
 
 ## When it makes sense and when it doesn't
 
@@ -41,13 +45,13 @@ Think twice when:
 
 ## How many food trucks to book
 
-As with the bar or valet parking, what matters isn't the total guest count but **how many eat at the same time**. You need three figures:
+As with the bar or valet parking, you size it by **how many people eat at the same time**, not by the total guest count. You need three figures:
 
 1. **How many people eat.** It isn't always the whole list: at an event with a cocktail reception first, some people arrive having eaten.
 2. **The busiest time slot.** The hour when most orders come in. At a party it's usually right after opening; at a festival, between bands.
-3. **How many dishes per hour each truck serves.** It depends on the menu: something made to order isn't the same as something ready to serve. The supplier has this figure; ask for it in writing when quoting.
+3. **How many dishes per hour each truck serves.** It depends on the menu, because a dish made to order takes longer than one that is ready to serve. The supplier has this figure; ask for it in writing when quoting.
 
-**Example with assumed numbers** (just to show the calculation, not real data): if you estimate that 300 people eat in the first hour and each truck serves 100 dishes per hour with its menu, you need 3 trucks so nobody waits longer than is reasonable. If each one has a different offer, people won't split evenly: the longest queue will be at the most popular one, so the best-selling menu should be on two trucks or have more people inside.
+**Example with assumed numbers** (just to show the calculation, not real data): if you estimate that 300 people eat in the first hour and each truck serves 100 dishes per hour with its menu, you need 3 trucks so nobody waits longer than is reasonable. If each one has a different offer, people won't split evenly and the longest queue will form at the most popular one, so put the best-selling menu on two trucks or ask for more people inside that truck.
 
 The general logic of sizing by the peak is in [how many staff for an event](/en/blog/how-many-staff-for-an-event).
 
@@ -73,7 +77,7 @@ Selling on the street or in a square is a different matter: it requires a separa
 
 ## What to agree with the venue
 
-A food truck is a vehicle: before you close anything, look at the venue with these questions.
+Because a food truck is a vehicle, check these points at the venue before you close anything.
 
 - **Access.** Where it gets in, how high and wide the gate is, whether it has to cross grass or a ramp.
 - **Ground.** Firm and level. On wet grass, a heavy vehicle sinks.
@@ -86,7 +90,7 @@ If you add several trucks, draw a simple plan with each one's position, each one
 
 ## The arrangement: fixed price or selling to the public
 
-There are two ways of working with a food truck, and they change everything:
+There are two usual ways of working with a food truck, and the agreement is different for each:
 
 - **Fixed price.** You pay, per person or for a number of dishes, and guests eat without paying. It's usual at weddings and company events. Agree how many dishes per person, what happens if there's food left over or it runs short, and how the truck tracks what it serves (tokens, wristbands, a list).
 - **Selling to the public.** Guests pay for what they eat and the truck charges directly. It's usual at fairs and festivals. There's usually a fee or a percentage of sales for the organisers, and you should have in writing the prices it will charge and the payment methods it accepts.
@@ -95,7 +99,7 @@ Mixed formats also exist: a number of dishes paid for by the organisers and the 
 
 ## What to ask when quoting
 
-Put everything in a single request, with the event details (date, venue, hours, number of people, arrangement). Then ask:
+Send a single request with the event details (date, venue, hours, number of people and arrangement), and ask:
 
 1. **Menu and portions**, and whether there are gluten-free, vegetarian or vegan options.
 2. **How many dishes per hour** it serves with that menu.
@@ -109,16 +113,16 @@ How to put that request together so you get fast, comparable replies is in [how 
 
 ## Common mistakes
 
-- **Calculating by the total guest count** and not by the slot when people eat.
+- **Calculating by the total guest count** instead of the number of people eating in the busiest slot.
 - **Not checking access** until the day of the event.
-- **Not asking about power** and finding out the panel can't cope.
-- **Leaving waste without an owner.**
-- **Confirming without paperwork**, trusting that "they have it".
+- **Not asking about power** and finding out on the day that the panel can't cope.
+- **Not deciding who takes away the waste**, so it stays at the venue.
+- **Confirming without seeing the paperwork** because the supplier says they have it.
 
 ## Sources
 
 - Buenos Aires City Law 5,707, regulatory framework for food vehicles, articles 6, 9, 10, 11, 13 and 14 (Digesto porteño): https://digesto.buenosaires.gob.ar/documento/download/Ley%20Ciudad-5707__03fd8966caa57cb37efcb2abc5110e1780eb4bcf.pdf
 
-## Planning an event in Argentina?
+## Staff around the food trucks in Argentina
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need around the food trucks (runners, cleaning, access control) [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20hiring%20food%20trucks%20for%20an%20event%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need around the food trucks (runners, cleaning, access control) [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20hiring%20food%20trucks%20for%20an%20event%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, including from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

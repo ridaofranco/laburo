@@ -1,7 +1,7 @@
 ---
 title: "How to go from odd jobs to getting called regularly for events"
 seoTitle: "How to Get Regular Event Work | LABURO"
-description: "What producers look at when deciding who to call again, why answering fast matters so much and seven things that turn odd event jobs into steady work."
+description: "What producers look at when choosing who to call again, and seven habits that turn odd event jobs into regular work."
 slug: "how-to-get-regular-event-work"
 traduccionDe: "como-lograr-que-te-llamen-seguido-para-eventos"
 kicker: "Guide"
@@ -11,88 +11,88 @@ order: 18
 lang: en
 faqs:
   - q: "How do I get called regularly for event work?"
-    a: "By being the person a producer doesn't have to think twice about. That's built with five concrete habits: answering offers fast (even to decline), arriving at the call time and not a few minutes later, clocking in and out, giving early notice on WhatsApp if you can't make it, and doing well a job someone else would find hard. The people who deliver are the ones who get called again; there's no shortcut beyond that."
+    a: "Producers call again the people who made their day easier at the last event. In practice that comes down to a few habits: answering offers quickly (even to decline), arriving at the call time, clocking in and out, giving early notice on WhatsApp if you can't make it, and being willing to take the harder shifts such as setup and teardown."
   - q: "Does declining an offer count against me?"
-    a: "No. Declining quickly is useful information for the producer: it frees the position and gives them time to find someone else. What does count against you is not answering and letting the offer expire: that frees nothing in time and leaves the producer with an open place they thought was covered. If you can't, decline. It's better for both of you."
+    a: "No. Declining quickly frees the position and gives the producer time to choose someone else. What causes trouble is not answering and letting the offer expire, because the producer keeps waiting for a place they thought was covered. If you can't make it, decline the offer."
   - q: "Can the producer see how I worked at previous events?"
-    a: "Yes. On the producer's side, each person they worked with can be marked as a favourite and carry a private note about their performance, plus a rating from 1 to 5 per event. Those notes and ratings are internal to the producer: you don't see them. They also see your event history and your clocked hours. That's why the second event is decided during the first."
+    a: "Yes. On the producer's side, each person they worked with can be marked as a favourite and carry a private note about their performance, plus a rating from 1 to 5 per event. Those notes and ratings are internal to the producer: you don't see them. They also see your event history and your clocked hours, so how you work at one event weighs on whether they choose you for the next."
   - q: "Does accepting event jobs mean joining a permanent team?"
-    a: "No. It's temporary work: each call-out is per event, with set dates and hours, and when you accept you're confirmed for that event. Being in the pool doesn't guarantee you'll be called. What does happen in practice is that the people who answered fast, arrived on time and delivered are the first ones sought out when a similar event comes up."
+    a: "No. It's temporary work: each offer is for one event, with set dates and hours, and when you accept you're confirmed for that event. Being in the pool doesn't guarantee you'll be chosen. In practice, producers tend to pick again the people who answered quickly, arrived on time and did the job well when a similar event comes up."
 ---
 
-Doing odd jobs means taking whatever comes up. Getting called regularly is something else: it means that when a producer has to fill a position, they think of you before opening the search.
+## How do you get called regularly for event work?
 
-This isn't about charisma. It's about what happens on the other side of the screen, and about five or six very concrete habits.
+Producers choose again the people who answered quickly, arrived at the call time, gave notice when they couldn't make it and did the job well at the last event. On LABURO, each producer can also mark you as a favourite, leave a private note and rate your work after each event, and they look at that when they choose among the people who apply to their next search.
 
-## What happens on the other side
+This guide explains what the producer sees about you, and the seven habits that most influence whether they choose you again: answering offers, arriving on time, giving notice, clocking in and out, taking the harder shifts, keeping your profile up to date and adding trades one at a time.
 
-When a producer opens the pool and looks for, say, four bar staff for a Saturday, they don't start from scratch. They start with the people they already know.
+## What the producer sees
+
+When a producer posts a search, say for four bar staff for a Saturday, and people from the pool apply, they usually look first at the people they already know.
 
 On the producer's side there are three things you don't see:
 
-- They can mark you as a **favourite**, and they have their own list where they'll find you without searching.
+- They can mark you as a **favourite**, which puts you on a list they check first.
 - They can leave a **private note** about your work.
 - They can give you a **rating from 1 to 5** after each event.
 
-They also see your history: which events you were at and how many hours you clocked at each one.
+They also see your history: which events you worked at and how many hours you clocked at each one.
 
-All of that is internal to the producer. You don't see it and you can't argue with it. The only thing you can do is what determines it: **the second event is decided during the first**.
+All of that is internal to the producer, and you don't see it. What you can do is work well at each event, because that is what ends up in those notes.
 
-## 1. Answer fast. Declining is also an answer
+## 1. Answer offers quickly, even to decline
 
-The offer reaches you by email with its own link, and that link **expires**. Meanwhile, on the other side, that position shows as pending: neither filled nor open.
+When a producer chooses you, the offer reaches you by email with its own link, and that link **expires**. While you haven't answered, the position shows as pending on the producer's side.
 
-If you accept, the place is filled. If you decline, it's open again and the producer can go and find someone else in time. Both answers help.
+If you accept, the place is filled. If you decline, the producer can choose someone else in time. Both answers help them.
 
-The one that doesn't help is not answering. An expired offer leaves the producer with a position they thought was nearly settled and that falls through just when there's no margin left. **Declining doesn't count against you. Disappearing does.**
+Not answering is what causes trouble, because an expired offer leaves the producer with a position they thought was nearly settled, often when there is little time left to fill it. Declining doesn't count against you.
 
-And if you're about to let an offer expire without meaning to, you'll get a reminder before it lapses: use it, even if it's to say no.
+If you are about to let an offer expire without meaning to, you'll get a reminder before it lapses. Use it, even if it's to say no.
 
 ## 2. Arrive at the call time
 
-The call time is almost never the time the event opens. People are called earlier precisely so everything is ready when the public arrives.
+The call time is almost always earlier than the time the event opens, because the team has to have everything ready when the public arrives.
 
-Arriving at the call time (not five minutes later) is the habit that weighs most in whether you get called again, and it's also the easiest to keep. The day before your shift you'll get a reminder with the venue and the time, so there's no "I forgot" excuse. For the rest of the day, read [your first day working at an event](/en/blog/first-day-working-at-an-event).
+Arriving at the call time, and not five minutes later, is the habit that weighs most when a producer decides whether to choose you again. The day before your shift you'll get a reminder with the venue and the time. For the rest of the day, read [your first day working at an event](/en/blog/first-day-working-at-an-event).
 
 ## 3. Give early notice when you can't make it
 
-It will happen. You get ill, something clashes, you can't get there.
+Sooner or later you'll get ill, something will clash or you won't be able to get there.
 
-The difference between a problem and a disaster is hours of notice. **A gap flagged in time gets covered; the same gap discovered with the doors open doesn't.** The shift reminder asks exactly that of you: let them know straight away on WhatsApp if you can't make it. How to do it well is in [how to cancel an event shift](/en/blog/how-to-cancel-an-event-shift).
+What matters then is how much notice you give. With a few hours' warning the coordinator can find someone else, while a gap discovered with the doors open usually stays uncovered. The shift reminder asks you to let them know straight away on WhatsApp if you can't make it. How to do it well is in [how to cancel an event shift](/en/blog/how-to-cancel-an-event-shift).
 
-Nobody remembers badly the person who gave notice in time. Everyone remembers the one who didn't show up and didn't answer.
+Producers remember who gave notice in time and who didn't show up without answering.
 
 ## 4. Clock in and out
 
-It looks like a formality and it's your backup. Clocking in records your real hours at the event, which is what nobody argues about later: you don't have to claim from memory and the producer doesn't have to pay from screenshots.
+Clocking in and out records your real hours at the event. Later, neither you nor the producer has to work out the hours from memory or from screenshots.
 
-It also builds your history. Over time, your events worked and your clocked hours are concrete proof that you take this seriously.
+It also builds your history. Over time, your events and clocked hours show producers you haven't worked with that you turn up and stay for the shift.
 
-## 5. Do well a job someone else would find hard
+## 5. Take the harder shifts
 
-This is the one that pays off most in the medium term. The positions that make you hard to replace are the ones that add responsibility, certification, your own equipment or autonomy.
+Setup, teardown and the early hours usually have more places and fewer applicants, and they are where the people running the event see how you work. Over time, the positions that make you harder to replace are the ones with more responsibility, a certification, your own equipment or more autonomy. If you want to see how that path works, read [from event staff to team coordinator](/en/blog/from-event-staff-to-team-coordinator).
 
-But before that there's something cheaper and quicker: **take the shifts nobody wants.** Setup, teardown, the early hours. There are more places, less competition and it's where people see you really work. Half the people who later coordinate a team started out unloading trucks. If you want to see that path, read [from event staff to team coordinator](/en/blog/from-event-staff-to-team-coordinator).
+## 6. Keep your profile up to date
 
-## 6. Keep your profile alive
+If you've moved, learned a trade, now have your own transport or can travel, update your profile. When producers look at the people who applied, they filter by area, weekend availability, willingness to travel, own transport and how much notice you need to take a job.
 
-If you've moved, added a trade, now have your own transport or can travel, update it. The filters used to build each event's crew are literal: area, weekend availability, willingness to travel, own transport and how much notice you need to take a job.
+An out-of-date profile can leave you out of a search before anyone sees your work. If you never filled it in properly, [here's how](/en/blog/event-staff-profile-what-to-include).
 
-An out-of-date profile doesn't leave you out because of your work: it leaves you out before anyone sees it. If you never built it properly, [here's how](/en/blog/event-staff-profile-what-to-include).
+## 7. Add trades one at a time, honestly
 
-## 7. Expand one position at a time, honestly
-
-Adding neighbouring trades works: from barback to bartender, from loading to stagehand, from registration staff to scanner operator. Adding twenty trades you can't do doesn't: you get offers you can't fulfil, and then the note left on the other side is worse than if you'd never appeared.
+Adding a neighbouring trade works well: from barback to bartender, from loading to stagehand, from registration staff to scanner operator. Ticking twenty trades you can't do means you'll be offered jobs you can't fulfil, and the note the producer leaves after that event will count against you.
 
 Tick what you know, add what you're learning and explain it in your experience details.
 
-## What we won't promise you
+## What LABURO doesn't guarantee
 
-Being in the pool doesn't guarantee you'll be called, and accepting an event doesn't make you part of a permanent team: **you're confirmed for that event**, with set dates and hours. Event work is temporary and that's how it works.
+Being in the pool doesn't guarantee you'll be chosen, and accepting an event doesn't make you part of a permanent team: **you're confirmed for that event**, with set dates and hours. Event work is temporary.
 
-What is true is this: in a trade where the number one problem is people who don't show up, being predictable is the best card you have. And it's free.
+What does help is being reliable, because people who don't show up are one of the biggest problems producers have.
 
-It's worth explaining where these criteria come from: they're the ones [SOMOS DER](https://somosder.com) uses to decide who to call again. It's a production company, not a job board, so what it looks at is the same thing anyone hiring you for an event will look at.
+These criteria come from the way [SOMOS DER](https://somosder.com), the production company that built LABURO, decides who to choose again for its own events. Anyone hiring you for an event will look at much the same things.
 
 ## Looking for event work in Argentina?
 
