@@ -15,24 +15,28 @@ faqs:
   - q: "Cosa si chiede a un barista in un evento?"
     a: "Che faccia un caffè costante e veloce nei picchi, che abbia la postazione pronta prima dell'apertura, che tenga pulite la macchina e il banco per tutto il turno e che tratti bene una fila lunga. A volte ti chiedono anche di montare e smontare la postazione. Quello che ti tocca deve essere scritto nell'offerta prima che tu accetti."
   - q: "Serve l'attestato per alimentaristi per lavorare come barista negli eventi?"
-    a: "In Argentina l'articolo 21 del Codice Alimentare Argentino chiede il «carnet de manipulador de alimentos» a chiunque sia o possa essere a contatto con alimenti dove si producono o si vendono, e un barista prepara bevande e maneggia latte. Il carnet dura tre anni e vale in tutto il paese. Averlo valido ti apre più offerte nella ristorazione. Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente locale."
+    a: "In Argentina l'articolo 21 del Codice Alimentare Argentino chiede il «carnet de manipulador de alimentos» a chiunque sia o possa essere a contatto con alimenti dove si producono o si vendono, e un barista prepara bevande e maneggia latte. Il carnet dura tre anni e vale in tutto il paese. Chi organizza la ristorazione di solito lo chiede, quindi conviene averlo valido. Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente locale."
   - q: "Che tipo di eventi ingaggia baristi?"
     a: "I più comuni sono congressi, convention e giornate aziendali con coffee break, stand in fiera che offrono caffè per attirare visitatori e attivazioni di marca. Compaiono anche in matrimoni e feste con una postazione caffè alla fine. Ogni formato ha il suo ritmo, quindi conviene chiedere quante persone sono previste."
   - q: "Come si trova lavoro da barista negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Barista, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando c'è un evento che chiede quel ruolo nella sua zona, riceve una proposta con date, orari e paga, e decide dal telefono se accettarla."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Barista, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando una casa di produzione pubblica una ricerca per quel ruolo nella sua zona, si candida; se la scelgono, riceve una proposta con date, orari e paga, e decide dal telefono se accettarla."
 ---
 
-Se hai già lavorato come barista in una caffetteria, sai macinare, estrarre e montare il latte. In un evento userai tutto questo, ma in altre condizioni: una postazione che si monta quel giorno, un pubblico che arriva in blocco e un turno che non somiglia a quello di un locale. Questa guida racconta cosa cambia, cosa ti chiedono e come compilare il profilo perché ti arrivino date.
+## Cosa fa un barista in un evento?
+
+Il barista in un evento prepara il caffè in una postazione che si monta quel giorno, spesso con una macchina che non è la sua, e serve il pubblico che arriva tutto insieme nel coffee break o alla fine di un intervento. Gli si chiede un caffè uguale dal primo all'ultimo anche nei picchi, la postazione pronta prima dell'apertura e pulita per tutto il turno.
+
+Se hai già lavorato in una caffetteria sai macinare, estrarre e montare il latte, e in un evento usi le stesse cose in condizioni diverse. Qui raccontiamo cosa cambia, cosa ti chiedono e come compilare il profilo.
 
 ## Cosa cambia rispetto a una caffetteria
 
-In una caffetteria conosci la tua macchina, il tuo macinino e la tua acqua. Calibri al mattino e per il resto del giorno aggiusti poco alla volta. In un evento quasi niente di tutto questo è scontato:
+In una caffetteria conosci la tua macchina, il tuo macinino e la tua acqua. Calibri al mattino e per il resto del giorno aggiusti poco alla volta. In un evento molte di queste cose cambiano ogni volta:
 
 - **La postazione è mobile.** Può essere un banco nella hall di un hotel, un bancone in uno stand o un tavolo in una sala. Tocca a te sistemare tutto per lavorare comodo e senza incrociare il pubblico.
 - **La macchina forse non è la tua.** Spesso la fornisce chi ti ingaggia o un noleggio. Arriva in anticipo per conoscerla e calibrare.
-- **Acqua ed elettricità comandano.** Chiedi prima se c'è una presa vicina, che potenza regge e da dove arriva l'acqua. È la prima cosa che si blocca in una postazione da evento.
+- **Acqua ed elettricità.** Chiedi prima se c'è una presa vicina, che potenza regge e da dove arriva l'acqua, perché sono i problemi più frequenti in una postazione da evento.
 - **Il pubblico arriva a ondate.** In un congresso tutti escono dalla sala nello stesso momento e hai quindici o venti minuti per servire una fila intera. Tra un picco e l'altro si rifornisce, si pulisce e si prepara il successivo.
-- **Il menù è corto.** Di solito sono poche opzioni (espresso, macchiato, caffellatte, qualche alternativa vegetale). Lo decide chi ingaggia, non tu.
+- **Il menù è corto.** Di solito sono poche opzioni (espresso, macchiato, caffellatte, qualche alternativa vegetale). Lo decide chi ti ingaggia.
 
 ## Dove compare il ruolo
 
@@ -43,11 +47,11 @@ I formati in cui si chiede di più un barista sono:
 - **Attivazioni di marca**, a volte con una bevanda o una tazza disegnata per l'occasione.
 - **Matrimoni e feste** con una postazione caffè alla fine della cena.
 
-Ognuno ha un ritmo diverso: in una fiera il flusso è più regolare durante il giorno, in un congresso è tutto o niente.
+Ognuno ha un ritmo diverso: in una fiera il flusso è più regolare durante il giorno, mentre in un congresso si lavora quasi tutto nei coffee break.
 
 ## Cosa ti chiedono
 
-**Caffè costante nel picco.** Il primo macchiato e il centesimo devono uscire uguali. Se la fila ti mette fretta e cominci a saltare passaggi, si sente nella tazza.
+**Caffè costante nel picco.** Il primo macchiato e il centesimo devono uscire uguali, anche quando la fila mette fretta e viene la tentazione di saltare qualche passaggio.
 
 **Postazione pronta prima dell'apertura.** Macchina calda, macinino calibrato, latte freddo a portata di mano, tazze o bicchieri in ordine, zucchero, dolcificante, cucchiaini e tovaglioli al loro posto. Chiedi a che ora devi arrivare per allestire.
 
@@ -55,7 +59,7 @@ Ognuno ha un ritmo diverso: in una fiera il flusso è più regolare durante il g
 
 **Sapere cosa servi.** Se qualcuno chiede se c'è latte senza lattosio o un'opzione vegetale, devi saperlo prima che apra la postazione.
 
-**Modi con la fila.** È l'ospite di qualcun altro. Pazienza, una risposta gentile se qualcosa è finito e, se qualcuno diventa pesante, avvisi il tuo responsabile.
+**Modi con la fila.** Chi fa la fila è ospite dell'azienda che ti ha ingaggiato, quindi serve pazienza e una risposta gentile se qualcosa è finito. Se qualcuno diventa pesante, avvisi il tuo responsabile.
 
 **Coordinamento con il resto della squadra.** Spesso il caffè condivide lo spazio con il bar, i camerieri o i runner. Se vuoi vedere come lavorano accanto a te, ci sono [lavorare come barman negli eventi](/it/blog/lavorare-come-barman-negli-eventi) e [lavorare come cameriere negli eventi](/it/blog/lavorare-come-cameriere-negli-eventi).
 
@@ -89,7 +93,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Più dettagli in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un'azienda pubblica una ricerca per un barista nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti, e rispondi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per un barista nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga, e rispondi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
 
 ## Fonti
 

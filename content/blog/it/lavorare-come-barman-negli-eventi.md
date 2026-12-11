@@ -15,46 +15,50 @@ faqs:
   - q: "Cosa si chiede a un barman in un evento?"
     a: "Velocità senza perdere precisione, una mise en place pronta prima che apra il bar, conoscere a memoria la drink list dell'evento e buoni modi anche con la fila. Se il bar incassa, ti possono chiedere anche di chiudere la cassa alla fine. Quello che ti tocca fare deve essere scritto nell'offerta prima che tu accetti."
   - q: "Serve l'attestato per alimentaristi per lavorare come barman?"
-    a: "Dipende da cosa fai e da cosa chiede chi ti ingaggia, ma al bar si maneggiano ghiaccio, frutta e guarnizioni, quindi è normale che lo chiedano. In Argentina si chiama «carnet de manipulador de alimentos» e averlo valido ti apre più offerte nella ristorazione. Nella guida sull'attestato spieghiamo cos'è e come si ottiene."
+    a: "Dipende da cosa fai e da cosa chiede chi ti ingaggia, ma al bar si maneggiano ghiaccio, frutta e guarnizioni, quindi è normale che lo chiedano. In Argentina si chiama «carnet de manipulador de alimentos» e conviene averlo valido. Nella guida sull'attestato spieghiamo cos'è e come si ottiene."
   - q: "Posso servire alcol a un minore di 18 anni se l'evento lo permette?"
     a: "No. In Argentina la Legge 24.788 vieta su tutto il territorio nazionale la vendita di qualsiasi bevanda alcolica ai minori di diciotto anni, e questo non dipende da quello che dice l'evento. Se hai dubbi sull'età di qualcuno, non servi e avvisi il tuo responsabile."
   - q: "Come si trova lavoro da barman negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Bartender o Aiuto barman, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando c'è un evento che chiede quel ruolo nella sua zona, riceve una proposta con date, orari e paga, e decide se accettarla."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Bartender o Aiuto barman, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando una casa di produzione pubblica una ricerca per quel ruolo nella sua zona, si candida; se la scelgono, riceve una proposta con date, orari e paga, e decide se accettarla."
 ---
 
-Se hai già lavorato dietro un bancone, il mestiere ce l'hai. Quello che cambia in un evento è tutto il resto: il posto, la drink list, il ritmo e chi ti ingaggia. Questa guida è per chi vuole lavorare come barman negli eventi: cosa è diverso, cosa ti chiederanno, quali documenti conviene avere e come compilare il profilo perché ti trovino.
+## Cosa ti chiedono per lavorare come barman negli eventi?
 
-## Bar dell'evento e bar del locale: cosa cambia
+A un barman in un evento chiedono velocità senza perdere precisione, la mise en place pronta prima che apra il bar, la drink list dell'evento a memoria e buoni modi con la fila, e a volte di chiudere la cassa. Conviene anche avere il carnet de manipulador de alimentos e conoscere la regola sull'alcol ai minori, che in Argentina non si può servire sotto i diciotto anni.
 
-In un locale conosci il bancone a memoria: dove sta ogni bottiglia, quanto ghiaccio si consuma il venerdì, cosa ordina il cliente di sempre. In un evento niente di tutto questo è scontato.
+Se hai già lavorato dietro un bancone sai fare il mestiere, e in un evento cambiano il posto, la drink list, il ritmo e chi ti ingaggia. Qui vediamo queste differenze, i documenti che conviene avere e come compilare il profilo.
+
+## Bar dell'evento e bar del locale
+
+In un locale conosci il bancone a memoria: dove sta ogni bottiglia, quanto ghiaccio si consuma il venerdì, cosa ordina il cliente di sempre. In un evento queste cose cambiano ogni volta.
 
 - **Il bar si monta quel giorno.** Può essere un tavolone in un'area all'aperto, un bar mobile in una sala o un bancone in uno stand. Arrivi, lo sistemi e lo fai funzionare.
-- **La drink list è corta e non l'hai scelta tu.** La decide il marchio, la casa di produzione o l'azienda che ha esternalizzato il bar. Il tuo lavoro è eseguirla veloce e sempre uguale.
+- **La drink list è corta e la decide qualcun altro**, cioè il marchio, la casa di produzione o l'azienda che ha esternalizzato il bar. Il tuo lavoro è prepararla veloce e sempre uguale.
 - **Il pubblico arriva a ondate.** All'apertura, nell'intervallo, dopo lo spettacolo. Tra un picco e l'altro si rifornisce e si pulisce.
 - **La squadra cambia.** Spesso lavori con persone che non conosci e con un responsabile che ti presentano quel giorno.
 - **L'orario è quello dell'evento.** Comprende arrivare prima per allestire e restare dopo per smontare, se così si è concordato.
 
 ## Cosa ti chiedono
 
-**Velocità senza perdere precisione.** In un picco la fila ti misura da quanto ci metti. Ma un drink fatto male o un bancone bagnato e in disordine si notano lo stesso.
+**Velocità senza perdere precisione.** Nei picchi la fila guarda quanto ci metti, ma anche un drink fatto male o un bancone bagnato e in disordine si notano.
 
-**Mise en place pronta prima di aprire.** Ghiaccio, bicchieri, frutta tagliata, guarnizioni, bottiglie al loro posto, aiuto barman a portata di mano. Se il bar apre e stai ancora tagliando limoni, sei già in ritardo. Chiedi prima a che ora devi arrivare per allestire.
+**Mise en place pronta prima di aprire.** Ghiaccio, bicchieri, frutta tagliata, guarnizioni, bottiglie al loro posto, aiuto barman a portata di mano. Quando il bar apre, i limoni devono essere già tagliati, quindi chiedi prima a che ora devi arrivare per allestire.
 
 **La drink list a memoria.** Leggila prima dell'evento se te la mandano, e chiedi le dosi: in molti eventi il marchio vuole che ogni drink esca identico.
 
 **Chiusura di cassa, se serve.** Non tutti i bar incassano: in molti eventi aziendali il bar è open. Se incassa, ti possono chiedere di contare il contante, controllare i ticket o chiudere l'incassato con carta alla fine. Se è così, deve essere nell'offerta, e conviene che il conteggio si faccia con il tuo responsabile presente.
 
-**Modi.** Il pubblico di un evento non è il tuo cliente abituale: è l'ospite di un marchio o di un'azienda. Pazienza con la fila, una risposta gentile quando qualcosa manca, e niente discussioni. Se qualcuno diventa pesante, avvisi il tuo responsabile o la sicurezza.
+**Modi.** Il pubblico di un evento è ospite di un marchio o di un'azienda, quindi serve pazienza con la fila e una risposta gentile quando qualcosa manca, senza discutere. Se qualcuno diventa pesante, avvisi il tuo responsabile o la sicurezza.
 
-**Ordine con la squadra.** Se lavori con aiuto barman, loro riforniscono e tu prepari. Coordinare questo è quello che fa rendere un bar.
+**Ordine con la squadra.** Se lavori con aiuto barman, loro riforniscono e tu prepari. Coordinarvi bene fa sì che il bar non si fermi nei picchi.
 
 ## L'attestato per alimentaristi
 
-Al bar si maneggiano ghiaccio, frutta e guarnizioni, quindi è normale che ti chiedano l'attestato per alimentaristi (in Argentina, il «carnet de manipulador de alimentos»). Averlo valido ti abilita a più offerte nella ristorazione ed è un dato che conviene avere caricato. Cos'è, chi lo richiede e come si ottiene è spiegato in [attestato per alimentaristi negli eventi](/it/blog/attestato-alimentarista-per-eventi). Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente locale.
+Al bar si maneggiano ghiaccio, frutta e guarnizioni, quindi è normale che ti chiedano l'attestato per alimentaristi (in Argentina, il «carnet de manipulador de alimentos»). Conviene averlo valido e scriverlo nel profilo. Cos'è, chi lo richiede e come si ottiene è spiegato in [attestato per alimentaristi negli eventi](/it/blog/attestato-alimentarista-per-eventi). Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente locale.
 
-## Alcol e minori: la regola non si negozia
+## Alcol e minori
 
-In Argentina la Legge 24.788 di Lotta contro l'Alcolismo vieta su tutto il territorio nazionale la vendita di qualsiasi tipo di bevanda alcolica ai minori di diciotto anni (articolo 1). Non dipende da quello che dice l'evento né dal fatto che il bar sia open. Se hai dubbi sull'età di qualcuno, non servi e passi la cosa al tuo responsabile: è la decisione che protegge te e l'evento.
+In Argentina la Legge 24.788 di Lotta contro l'Alcolismo vieta su tutto il territorio nazionale la vendita di qualsiasi tipo di bevanda alcolica ai minori di diciotto anni (articolo 1). Non dipende da quello che dice l'evento né dal fatto che il bar sia open. Se hai dubbi sull'età di qualcuno, non servi e passi la cosa al tuo responsabile.
 
 La stessa legge vieta concorsi o eventi che richiedano di bere alcol snaturando la degustazione (articolo 7). Se ti chiedono di organizzare qualcosa del genere dietro il bancone, avvisa.
 
@@ -81,7 +85,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Più dettagli in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un'azienda pubblica una ricerca per barman nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per barman nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga, e decidi se accettarla. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
 
 Se più avanti vuoi smettere di lavorare a chiamata e avere un tuo servizio bar, il passo successivo è pensarlo come un'attività: prezzo per persona o per ora, resa di ogni bottiglia, ghiaccio e rotture.
 

@@ -15,31 +15,35 @@ faqs:
   - q: "Cosa si chiede a un animatore di feste per bambini?"
     a: "Esperienza con i bambini, energia costante per tutto l'evento, voce chiara e la capacità di cambiare gioco quando il gruppo si annoia. Gli si chiede anche di rispettare regole che non si discutono, come non restare da solo con un bambino fuori dalla vista della squadra e non scattare foto senza autorizzazione. Quello che ti tocca fare deve essere scritto nell'offerta prima che tu accetti."
   - q: "Com'è la giornata di un animatore in un evento per bambini?"
-    a: "Comincia prima che arrivino i bambini: arrivi, fai il giro dello spazio, prepari i materiali e ripassi la scaletta con il tuo responsabile. Durante l'evento animi a blocchi e accompagni ogni momento chiave. Finisce con il ritiro dei bambini e il riordino delle tue cose, non con l'ultimo gioco."
+    a: "Comincia prima che arrivino i bambini: arrivi, fai il giro dello spazio, prepari i materiali e ripassi la scaletta con il tuo responsabile. Durante l'evento animi a blocchi e accompagni ogni momento chiave. Finisce quando l'ultimo bambino è stato ritirato e hai riordinato le tue cose."
   - q: "Cosa devo mettere nel profilo per lavorare come animatore?"
     a: "Segna Animatore/Animatrice come mestiere e racconta nel testo libero con quali età hai lavorato, che tipo di eventi hai fatto (compleanni, giornate di marca, scuole, club) e cosa sai fare, come giochi, trucco artistico, palloncini o microfono. Se hai video o foto del tuo lavoro, aggiungi il link al portfolio. Segna anche se sei disponibile nel fine settimana, che è quando si fanno più eventi di questo tipo."
   - q: "Come si trova lavoro da animatore negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, segna Animatore/Animatrice, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando c'è un evento che chiede quel ruolo nella sua zona, riceve una proposta con date, orari e paga, e decide dal telefono se accettarla o rifiutarla."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis, segna Animatore/Animatrice, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando una casa di produzione pubblica una ricerca per quel ruolo nella sua zona, si candida; se la scelgono, riceve una proposta con date, orari e paga, e decide dal telefono se accettarla o rifiutarla."
 ---
 
-Animare i bambini a un compleanno di quartiere e animare un grande evento per bambini si somigliano, ma non sono la stessa cosa. In un evento con molto pubblico, una giornata di marca per famiglie o una festa di fine anno di una scuola o di un club, tu sei parte di una squadra con regole, scaletta e responsabili. Questa guida è per chi vuole lavorare come animatore o animatrice negli eventi per bambini: cosa ti chiederanno, com'è la giornata e cosa mettere nel profilo perché ti chiamino.
+## Cosa serve per lavorare come animatore alle feste per bambini?
+
+Per lavorare come animatore negli eventi per bambini ti chiedono esperienza con gruppi di bambini, energia per tre o quattro ore di animazione, voce chiara, giochi di riserva e il rispetto di alcune regole fisse, come non restare mai da solo con un bambino fuori dalla vista della squadra. Il lavoro consiste nel tenere il ritmo dell'evento seguendo la scaletta, guardando il gruppo tutto il tempo.
+
+In un evento con molto pubblico, come una giornata di marca per famiglie o la festa di fine anno di una scuola o di un club, l'animatore lavora dentro una squadra con regole, scaletta e responsabili, e questo lo distingue da un compleanno in casa. Qui spieghiamo cosa ti chiederanno, com'è la giornata e cosa mettere nel profilo.
 
 ## Cosa fa l'animatore in un evento per bambini
 
 L'animatore tiene il ritmo. Questo comprende:
 
-- **Giochi, laboratori o attività** pensati per l'età dei bambini presenti. Un gruppo di 4 anni non è uno di 10.
+- **Giochi, laboratori o attività** pensati per l'età dei bambini presenti, perché quello che funziona con bambini di 4 anni non funziona con quelli di 10.
 - **Accompagnare lo spettacolo di un fornitore**, se l'evento lo prevede: entrare prima per radunare il gruppo, tenere l'attenzione nei cambi e ordinare l'uscita.
 - **Scandire i momenti della scaletta**: il cibo, la torta, la foto di gruppo, la chiusura. Che i bambini arrivino a ogni momento senza caos dipende molto da te.
 - **Guardare il gruppo tutto il tempo.** Mentre animi, conti le teste. Se un bambino si allontana, piange o va verso una zona chiusa, avvisi.
 
-Quello che non ti tocca: l'accoglienza e il controllo del ritiro. Sono ruoli a parte ed è bene che lo siano. Se ti chiedono di fare le due cose insieme, chiedi chi guarda la lista quando tu sei con il gruppo.
+L'accoglienza e il controllo del ritiro non spettano all'animatore e li fanno altre persone della squadra. Se ti chiedono di fare le due cose insieme, chiedi chi guarda la lista quando tu sei con il gruppo.
 
 ## Cosa ti chiedono
 
-**Esperienza con i bambini.** È la prima cosa che guarda chi forma la squadra. Non serve aver lavorato in grandi eventi, ma sì essere stato responsabile di gruppi: compleanni, centri estivi, laboratori, catechismo, club, scuole.
+**Esperienza con i bambini.** È la prima cosa che guarda chi forma la squadra. Non serve aver lavorato in grandi eventi, ma conviene poter raccontare dove sei stato responsabile di gruppi di bambini, per esempio in compleanni, centri estivi, laboratori, catechismo, club o scuole.
 
-**Energia che duri.** Un evento per bambini può avere tre o quattro ore di animazione. Chi parte a mille e dopo un'ora non ce la fa più si nota. Dosati: alterna giochi movimentati con altri più tranquilli.
+**Energia che duri.** Un evento per bambini può avere tre o quattro ore di animazione. Conviene dosare le forze alternando giochi movimentati e giochi più tranquilli, così arrivi alla chiusura con la stessa energia dell'inizio.
 
 **Voce e presenza.** Che ti sentano senza urlare tutto il tempo. Se c'è un microfono, chiedi prima chi lo gestisce e se c'è qualcuno all'audio.
 
@@ -57,7 +61,7 @@ Quello che non ti tocca: l'accoglienza e il controllo del ritiro. Sono ruoli a p
 
 1. **Arrivo in anticipo.** Prima dei bambini. Fai il giro dello spazio con il tuo responsabile: dove animerai, dove sono i bagni, quali zone sono chiuse (cucina, piscina, magazzino, uscita sulla strada).
 2. **Allestimento.** Materiali, musica se la usi, lo spazio del gioco. Se porti cose tue, che siano nell'offerta.
-3. **Ripasso della scaletta.** Quando si mangia, quando si taglia la torta, quando c'è lo spettacolo, quando comincia il ritiro. Chiedi anche cosa fare se un bambino non si trova: chi avvisa e chi.
+3. **Ripasso della scaletta.** Quando si mangia, quando si taglia la torta, quando c'è lo spettacolo, quando comincia il ritiro. Chiedi anche cosa si fa se un bambino non si trova: chi avvisi e chi si occupa di cercarlo.
 4. **Accoglienza dei bambini.** Mentre arrivano, un gioco di benvenuto che non richieda che ci siano tutti.
 5. **Animazione a blocchi.** Seguendo la scaletta, con pause per il cibo e lo spettacolo.
 6. **Chiusura e ritiro.** L'ultimo gioco deve essere uno che si può interrompere in qualsiasi momento, perché i bambini se ne vanno uno alla volta. Resti con il gruppo finché non viene ritirato l'ultimo o finché il tuo responsabile non ti libera.

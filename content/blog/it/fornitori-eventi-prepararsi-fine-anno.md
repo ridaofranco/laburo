@@ -22,32 +22,36 @@ faqs:
     a: "No. Pubblicare il tuo servizio nell'elenco dei fornitori di LABURO è gratuito. Ti registri, inserisci un servizio per ogni cosa che fai con la sua categoria e le sue province, e chi cerca fornitori può trovarti e chiederti un preventivo. LABURO opera in Argentina e l'app è in spagnolo."
 ---
 
-Novembre e dicembre sono i mesi in cui si nota di più la differenza tra un fornitore organizzato e uno che va di corsa. In Argentina, dove dicembre è estate, si sommano le feste di fine anno delle aziende, le chiusure di ciclo, gli eventi privati e gli impegni che tutti vogliono fare "prima delle feste". Questa guida è per chi offre audio, catering, strutture, foto e video, o qualsiasi altro servizio per eventi, e vuole arrivare alla stagione con agenda, squadra e documenti pronti. Non ci sono cifre su quanto cresce la domanda perché non abbiamo una fonte seria per darle: quello che segue è metodo.
+## Come si prepara un fornitore di eventi per la fine dell'anno?
 
-## L'agenda: una sola e con stati chiari
+Un fornitore si prepara per la fine dell'anno prima di novembre, con una sola agenda che distingua le date richieste da quelle prenotate e confermate, una lista di persone di rinforzo per i ruoli chiave, le condizioni di pagamento e cancellazione scritte e la scheda dei servizi aggiornata. In Argentina, dove dicembre è estate, in quelle settimane si sommano le feste aziendali, le chiusure di ciclo e gli eventi privati, e molte date cadono negli stessi fine settimana.
 
-Il problema tipico di fine anno non è la mancanza di lavoro: è promettere la stessa data due volte. Per evitarlo:
+Questa guida è per chi offre audio, catering, strutture, foto e video o qualsiasi altro servizio per eventi. Non diamo cifre su quanto cresce la domanda perché non abbiamo una fonte affidabile per darle.
 
-- **Una sola agenda,** condivisa con chi prende richieste insieme a te (socio, responsabile, chi risponde al telefono). Due agende sono due versioni della verità.
+## Una sola agenda, con stati chiari
+
+Il rischio più comune a fine anno è promettere la stessa data a due clienti. Per evitarlo:
+
+- **Una sola agenda,** condivisa con chi prende richieste insieme a te (socio, responsabile, chi risponde al telefono), perché con due agende prima o poi una data finisce segnata solo in una.
 - **Tre stati:** *richiesta* (ti hanno chiesto un prezzo), *prenotata* (si è verificato quello che chiedi per prendere la data, per esempio un acconto) e *confermata* (tutto chiuso). Solo gli ultimi due bloccano.
-- **Date di scadenza.** Ogni preventivo deve dire quanti giorni vale. Se scade, la data torna libera e lo sai tu, non lo indovini.
-- **Capacità reale per giorno.** Se hai un impianto audio completo, puoi fare tanti eventi al giorno quanti impianti e persone hai, non quanti te ne chiedono. Scrivi quanti puoi farne insieme e non superarlo.
+- **Date di scadenza.** Ogni preventivo deve dire quanti giorni vale. Quando scade, la data torna libera, e averlo scritto ti evita di tenerla ferma per un cliente che non ha confermato.
+- **Capacità reale per giorno.** Il numero di eventi che puoi fare nello stesso giorno dipende da quanti impianti e quante persone hai. Scrivi quanti puoi farne insieme e non accettarne di più.
 - **Tempo di trasferimento e smontaggio.** Due eventi nello stesso giorno ci stanno solo se lo smontaggio del primo e il viaggio verso il secondo rientrano nell'orario.
 
 ## La squadra di rinforzo, prima che serva
 
-In alta stagione, quello che manca non è l'attrezzatura: sono le persone. Qualcuno si ammala, qualcuno ha trovato un'altra data, qualcuno non arriva.
+In alta stagione la cosa che manca più spesso sono le persone, perché chi lavora con te può ammalarsi o avere preso un'altra data.
 
 - **Prepara la lista dei rinforzi a ottobre,** con nome, ruolo, zona e disponibilità di ognuno per le date forti.
 - **Conferma per iscritto** ogni giornata con orario di arrivo, di chiusura e compenso concordato.
 - **Abbi un sostituto in mente per ogni ruolo chiave,** non per tutti: il tecnico principale, il capo cucina, la persona che gestisce la struttura.
-- **Controlla l'attrezzatura** prima della prima data: cavi, luci, stoviglie, tensostrutture, batterie e schede di memoria. Quello che si rompe a dicembre si ripara a gennaio.
+- **Controlla l'attrezzatura** prima della prima data: cavi, luci, stoviglie, tensostrutture, batterie e schede di memoria. A dicembre i tecnici e i negozi di ricambi sono pieni, e una riparazione può arrivare dopo le date che ti servono.
 
 Se devi aggiungere personale per tecnica, montaggio o ristorazione, LABURO ha un pool di oltre 1.200 schede: pubblichi la ricerca e si candida chi fa quel lavoro. Il metodo per prenotare le persone per tempo è in [prenotare lo staff per dicembre](/it/blog/prenotare-staff-per-dicembre).
 
 ## Le condizioni, scritte prima di quotare
 
-In alta stagione ogni data vale di più, e una cancellazione tardiva ti lascia con la data vuota. Per questo conviene avere un testo base di condizioni, che si adatta ma non si inventa ogni volta:
+In alta stagione ogni data vale di più, e una cancellazione tardiva ti lascia con la data vuota. Per questo conviene avere un testo base di condizioni da adattare a ogni preventivo:
 
 - **Cosa include e cosa non include** il prezzo: trasporto, montaggio, ore, personale, materiali di consumo.
 - **Validità del preventivo,** in giorni.
