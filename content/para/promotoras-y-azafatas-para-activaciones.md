@@ -26,9 +26,9 @@ Para conseguir promotoras y azafatas para una activación podés publicar gratis
 
 Durante esas horas, la persona que está en el stand, en la puerta del local o en el punto de sampling es quien habla en nombre de la marca, así que conviene elegirla con el mismo cuidado que el resto de la acción. Lo que sigue sirve para marcas, agencias de marketing y productoras, y cuenta cuántas personas pedir, qué perfil, cómo armar el brief y los turnos.
 
-## Primero, el rol exacto
+## El rol exacto
 
-Promotora, azafata y brand ambassador no son lo mismo, y pedir el rol equivocado es el origen de la mitad de las activaciones flojas. En el catálogo de oficios de LABURO, dentro de **Atención y experiencia**, están separados:
+Promotora, azafata y brand ambassador son trabajos distintos, y cuando se pide un rol por otro la persona termina haciendo algo para lo que no la elegiste. En el catálogo de oficios de LABURO, dentro de **Atención y experiencia**, están separados:
 
 | Rol | Qué hace en la activación | Qué mirar en el perfil |
 |---|---|---|
@@ -43,7 +43,7 @@ Si la acción tiene una parte de acreditación o control en la entrada, sumá es
 
 ## Cuántas pedir
 
-La cuenta es la misma que para cualquier staff, pero en activaciones se olvida siempre la tercera parte:
+La cuenta es la misma que para cualquier staff, y en activaciones lo que más se olvida son los turnos y los relevos:
 
 1. **Posiciones.** Cada punto que tiene que estar atendido al mismo tiempo: la entrada al stand, la demo, el sampling, el registro.
 2. **Ritmo.** Cuántas personas atiende cada posición por hora en el pico.
@@ -62,19 +62,19 @@ La explicación paso a paso está en [cuánta gente necesitás para tu evento](/
 
 Más criterios generales en [qué mirar antes de contratar personal para un evento](/blog/que-mirar-antes-de-contratar-personal-evento).
 
-## El brief que funciona
+## El brief
 
-Una promotora rinde lo que rinde su brief. El que funciona tiene dos partes:
+Gran parte de cómo trabaja una promotora depende de lo que le explicaste antes. El brief conviene armarlo en dos partes:
 
 **Lo operativo, en la oferta:** rol, fecha, lugar, horario de convocatoria y de salida, pago y vestimenta o uniforme.
 
 **Lo de marca, en una hoja corta que se manda antes:** el mensaje clave en una o dos frases, qué se puede decir y qué no, qué hacer con las preguntas que no sabe responder, y si hay registro de datos o entrega de productos, cómo se rinde al final.
 
-Y una convocatoria antes de la apertura para repasarlo. Explicar la marca en la puerta, cinco minutos antes, es la forma más segura de que cada una cuente una versión distinta.
+Además conviene convocar al equipo un rato antes de la apertura para repasarlo juntos, porque si la marca se explica en la puerta cinco minutos antes cada una termina contando una versión distinta.
 
 ## Cómo evitar faltazos
 
-En una activación con cuatro promotoras, que falte una es perder el 25% del equipo. Lo que reduce el riesgo:
+En una activación con cuatro promotoras, si falta una te quedás sin la cuarta parte del equipo. Lo que más ayuda es esto:
 
 - **Confirmación con aceptación explícita**, no un visto en un grupo.
 - **Recordatorio antes del turno**, con un canal claro para avisar si pasó algo.

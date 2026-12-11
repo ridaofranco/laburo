@@ -12,7 +12,7 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Qué hace una persona de control de accesos en un evento?"
-    a: "Valida que quien entra tenga entrada o acreditación, escanea códigos QR o revisa listas, coloca pulseras o entrega credenciales y orienta al público hacia donde tiene que ir. También controla el paso a sectores (backstage, zona de invitados, salas). Es un trabajo de puerta y de orden, no de seguridad."
+    a: "Valida que quien entra tenga entrada o acreditación, escanea códigos QR o revisa listas, coloca pulseras o entrega credenciales y orienta al público hacia donde tiene que ir. También controla el paso a sectores (backstage, zona de invitados, salas). Es un trabajo de puerta y de orden, distinto de la seguridad privada."
   - q: "¿Control de accesos es lo mismo que seguridad privada?"
     a: "No. El control de accesos valida entradas, pone pulseras y orienta. La seguridad privada es vigilancia y custodia de personas y bienes, la presta una empresa habilitada y pide credencial y registro propios. El control de admisión y permanencia de espectáculos también es otra cosa, con su propia ley y carnet. Marcar control de accesos en tu perfil no te habilita para hacer seguridad."
   - q: "¿Necesito experiencia para trabajar de acreditador?"
@@ -20,16 +20,16 @@ faqs:
   - q: "¿Qué tengo que poner en mi perfil para que me convoquen a la puerta?"
     a: "Los roles marcados (control de accesos, acreditador/a, operador de escáner, pulseras y credenciales), tu zona, tu disponibilidad y un detalle concreto: en qué tipo de eventos trabajaste, de qué tamaño y con qué sistema (QR, lista impresa, tablet). Si hablás otro idioma, decilo: en congresos suma mucho."
   - q: "¿Cómo me llegan las ofertas de control de accesos en LABURO?"
-    a: "Cargás tu perfil gratis en /sumate. Cuando un evento necesita tu rol en tu zona, te llega una oferta con el pago, la fecha y los horarios escritos, y la aceptás con un click desde el teléfono. No hay una cantidad de eventos garantizada: depende de que haya fechas que necesiten tu rol en tu zona."
+    a: "Cargás tu perfil gratis en /sumate y te postulás a las búsquedas de control de accesos o acreditación que publican las productoras en la bolsa de trabajo. Si la productora te elige, te llega una oferta con el pago, la fecha y los horarios escritos, y la aceptás con un click desde el teléfono. No hay una cantidad de eventos garantizada: depende de que haya fechas que necesiten tu rol en tu zona."
 ---
 
-La puerta es lo primero que ve el público y el lugar donde un evento se traba o arranca bien. Ahí trabajan el control de accesos, la acreditación y quien opera el escáner. Es uno de los oficios con más fichas en LABURO: más de 300 personas marcaron control de accesos y más de 100, acreditador/a.
+Para trabajar en control de accesos o acreditación de eventos cargás gratis tu perfil en LABURO con los roles de puerta que sabés hacer y te postulás a las búsquedas que publican las productoras. La productora mira los perfiles de quienes se postularon y elige a quién convoca para cada evento.
 
-Esta guía es para vos si querés trabajar en la puerta de eventos: qué se hace en cada rol, qué mira quien contrata, qué no es tu tarea y cómo armar tu perfil para que te convoquen.
+En la puerta trabajan el control de accesos, la acreditación y quien opera el escáner, y es uno de los oficios con más fichas en LABURO: más de 300 personas marcaron control de accesos y más de 100, acreditador/a. Abajo está qué se hace en cada rol, qué mira quien contrata, qué tareas le corresponden a la seguridad y cómo armar tu perfil.
 
 ## Los roles de la puerta
 
-En LABURO están agrupados en la familia **Accesos y acreditación**. Estos son los roles con los que se arma el staff de cada evento:
+En LABURO están agrupados en la familia **Accesos y acreditación**. Estos son los roles que figuran:
 
 | Rol | Qué hacés |
 |---|---|
@@ -39,9 +39,9 @@ En LABURO están agrupados en la familia **Accesos y acreditación**. Estos son 
 | Pulseras y credenciales | Colocás pulseras, entregás y controlás credenciales |
 | Guardarropa | Recibís y devolvés abrigos y bultos con control |
 
-Son puestos distintos aunque estén pegados. Si sabés hacer varios, marcalos todos: el staff se arma por rol, y si no marcaste uno, no aparecés en esa búsqueda.
+Son puestos distintos aunque estén pegados. Si sabés hacer varios, marcalos todos, porque cuando te postulás la productora mira qué roles tenés marcados en el perfil.
 
-## Qué se hace de verdad en un turno
+## Qué se hace en un turno
 
 - **Llegar antes de la apertura.** El horario de convocatoria es para el briefing, el armado de los puestos y la prueba del sistema. Cuando se abren las puertas, ya tenés que saber cómo funciona todo.
 - **Conocer el sistema.** Puede ser una app de escaneo en un celular, una tablet con la lista de inscriptos o una lista impresa por apellido. Preguntá antes cuál es y, si podés, probalo en el briefing.
@@ -51,9 +51,9 @@ Son puestos distintos aunque estén pegados. Si sabés hacer varios, marcalos to
 
 El detalle de cómo es un día de acreditación, antes, durante y después de la apertura, está en [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso).
 
-## Control de accesos no es seguridad
+## Control de accesos, admisión y seguridad
 
-Esto conviene tenerlo claro antes de aceptar cualquier oferta. En la puerta de un evento hay tres trabajos distintos:
+Conviene tener clara la diferencia antes de aceptar una oferta. En la puerta de un evento hay tres trabajos distintos:
 
 - **Control de accesos y acreditación.** Validar entradas, escanear, poner pulseras, orientar. Es lo que cubre esta guía.
 - **Control de admisión y permanencia.** Decidir quién entra y quién se queda en espectáculos. Tiene su propia ley nacional y carnet, explicados en [la nota sobre la Ley 26.370](/blog/ley-26370-admision-y-permanencia-personal-de-puerta).
@@ -99,7 +99,7 @@ Cargar tu perfil es gratis. No podemos prometerte una cantidad de fechas, porque
 - **Vestimenta**: si la ponen ellos o la llevás vos. Más en [dress code del staff de eventos](/blog/dress-code-del-staff-de-eventos).
 - **Qué tarea es exactamente**, sobre todo si la oferta mezcla puerta con algo que suena a seguridad.
 
-Y una regla que hace que te vuelvan a llamar: contestá rápido, también para decir que no, y si después no podés ir, avisá con tiempo. En la puerta un faltante avisado se cubre; uno que aparece con las puertas abiertas, no.
+Lo que más ayuda a que te vuelvan a llamar es contestar rápido, también cuando es para decir que no, y avisar con tiempo si después no podés ir, porque así la productora llega a conseguir a otra persona antes de abrir las puertas.
 
 ## Otras guías
 

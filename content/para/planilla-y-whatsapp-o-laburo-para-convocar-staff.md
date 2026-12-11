@@ -12,7 +12,7 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Sirve una planilla de Excel o Google Sheets para convocar staff para eventos?"
-    a: "Sí, para un equipo chico y fijo que trabaja siempre con vos funciona bien: es gratis, todos la conocen y la adaptás a lo que quieras. Empieza a fallar cuando tenés varios eventos a la vez, gente nueva en cada fecha o confirmaciones que llegan por distintos chats. Ahí el problema no es la planilla sino que nadie sabe cuál es la versión que vale."
+    a: "Sí, para un equipo chico y fijo que trabaja siempre con vos funciona bien: es gratis, todos la conocen y la adaptás a lo que quieras. Empieza a fallar cuando tenés varios eventos a la vez, gente nueva en cada fecha o confirmaciones que llegan por distintos chats. En esos casos aparecen varias copias y cuesta saber cuál es la que vale."
   - q: "¿Por qué se pierden las confirmaciones del staff en los grupos de WhatsApp?"
     a: "Porque en un grupo el «dale» de una persona queda enterrado entre audios, preguntas y stickers, y no hay un lugar donde quede escrito quién aceptó qué rol, en qué horario y por cuánto. Alguien tiene que pasar cada respuesta a mano a la planilla, y en ese paso se pierden. Lo que funciona es una confirmación individual y explícita por persona."
   - q: "¿Es un problema compartir datos personales del staff en grupos de WhatsApp?"
@@ -23,18 +23,13 @@ faqs:
     a: "Cuando el evento es chico, el equipo es siempre el mismo y ya sabés que esa gente viene. Si convocás a las mismas seis personas de confianza para cada fecha, una planilla y un mensaje directo a cada una alcanzan. Conviene cambiar cuando aparece gente nueva, eventos que se superponen o bajas que te enterás tarde."
 ---
 
-Si producís eventos, es probable que convoques así: una planilla en Excel o Google Sheets con nombres, teléfonos y roles, y uno o varios grupos de WhatsApp donde tirás la fecha y esperás que la gente conteste. Funciona. Durante años fue la forma de trabajar de casi todo el rubro, y para muchos eventos sigue alcanzando.
+Para un equipo chico y fijo, la planilla con un grupo de WhatsApp alcanza para convocar staff. Cuando tenés varios eventos por semana o gente nueva en cada fecha conviene una herramienta como LABURO, donde publicás gratis una búsqueda por puesto, la gente del pool se postula, elegís vos y cada persona acepta su oferta por escrito.
 
-Esta página es una comparación honesta: qué hace bien la planilla, dónde se rompe cuando el volumen crece, y cómo se resuelve lo mismo en LABURO. Y también cuándo no hace falta cambiar nada.
+Casi todo el rubro convocó durante años con una planilla en Excel o Google Sheets con nombres, teléfonos y roles, y uno o varios grupos donde se tira la fecha y se espera que la gente conteste. Abajo está qué hace bien ese método, dónde empieza a fallar, cómo se hace lo mismo en LABURO y en qué casos no hace falta cambiar.
 
 ## Lo que la planilla hace bien
 
-No hay que subestimarla:
-
-- **Es gratis y ya la tenés.** No hay que aprender nada ni darle de alta a nadie.
-- **Todo el mundo la entiende.** El coordinador, el cliente, el contador.
-- **Es flexible.** Le agregás una columna de talle de remera o de alergias en un minuto.
-- **WhatsApp es donde está la gente.** Nadie se olvida de mirar WhatsApp.
+La planilla es gratis, ya la tenés y no hay que darle de alta a nadie. La entienden el coordinador, el cliente y el contador, y le agregás una columna de talle de remera o de alergias en un minuto. WhatsApp, por su parte, es lo que la gente mira todo el día.
 
 Para un equipo chico, fijo y de confianza, esta combinación es difícil de mejorar.
 
@@ -76,7 +71,7 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar event
 4. **Mirás el tablero.** Cada oferta tiene su estado y el evento muestra cuántos lugares están cubiertos sobre el total. Solo cuenta como cubierto quien aceptó. Lo rechazado o vencido aparece como abierto, con un botón para buscar reemplazo que oculta a quienes ya recibieron oferta.
 5. **Recordatorios por mail.** A quien tiene una oferta a punto de vencer le llega un aviso, y a quien tiene un turno confirmado, un recordatorio el día anterior o el mismo día.
 6. **Fichaje.** El día del evento, el staff confirmado puede fichar entrada y salida desde el celular.
-7. **Favoritos con nota.** Marcás como favorito a quien rindió y le dejás una nota privada, que la persona no ve. El historial queda en la cuenta, no en la cabeza de alguien.
+7. **Favoritos con nota.** Marcás como favorito a quien rindió y le dejás una nota privada, que la persona no ve. El historial queda guardado en la cuenta aunque cambie el coordinador.
 
 Si una baja te agarra igual, el plan está en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento). Y si el evento es largo y tiene varios turnos, conviene armar la grilla antes de convocar: [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
@@ -86,7 +81,7 @@ Si en vez de convocar vos estás pensando en tercerizar el equipo, mirá [agenci
 
 Esto no es asesoramiento legal. La Ley 25.326 de Protección de los Datos Personales define como dato personal la información de cualquier tipo referida a personas determinadas o determinables, pide en general un consentimiento libre, expreso e informado para tratarlos y obliga a quien los maneja a tomar las medidas técnicas y organizativas necesarias para cuidarlos, además de un deber de confidencialidad para quienes intervienen.
 
-Un nombre con un teléfono es un dato personal. Qué te exige la ley en tu caso concreto lo define tu asesor. Lo que sí podés decidir vos es exponer menos: menos gente viendo menos datos.
+Un nombre con un teléfono es un dato personal. Qué te exige la ley en tu caso concreto lo define tu asesor. Lo que sí podés decidir vos es que cada persona vea solo sus propios datos y no los teléfonos de todo el equipo.
 
 ## Cuándo seguir con la planilla
 
@@ -98,7 +93,7 @@ Seguir con la planilla es una respuesta válida si:
 
 En ese caso, un consejo: dejá el grupo para la logística general y pedí la confirmación por mensaje directo, con rol, horario y pago escritos.
 
-Conviene cambiar cuando aparece gente nueva en cada fecha, cuando producís varios eventos por semana o cuando te enterás de las bajas tarde. Ahí el problema ya no es la herramienta sino el tiempo que se va en reconstruir quién dijo qué.
+Conviene cambiar cuando aparece gente nueva en cada fecha, cuando producís varios eventos por semana o cuando te enterás de las bajas tarde. En esos casos se va mucho tiempo en reconstruir quién dijo qué en cada chat.
 
 ## Para arrancar
 

@@ -13,7 +13,7 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Cómo consigo trabajo en eventos?"
-    a: "En LABURO hay dos caminos y los dos son gratis. Uno es cargar tu perfil en /sumate, con tus puestos, tu zona, tu disponibilidad y tu experiencia: cuando un evento pide tu rol en tu zona, te llega una oferta con el pago, la fecha y los horarios. El otro es entrar a la bolsa de trabajo y postularte a las búsquedas abiertas que publican productoras y empresas."
+    a: "Cargás gratis tu perfil en /sumate, con tus puestos, tu zona, tu disponibilidad y tu experiencia, y te postulás a las búsquedas abiertas que publican productoras y empresas en la bolsa de trabajo. La productora mira los perfiles de quienes se postularon y, si te elige, te llega una oferta con el pago, la fecha y los horarios para aceptar desde el teléfono."
   - q: "¿Hay que pagar para postularse a un trabajo en eventos?"
     a: "No. Quien busca trabajo nunca paga: LABURO no cobra por postularse ni por conseguir trabajo. Si una oferta te pide plata, se denuncia."
   - q: "¿Se puede trabajar en eventos sin experiencia?"
@@ -63,7 +63,7 @@ El funcionamiento es el mismo en todo el país. Cada ciudad tiene su página, co
 
 **Con tu perfil.** Lo cargás una vez en [sumate](/sumate): los puestos que sabés hacer, tu zona, tu disponibilidad y tu experiencia. Podés subir tu CV para completarlo más rápido. Si una productora que ya te conoce arma un evento, también te puede mandar la oferta directo, con el pago, la fecha y los horarios escritos, y la aceptás o la rechazás desde el teléfono.
 
-**Con la bolsa de trabajo.** En [la bolsa de trabajo](/empleos) están las búsquedas abiertas que publican productoras y empresas, cada una con el puesto, la fecha, el lugar, el pago y las condiciones. Para postularte necesitás tu perfil. La empresa ve tu perfil y te contesta por LABURO.
+**Con la bolsa de trabajo.** En [la bolsa de trabajo](/empleos) están las búsquedas abiertas que publican productoras y empresas, cada una con el puesto, la fecha, el lugar, el pago y las condiciones. Para postularte necesitás tu perfil. La productora o la empresa mira los perfiles de quienes se postularon, elige y te contesta por LABURO.
 
 Estar en el pool no garantiza que te convoquen ni una cantidad de eventos por mes. Depende de que se publiquen búsquedas de tu puesto, en tu zona y en tus horarios.
 

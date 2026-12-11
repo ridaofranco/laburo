@@ -23,11 +23,13 @@ faqs:
     a: "Los puestos marcados (promotor, azafata, host, sampling, brand ambassador), tu zona, si estás disponible fines de semana, idiomas si hablás alguno y un detalle concreto de en qué tipo de eventos trabajaste. Un perfil que dice qué hiciste y para qué tipo de evento se elige antes que uno genérico."
 ---
 
-Promotora, azafata, host, brand ambassador, sampling. Son los puestos que el público ve primero en un evento y los que más se confunden entre sí. Esta guía es para vos si querés trabajar de esto: qué se hace en cada uno, qué mira quien contrata y cómo armar tu perfil para que te convoquen.
+Para trabajar de promotora, azafata o host en eventos cargás gratis tu perfil en LABURO con los puestos de atención que sabés hacer y te postulás a las búsquedas que publican las productoras y las agencias para cada acción. Quien publica mira los perfiles de los que se postularon y elige a quién convoca.
+
+Promotora, azafata, host, brand ambassador y sampling son puestos que se confunden bastante entre sí. Abajo está qué se hace en cada uno, qué mira quien contrata y cómo armar tu perfil.
 
 ## Los puestos de atención y experiencia
 
-En LABURO están agrupados en una misma familia, **Atención y experiencia**. Estos son los que figuran en la lista con la que se arma el staff de cada evento:
+En LABURO están agrupados en una misma familia, **Atención y experiencia**. Estos son los oficios que figuran en LABURO:
 
 - **Promotor o promotora.** Representa a una marca: explica un producto, cuenta una promoción, invita a participar de una acción, a veces junta datos.
 - **Azafata o edecán.** Recibe, orienta y acompaña a los invitados. Es el puesto clásico de congresos, eventos corporativos y lanzamientos.
@@ -40,12 +42,12 @@ En LABURO están agrupados en una misma familia, **Atención y experiencia**. Es
 
 Muchos de estos puestos se cruzan con **accesos y acreditación** (acreditador, control de accesos, guardarropa). Si sabés hacer las dos cosas, marcá las dos.
 
-## Qué se hace de verdad en un turno
+## Qué se hace en un turno
 
-La parte que se ve es la sonrisa en la puerta. La que no se ve es la que decide si te vuelven a llamar:
+Buena parte del trabajo pasa antes de que llegue el público y durante las horas de evento, y es lo que más pesa para que te vuelvan a llamar:
 
 - **Llegar antes.** El horario de convocatoria casi nunca es la hora de apertura: hay briefing, armado del puesto y prueba del material.
-- **Aprender el mensaje.** La marca o la productora te va a dar un guion, una promo o datos del evento. Saberlo sin leer es la diferencia.
+- **Aprender el mensaje.** La marca o la productora te va a dar un guion, una promo o datos del evento, y conviene que lo sepas sin tener que leerlo.
 - **Estar de pie muchas horas.** Calzado, hidratación y descansos se organizan antes, no cuando ya te duelen los pies.
 - **Resolver sin tener todas las respuestas.** Si no sabés algo, es mejor decir "no sé, pero te averiguo" y después averiguarlo que inventar una respuesta.
 - **Cuidar el material y el puesto.** En sampling y activaciones se reponen productos, se ordena y se cuenta.
@@ -56,7 +58,7 @@ En las activaciones de marca suele haber alguien de la marca mirando. En los con
 
 Cuando se arma un equipo de promotoras o azafatas para un evento, se filtra primero por cosas muy concretas y después se lee:
 
-1. **Rol marcado.** Si no marcaste "promotor" o "azafata", no aparecés en esa búsqueda.
+1. **Rol marcado.** Cuando te postulás, quien contrata se fija si tenés marcado «promotor» o «azafata» en el perfil.
 2. **Zona.** Para un evento en Palermo un sábado a la noche, alguien que vive cerca resuelve más que alguien a dos horas.
 3. **Disponibilidad.** La mayoría de las acciones son fines de semana o de noche.
 4. **Experiencia concreta.** Qué tipo de evento, qué tamaño, qué hacías exactamente.
@@ -85,17 +87,15 @@ Tenés más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/
 
 Cargar tu perfil es gratis. No podemos prometerte una cantidad de eventos, porque depende de que haya acciones que necesiten tu rol, en tu zona y en tus horarios.
 
-## Tres cosas que hacen que te vuelvan a llamar
+## Para que te vuelvan a llamar
 
-- **Contestá rápido**, también para decir que no. Rechazar no te juega en contra; dejar vencer una oferta sí.
-- **Llegá al horario de convocatoria.** En una activación, la marca abre a la hora que dijo, con o sin vos.
-- **Avisá temprano si no podés.** Un faltante avisado con horas de anticipación se cubre. Uno que aparece con la puerta abierta, no.
+Contestá rápido las ofertas, también cuando es para decir que no, porque rechazar no te perjudica y dejarla vencer deja a la productora esperando. Llegá al horario de convocatoria, ya que en una activación la marca abre a la hora que anunció. Y si no podés ir, avisá lo antes posible, así hay tiempo de conseguir a otra persona.
 
 Lo desarrollamos en [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos). Y si es tu primera vez, leé [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento).
 
 ## Antes de aceptar, preguntá
 
-Hay cosas que tienen que estar claras antes de decir que sí, no el día del evento:
+Antes de decir que sí conviene tener claro esto:
 
 - **Qué vestimenta va.** Si la pone la marca o la llevás vos.
 - **Si te piden factura.** Algunas productoras lo piden. El monotributo es el régimen de ARCA para quien presta servicios y para inscribirte necesitás CUIT y clave fiscal.

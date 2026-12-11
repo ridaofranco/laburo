@@ -23,11 +23,13 @@ faqs:
     a: "Son puestos con responsabilidad sobre la seguridad de otras personas, y quien contrata va a querer ver qué formación, matrícula o experiencia tenés. Si la tenés, cargala en tu perfil: es lo que permite que te asignen ese puesto y no otro."
 ---
 
-Antes de que se encienda la primera luz hay horas de trabajo que el público nunca ve: camiones que se descargan, escenarios que se arman, cables que se tiran, pantallas que se prueban. Y cuando el público se va, todo eso se desarma. Esta guía es para vos si querés trabajar de eso: qué puestos hay, cómo se entra y cómo se crece.
+Para trabajar en montaje, técnica o producción de eventos cargás gratis tu perfil en LABURO con los puestos que sabés hacer y te postulás a las búsquedas que publican las productoras y los proveedores para cada evento. Quien publica mira los perfiles de los que se postularon y elige a quién convoca.
+
+El trabajo empieza horas antes de que llegue el público, con la descarga de los camiones, el armado del escenario, el cableado y la prueba de pantallas, y sigue después con el desarme. Abajo están los puestos que hay, cómo se entra sin experiencia y cómo se pasa de un puesto a otro.
 
 ## Los puestos, por familia
 
-En LABURO estos oficios están en tres familias. Esta es la lista con la que se arma el staff de cada evento:
+En LABURO estos oficios están en tres familias. Estos son los oficios que figuran:
 
 **Producción y logística**
 - Asistente de producción
@@ -52,7 +54,7 @@ En LABURO estos oficios están en tres familias. Esta es la lista con la que se 
 **Audiovisual**
 - Fotografía, cámara, dron, edición, streaming
 
-## Qué hace cada uno, en corto
+## Qué hace cada puesto
 
 | Puesto | Qué hace en el evento |
 |---|---|
@@ -67,33 +69,33 @@ En LABURO estos oficios están en tres familias. Esta es la lista con la que se 
 
 ## Cómo se entra
 
-El camino que funciona es corto y lateral, no un salto:
+Lo habitual es ir pasando de un puesto al de al lado:
 
 - De **carga y descarga** a **stagehand**, y de ahí a **backline** o a una especialidad técnica.
 - De **runner** o ayudante a **asistente de producción**, y de ahí a **productor de campo**.
 - De **montaje** a **coordinación de montaje**, cuando ya conocés cómo se arma cada cosa.
 
-Los puestos de entrada no suelen pedir experiencia previa. Piden otra cosa: **estar a horario, aguantar turnos largos y estar disponible de noche y de madrugada**. Los turnos que nadie quiere son, casi siempre, los que tienen más lugar y menos competencia, y es donde el equipo técnico te ve trabajar.
+Los puestos de entrada no suelen pedir experiencia previa, aunque sí que llegues a horario, que aguantes turnos largos y que estés disponible de noche y de madrugada. Los turnos de madrugada son los que menos gente quiere, así que suelen tener más lugar, y ahí el equipo técnico te ve trabajar.
 
 Si querés ver qué hace que un puesto valga más (responsabilidad, certificación, herramienta propia, escasez, autonomía, franja horaria), está en [qué oficios de eventos tienen más salida](/blog/oficios-de-eventos-con-mas-salida).
 
-## Lo que nadie te cuenta del montaje
+## Lo que conviene saber del montaje
 
 - **Los horarios no son los del evento.** Si el evento abre a las 20, el montaje puede arrancar el día anterior o a la madrugada. El desmontaje empieza cuando sale el último invitado.
-- **Resolvé la vuelta antes de ir.** Un desmontaje que termina a las 5 de la mañana en una zona sin transporte es un problema si lo pensás recién a las 5. Si tenés auto o moto, marcalo en tu perfil: es un desempate real para estos turnos.
+- **Resolvé la vuelta antes de ir.** Si el desmontaje termina a las 5 de la mañana en una zona sin transporte, conviene saber cómo vas a volver antes de aceptar. Si tenés auto o moto, marcalo en tu perfil, porque para estos turnos quien contrata lo tiene en cuenta.
 - **El calzado y la ropa importan.** Vas a cargar, subir y bajar. Si la oferta dice algo sobre vestimenta o elementos de protección, respetalo al pie de la letra.
 - **Preguntá quién es tu referente.** En montaje hay varias personas dando indicaciones. Saber a quién responder evita trabajo hecho dos veces.
-- **La seguridad no se improvisa.** Si te piden una tarea en altura o con electricidad que no sabés hacer, decilo. Decir "esto no lo sé hacer" a tiempo es profesional.
+- **Tareas en altura o con electricidad.** Si te piden una que no sabés hacer, decilo antes de empezar. Avisar a tiempo que algo no lo sabés hacer está bien visto y evita accidentes.
 
 ## Qué mira quien contrata
 
 Cuando una productora publica una búsqueda de montaje o técnica, mira los perfiles de quienes se postulan, y lo que más pesa es esto:
 
-1. **Que hayas marcado el puesto exacto.** "Técnica" en general dice poco; "técnico de luces" o "stagehand" dice mucho.
-2. **La zona y la movilidad propia.** Por los horarios de este trabajo, pesan más que en otros rubros.
+1. **Que hayas marcado el puesto exacto.** Quien busca un técnico de luces o un stagehand se fija en ese puesto, y un perfil que solo dice «técnica» le sirve poco.
+2. **La zona y la movilidad propia.** Con estos horarios pesan más que en otros rubros.
 3. **Experiencia concreta.** Escribí algo como "Montaje de escenario y pantallas LED en recitales al aire libre, tres temporadas" en lugar de "experiencia en eventos".
-4. **Certificaciones, matrículas o cursos.** En rigging, electricidad y transporte, no son un adorno: son lo que habilita el puesto. Si los tenés, cargalos.
-5. **Portfolio.** Si sos de audiovisual, cargá links a tu trabajo. Ahí se ve, no se cuenta.
+4. **Certificaciones, matrículas o cursos.** En rigging, electricidad y transporte son lo que habilita el puesto, así que si los tenés, cargalos.
+5. **Portfolio.** Si sos de audiovisual, cargá links a tu trabajo para que quien contrata lo pueda ver.
 
 Tenés la guía completa en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 

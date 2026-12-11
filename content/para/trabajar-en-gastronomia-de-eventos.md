@@ -23,11 +23,13 @@ faqs:
     a: "Depende de las horas, la franja horaria, la zona y el tipo de evento, así que no publicamos un número promedio. En LABURO cada oferta llega con el pago escrito, junto con la fecha y los horarios, antes de que aceptes."
 ---
 
-Casi todo evento con público tiene algo para tomar o algo para comer. Por eso la gastronomía es una de las familias de puestos que más se repite en eventos, y una de las puertas de entrada más comunes al rubro. Esta guía es para vos si querés trabajar de mozo, bartender, cocina o barra en eventos.
+Para trabajar de mozo, bartender, cocina o barra en eventos cargás gratis tu perfil en LABURO con los puestos que sabés hacer y te postulás a las búsquedas que publican las productoras para cada evento. La productora mira los perfiles de quienes se postularon y elige a quién le manda la oferta, con el pago y los horarios escritos.
+
+Casi todo evento con público lleva barra o comida, así que la gastronomía es de los puestos que más se piden y una de las formas más comunes de entrar al rubro. Abajo están los puestos, lo que cambia respecto de un restaurante, el carnet que pide la ley y lo que mira quien contrata.
 
 ## Los puestos
 
-En LABURO la familia **Bar y gastronomía** incluye estos oficios, que son los que se usan para armar el staff de cada evento:
+En LABURO la familia **Bar y gastronomía** incluye estos oficios, que son los que figuran en las búsquedas:
 
 | Puesto | Qué hace en un evento |
 |---|---|
@@ -45,18 +47,13 @@ En LABURO la familia **Bar y gastronomía** incluye estos oficios, que son los q
 
 ## En qué se diferencia de un restaurante
 
-Si ya trabajaste en gastronomía, mucho te va a servir. Pero un evento tiene su propia lógica:
+Si ya trabajaste en gastronomía, mucho de lo que sabés te va a servir, aunque el evento se trabaja distinto. En un casamiento o una fiesta de empresa los invitados se sientan todos juntos y esperan el plato al mismo tiempo, el menú es fijo y el salón tiene que ir coordinado con la cocina en cada paso (recepción, entrada, principal, postre y barra libre).
 
-- **Todos comen al mismo tiempo.** No hay mesas que llegan de a una: hay 300 personas que se sientan juntas y esperan el plato juntas.
-- **El menú es fijo.** Menos comandas y más sincronía entre salón y cocina.
-- **El servicio va en bloques.** Recepción, entrada, principal, postre, barra libre. Cada bloque tiene su momento y su gente.
-- **Hay armado y cierre.** Antes de que entre el primer invitado hay que montar barras, mesas y estaciones. Cuando se va el último, hay que desarmar.
-- **Las barras de evento tienen picos.** Media hora sin nadie y después cien personas pidiendo a la vez. El ayudante de barra que repone antes de que falte vale mucho.
-- **El lugar cambia cada vez.** Un salón, un predio, una carpa, un galpón. Cada uno con su cocina (o sin cocina) y su circuito.
+El turno también incluye montar barras, mesas y estaciones antes de que llegue el primer invitado y desarmar cuando se va el último. Las barras tienen picos muy marcados: puede haber media hora tranquila y después cien personas pidiendo a la vez, y ahí se nota mucho el ayudante que repuso hielo y vasos a tiempo. Además el lugar cambia en cada evento, sea un salón, un predio, una carpa o un galpón, cada uno con su cocina (o sin cocina) y su circuito.
 
 ## El carnet de manipulador de alimentos
 
-Este es el papel que más se pregunta, y la respuesta es clara: **si vas a estar en contacto con alimentos o sus materias primas, corresponde tenerlo**.
+Es el papel por el que más se pregunta. **Si vas a estar en contacto con alimentos o sus materias primas, corresponde tenerlo**.
 
 Lo que dice la norma, según la información oficial:
 
@@ -71,7 +68,7 @@ Si lo tenés, cargalo en tu perfil: es parte de lo que te habilita para el puest
 
 Los puestos de entrada en gastronomía de eventos son **ayudante de barra, runner, bachero y ayudante de cocina**. Se aprenden trabajando y son donde más lugar hay.
 
-El camino que funciona es lateral y corto:
+Lo habitual es ir pasando al puesto de al lado:
 
 - De **ayudante de barra** a **bartender**.
 - De **runner** a **mozo**, y de ahí a **maître** cuando ya sabés ordenar un salón.
@@ -83,7 +80,7 @@ Más sobre qué hace que un puesto valga más en [qué oficios de eventos tienen
 
 Quien publica una búsqueda de barra o de salón mira los perfiles de quienes se postulan, y lo que más pesa es esto:
 
-1. **El puesto exacto marcado.** "Gastronomía" no dice nada. "Bartender" o "mozo" dice mucho.
+1. **El puesto exacto marcado.** Quien busca bartenders filtra por «bartender» o por «mozo», y un perfil que solo dice «gastronomía» queda afuera.
 2. **Experiencia concreta.** Escribí algo como "Barra en fiestas de 500 a 2.000 personas, armado y cierre, tragos clásicos" en lugar de "experiencia en gastronomía".
 3. **El carnet**, si el puesto lo requiere.
 4. **Zona y disponibilidad.** Los eventos con barra suelen terminar tarde. Si tenés movilidad propia, marcalo.

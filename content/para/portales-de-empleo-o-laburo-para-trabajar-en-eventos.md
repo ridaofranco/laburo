@@ -20,10 +20,12 @@ faqs:
   - q: "¿Puedo estar en LABURO y en otros portales a la vez?"
     a: "Sí, y es lo recomendable. No hay exclusividad: cuantos más lugares te vean, más fechas te pueden ofrecer. Lo único que importa es no aceptar dos trabajos que se pisan y avisar con tiempo si no podés ir."
   - q: "¿Puedo postularme a búsquedas en LABURO o solo esperar ofertas?"
-    a: "Las dos cosas. Te pueden llegar ofertas directas de productoras que te encuentran en el pool, y además en la pantalla de trabajos disponibles ves las búsquedas abiertas y tocás «Me postulo» en las que te interesan."
+    a: "Lo principal es postularte: en la pantalla de trabajos disponibles ves las búsquedas abiertas que publicaron las productoras y tocás «Me postulo» en las que te interesan, y la productora elige entre quienes se postularon. Además, una productora que ya trabajó con vos te puede mandar una oferta directa."
 ---
 
-Si buscás trabajo en eventos, seguramente ya probaste los portales de empleo de siempre: cargás el CV, buscás «eventos», «promotora» o «mozo» y te postulás a lo que aparece. Conviene seguir ahí, y abajo comparamos qué te da cada camino para que sepas dónde poner más tiempo.
+Para conseguir trabajo en eventos conviene usar las dos cosas. En los portales de empleo generales aparecen los avisos de temporada de agencias, caterings y hoteles, y en LABURO te postulás a las búsquedas que publican las productoras para cada evento, con el pago y el horario escritos, y la productora elige entre quienes se postularon.
+
+Abajo está qué hacen bien los portales, dónde se quedan cortos para el trabajo por evento y cómo funciona LABURO del lado de quien trabaja.
 
 ## Lo que los portales de empleo hacen bien
 
@@ -47,7 +49,7 @@ Para un trabajo fijo o de temporada larga, un portal general es un buen lugar.
 | Para qué está hecho | Empleo en general | Eventos: staff, proveedores y salones |
 | Costo para quien trabaja | Gratis | Gratis |
 | Qué cargás | CV y datos generales | CV, puestos, zona, fines de semana, viajar, movilidad, anticipación |
-| Cómo llega el trabajo | Te postulás a avisos | Te llegan ofertas directas y además te postulás a búsquedas abiertas |
+| Cómo llega el trabajo | Te postulás a avisos | Te postulás a las búsquedas de cada evento y la productora elige |
 | Pago y horario | Depende del aviso | Adentro de la oferta, antes de aceptar |
 | Cómo aceptás | Por mail o teléfono con quien publicó | Con un click desde el teléfono |
 | Si rendiste bien | Depende de que te vuelvan a llamar | La productora te puede guardar como favorito para la próxima fecha |
@@ -59,13 +61,12 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar event
 
 1. **Te sumás una vez.** Subís tu CV, elegís los puestos a los que aplicás, tu zona y tu disponibilidad. Está en [sumate](/sumate).
 2. **Te postulás a las búsquedas.** Cuando una productora necesita gente, publica una búsqueda por puesto en la [bolsa de trabajo](/empleos). Si tenés el perfil cargado, te postulás con un toque, y si aceptaste los avisos te llega un mail cuando se publica una búsqueda de tu oficio y tu zona.
-3. **Te llega la oferta** con el rol, las fechas, el horario y el pago, en un link propio. La aceptás o la rechazás con un click.
-4. **Ves las búsquedas abiertas** en la pantalla de trabajos disponibles y tocás «Me postulo» en las que te interesan.
-5. **El día del evento fichás** entrada y salida desde el celular.
+3. **Si la productora te elige, te llega la oferta** con el rol, las fechas, el horario y el pago, en un link propio. La aceptás o la rechazás con un click.
+4. **El día del evento fichás** entrada y salida desde el celular.
 
 Para que el perfil trabaje a tu favor, leé [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos). Y si recién arrancás, [trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia).
 
-## La recomendación: los dos
+## Usar los dos a la vez
 
 Podés usar los dos a la vez: tené tu CV en los portales generales para los trabajos de temporada y las agencias grandes, y tu perfil en LABURO para las fechas de eventos que llegan con todo escrito. Lo importante es no aceptar dos trabajos que se pisan y avisar con tiempo si no podés ir.
 

@@ -12,20 +12,22 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Qué diferencia hay entre una agencia de promotoras y una plataforma de staff?"
-    a: "La agencia te entrega el equipo resuelto: elige a las personas, las capacita, muchas veces pone el uniforme y un coordinador, y te factura todo junto. Con una plataforma la convocatoria pasa por una herramienta: cada persona recibe la oferta con pago y horario, la acepta desde el teléfono y ves quién confirmó. En LABURO publicás la búsqueda por puesto, se postula la gente del pool que hace ese trabajo y elegís vos a quién contratar. Con la agencia comprás el servicio terminado; con la plataforma la elección y la coordinación siguen siendo tuyas y todo queda por escrito."
+    a: "La agencia te entrega el equipo resuelto: elige a las personas, las capacita, muchas veces pone el uniforme y un coordinador, y te factura todo junto. Con una plataforma la convocatoria pasa por una herramienta: cada persona recibe la oferta con pago y horario, la acepta desde el teléfono y ves quién confirmó. En LABURO publicás la búsqueda por puesto, se postula la gente del pool que hace ese trabajo y elegís vos a quién contratar. La diferencia de fondo es quién elige y coordina: con la agencia lo hace ella, y con la plataforma lo hacés vos, con todo por escrito."
   - q: "¿Cuándo conviene contratar una agencia de promotoras?"
-    a: "Cuando no tenés a nadie que pueda dedicarle tiempo a seleccionar y coordinar, cuando la acción necesita capacitación de producto, uniforme y supervisión en el lugar, o cuando tu empresa necesita un solo proveedor que facture y responda por todo el equipo. En esos casos estás pagando por tiempo y por responsabilidad que no querés asumir."
+    a: "Cuando no tenés a nadie que pueda dedicarle tiempo a seleccionar y coordinar, cuando la acción necesita capacitación de producto, uniforme y supervisión en el lugar, o cuando tu empresa necesita un solo proveedor que facture y responda por todo el equipo. En esos casos la agencia se hace cargo de ese tiempo y responde por el equipo."
   - q: "¿Cuándo conviene convocar el staff con una plataforma?"
     a: "Cuando ya tenés un coordinador o una productora que sabe armar equipos, cuando hacés eventos seguido y querés construir tu propia lista de gente de confianza, o cuando necesitás ver a cada persona antes de convocarla. También cuando el equipo cambia por fecha y querés saber en todo momento cuántos lugares están cubiertos."
   - q: "¿LABURO es una agencia?"
-    a: "No es una agencia clásica. LABURO es la plataforma de SOMOS DER para armar eventos: creás tu cuenta gratis, cargás el evento y publicás una búsqueda por cada puesto que te falta. Se postula gente de un pool de más de 1.200 fichas, mirás los perfiles y elegís vos. Cada persona que elegís recibe la oferta con rol, horario y pago y la acepta desde el teléfono. Ni LABURO ni SOMOS DER eligen, contratan ni intermedian. Si tenés dudas antes de empezar, escribinos por WhatsApp o dejá la consulta desde la portada."
+    a: "No. LABURO es la plataforma de SOMOS DER para armar eventos: creás tu cuenta gratis, cargás el evento y publicás una búsqueda por cada puesto que te falta. Se postula gente de un pool de más de 1.200 fichas, mirás los perfiles y elegís vos. Cada persona que elegís recibe la oferta con rol, horario y pago y la acepta desde el teléfono. Ni LABURO ni SOMOS DER eligen, contratan ni intermedian. Si tenés dudas antes de empezar, escribinos por WhatsApp o dejá la consulta desde la portada."
   - q: "¿Se pueden combinar las dos cosas?"
     a: "Sí, y es bastante común. Muchas producciones dejan en una agencia la acción de marca con capacitación y supervisión, y convocan por su cuenta los roles operativos que ya conocen, como acreditación, runners o guardarropa. Lo importante es que cada rol tenga un único responsable de cubrirlo."
 ---
 
-Si tenés que poner promotoras, azafatas o staff en un evento, hay dos caminos: contratar una agencia que te entrega el equipo armado, o convocar vos a cada persona con una plataforma. Las dos sirven, y abajo comparamos qué resuelve cada una para que elijas según tu caso.
+Una agencia de promotoras conviene cuando nadie de tu equipo puede seleccionar y coordinar a la gente, o cuando la acción necesita capacitación y supervisión en el lugar. Una plataforma como LABURO conviene cuando ya tenés quien coordine: publicás gratis una búsqueda por puesto, la gente del pool se postula y elegís vos a quién convocar.
 
-## Qué compra cada camino
+Abajo está qué incluye cada opción, la comparación punto por punto y cómo se combinan las dos en un mismo evento.
+
+## Qué incluye cada opción
 
 **Con una agencia comprás un servicio cerrado.** Le pasás el brief (fecha, horario, perfil, cantidad) y ella se ocupa del resto. Según la agencia, eso suele incluir:
 
@@ -38,7 +40,7 @@ Si tenés que poner promotoras, azafatas o staff en un evento, hay dos caminos: 
 
 Qué incluye exactamente cambia de agencia a agencia: pedilo por escrito antes de cerrar.
 
-**Con una plataforma.** La coordinación en el lugar es tuya (o de tu productora), y la convocatoria queda ordenada en una herramienta: cada persona recibe la oferta por escrito y sabés en todo momento quién confirmó. En LABURO la convocatoria es la búsqueda que publicás: la ve la gente del pool, se postula quien hace ese trabajo y vos elegís.
+**Con una plataforma la coordinación queda de tu lado.** La coordinación en el lugar la hacés vos (o tu productora), y la convocatoria queda ordenada en una herramienta: cada persona recibe la oferta por escrito y sabés en todo momento quién confirmó. En LABURO la convocatoria es la búsqueda que publicás: la ve la gente del pool, se postula quien hace ese trabajo y vos elegís.
 
 ## Punto por punto
 
@@ -63,7 +65,7 @@ Si vas por agencia, armá un brief claro: te ayuda la guía de [cómo armar el b
 
 ## Cuándo conviene una plataforma
 
-- **Ya tenés coordinador.** Productoras y agencias de eventos que saben armar equipos no necesitan pagar por la selección: necesitan ordenar la convocatoria.
+- **Ya tenés coordinador.** Una productora o agencia de eventos que ya sabe armar equipos suele necesitar sobre todo ordenar la convocatoria, porque la selección la hace ella.
 - **Hacés eventos seguido.** Cada evento te deja gente que rindió. Con una plataforma esa lista es tuya y la próxima fecha arrancás desde ahí.
 - **Querés ver a cada persona antes.** Experiencia, zona, roles y disponibilidad, perfil por perfil.
 - **El equipo cambia por fecha.** Saber cuántos lugares están cubiertos y cuáles quedaron abiertos te ahorra la sorpresa del día del evento.

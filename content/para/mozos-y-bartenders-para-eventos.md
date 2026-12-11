@@ -61,7 +61,7 @@ Las dos cifras dependen de tu carta: abrir una cerveza y armar un trago de autor
 
 La explicación completa, con el resto del evento, está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
-## Turnos: la noche es larga
+## Turnos de barra y salón
 
 La gastronomía es la parte del evento con más horas seguidas: arranca con el armado de barra y mise en place y termina con el bacheo y el desarme. Pensala por momentos:
 
@@ -82,12 +82,7 @@ Más criterios en [qué mirar antes de contratar personal para un evento](/blog/
 
 ## Cómo evitar faltazos
 
-En barra y salón, un faltante se nota en minutos. Lo que funciona:
-
-- **Aceptación explícita** de rol, horario y pago, no un "dale" en un grupo.
-- **Margen en la barra y en el salón**, que son los puntos críticos del pico.
-- **Recordatorio antes del turno**, con un canal claro para avisar.
-- **Una lista de gente de confianza** marcada de antes, para el reemplazo.
+En barra y salón un faltante se nota en minutos, así que conviene contar como confirmado solo a quien aceptó por escrito el rol, el horario y el pago, y no a quien contestó «dale» en un grupo. También ayuda dejar una o dos personas de margen en la barra y en el salón para el pico, mandar un recordatorio antes del turno con un número claro para avisar si alguien no puede ir, y tener marcada de antes a la gente de confianza a la que le escribís para reemplazar.
 
 Si igual te pasa, el paso a paso está en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 

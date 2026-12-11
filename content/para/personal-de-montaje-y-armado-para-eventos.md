@@ -31,7 +31,7 @@ Cuando falta gente se nota a las siete de la mañana con el camión sin descarga
 
 ## Los roles y qué hace cada uno
 
-Antes de pedir gente, ponele nombre al puesto. "Ayudantes" no alcanza: cada rol se busca distinto.
+Conviene pedir cada puesto con su nombre, porque una búsqueda de «ayudantes» junta gente con experiencias muy distintas y cada rol se busca de otra manera.
 
 | Rol | Qué hace | Cuándo lo necesitás |
 |---|---|---|
@@ -44,7 +44,7 @@ Antes de pedir gente, ponele nombre al puesto. "Ayudantes" no alcanza: cada rol 
 
 Las tareas en altura no se le piden a quien vino a cargar. Si tu montaje tiene altura, pedí ese puesto con nombre propio. Si querés ver qué hace un runner en detalle, está en [qué hace un runner en un evento](/blog/que-hace-un-runner-en-un-evento).
 
-## Los horarios: escribí el real, no el lindo
+## Los horarios de armado y desarme
 
 El montaje vive en horarios que no son los de los demás. Lo habitual:
 
@@ -60,7 +60,7 @@ Lo que tiene que estar en la oferta, antes de que la persona acepte:
 4. Pago, y qué pasa si el turno se estira.
 5. Qué llevar: calzado cerrado, guantes si los tiene que traer, ropa que no se enganche.
 
-Si a las tres de la madrugada no hay transporte desde el predio, decilo. La persona que acepta sabiendo cómo vuelve llega; la que se entera en la puerta, no siempre. Para quien trabaja, lo que tiene que pensar antes de aceptar está en [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
+Si a las tres de la madrugada no hay transporte desde el predio, decilo en la oferta, porque la gente que acepta sabiendo cómo va a volver es la que después llega. Para quien trabaja, lo que tiene que pensar antes de aceptar está en [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
 
 ## Turnos y relevos
 
@@ -71,29 +71,29 @@ Cómo ordenarlo:
 - **Un equipo para el armado y otro para el desarme.** Así quien desarma llega descansado. Si alguien hace los dos, que haya descanso de por medio.
 - **Turnos de armado por bloques.** Primero carga y armado general, después el apoyo al armado técnico. No todos tienen que estar desde la primera hora.
 - **Una referencia de montaje por equipo.** Alguien que decide el orden, reparte tareas y frena cuando algo no es seguro.
-- **Margen en el desarme.** Es el turno con más bajas de último momento. Uno o dos de más cuestan menos que una hora extra de todo el equipo.
+- **Margen en el desarme.** Es el turno con más bajas de último momento, y tener uno o dos de más evita que el desarme se estire para todo el equipo.
 
 En eventos de varios días, la cuenta se hace por día y por turno. Cómo se arma la grilla está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
 ## Qué pedir en el perfil
 
-Para estos puestos la experiencia ayuda, pero no es lo primero. Lo que filtra de verdad:
+Para estos puestos la experiencia ayuda, aunque pesa más que la persona pueda estar a la hora y en el lugar. Lo que conviene mirar es esto:
 
 - **El rol marcado.** Si buscás carga y descarga, buscá a quien lo marcó, no a quien marcó "general".
-- **Zona y vuelta.** Que pueda llegar al horario de ingreso y volver al horario de salida. De noche, la distancia pesa el doble.
+- **Zona y vuelta.** Que pueda llegar al horario de ingreso y volver al horario de salida. De noche hay menos transporte y la distancia se vuelve un problema.
 - **Movilidad propia**, si el predio está lejos o el turno termina sin transporte.
-- **En qué armó antes.** Stands de feria, escenarios, mobiliario de casamientos y estructuras de festival no son lo mismo. Un perfil que dice dónde armó se elige antes que uno genérico.
+- **En qué armó antes.** Armar stands de feria, escenarios, mobiliario de casamientos o estructuras de festival son trabajos distintos, y un perfil que cuenta dónde armó te deja elegir mejor que uno genérico.
 - **Disponibilidad de noche y fin de semana**, dicha por la persona, no supuesta.
 
 Para rigger, electricista o técnica, mirá qué formación o matrícula cargó cada persona. Son puestos con responsabilidad sobre la seguridad de otros.
 
 ## Cuidado del equipo y de la gente
 
-Acá no hay atajos y no vamos a inventar normas. Lo práctico, del lado de quien contrata:
+Del lado de quien contrata, lo práctico es esto:
 
 - **Pedí la cantidad de gente por las cargas, no solo por el tiempo.** Lo pesado o inestable va entre dos.
 - **Prevé carros, zorras y escaleras en buen estado.** Que no dependa de lo que cada uno traiga.
-- **Contá cómo se mueve cada cosa antes de moverla**: qué pesa, si se desarma, dónde va. El equipo que se cae es plata y tiempo; la persona que se lastima es mucho más.
+- **Contá cómo se mueve cada cosa antes de moverla**: qué pesa, si se desarma, dónde va. Un equipo que se cae se repara, pero una persona lastimada es lo que más hay que evitar.
 - **Dejá claro quién hace la altura** y que nadie de carga se suba a hacerlo apurado.
 - **Agua, comida y una pausa** en turnos largos, aunque el armado venga atrasado.
 
@@ -103,7 +103,7 @@ Lo que dicen las normas argentinas sobre levantar cargas, trabajo nocturno, desc
 
 Un montaje con huecos se nota a la primera hora, cuando el camión ya llegó. Para llegar con el equipo completo:
 
-- **Confirmado es quien aceptó por escrito** una oferta con fecha, horarios, lugar y pago. "Dale, cuento con vos" en un chat no es una confirmación.
+- **Confirmado es quien aceptó por escrito** una oferta con fecha, horarios, lugar y pago. Un «dale, cuento con vos» en un chat todavía no alcanza.
 - **Convocá un rato antes** de la hora en que realmente necesitás manos, para ver los huecos a tiempo.
 - **El desarme se confirma aparte.** Quien aceptó el armado no aceptó automáticamente el desarme.
 - **Tené a mano a quien ya armó bien con vos.** Es la primera lista a la que escribís cuando alguien se baja.
@@ -125,8 +125,8 @@ El recorrido, con una cuenta gratis:
 
 Si manejás varios eventos a la vez, mirá [staff para eventos: productoras y agencias](/para/staff-para-eventos-productoras-y-agencias). Para montajes grandes al aire libre, [staff para festivales y recitales](/para/staff-para-festivales-y-recitales), y para stands, [staff para ferias y exposiciones](/para/staff-para-ferias-y-exposiciones).
 
-## Del otro lado
+## Si buscás trabajo de montaje
 
-Si trabajás en montaje y llegaste a esta página, la tuya es [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos): qué puestos hay, cómo se entra y cómo cargar tu perfil gratis.
+Si trabajás en montaje, la página que te sirve es [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos): qué puestos hay, cómo se entra y cómo cargar tu perfil gratis.
 
 Para armar tu próximo equipo de montaje, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)).

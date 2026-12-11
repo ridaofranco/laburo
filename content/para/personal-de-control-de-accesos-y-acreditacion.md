@@ -63,9 +63,9 @@ A los puestos sumales:
 
 La explicación completa de la cuenta, con el resto de los momentos del evento, está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
-## Control de accesos no es seguridad
+## Control de accesos y seguridad privada
 
-Esto se mezcla seguido y conviene separarlo. Validar entradas, entregar credenciales y orientar es control de accesos. La prevención, la contención y la vigilancia son seguridad privada, que es una actividad regulada.
+Las dos tareas se mezclan seguido y conviene separarlas. Validar entradas, entregar credenciales y orientar es control de accesos. La prevención, la contención y la vigilancia son seguridad privada, que es una actividad regulada.
 
 En la Ciudad de Buenos Aires, la seguridad privada está regulada por el Libro VI de la Ley 5688. Y una disposición de la Dirección General de Seguridad Privada de febrero de 2024 establece que los prestadores de seguridad privada que contraten personal para tareas de vigilador sin armas en eventos masivos y locales bailables deben hacerle hacer antes el curso de especialización del Instituto Superior de Seguridad Pública.
 
@@ -116,9 +116,9 @@ Crear la cuenta es gratis. Para armar la puerta:
 
 Si preferís que lo vea el equipo de [SOMOS DER](https://www.somosder.ar), dejás tu consulta o escribís por WhatsApp al 11 7154-0675. SOMOS DER tiene más de 100 eventos operados y más de 150.000 asistentes en 6 países.
 
-## Menos puestos con mejor sistema
+## El sistema de acreditación
 
-Antes de sumar gente en la puerta, mirá el sistema. [PASE](https://pase.somosder.ar) es la herramienta de acreditación y control de accesos con QR del ecosistema SOMOS DER, y si el evento vende entradas, [ENTRÁ](https://www.entratickets.com) emite los tickets. Un ritmo por puesto más alto es la forma más barata de achicar la fila.
+Antes de sumar gente en la puerta, mirá el sistema. [PASE](https://pase.somosder.ar) es la herramienta de acreditación y control de accesos con QR del ecosistema SOMOS DER, y si el evento vende entradas, [ENTRÁ](https://www.entratickets.com) emite los tickets. Con un sistema que valida más rápido, la misma fila se atiende con menos puestos.
 
 Para empezar, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)). Si el evento es de empresa, mirá también [staff para eventos corporativos](/para/staff-para-eventos-corporativos); si es un festival o un recital, [staff para festivales y recitales](/para/staff-para-festivales-y-recitales); si es una carrera, [staff para eventos deportivos y carreras](/para/staff-para-eventos-deportivos-y-carreras). Y si buscás trabajo en la puerta, [trabajar en control de accesos y acreditación](/para/trabajar-en-control-de-accesos-y-acreditacion).
 
