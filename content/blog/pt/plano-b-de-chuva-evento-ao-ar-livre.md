@@ -11,9 +11,9 @@ order: 87
 lang: pt
 faqs:
   - q: "O que o plano de chuva da equipe de um evento ao ar livre precisa ter?"
-    a: "Quatro coisas escritas antes do dia: quem decide se o evento continua, pausa ou é suspenso; o que acontece com os turnos e o pagamento em cada caso; que roupa a equipe precisa trazer; e que tarefas mudam ou aparecem. Se isso está na convocação e na oferta, a chuva é um problema operacional e não uma discussão."
+    a: "Quatro coisas escritas antes do dia: quem decide se o evento continua, pausa ou é suspenso; o que acontece com os turnos e o pagamento em cada caso; que roupa a equipe precisa trazer; e que tarefas mudam ou aparecem. Se isso está escrito na convocação e na oferta, cada pessoa sabe o que fazer e o que vai receber se chover."
   - q: "O que acontece com o turno da equipe se o evento for suspenso por chuva?"
-    a: "Depende do que foi combinado, e por isso precisa estar escrito na oferta antes de a pessoa aceitar. Convém definir o que se paga se o evento é suspenso antes da convocação, se é suspenso com a equipe já no local e se passa para outra data. O que não está escrito se discute debaixo de chuva."
+    a: "Depende do que foi combinado, e por isso precisa estar escrito na oferta antes de a pessoa aceitar. Convém definir o que se paga se o evento é suspenso antes da convocação, se é suspenso com a equipe já no local e se passa para outra data."
   - q: "Onde vejo se há alerta de tempestade para o dia do evento?"
     a: "Na Argentina, no site do Serviço Meteorológico Nacional (SMN), que é o órgão responsável por emitir os avisos de eventos meteorológicos. Os seus alertas têm três níveis (amarelo, laranja e vermelho) conforme a intensidade e são emitidos com até 72 horas de antecedência. Olhe o alerta da região do evento, não o da cidade mais próxima."
   - q: "Que tarefas novas aparecem para a equipe quando chove?"
@@ -22,13 +22,13 @@ faqs:
     a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções, a região e os horários, esclarecendo que é a céu aberto e o que acontece se chover. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo celular."
 ---
 
-O plano B de chuva de um evento ao ar livre define antes quem decide e até que hora, para onde a equipe leva o que está montado, onde ela se abriga e como fica o pagamento se o evento for suspenso.
+## O que o plano B de chuva de um evento ao ar livre precisa definir?
 
-Num evento ao ar livre a chuva não é surpresa: é uma das duas coisas que podem acontecer. O que a transforma em problema é a equipe descobrir na hora o que precisa fazer, o que vai receber e onde se abrigar.
+O plano B de chuva define antes do dia quem decide se o evento continua, pausa ou é suspenso e até que hora, o que acontece com os turnos e o pagamento em cada caso, onde a equipe se abriga e para onde leva o que está montado. Tudo isso vai escrito na convocação e na oferta que cada pessoa aceita, para que ninguém descubra na hora o que precisa fazer ou o que vai receber. Abaixo está cada parte, com as tarefas que mudam em cada posto e como avisar a equipe.
 
 ## Quem decide, e quando
 
-A primeira coisa que precisa estar escrita não é que roupa trazer, e sim quem decide. Num evento ao ar livre há três decisões possíveis: **continuar**, **pausar** ou **suspender**. Cada uma precisa ter um responsável com nome e telefone.
+A primeira coisa a deixar escrita é quem decide. Num evento ao ar livre há três decisões possíveis: **continuar**, **pausar** ou **suspender**. Cada uma precisa ter um responsável com nome e telefone.
 
 Algumas decisões não são suas. Se há tendas, palcos ou estruturas, quem monta define até que condições são usados, e isso deveria estar no orçamento dele (contamos isso para fornecedores em [tendas e estruturas para eventos](/pt/blog/tendas-e-estruturas-para-eventos-orcamentos)). Se há uma autoridade local ou um responsável pelo espaço, a indicação dele manda.
 
@@ -38,14 +38,14 @@ Some dois momentos fixos de decisão: **um na véspera**, para confirmar a convo
 
 ## O que acontece com os turnos e o pagamento
 
-É a pergunta mais discutida e a menos escrita. Antes de convocar, defina:
+O que acontece com o pagamento é o que mais gera discussão quando chove. Antes de convocar, defina por escrito:
 
 - **Se for suspenso antes da convocação:** o que se paga, se é que se paga algo, e com quanta antecedência se avisa.
 - **Se for suspenso com a equipe já no local:** que parte do turno se paga.
 - **Se for pausado:** se o tempo de espera conta como turno e onde se espera.
 - **Se passar para outra data:** se a pessoa mantém a vaga e o que acontece se ela não puder nesse dia.
 
-Tudo isso precisa estar na oferta que a pessoa aceita, não num áudio no mesmo dia. Como organizar os pagamentos da equipe em geral está em [como organizar os pagamentos da equipe de um evento](/pt/blog/organizar-pagamentos-da-equipe-do-evento).
+Tudo isso precisa estar na oferta que a pessoa aceita antes do evento. Como organizar os pagamentos da equipe em geral está em [como organizar os pagamentos da equipe de um evento](/pt/blog/organizar-pagamentos-da-equipe-do-evento).
 
 Se o evento pausa e se estica, revise a escala: um turno que ia durar seis horas pode terminar em nove. Rendições e sobreposições estão em [turnos da equipe num evento longo](/pt/blog/turnos-da-equipe-em-evento-longo).
 
@@ -54,7 +54,7 @@ Se o evento pausa e se estica, revise a escala: um turno que ia durar seis horas
 Se o evento é a céu aberto, a convocação precisa dizer isso com todas as letras. Peça:
 
 - **Capa ou jaqueta impermeável**, ou esclareça que a organização fornece.
-- **Calçado fechado** que não escorregue. Tênis de lona molhado durante seis horas é um problema.
+- **Calçado fechado** que não escorregue. Um tênis de lona fica encharcado logo e a pessoa passa o turno inteiro com o pé molhado.
 - **Uma muda de roupa** (pelo menos meias e camiseta) numa sacola.
 - **Saquinho para o celular.**
 
@@ -70,10 +70,10 @@ Com chuva, o trabalho de cada posto muda, e aparecem tarefas que não estavam em
 | Bares | Cobrir equipamentos, cuidar do caixa e da eletricidade, mudar de lugar se o bar está a céu aberto |
 | Runners | Levar capas, sacos e toalhas; mover material que não pode molhar |
 | Montagem e stagehands | Cobrir equipamentos técnicos, revisar cabos e lonas, seguir o que diz quem monta a estrutura |
-| Limpeza | Secar e sinalizar pisos, lama nos acessos e banheiros: é o posto que mais cresce |
+| Limpeza | Secar e sinalizar pisos, limpar a lama dos acessos e dos banheiros; costuma ser o posto com mais trabalho extra |
 | Chapelaria | Receber guarda-chuvas e capas se houver setor coberto |
 
-Designe essas tarefas antes, com nome: o plano B não funciona se todos esperam alguém dizer o que fazer. Para a limpeza, veja [equipe de limpeza num evento](/pt/blog/equipe-de-limpeza-em-evento).
+Designe essas tarefas antes, com o nome de quem faz cada uma, para que ninguém fique esperando instrução quando começa a chover. Para a limpeza, veja [equipe de limpeza num evento](/pt/blog/equipe-de-limpeza-em-evento).
 
 ## Onde a equipe se abriga
 

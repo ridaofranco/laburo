@@ -1,7 +1,7 @@
 ---
 title: "Como preparar a visita ao seu salão para terminar em reserva"
 seoTitle: "Como Preparar a Visita ao Salão de Festas | LABURO"
-description: "Para donos de salões: quando oferecer a visita, o que mostrar e em que ordem, o que ter à mão, o que vão perguntar, o que você pergunta."
+description: "Para donos de salões: quando oferecer a visita, em que ordem mostrar o salão, o que ter por escrito, que perguntas fazer e como acompanhar depois."
 slug: "preparar-visita-ao-salao-de-festas"
 traduccionDe: "como-preparar-la-visita-a-tu-salon"
 kicker: "Guia"
@@ -22,22 +22,22 @@ faqs:
     a: "Mande um e-mail no mesmo dia ou no seguinte com o resumo do que conversaram, o preço, o que inclui e até quando você segura a data sem compromisso. Se a pessoa não responder, um único lembrete antes dessa data basta. Se no LABURO a consulta chegou pelo seu perfil, ela fica guardada no seu painel com os dados."
 ---
 
-Para preparar a visita de um cliente ao salão de festas, receba-o num horário parecido com o do evento, com o salão limpo e iluminado, mostre a planta, os banheiros, a cozinha, os acessos e a saída de emergência, e tenha por escrito o que inclui o aluguel e as condições de reserva.
+## Como preparar a visita de um cliente ao salão de festas?
 
-A visita é o momento em que uma consulta vira reserva ou se perde. A pessoa já viu suas fotos, já escreveu e você já respondeu: agora ela vem confirmar que o que imaginou é real.
+Receba a pessoa num horário parecido com o do evento, com o salão limpo e iluminado, mostre o salão na ordem em que os convidados o percorrem e tenha por escrito o que o aluguel inclui e as condições de reserva. Quem vem à visita já viu as fotos e já trocou mensagens com você, e vem ver se o lugar serve para o evento que tem em mente; abaixo está quando oferecer a visita, o que preparar antes, o que perguntar e como fazer o acompanhamento.
 
 ## Quando oferecer
 
 A visita se oferece **depois** de checar duas coisas: que a data está livre e que o salão serve para essa quantidade de pessoas nesse formato. Se não, os dois perdem uma tarde. Como responder essa primeira consulta está em [como responder uma consulta de salão de festas](/pt/blog/como-responder-consulta-de-salao-de-festas).
 
-Proponha **dois ou três horários concretos**, não «quando quiser passar». Se puder, que um deles se pareça com o horário do evento: um salão de manhã com luz natural não parece o mesmo que à noite com as luzes. E se a pessoa vai decidir com mais alguém (o par, o chefe, a família da debutante), peça que venha junto. Uma visita com quem decide vale por duas.
+Proponha **dois ou três horários concretos**, não «quando quiser passar». Se puder, que um deles se pareça com o horário do evento: um salão de manhã com luz natural não parece o mesmo que à noite com as luzes. E se a pessoa vai decidir com mais alguém (o par, o chefe, a família da debutante), peça que venha junto, assim você evita ter de repetir a visita.
 
 ## Antes de a pessoa chegar
 
 Meia hora antes, percorra o salão como se fosse o convidado:
 
 - **Limpo e iluminado.** Acenda tudo o que vai ser usado no evento, incluindo as luzes externas, se houver.
-- **Banheiros impecáveis.** É do que as pessoas mais se lembram depois de uma visita.
+- **Banheiros limpos e com reposição.** A pessoa vai entrar para olhar.
 - **Temperatura agradável.** Se você tem ar-condicionado ou aquecimento, que esteja funcionando, assim se nota.
 - **Sem coisas de outro evento** à vista, a não ser que estejam montadas de propósito para mostrar um formato.
 
@@ -52,7 +52,7 @@ A melhor ordem é a que o convidado percorre no dia do evento. Assim a pessoa im
 5. **A área externa**, se você tem jardim, varanda ou piscina. Se há área externa, entra também o plano de chuva (contamos isso em [chácara ou salão com piscina para eventos no verão](/pt/blog/chacara-com-piscina-para-eventos-verao)).
 6. **A parte de serviço.** Cozinha, depósito, acesso de fornecedores, tomadas e saídas de emergência.
 
-Deixe a parte de serviço para o final: interessa muito a quem contrata o buffet ou o som, mas não é o que faz alguém se apaixonar pelo lugar.
+Deixe a parte de serviço para o final. Ela interessa sobretudo a quem contrata o buffet ou o som, e costuma ser a parte da conversa com mais perguntas técnicas.
 
 ## O que ter à mão
 
@@ -68,7 +68,7 @@ Se o seu salão fica em Buenos Aires (CABA), também podem perguntar pela habili
 
 ## As perguntas que vão fazer
 
-Quase sempre chegam as mesmas. Vale ter a resposta curta pensada:
+Estas perguntas aparecem em quase toda visita, e convém ter a resposta pensada:
 
 - Até que horas se pode ficar e até que horas com música?
 - Posso trazer meu próprio buffet, meu bar ou meu som?
@@ -78,7 +78,7 @@ Quase sempre chegam as mesmas. Vale ter a resposta curta pensada:
 - O que acontece se chover? (se houver área externa)
 - O que exatamente o preço inclui?
 
-Se você não souber algo, diga que vai verificar e manda por escrito. Uma resposta inventada na visita é uma discussão no dia do evento.
+Se você não souber algo, diga que vai verificar e mande a resposta por escrito, porque o que for dito na visita o cliente vai lembrar no dia do evento.
 
 ## O que você pergunta
 
@@ -91,7 +91,7 @@ A visita também serve para você orçar bem. Pergunte:
 - **Se há menores** e como os convidados chegam.
 - **Quem mais decide**, para saber se vai ser preciso outra visita.
 
-Anote na hora, não à noite de memória.
+Anote as respostas durante a visita.
 
 ## O acompanhamento depois da visita
 
@@ -103,7 +103,7 @@ No LABURO, as consultas que chegam pelo seu perfil vão para o seu e-mail e fica
 
 ## Antes da próxima visita
 
-A visita começa no perfil: se as fotos e a descrição são fiéis, a pessoa chega com as expectativas certas. Revise [como descrever seu salão de festas](/pt/blog/como-descrever-seu-salao-de-festas).
+Se as fotos e a descrição do seu perfil mostram o salão como ele é, a pessoa chega à visita sabendo o que vai encontrar. Para revisar isso, veja [como descrever seu salão de festas](/pt/blog/como-descrever-seu-salao-de-festas).
 
 ## Tem um salão para eventos na Argentina?
 

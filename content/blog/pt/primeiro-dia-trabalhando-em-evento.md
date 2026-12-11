@@ -1,7 +1,7 @@
 ---
 title: "Seu primeiro dia trabalhando em um evento: o que esperar"
 seoTitle: "Primeiro Dia Trabalhando em Evento: o que Esperar | LABURO"
-description: "Horários, o que levar, como funciona o registro de entrada e saída e quando se recebe. Tudo o que convém saber antes do seu primeiro evento, sem surpresas."
+description: "A que horas chegar, o que levar, como registrar entrada e saída e onde está escrito o pagamento, para quem vai trabalhar no seu primeiro evento."
 slug: "primeiro-dia-trabalhando-em-evento"
 traduccionDe: "primer-dia-trabajando-en-un-evento"
 kicker: "Guia"
@@ -15,44 +15,42 @@ faqs:
   - q: "Como funciona o registro de entrada e saída num evento?"
     a: "Nos eventos em que está habilitado, você entra no seu painel da equipe pelo celular e registra a sua entrada ao chegar e a sua saída ao terminar. Para que fique registrado, você precisa dar permissão de localização ao navegador: sem localização o registro não pode ser concluído. Se você estiver longe do local, consegue registrar mesmo assim, mas a distância fica anotada. Os seus horários ficam guardados e depois aparecem no seu histórico, com as horas registradas de cada evento."
   - q: "A que horas preciso chegar para trabalhar num evento?"
-    a: "No horário de convocação que consta na sua proposta, que quase nunca é o horário em que o evento abre: convoca-se antes justamente para que tudo esteja pronto quando o público chega. Chegar no horário de convocação, e não alguns minutos depois, é o que mais pesa para você ser chamado de novo."
+    a: "No horário de convocação que consta na sua proposta, que quase nunca é o horário em que o evento abre: convoca-se antes justamente para que tudo esteja pronto quando o público chega. Chegar no horário de convocação pesa muito na hora de a produtora decidir se chama você de novo."
   - q: "Quando recebo pelo meu primeiro trabalho num evento?"
-    a: "No LABURO, o valor, o prazo e a forma de pagamento já estavam escritos na proposta que você aceitou, então não são definidos nem ajustados depois do evento."
+    a: "Quem paga é a produtora que contratou você. O valor, o prazo e a forma de pagamento já estavam escritos na proposta que você aceitou, então não são definidos nem ajustados depois do evento."
 ---
 
-No primeiro dia trabalhando num evento, chegue no horário de convocação (antes da abertura), leve documento, celular carregado e a roupa pedida, apresente-se a quem coordena e registre a entrada e a saída como a proposta indicar.
+## O que esperar do primeiro dia trabalhando num evento?
 
-Você aceitou a sua primeira proposta. Agora vem a parte que ninguém conta: como é o dia, a que horas se chega de verdade, o que levar e como o seu horário fica registrado.
-
-Este guia é isso, em ordem cronológica.
+No primeiro dia, chegue no horário de convocação, que é antes da abertura, leve documento, celular carregado e a roupa pedida, apresente-se a quem coordena e registre a entrada e a saída como a proposta indicar. Você se candidatou a uma busca, a produtora escolheu você e você aceitou a proposta; abaixo está, em ordem, o que acontece da véspera até o fim do turno.
 
 ## Antes: releia a proposta
 
 A proposta que você aceitou já tem quase tudo o que você precisa saber: **a função, o evento, quando, onde, o pagamento e as condições**.
 
-Esse último campo, condições, é o mais pulado e o que mais evita problemas. É onde o produtor esclarece o que é particular daquele evento: roupa, se é preciso levar algo, qualquer detalhe que não cabe nos outros campos. Leia na noite anterior, não no ônibus.
+No campo de condições a produtora esclarece o que é particular daquele evento: roupa, se é preciso levar algo e qualquer detalhe que não cabe nos outros campos. Leia com calma na noite anterior.
 
-Se algo não estiver claro ali, pergunte antes. Perguntar na véspera é normal; perguntar na porta, com o evento começando, é tarde para todo mundo.
+Se algo não estiver claro, pergunte na véspera, porque com o evento começando ninguém tem tempo de responder.
 
-## O lembrete: a sua rede de segurança
+## O lembrete do turno
 
 Na véspera ou no próprio dia do evento chega um **lembrete do seu turno** por e-mail, com a função, o evento e o horário.
 
 Esse e-mail diz algo importante: se aconteceu alguma coisa e você não vai conseguir chegar, avise agora mesmo pelo WhatsApp.
 
-Leve a sério, porque é a diferença entre um problema e um desastre. **Um aviso com horas de antecedência se cobre.** A mesma falta descoberta com a porta aberta deixa um posto vazio e estraga o evento de outra pessoa. Ninguém vai castigar você por avisar; o que deixa você fora das próximas convocações é sumir.
+Se você avisa com horas de antecedência, a produtora tem tempo de chamar outra pessoa. Se a falta só aparece com a porta aberta, o posto fica vazio. Avisar não tira você das próximas buscas; deixar de aparecer sem avisar costuma tirar.
 
-## Os horários: convocação não é abertura
+## O horário de convocação
 
-O horário que consta na sua proposta é o de **convocação**, e quase nunca coincide com a hora em que o evento abre. Convoca-se antes de propósito: para o briefing, para montar, para que tudo esteja funcionando quando o público chega.
+O horário que consta na sua proposta é o de **convocação**, e quase nunca coincide com a hora em que o evento abre. Convoca-se antes para o briefing e para montar, de modo que tudo esteja funcionando quando o público chega.
 
 Três coisas que convém ter claras se é o seu primeiro evento:
 
-- **Chegue no horário, não alguns minutos depois.** Em eventos não há margem: se a porta abre às 20, às 20 precisa haver alguém.
+- **Chegue no horário exato.** Se a porta abre às 20, às 20 alguém precisa estar no posto.
 - **Os turnos podem ser longos** e em boa parte das funções se fica de pé o tempo todo.
 - **A montagem e a desmontagem existem.** Se a sua função é de montagem ou desmontagem, o seu trabalho acontece antes de o público chegar ou depois que ele vai embora, muitas vezes de madrugada.
 
-E uma recomendação prática que não é do LABURO, é do setor: **resolva a volta antes de ir.** Uma desmontagem que termina às 5 da manhã numa região sem transporte é um problema se você só pensar nisso às 5 da manhã.
+Também convém **resolver a volta antes de ir.** Se a desmontagem termina às 5 da manhã numa região sem transporte, você precisa saber antes como vai voltar para casa ([como voltar para casa depois de um evento de madrugada](/pt/blog/voltar-para-casa-depois-de-evento-de-madrugada)).
 
 ## O que levar
 
@@ -70,7 +68,7 @@ Se é um lugar que você não conhece, olhe na noite anterior. Os espaços de ev
 
 ## O registro: entrada e saída
 
-Nos eventos em que está habilitado, o seu horário não depende da memória de ninguém: quem registra é você.
+Nos eventos em que o registro está habilitado, você mesmo marca a hora em que chega e a hora em que sai.
 
 Funciona assim: você entra no seu painel da equipe pelo celular e, **ao chegar, toca em entrada**. Nesse momento a sua localização é registrada para deixar constância de que você estava ali, então **você precisa dar permissão de localização ao navegador: sem isso o registro não pode ser concluído**. Se estiver longe do local, consegue registrar mesmo assim, mas a distância fica anotada.
 
@@ -81,35 +79,29 @@ Duas coisas que valem a pena:
 - **Registre a saída.** É tão importante quanto a entrada: é o que define quantas horas você trabalhou.
 - **O seu histórico fica à vista.** No seu painel se acumulam os trabalhos que você fez, com as horas registradas e os ganhos acumulados.
 
-Esse registro é o que respalda o seu pagamento. Se algum dia houver uma diferença, ela é levantada com os dados à vista em vez de discutida de memória.
+Esse registro respalda as horas que você trabalhou. Se algum dia houver uma diferença, ela se revisa com os horários registrados.
 
-## Durante: as três perguntas do primeiro dia
+## O que perguntar ao chegar
 
-Assim que chegar, resolva estas três e o dia fica muito mais fácil:
+Assim que chegar, pergunte a quem coordena:
 
 1. **Quem é a minha referência?** A quem você pergunta e a quem avisa se algo acontecer.
 2. **Qual é exatamente o meu posto?** Onde você fica e o que faz. "Pessoal de apoio" não é uma função: peça que definam.
 3. **Como funcionam as pausas e as refeições?** Quando e com quem você reveza.
 
-E uma regra geral para um primeiro evento: se não souber algo, pergunte cedo. Num evento, um erro corrigido às 19 não existe; o mesmo erro às 23, com o bar cheio, existe.
+Se não souber algo, pergunte cedo, antes de o público chegar. Um erro corrigido na montagem não chega ao convidado; o mesmo erro com o bar cheio é muito mais difícil de resolver.
 
-## Depois: quando você recebe
+## Quando você recebe
 
-A pergunta direta, com a resposta direta:
+Quem paga é a produtora que contratou você, no prazo e da forma que vêm escritos na proposta que você aceitou. O valor também estava na proposta antes de você dizer sim, e não é definido depois do evento nem ajustado no meio do caminho.
 
-> **O prazo e a forma de pagamento vêm escritos na proposta que você aceitou.**
+## Como ser chamado de novo
 
-O valor já estava escrito na proposta que você aceitou, antes de você dizer sim. Ele não é definido depois do evento nem ajustado no meio do caminho.
+Aceitar uma proposta significa que **você fica confirmado para aquele evento**. Não é um emprego fixo e não há uma quantidade de eventos garantida: cada novo trabalho sai de uma nova busca à qual você se candidata.
 
-## O que faz haver um segundo evento
+O que pesa quando uma produtora decide chamar alguém de novo é **chegar no horário, fazer bem o trabalho, registrar entrada e saída e avisar assim que souber que não vai conseguir ir**.
 
-Aceitar uma proposta significa que **você fica confirmado para aquele evento**. Não é um emprego fixo e não há uma quantidade de eventos garantida.
-
-Mas o que você controla é tudo o que faz você ser chamado de novo, e é mais simples do que parece: **chegar no horário, fazer bem o seu trabalho, registrar entrada e saída, e avisar assim que souber que não vai conseguir ir.**
-
-Num setor em que a maioria dos problemas é de gente que não aparece, ser confiável é a melhor carta que você tem.
-
-Tudo isso acontece em qualquer produtora séria. Escrevemos a partir da [SOMOS DER](https://somosder.com/pt/), que produz eventos e contrata equipe temporária toda semana, então é o que você vai encontrar do outro lado no dia em que for a sua vez.
+Escrevemos a partir da [SOMOS DER](https://somosder.com/pt/), que produz eventos e contrata equipe temporária, e o que está nesta nota é o que se pede do outro lado.
 
 Se o seu primeiro trabalho vai ser numa ativação de marca, leia também [trabalhar de recepcionista em eventos](/pt/blog/trabalhar-de-recepcionista-em-eventos).
 
