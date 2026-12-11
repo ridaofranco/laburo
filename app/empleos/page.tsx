@@ -118,8 +118,8 @@ export default async function EmpleosPage() {
           </h1>
           <p className="text-[17px] md:text-[19px] leading-[1.7] text-[#8a8a8a] max-w-[640px] mt-8">
             Productoras y empresas publican lo que necesitan para su próximo evento, y vos te
-            postulás con tu perfil. Si estás arrancando, también: la primera oportunidad es la más
-            difícil de conseguir. Gratis para postularte y gratis para publicar.
+            postulás con tu perfil. Si estás arrancando y todavía no trabajaste en eventos, también
+            podés postularte. Postularte y publicar son gratis.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mt-10">
             <Link href="/sumate" className={BTN_CLARO}>

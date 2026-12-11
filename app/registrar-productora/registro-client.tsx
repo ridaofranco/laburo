@@ -193,9 +193,9 @@ export function RegistroProductoraClient() {
         ) : (
           <motion.form {...up(0.15)} onSubmit={onSubmit} data-origen="no" className="w-full flex flex-col gap-10">
             <p className="text-[16px] text-[#cfc4c5] leading-[1.6] -mt-2">
-              Productora, agencia, marca o empresa: si armás eventos, esto es
-              para vos. Cargá tu evento, publicá qué personal necesitás y recibí
-              a la gente que quiere trabajar. Publicar es gratis.
+              Sirve para productoras, agencias, marcas y empresas. Cargás tu
+              evento, publicás qué personal necesitás y elegís entre quienes se
+              postulan. Publicar es gratis.
             </p>
 
             <div>
