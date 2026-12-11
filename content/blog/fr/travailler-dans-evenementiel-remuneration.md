@@ -11,7 +11,7 @@ order: 16
 lang: fr
 faqs:
   - q: "Quand est-on payé pour un travail sur un événement ?"
-    a: "Sur LABURO, quand c'est SOMOS DER qui recrute, le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail. C'est la règle, et elle est écrite dans l'offre que vous recevez avant d'accepter, avec le montant, les dates et les horaires."
+    a: "Sur LABURO, le délai et le mode de paiement sont écrits dans l'offre que vous recevez avant d'accepter, avec le montant, les dates et les horaires."
   - q: "Comment trouver du travail dans l'événementiel ?"
     a: "En créant votre profil dans le vivier : vous remplissez le formulaire public de LABURO avec vos informations, déposez votre CV, choisissez les métiers que vous savez faire et indiquez vos disponibilités et votre zone. Ensuite, quand un organisateur publie une recherche pour votre poste dans votre zone et sur votre créneau, vous postulez et, s'il vous choisit, vous recevez une offre par e-mail. Il n'y a rien à payer pour être dans le vivier."
   - q: "Faut-il créer un compte ou un mot de passe pour accepter une mission ?"
@@ -67,9 +67,9 @@ Vous arrivez à l'heure de convocation. Sur les événements où c'est activé, 
 
 La question directe, avec la réponse directe :
 
-> **Le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail.**
+> **Le délai et le mode de paiement figurent dans la proposition que vous acceptez.**
 
-C'est ce que dit la règle quand c'est SOMOS DER qui recrute, et c'est ce que vous verrez écrit dans l'offre avant d'accepter. Le montant figure aussi dans l'offre : il n'est pas fixé après ni ajusté en cours de route.
+Le montant figure aussi dans l'offre, il n'est donc pas fixé après ni ajusté en cours de route.
 
 Si quelque chose ne correspond pas (l'horaire pointé, le montant, les dates), on en discute avec les informations sous les yeux, et c'est justement à cela que sert l'enregistrement.
 

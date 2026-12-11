@@ -17,7 +17,7 @@ faqs:
   - q: "Quels sont les postes les mieux payés de l'événementiel ?"
     a: "Nous ne publions pas de tarifs, car chaque événement se chiffre différemment selon la durée, le créneau, la zone et l'exigence. Ce qui est stable, ce sont les six facteurs qui font monter la valeur d'un poste : responsabilité sur l'argent ou la sécurité, certification ou permis, outil personnel, rareté du profil, autonomie sans supervision et créneau horaire (nuit, jours fériés, démontage). Le montant concret de chaque mission est toujours écrit dans l'offre avant que vous l'acceptiez."
   - q: "Comment savoir combien je serai payé avant d'accepter une mission ?"
-    a: "Parce que c'est écrit. Sur LABURO, l'offre arrive par e-mail avec un lien personnel et comprend le poste, la date, le lieu, les horaires et le montant ; ce n'est qu'à ce moment que vous acceptez ou refusez. N'acceptez jamais une mission sans montant écrit : le chiffre fixé après l'événement est celui qu'on discute ensuite. Quand c'est SOMOS DER qui recrute, le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail."
+    a: "Parce que c'est écrit. Sur LABURO, l'offre arrive par e-mail avec un lien personnel et comprend le poste, la date, le lieu, les horaires et le montant ; ce n'est qu'à ce moment que vous acceptez ou refusez. N'acceptez jamais une mission sans montant écrit : le chiffre fixé après l'événement est celui qu'on discute ensuite. Le délai et le mode de paiement figurent dans la proposition que vous acceptez."
 ---
 
 Si vous pensez à vous lancer dans l'événementiel, ou si vous y êtes déjà et voulez évoluer vers un meilleur poste, voici la réalité : quels postes existent, lesquels sont les plus demandés et ce qui fait qu'un poste vaut plus qu'un autre.
@@ -86,7 +86,7 @@ Un détail important : en créant votre profil, cochez **les postes que vous sav
 
 Une seule, et ne la négociez pas : **le montant doit être écrit avant que vous acceptiez.**
 
-Sur LABURO, l'offre arrive par e-mail avec un lien personnel et comprend le poste, la date, le lieu, les horaires et la rémunération. Vous acceptez ou refusez avec tout cela sous les yeux, et le lien expire : mieux vaut répondre vite. Quand c'est SOMOS DER qui recrute, le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail.
+Sur LABURO, l'offre arrive par e-mail avec un lien personnel et comprend le poste, la date, le lieu, les horaires et la rémunération. Vous acceptez ou refusez avec tout cela sous les yeux, et le lien expire : mieux vaut répondre vite. Le délai et le mode de paiement figurent dans la proposition que vous acceptez.
 
 La demande décrite ici est celle que constate [SOMOS DER](https://somosder.com/fr/) en montant l'équipe de chaque événement. Les postes les mieux payés sont presque toujours ceux qui règlent un problème précis sous pression : la porte, le son et la coordination.
 

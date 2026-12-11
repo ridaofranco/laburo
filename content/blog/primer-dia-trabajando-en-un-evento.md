@@ -17,7 +17,7 @@ faqs:
   - q: "¿A qué hora tengo que llegar a trabajar en un evento?"
     a: "Al horario de convocatoria que dice tu propuesta, que casi nunca es el horario en que abre el evento: se convoca antes justamente para que todo esté listo cuando llega el público. Llegar al horario de convocatoria, no unos minutos después, es lo que más pesa en si te vuelven a llamar."
   - q: "¿Cuándo cobro mi primer trabajo en un evento?"
-    a: "En LABURO, el pago se coordina con SOMOS DER dentro de los 10 días hábiles de realizado el trabajo. El monto ya estaba escrito en la propuesta que aceptaste, así que no se define ni se ajusta después del evento."
+    a: "En LABURO, el monto, el plazo y la forma de pago ya están escritos en la propuesta que aceptaste, así que no se definen ni se ajustan después del evento."
 ---
 
 ## ¿Cómo es el primer día trabajando en un evento?
@@ -93,7 +93,7 @@ Y una regla general para un primer evento: si no sabés algo, preguntá temprano
 
 ## Después: cuándo cobrás
 
-> **El pago se coordina con SOMOS DER dentro de los 10 días hábiles de realizado el trabajo.**
+> **El plazo y la forma de pago van escritos en la propuesta que aceptaste.**
 
 El monto ya estaba escrito en la propuesta que aceptaste, antes de que dijeras que sí. No se define después del evento ni se ajusta sobre la marcha.
 

@@ -17,7 +17,7 @@ faqs:
   - q: "A che ora devo arrivare a lavorare a un evento?"
     a: "All'orario di convocazione indicato nella tua proposta, che quasi mai è l'orario in cui apre l'evento: si convoca prima proprio perché tutto sia pronto quando arriva il pubblico. Arrivare all'orario di convocazione, non qualche minuto dopo, è quello che pesa di più sul fatto che ti richiamino."
   - q: "Quando vengo pagato per il mio primo lavoro a un evento?"
-    a: "Su LABURO, il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto. L'importo era già scritto nella proposta che hai accettato, quindi non si decide né si aggiusta dopo l'evento."
+    a: "Su LABURO l'importo, i tempi e il modo di pagamento erano già scritti nella proposta che hai accettato, quindi non si decidono né si aggiustano dopo l'evento."
 ---
 
 Hai accettato la tua prima proposta. Adesso arriva la parte che nessuno ti racconta: com'è la giornata, a che ora si arriva davvero, cosa portare e come viene registrato il tuo orario.
@@ -97,7 +97,7 @@ E una regola generale per un primo evento: se non sai qualcosa, chiedi presto. I
 
 La domanda diretta, con la risposta diretta:
 
-> **Il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto.**
+> **I tempi e il modo di pagamento sono scritti nella proposta che accetti.**
 
 L'importo era già scritto nella proposta che hai accettato, prima che dicessi di sì. Non si decide dopo l'evento né si aggiusta in corsa.
 

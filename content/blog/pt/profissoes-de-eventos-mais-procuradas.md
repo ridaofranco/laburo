@@ -17,7 +17,7 @@ faqs:
   - q: "Quais são os postos de eventos que pagam melhor?"
     a: "Não publicamos tarifas, porque cada evento cota diferente conforme duração, horário, região e exigência. O que é estável são os seis fatores que empurram o valor de um posto para cima: responsabilidade sobre dinheiro ou sobre segurança, certificação ou licença, ferramenta própria, escassez do perfil, autonomia para trabalhar sem supervisão e o horário (madrugada, feriados, desmontagem). O valor concreto de cada trabalho sempre está escrito na proposta antes de você aceitar."
   - q: "Como sei quanto vou receber antes de aceitar um trabalho num evento?"
-    a: "Porque está escrito. No LABURO a proposta chega por e-mail com um link próprio e inclui a função, a data, o local, os horários e o valor, e só então você aceita ou recusa. Nunca aceite um trabalho sem valor escrito: o número definido depois do evento é o que depois se discute. O pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho."
+    a: "Porque está escrito. No LABURO a proposta chega por e-mail com um link próprio e inclui a função, a data, o local, os horários e o valor, e só então você aceita ou recusa. Nunca aceite um trabalho sem valor escrito: o número definido depois do evento é o que depois se discute. O prazo e a forma de pagamento vêm escritos na proposta que você aceitou."
 ---
 
 As funções de eventos mais pedidas costumam ser as de bar e salão (garçom, bartender), porta e credenciamento, recepção, promotoras e montagem; as que pedem formação ou experiência técnica, como som, luz e vídeo, costumam ter menos gente disponível.
@@ -88,7 +88,7 @@ Um detalhe que importa: ao preencher o seu perfil, marque **os postos que você 
 
 Uma só, e não negocie: **o valor precisa estar escrito antes de você aceitar.**
 
-No LABURO a proposta chega por e-mail com um link próprio e inclui a função, a data, o local, os horários e o pagamento. Você aceita ou recusa com isso à vista, e o link expira, então convém responder rápido. O pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho.
+No LABURO a proposta chega por e-mail com um link próprio e inclui a função, a data, o local, os horários e o pagamento. Você aceita ou recusa com isso à vista, e o link expira, então convém responder rápido. O prazo e a forma de pagamento vêm escritos na proposta que você aceitou.
 
 A demanda descrita aqui é a que a [SOMOS DER](https://somosder.com/pt/) vê ao montar a equipe de cada evento. Os postos que pagam melhor são quase sempre os que resolvem um problema pontual sob pressão: a porta, o som e a coordenação.
 

@@ -48,7 +48,7 @@ No LABURO a proposta chega por e-mail com um link próprio que expira. A pessoa 
 
 Isso resolve duas coisas ao mesmo tempo: a pessoa sabe exatamente com o que se comprometeu, e você tem registrado que ela aceitou.
 
-O prazo de pagamento também vai por escrito: no LABURO o pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho.
+O prazo de pagamento também vai por escrito, na proposta que cada pessoa aceita no LABURO.
 
 ## 4. O registro de horas
 

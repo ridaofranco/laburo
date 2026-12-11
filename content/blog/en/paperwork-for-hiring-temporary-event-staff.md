@@ -50,7 +50,7 @@ In LABURO the offer arrives by email with its own link that expires. The person 
 
 That solves two things at once: the person knows exactly what they committed to, and you have a record that they accepted.
 
-The payment terms are written down too: in LABURO payment is coordinated with SOMOS DER within 10 business days of the work being done. 
+The payment terms are written down too, in the offer each person accepts on LABURO. 
 
 ## 4. The record of hours
 

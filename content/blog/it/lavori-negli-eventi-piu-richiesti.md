@@ -17,7 +17,7 @@ faqs:
   - q: "Quali sono i ruoli negli eventi pagati meglio?"
     a: "Non pubblichiamo tariffe, perché ogni evento si quota in modo diverso a seconda di durata, fascia oraria, zona e livello richiesto. Quello che invece è stabile sono i sei fattori che spingono in alto il valore di un ruolo: responsabilità su denaro o sicurezza, certificazione o patente, attrezzatura propria, scarsità del profilo, autonomia per lavorare senza supervisione, e la fascia oraria (notte, festivi, smontaggio). L'importo concreto di ogni lavoro è sempre scritto nella proposta prima che tu la accetti."
   - q: "Come so quanto prenderò prima di accettare un lavoro in un evento?"
-    a: "Perché è scritto. Su LABURO la proposta arriva per email con un link personale e include ruolo, data, luogo, orari e importo, e solo allora accetti o rifiuti. Non accettare mai un lavoro senza un importo scritto: il numero che si definisce dopo l'evento è quello su cui poi si discute. Il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto."
+    a: "Perché è scritto. Su LABURO la proposta arriva per email con un link personale e include ruolo, data, luogo, orari e importo, e solo allora accetti o rifiuti. Non accettare mai un lavoro senza un importo scritto: il numero che si definisce dopo l'evento è quello su cui poi si discute. I tempi e il modo di pagamento sono scritti nella proposta che accetti."
 ---
 
 Se stai pensando di entrare nel mondo degli eventi, o ci sei già e vuoi spostarti verso un ruolo migliore, questa è la fotografia reale: quali ruoli esistono, quali si chiedono più spesso e cosa fa valere uno più di un altro. Parliamo di quello che vediamo in Argentina, dove opera LABURO.
@@ -86,7 +86,7 @@ Un dettaglio importante: quando compili il tuo profilo, segna **i ruoli che sai 
 
 Una sola, e non negoziarla: **l'importo deve essere scritto prima che tu accetti.**
 
-Su LABURO la proposta arriva per email con un link personale e include ruolo, data, luogo, orari e compenso. Accetti o rifiuti con tutto questo davanti, e il link scade, quindi conviene rispondere in fretta. Il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto.
+Su LABURO la proposta arriva per email con un link personale e include ruolo, data, luogo, orari e compenso. Accetti o rifiuti con tutto questo davanti, e il link scade, quindi conviene rispondere in fretta. I tempi e il modo di pagamento sono scritti nella proposta che accetti.
 
 La domanda descritta qui è quella che vede [SOMOS DER](https://somosder.com/it/) quando forma la squadra di ogni evento. I ruoli pagati meglio sono quasi sempre quelli che risolvono un problema preciso sotto pressione: l'ingresso, l'audio e il coordinamento.
 

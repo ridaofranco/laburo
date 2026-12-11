@@ -17,7 +17,7 @@ faqs:
   - q: "À quelle heure faut-il arriver pour travailler sur un événement ?"
     a: "À l'heure de convocation indiquée dans votre offre, qui n'est presque jamais l'heure d'ouverture de l'événement : on convoque avant justement pour que tout soit prêt quand le public arrive. Arriver à l'heure de convocation, et pas quelques minutes après, est ce qui pèse le plus pour être rappelé."
   - q: "Quand suis-je payé pour mon premier travail sur un événement ?"
-    a: "Sur LABURO, quand c'est SOMOS DER qui recrute, le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail. Le montant était déjà écrit dans l'offre acceptée : il n'est pas fixé ni ajusté après l'événement."
+    a: "Sur LABURO, le montant, le délai et le mode de paiement sont déjà écrits dans l'offre acceptée, ils ne sont donc ni fixés ni ajustés après l'événement."
 ---
 
 Vous avez accepté votre première offre. Vient maintenant la partie que personne ne vous raconte : comment se passe la journée, à quelle heure on arrive vraiment, quoi apporter et comment votre horaire est enregistré.
@@ -95,9 +95,9 @@ Et une règle générale pour un premier événement : si vous ne savez pas quel
 
 La question directe, avec la réponse directe :
 
-> **Le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail.**
+> **Le délai et le mode de paiement figurent dans la proposition que vous acceptez.**
 
-C'est la règle quand c'est SOMOS DER qui recrute. Le montant était déjà écrit dans l'offre acceptée, avant que vous disiez oui. Il n'est pas fixé après l'événement ni ajusté en cours de route.
+Le montant était déjà écrit dans l'offre acceptée, avant que vous disiez oui. Il n'est pas fixé après l'événement ni ajusté en cours de route.
 
 ## Ce qui fait qu'il y a un deuxième événement
 

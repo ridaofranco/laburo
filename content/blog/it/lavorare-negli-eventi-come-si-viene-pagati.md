@@ -11,7 +11,7 @@ order: 16
 lang: it
 faqs:
   - q: "Quando si viene pagati per un lavoro in un evento?"
-    a: "Su LABURO il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto. Questa è la regola ed è scritta nell'offerta che ricevi prima di accettare, insieme all'importo, alle date e agli orari."
+    a: "Su LABURO i tempi e il modo di pagamento sono scritti nell'offerta che ricevi prima di accettare, insieme all'importo, alle date e agli orari."
   - q: "Come trovo lavoro negli eventi?"
     a: "Inserendo il tuo profilo nel pool: compili il modulo pubblico di LABURO con i tuoi dati, carichi il CV, scegli i mestieri che sai fare e indichi la tua disponibilità e la tua zona. Da lì, quando un'azienda pubblica una ricerca per il tuo ruolo nella tua zona e nella tua fascia oraria, ti candidi e, se ti sceglie, ti arriva una proposta per email. Non si paga niente per stare nel pool. LABURO opera in Argentina."
   - q: "Devo creare un account o una password per accettare un lavoro?"
@@ -67,9 +67,9 @@ Arrivi all'orario di convocazione. Negli eventi dove è abilitato, **timbri entr
 
 La domanda diretta, con la risposta diretta:
 
-> **Il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto.**
+> **I tempi e il modo di pagamento sono scritti nella proposta che accetti.**
 
-È quello che dice la regola, ed è lo stesso che vedrai scritto nella proposta prima di accettare. Anche l'importo è nella proposta: non si definisce dopo né si aggiusta strada facendo.
+Anche l'importo è nella proposta, quindi non si definisce dopo né si aggiusta strada facendo.
 
 Se qualcosa non coincide (l'orario che hai timbrato, l'importo, le date), lo si discute con le informazioni sotto gli occhi, che è proprio a cosa serve avere tutto registrato.
 

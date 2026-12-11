@@ -11,7 +11,7 @@ order: 3
 lang: pt
 faqs:
   - q: "Quando se recebe por um trabalho num evento?"
-    a: "No LABURO, o pagamento é combinado com a SOMOS DER em até 10 dias úteis depois de feito o trabalho. Essa é a política, e ela está escrita na proposta que você recebe antes de aceitar, junto com o valor, as datas e os horários."
+    a: "No LABURO, o prazo e a forma de pagamento vêm escritos na proposta que você recebe antes de aceitar, junto com o valor, as datas e os horários."
   - q: "Como consigo trabalho em eventos?"
     a: "Cadastrando seu perfil na base: você preenche o formulário público do LABURO com seus dados, sobe seu currículo, escolhe as funções que sabe fazer e informa sua disponibilidade e sua região. A partir daí, quando há um evento que precisa da sua função na sua região e no seu horário, chega uma proposta por e-mail. Não é preciso pagar nada para estar na base."
   - q: "Preciso criar uma conta ou uma senha para aceitar um trabalho?"
@@ -67,9 +67,9 @@ Você chega no horário de convocação. Nos eventos em que isso está habilitad
 
 A pergunta direta, com a resposta direta:
 
-> **O pagamento é combinado com a SOMOS DER em até 10 dias úteis depois de feito o trabalho.**
+> **O prazo e a forma de pagamento vêm escritos na proposta que você aceita.**
 
-É isso o que diz a política, e é o mesmo que você vai ver escrito na proposta antes de aceitar. O valor também está na proposta: não se define depois nem se ajusta no meio do caminho.
+O valor também está na proposta, então não se define depois nem se ajusta no meio do caminho.
 
 Se algo não bater (o horário que você registrou, o valor, as datas), a questão é levantada com a informação à vista, que é justamente para isso que serve ter tudo registrado.
 

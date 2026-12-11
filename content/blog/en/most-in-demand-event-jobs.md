@@ -17,7 +17,7 @@ faqs:
   - q: "Which event positions pay best?"
     a: "We don't publish rates, because each event is quoted differently depending on duration, time slot, area and demands. What is stable are the six factors that push a position's value up: responsibility for money or safety, a certification or licence, your own tools, scarcity of the profile, autonomy to work without supervision, and the time slot (late night, holidays, teardown). The specific amount for each job is always written in the offer before you accept it."
   - q: "How do I know how much I'll be paid before accepting an event job?"
-    a: "Because it's in writing. In LABURO the offer arrives by email with its own link and includes the role, date, venue, hours and amount, and only then do you accept or decline. Don't accept a job without the amount in writing, because amounts agreed after the event are the ones that end up in arguments. Payment is coordinated with SOMOS DER within 10 business days of the work being done."
+    a: "Because it's in writing. In LABURO the offer arrives by email with its own link and includes the role, date, venue, hours and amount, and only then do you accept or decline. Don't accept a job without the amount in writing, because amounts agreed after the event are the ones that end up in arguments. When and how you get paid is written in the offer you accept."
 ---
 
 ## Which event jobs are most in demand?
@@ -84,7 +84,7 @@ One detail that matters: when you set up your profile, mark **the positions you 
 
 **The amount has to be in writing before you accept.**
 
-In LABURO the offer arrives by email with its own link and includes the role, date, venue, hours and pay. You accept or decline with all of that in view, and the link expires, so it's best to reply quickly. Payment is coordinated with SOMOS DER within 10 business days of the work being done.
+In LABURO the offer arrives by email with its own link and includes the role, date, venue, hours and pay. You accept or decline with all of that in view, and the link expires, so it's best to reply quickly. When and how you get paid is written in the offer you accept.
 
 The demand described here is what [SOMOS DER](https://somosder.com) sees when putting together the team for each of its events.
 

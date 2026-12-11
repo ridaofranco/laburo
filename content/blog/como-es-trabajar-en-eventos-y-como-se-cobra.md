@@ -11,7 +11,7 @@ order: 3
 lang: es
 faqs:
   - q: "¿Cuándo se cobra un trabajo en un evento?"
-    a: "En LABURO, el pago se coordina con SOMOS DER dentro de los 10 días hábiles de realizado el trabajo. Esa es la política y está escrita en la oferta que recibís antes de aceptar, junto con el monto, las fechas y los horarios."
+    a: "En LABURO, el plazo y la forma de pago van escritos en la propuesta que recibís antes de aceptar, junto con el monto, las fechas y los horarios."
   - q: "¿Cómo consigo trabajo en eventos?"
     a: "Cargando tu perfil en el pool: completás el formulario público de LABURO con tus datos, subís tu CV, elegís los oficios que sabés hacer e indicás tu disponibilidad y tu zona. A partir de ahí, cuando hay un evento que necesita tu rol en tu zona y tu franja, te llega una propuesta por mail. No hay que pagar nada para estar en el pool."
   - q: "¿Necesito crear una cuenta o una contraseña para aceptar un trabajo?"
@@ -67,9 +67,9 @@ Llegás al horario de convocatoria. En los eventos donde está habilitado, **fic
 
 La pregunta directa, con la respuesta directa:
 
-> **El pago se coordina con SOMOS DER dentro de los 10 días hábiles de realizado el trabajo.**
+> **El plazo y la forma de pago van escritos en la propuesta que aceptaste.**
 
-Eso es lo que dice la política, y es lo mismo que vas a ver escrito en la propuesta antes de aceptar. El monto también está en la propuesta: no se define después ni se ajusta sobre la marcha.
+El monto también está en la propuesta, así que no se define después ni se ajusta sobre la marcha.
 
 Si algo no coincide (el horario que fichaste, el monto, las fechas), se plantea con la información a la vista, que es justamente para lo que sirve tener todo registrado.
 

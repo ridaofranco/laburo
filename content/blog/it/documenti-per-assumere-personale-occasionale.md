@@ -48,7 +48,7 @@ Su LABURO la proposta arriva per email con un link personale che scade. La perso
 
 Questo risolve due cose insieme: la persona sa esattamente a cosa si è impegnata, e tu hai la traccia che l'ha accettato.
 
-Anche il termine di pagamento va scritto: su LABURO il pagamento si coordina con SOMOS DER entro 10 giorni lavorativi dal lavoro svolto. Non è una promessa a voce diversa per ogni persona.
+Anche il termine di pagamento va scritto, nella proposta che ogni persona accetta su LABURO. Non è una promessa a voce diversa per ogni persona.
 
 ## 4. La registrazione delle ore
 

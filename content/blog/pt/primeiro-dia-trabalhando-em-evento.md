@@ -17,7 +17,7 @@ faqs:
   - q: "A que horas preciso chegar para trabalhar num evento?"
     a: "No horário de convocação que consta na sua proposta, que quase nunca é o horário em que o evento abre: convoca-se antes justamente para que tudo esteja pronto quando o público chega. Chegar no horário de convocação, e não alguns minutos depois, é o que mais pesa para você ser chamado de novo."
   - q: "Quando recebo pelo meu primeiro trabalho num evento?"
-    a: "No LABURO, o pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho. O valor já estava escrito na proposta que você aceitou, então ele não é definido nem ajustado depois do evento."
+    a: "No LABURO, o valor, o prazo e a forma de pagamento já estavam escritos na proposta que você aceitou, então não são definidos nem ajustados depois do evento."
 ---
 
 No primeiro dia trabalhando num evento, chegue no horário de convocação (antes da abertura), leve documento, celular carregado e a roupa pedida, apresente-se a quem coordena e registre a entrada e a saída como a proposta indicar.
@@ -97,7 +97,7 @@ E uma regra geral para um primeiro evento: se não souber algo, pergunte cedo. N
 
 A pergunta direta, com a resposta direta:
 
-> **O pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho.**
+> **O prazo e a forma de pagamento vêm escritos na proposta que você aceitou.**
 
 O valor já estava escrito na proposta que você aceitou, antes de você dizer sim. Ele não é definido depois do evento nem ajustado no meio do caminho.
 

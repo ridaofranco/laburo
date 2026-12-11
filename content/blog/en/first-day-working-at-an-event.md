@@ -17,12 +17,12 @@ faqs:
   - q: "What time do I have to arrive to work at an event?"
     a: "At the call time stated in your offer, which is usually earlier than the time the event opens, so everything is ready when the audience arrives. Arriving on time counts a lot towards being called again."
   - q: "When do I get paid for my first event job?"
-    a: "In LABURO, payment is coordinated with SOMOS DER within 10 business days of the work being done. The amount was already written in the offer you accepted and isn't changed after the event."
+    a: "In LABURO, the amount and when and how you get paid were already written in the offer you accepted, so they aren't changed after the event."
 ---
 
 ## What should you expect on your first day working at an event?
 
-You arrive at the call time in your offer, which is earlier than the event opens, with your ID, a charged phone and whatever the conditions field asks for, and at events where it's enabled you clock in and out from your phone. Expect long hours on your feet, ask early who your point of contact is, and on LABURO you're paid within 10 business days of the job.
+You arrive at the call time in your offer, which is earlier than the event opens, with your ID, a charged phone and whatever the conditions field asks for, and at events where it's enabled you clock in and out from your phone. Expect long hours on your feet, ask early who your point of contact is, and on LABURO the offer tells you when and how you get paid.
 
 Below is the day in order: rereading the offer, the reminder, arrival, clocking in, the first questions to ask and payment.
 
@@ -97,7 +97,7 @@ If you don't know something, ask early: a mistake corrected at 7 p.m. goes unnot
 
 ## After: when you get paid
 
-**Payment is coordinated with SOMOS DER within 10 business days of the work being done.** The amount was already written in the offer you accepted, and it isn't changed after the event.
+**When and how you get paid is written in the offer you accept.** The amount was already written in the offer you accepted, and it isn't changed after the event.
 
 ## What gets you a second event
 

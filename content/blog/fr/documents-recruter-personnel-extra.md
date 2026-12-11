@@ -48,7 +48,7 @@ Sur LABURO, l'offre arrive par e-mail avec un lien personnel qui expire. La pers
 
 Cela règle deux choses à la fois : la personne sait exactement à quoi elle s'est engagée, et vous avez la trace de son acceptation.
 
-Le délai de paiement aussi est écrit : quand c'est SOMOS DER qui recrute via LABURO, le paiement se règle avec SOMOS DER dans les 10 jours ouvrables suivant le travail. Ce n'est pas une promesse orale différente pour chacun.
+Le délai de paiement aussi est écrit, dans la proposition que chaque personne accepte sur LABURO. Ce n'est pas une promesse orale différente pour chacun.
 
 ## 4. L'enregistrement des heures
 

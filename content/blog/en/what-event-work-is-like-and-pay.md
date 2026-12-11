@@ -11,7 +11,7 @@ order: 16
 lang: en
 faqs:
   - q: "When do you get paid for working at an event?"
-    a: "On LABURO, payment is arranged with SOMOS DER within 10 working days of the job being done. That is the policy, and it's written in the offer you receive before accepting, together with the amount, the dates and the hours."
+    a: "On LABURO, when and how you get paid is written in the offer you receive before accepting, together with the amount, the dates and the hours."
   - q: "How do I find event work?"
     a: "By adding your profile to the pool: you fill in LABURO's public form with your details, upload your CV, choose the trades you can do and state your availability and area. From then on, when an event needs your role in your area and time slot, you get an offer by email. Being in the pool costs nothing. LABURO operates in Argentina and the app is only in Spanish, so write to us on WhatsApp to know how to join."
   - q: "Do I need to create an account or a password to accept a job?"
@@ -22,7 +22,7 @@ faqs:
 
 ## What is working at events like, and when do you get paid?
 
-Event work is temporary: you are hired for each event, with set dates and hours that are often nights and weekends, and in most roles you spend the shift on your feet. On LABURO the amount is written in the offer before you accept, and payment is arranged with SOMOS DER within 10 working days of the job.
+Event work is temporary: you are hired for each event, with set dates and hours that are often nights and weekends, and in most roles you spend the shift on your feet. On LABURO the amount, and when and how you get paid, are written in the offer before you accept.
 
 Below is how you join the pool, how offers arrive, what happens on the day and what we can't promise.
 
@@ -69,7 +69,7 @@ You arrive at the call time. At events where it's enabled, **you clock in and ou
 
 ## How you get paid
 
-**Payment is arranged with SOMOS DER within 10 working days of the job being done.** That's the policy, and you'll see it written in the offer before accepting. The amount is in the offer too, and it isn't changed afterwards.
+**When and how you get paid is written in the offer you accept.** The amount is in the offer too, and it isn't changed afterwards.
 
 If something doesn't match (the hours you clocked, the amount, the dates), you raise it with the recorded information in front of both sides.
 
