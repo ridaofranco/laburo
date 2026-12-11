@@ -83,9 +83,9 @@ Lo que no te vamos a prometer: estar en el pool no garantiza que te convoquen, n
 
 Del otro lado hay una persona que necesita, por ejemplo, cuatro personas de barra para un sábado en zona norte, y mira una lista de perfiles. Lo que decide:
 
-- **Que hayas marcado el puesto.** Si no marcaste "bartender", para esa búsqueda no existís. Marcá lo que sabés hacer de verdad, no veinte oficios.
+- **Que hayas marcado el puesto.** Si no marcaste "bartender", tu perfil no aparece cuando alguien busca ese puesto. Conviene marcar solo los puestos que ya hiciste o que sabés hacer.
 - **Que tengas la zona cargada.** Muchas búsquedas se hacen para no convocar a alguien que vive a dos horas del lugar a las 5 de la mañana.
-- **Que la experiencia sea concreta.** "Dos temporadas de barra en fiestas de 500 a 2.000 personas" le gana a "tengo experiencia en gastronomía".
+- **Que la experiencia sea concreta.** Escribí algo como "Dos temporadas de barra en fiestas de 500 a 2.000 personas" en lugar de "tengo experiencia en gastronomía".
 - **Que contestes.** Rechazar una oferta no te juega en contra. No contestar y dejar que venza, sí.
 
 Tenés la guía completa en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y lo que hace que te vuelvan a llamar en [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos).

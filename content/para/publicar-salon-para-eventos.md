@@ -108,7 +108,7 @@ Lo que no te vamos a prometer: una cantidad de consultas. Depende de que haya ev
 
 Si tu salón tiene catering propio, sonido o ambientación que también ofrecés fuera del salón, podés publicarlos aparte en el directorio de proveedores. Mirá cómo en [proveedores para eventos](/para/proveedores-para-eventos-publicar-servicio).
 
-Y si necesitás personal para los eventos que hacés en tu salón (mozos, barra, seguridad, limpieza), en LABURO también podés buscar staff por rol y zona. Mirá cómo lo piensan del otro lado en [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos) y [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion).
+Y si necesitás personal para los eventos que hacés en tu salón (mozos, barra, seguridad, limpieza), en LABURO también podés publicar una búsqueda por puesto y elegir entre quienes se postulan. Mirá cómo lo piensan del otro lado en [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos) y [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion).
 
 Para hacer crecer el salón más allá del directorio (llenar más fechas, precios por temporada según tus costos y aparecer en Google) hay una nota de hito.agency: [cómo hacer crecer un salón de fiestas](https://hito.agency/blog/como-hacer-crecer-un-salon-de-fiestas/).
 

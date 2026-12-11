@@ -12,9 +12,9 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Hay trabajo en eventos en Córdoba a través de LABURO?"
-    a: "Las ofertas llegan cuando alguien carga un evento que necesita tu rol en tu zona. El pool de Córdoba recién se está armando: hoy hay unas 25 fichas en toda la provincia. Por eso no te prometemos una cantidad de eventos; lo que sí te decimos es que, si te sumás ahora, cuando haya un evento en Córdoba vas a tener menos gente con quien compartir las ofertas."
+    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Córdoba recién se está armando: hoy hay unas 25 fichas en toda la provincia. Por eso no te prometemos una cantidad de eventos; lo que sí te decimos es que, si te sumás ahora, cuando haya un evento en Córdoba vas a tener menos gente con quien compartir las ofertas."
   - q: "¿Sirve si vivo en el interior de Córdoba y no en la capital?"
-    a: "Sí. En tu perfil cargás tu ciudad, y el staff de cada evento se arma por rol y zona. De hecho, hoy la mayoría de las fichas de la provincia son de San Francisco, no de la capital. Vale para Córdoba capital, Villa Allende o cualquier otra localidad."
+    a: "Sí. En tu perfil cargás tu ciudad, y las búsquedas se publican por puesto y ciudad. De hecho, hoy la mayoría de las fichas de la provincia son de San Francisco, no de la capital. Vale para Córdoba capital, Villa Allende o cualquier otra localidad."
   - q: "¿Cuánto cuesta estar en LABURO?"
     a: "Nada. Cargar tu perfil es gratis y no pagás por recibir ofertas. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
   - q: "¿Cómo me llega una oferta?"
@@ -23,24 +23,23 @@ faqs:
     a: "No siempre. Hay puestos que se aprenden trabajando, como ayudante de barra, runner, acreditación o montaje. Lo importante es marcar bien tus puestos, tu ciudad y tu disponibilidad, y contar con precisión lo que hiciste antes, aunque sea en gastronomía o atención al público."
 ---
 
-Si vivís en Córdoba y querés trabajar en eventos (fiestas, congresos, casamientos, recitales, ferias, eventos de empresa), lo primero es cargar tu perfil gratis en LABURO y postularte a las búsquedas de tu zona. Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy en Córdoba.
+Para conseguir trabajo en eventos en Córdoba podés cargar tu perfil gratis en LABURO y postularte a las búsquedas de Córdoba que aparecen en la [bolsa de trabajo](/empleos), sean fiestas, congresos, casamientos, recitales, ferias o eventos de empresa. En Córdoba LABURO recién arranca y hoy hay pocas búsquedas, así que te conviene tener el perfil cargado para cuando aparezcan y mirar también los portales de empleo de siempre.
+
+Abajo está cómo funciona, qué conviene cargar y cuánta gente hay hoy anotada en la provincia.
 
 ## Dónde estamos en Córdoba, con números reales
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora de eventos, para armar eventos con staff, proveedores y salones. En todo el país ya hay más de 1.200 fichas de gente que trabaja en eventos. En Córdoba, en cambio, el pool recién empieza: **hoy hay unas 25 fichas en toda la provincia**, y la mayoría son de **San Francisco**. En Córdoba capital hay pocas todavía.
 
-Te lo decimos así porque es la verdad y porque te conviene saberlo:
+Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en Córdoba vas a competir con pocos postulantes.
 
-- **No te vamos a prometer trabajo.** Las ofertas llegan cuando alguien carga un evento que necesita tu rol en tu zona. Si no hay evento, no hay oferta.
-- **Sí te podemos decir dónde quedás parado.** Con un pool chico, cuando haya un evento en Córdoba, tenés menos gente con quien compartir las ofertas. En una ciudad con cientos de perfiles cargados, competís con muchos más.
+Estamos armando el pool de Córdoba, y si te sumás ahora sos de los primeros. Podés hacerlo en [/sumate](/sumate).
 
-Por eso el mensaje es simple: **estamos armando el pool de Córdoba, y si te sumás ahora sos de los primeros**. Podés hacerlo en [/sumate](/sumate).
+## Capital e interior
 
-## Capital e interior: los dos cuentan
+En LABURO cada búsqueda se publica para un puesto y una ciudad, y quien la publica elige mirando la experiencia de cada perfil, así que importa que cargues tu ciudad y no solo la provincia. Por ejemplo:
 
-En LABURO el staff de cada evento se arma por **rol, zona y experiencia**. La zona es tu ciudad, no solo la provincia. Eso significa que:
-
-- Si vivís en **Córdoba capital** o en el Gran Córdoba (Villa Allende, por ejemplo), aparecés para eventos que se hagan ahí.
+- Si vivís en **Córdoba capital** o en el Gran Córdoba (Villa Allende, por ejemplo), te conviene postularte a las búsquedas de eventos que se hagan ahí.
 - Si vivís en el **interior** (San Francisco, Río Cuarto, Villa María, las sierras o donde sea), cargá tu ciudad tal cual. Un evento en tu localidad se arma mejor con gente que vive cerca que con gente que tiene que viajar horas.
 - Si **podés viajar** para trabajar, marcalo en tu perfil. A veces un evento necesita completar la dotación con gente de otra ciudad.
 
@@ -60,7 +59,7 @@ Los oficios de LABURO están agrupados en familias, y son los mismos en todo el 
 | Salud y seguridad | Médico, enfermero, brigadista, socorrista |
 | Transporte | Chofer, conductor de shuttle, valet parking |
 
-Marcá lo que sabés hacer de verdad, no veinte oficios. Si querés ver qué puestos tienen más salida, está en [qué oficios de eventos tienen más salida](/blog/oficios-de-eventos-con-mas-salida). Y para cada familia hay una guía puntual:
+Conviene marcar solo los puestos que ya hiciste o que sabés hacer. Si querés ver qué puestos tienen más salida, está en [qué oficios de eventos tienen más salida](/blog/oficios-de-eventos-con-mas-salida). Y para cada familia hay una guía puntual:
 
 - [Trabajar de promotora o azafata](/para/trabajar-de-promotora-o-azafata)
 - [Trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos)
@@ -74,23 +73,23 @@ Marcá lo que sabés hacer de verdad, no veinte oficios. Si querés ver qué pue
 3. **La aceptás o la rechazás desde el celular**, con un click. No hace falta crear una contraseña para responder.
 4. **Queda registrado** qué aceptaste, para qué evento y en qué condiciones.
 
-Es gratis: no pagás por estar ni por recibir ofertas.
+Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
-Con un pool chico, tu perfil se ve. Que se elija depende de lo que tenga adentro:
+En un pool chico tu perfil aparece seguido cuando alguien revisa postulantes, y que te elijan depende de lo que tengas cargado:
 
-- **Puestos marcados.** Si no marcaste "mozo", para una búsqueda de mozos no existís.
-- **Ciudad bien cargada.** Es lo primero que se mira al armar el staff de un evento.
-- **Experiencia concreta.** "Tres temporadas de barra en casamientos de 150 a 300 personas" le gana a "tengo experiencia en gastronomía".
-- **Disponibilidad real.** Si podés fines de semana, decilo. Si no, también.
-- **Contestar.** Rechazar una oferta no te juega en contra. Dejarla vencer sin responder, sí.
+- **Puestos marcados.** Si no marcaste "mozo", tu perfil no aparece cuando alguien busca ese puesto.
+- **Ciudad bien cargada.** Es lo primero que mira quien publica la búsqueda.
+- **Experiencia concreta.** Escribí algo como "Tres temporadas de barra en casamientos de 150 a 300 personas" en lugar de "tengo experiencia en gastronomía".
+- **Disponibilidad real.** Aclará si podés fines de semana y también los días en que no podés.
+- **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
 
 La guía completa está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos). Si nunca trabajaste en un evento, leé [trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia) y [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento). Y si te preguntás cómo se cobra y si conviene tener monotributo, está en [cómo es trabajar en eventos y cómo se cobra](/blog/como-es-trabajar-en-eventos-y-como-se-cobra) y en [monotributo para trabajar en eventos](/blog/monotributo-para-trabajar-en-eventos).
 
 ## Si estás en Buenos Aires o en otra provincia
 
-El funcionamiento es el mismo en todo el país. Si vivís en el AMBA, mirá la guía de [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires), y si estás más cerca de la otra punta de la región centro, la de [trabajo en eventos en Rosario](/para/trabajo-en-eventos-en-rosario). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
+Si vivís en el AMBA, mirá la guía de [trabajo en eventos en Buenos Aires](/para/trabajo-en-eventos-buenos-aires), y si estás más cerca de la otra punta de la región centro, la de [trabajo en eventos en Rosario](/para/trabajo-en-eventos-en-rosario). Y si querés comparar con los portales de empleo de siempre, mirá [portales de empleo o LABURO](/para/portales-de-empleo-o-laburo-para-trabajar-en-eventos).
 
 ## Otras ciudades con pool de LABURO
 
@@ -109,4 +108,4 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 
 ## Sumate al pool de Córdoba
 
-Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando alguien produzca un evento en Córdoba y necesite lo que hacés, te llega la oferta con el pago y los horarios escritos. Hoy somos pocos en la provincia, y eso juega a tu favor: [sumate a LABURO](/sumate).
+Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando se publique una búsqueda en Córdoba para lo que hacés, te postulás, y si te eligen te llega la oferta con el pago y los horarios escritos. El perfil se carga en [sumate](/sumate).

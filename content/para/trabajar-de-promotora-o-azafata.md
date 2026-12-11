@@ -47,7 +47,7 @@ La parte que se ve es la sonrisa en la puerta. La que no se ve es la que decide 
 - **Llegar antes.** El horario de convocatoria casi nunca es la hora de apertura: hay briefing, armado del puesto y prueba del material.
 - **Aprender el mensaje.** La marca o la productora te va a dar un guion, una promo o datos del evento. Saberlo sin leer es la diferencia.
 - **Estar de pie muchas horas.** Calzado, hidratación y descansos se organizan antes, no cuando ya te duelen los pies.
-- **Resolver sin tener todas las respuestas.** "No sé, pero te averiguo" y averiguar de verdad le gana a inventar.
+- **Resolver sin tener todas las respuestas.** Si no sabés algo, es mejor decir "no sé, pero te averiguo" y después averiguarlo que inventar una respuesta.
 - **Cuidar el material y el puesto.** En sampling y activaciones se reponen productos, se ordena y se cuenta.
 
 En las activaciones de marca suele haber alguien de la marca mirando. En los congresos, alguien de producción. En los dos casos lo que se evalúa es lo mismo: puntualidad, trato y que el puesto funcione sin que nadie tenga que ir a arreglarlo.

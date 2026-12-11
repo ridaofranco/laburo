@@ -106,7 +106,6 @@ export default async function ParaPage({
       areaServed: { "@type": "Country", name: "Argentina" },
       provider: organizacion,
       url: page.canonical,
-      offers: { "@type": "Offer", price: "0", priceCurrency: "ARS", description: "Crear la cuenta y usar LABURO es gratis." },
     },
     {
       "@context": "https://schema.org",

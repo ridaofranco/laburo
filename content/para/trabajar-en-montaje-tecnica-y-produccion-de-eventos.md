@@ -87,11 +87,11 @@ Si querés ver qué hace que un puesto valga más (responsabilidad, certificaci�
 
 ## Qué mira quien contrata
 
-Cuando se arma el equipo de montaje o técnica, se filtra por rol, zona y experiencia, y se abre el perfil de quien encaja. Lo que pesa:
+Cuando una productora publica una búsqueda de montaje o técnica, mira los perfiles de quienes se postulan, y lo que más pesa es esto:
 
 1. **Que hayas marcado el puesto exacto.** "Técnica" en general dice poco; "técnico de luces" o "stagehand" dice mucho.
 2. **La zona y la movilidad propia.** Por los horarios de este trabajo, pesan más que en otros rubros.
-3. **Experiencia concreta.** "Montaje de escenario y pantallas LED en recitales al aire libre, tres temporadas" le gana a "experiencia en eventos".
+3. **Experiencia concreta.** Escribí algo como "Montaje de escenario y pantallas LED en recitales al aire libre, tres temporadas" en lugar de "experiencia en eventos".
 4. **Certificaciones, matrículas o cursos.** En rigging, electricidad y transporte, no son un adorno: son lo que habilita el puesto. Si los tenés, cargalos.
 5. **Portfolio.** Si sos de audiovisual, cargá links a tu trabajo. Ahí se ve, no se cuenta.
 

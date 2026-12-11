@@ -81,10 +81,10 @@ Más sobre qué hace que un puesto valga más en [qué oficios de eventos tienen
 
 ## Qué mira quien contrata
 
-Quien arma el equipo de barra o de salón filtra por rol, zona y experiencia, y después abre los perfiles. Lo que pesa:
+Quien publica una búsqueda de barra o de salón mira los perfiles de quienes se postulan, y lo que más pesa es esto:
 
 1. **El puesto exacto marcado.** "Gastronomía" no dice nada. "Bartender" o "mozo" dice mucho.
-2. **Experiencia concreta.** "Barra en fiestas de 500 a 2.000 personas, armado y cierre, tragos clásicos" le gana a "experiencia en gastronomía".
+2. **Experiencia concreta.** Escribí algo como "Barra en fiestas de 500 a 2.000 personas, armado y cierre, tragos clásicos" en lugar de "experiencia en gastronomía".
 3. **El carnet**, si el puesto lo requiere.
 4. **Zona y disponibilidad.** Los eventos con barra suelen terminar tarde. Si tenés movilidad propia, marcalo.
 

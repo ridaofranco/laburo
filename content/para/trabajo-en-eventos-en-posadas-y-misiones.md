@@ -94,7 +94,7 @@ Quien contrata mira una lista de perfiles y decide rápido. Lo que pesa:
 
 - **Que hayas marcado el puesto.** Si no marcaste "control de accesos", para esa búsqueda no aparecés. Marcá lo que sabés hacer de verdad, no todo.
 - **Que tu ciudad esté bien cargada.** Si vivís en Garupá u Oberá, ponelo: muchas búsquedas se hacen por cercanía al lugar del evento.
-- **Que la experiencia sea concreta.** "Dos años de caja en un comercio y tres fiestas como ayudante de barra" le gana a "tengo experiencia".
+- **Que la experiencia sea concreta.** Escribí algo como "Dos años de caja en un comercio y tres fiestas como ayudante de barra" en lugar de "tengo experiencia".
 - **Que marques tu disponibilidad.** Fin de semana y movilidad propia son filtros que usan las productoras.
 - **Que contestes.** Rechazar una oferta no te juega en contra. Dejar que venza sin responder, sí.
 

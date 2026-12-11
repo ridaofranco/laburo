@@ -92,7 +92,7 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), una productora 
 Quien produce desde lejos no te conoce. Lo único que tiene es tu perfil:
 
 - **Que hayas marcado el puesto.** Si no marcaste "acreditación", para esa búsqueda no aparecés. Marcá lo que sabés hacer de verdad.
-- **Que la experiencia sea concreta.** "Tres inviernos de mozo en hotel y dos congresos en acreditación" le gana a "tengo experiencia en turismo".
+- **Que la experiencia sea concreta.** Escribí algo como "Tres inviernos de mozo en hotel y dos congresos en acreditación" en lugar de "tengo experiencia en turismo".
 - **Que marques tu disponibilidad.** Fin de semana y movilidad propia son filtros que se usan, y en Bariloche la movilidad pesa cuando el evento es lejos del centro.
 - **Que contestes.** Rechazar una oferta no te juega en contra. Dejar que venza sin responder, sí.
 

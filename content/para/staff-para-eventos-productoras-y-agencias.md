@@ -1,5 +1,5 @@
 ---
-title: "Staff para eventos: cómo lo arman las productoras y agencias sin perder el control"
+title: "Staff para eventos: cómo lo arman las productoras y agencias"
 description: "Cómo dimensionar, elegir, confirmar y coordinar staff eventual cuando producís varios eventos a la vez, y cómo se hace en LABURO con búsquedas por puesto."
 metaTitle: "Staff para Eventos para Productoras y Agencias | LABURO"
 slug: "staff-para-eventos-productoras-y-agencias"
@@ -12,9 +12,9 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Cómo consigue staff para eventos una productora?"
-    a: "Lo habitual es combinar una base propia de gente que ya trabajó con vos con búsquedas puntuales por rol y zona para cada evento. Lo que define si funciona no es dónde encontrás a la gente sino cómo la confirmás: con una oferta escrita que diga rol, fecha, horario y pago, y una aceptación explícita de la persona. En LABURO publicás una búsqueda por puesto, se postula gente de un pool de más de 1.200 fichas, elegís mirando rol, zona y experiencia, y cada persona acepta la oferta desde el teléfono."
+    a: "Lo habitual es combinar una base propia de gente que ya trabajó con vos con búsquedas puntuales por rol y zona para cada evento. Lo que más pesa después es cómo confirmás a cada persona, que conviene hacer con una oferta escrita que diga rol, fecha, horario y pago, y una aceptación explícita de la persona. En LABURO publicás una búsqueda por puesto, se postula gente de un pool de más de 1.200 fichas, elegís mirando rol, zona y experiencia, y cada persona acepta la oferta desde el teléfono."
   - q: "¿Cuánto staff necesito para un evento?"
-    a: "No sale de la cantidad de asistentes sino de los puntos de servicio que tenés que atender al mismo tiempo, el ritmo de cada punto, los turnos que cubre la duración y el margen que dejás por ausencias. Calculá cada momento del evento por separado (montaje, apertura, operación y desmontaje) y después sumá. Esa cuenta, escrita por rol y cantidad, es la dotación que declarás antes de salir a buscar gente."
+    a: "Se calcula por los puntos de servicio que tenés que atender al mismo tiempo, el ritmo de cada punto, los turnos que cubre la duración y el margen que dejás por ausencias. Calculá cada momento del evento por separado (montaje, apertura, operación y desmontaje) y después sumá. Esa cuenta, escrita por rol y cantidad, es la dotación que declarás antes de salir a buscar gente."
   - q: "¿Cómo evito que el staff confirmado no se presente?"
     a: "Contando como confirmado solo a quien aceptó por escrito, dejando margen en los roles críticos y haciendo que avisar sea fácil. En LABURO cada oferta tiene un estado (enviada, vista, aceptada, rechazada o vencida), el tablero muestra cuántos lugares están cubiertos y cuántos faltan, y a quien tiene un turno confirmado le llega un recordatorio antes del evento. Las ofertas vencidas o rechazadas aparecen como lugares abiertos, así te enterás antes del día."
   - q: "¿Qué contrato corresponde para el personal eventual de un evento en Argentina?"
@@ -23,18 +23,13 @@ faqs:
     a: "Crear la cuenta y usar LABURO es gratis. Cargás el evento desde tu cuenta y publicás una búsqueda por cada puesto. Quien se postula tampoco paga, y lo que le pagás a cada persona lo definís vos en la búsqueda."
 ---
 
-Si producís eventos, el staff es la parte de la operación que más se ve y la que peor se controla. Un sábado tenés una activación de marca con doce personas, un congreso con treinta y un casamiento con diez, y los tres viven en grupos de WhatsApp distintos, con una planilla que quedó vieja el jueves. (Si querés ver punto por punto qué resuelve la planilla y dónde se rompe, está en [planilla y WhatsApp o LABURO](/para/planilla-y-whatsapp-o-laburo-para-convocar-staff).)
+Una productora consigue staff para eventos combinando la gente que ya trabajó con ella con búsquedas puntuales por puesto y zona para cada evento. En LABURO esa búsqueda se publica gratis: cargás el evento, abrís un puesto por rol (mozos, barra, accesos, promotoras, montaje), se postula gente de un pool de más de 1.200 fichas y vos elegís mirando el perfil de cada uno.
 
-Esta página es para productoras y agencias que contratan staff eventual seguido: cómo calcular cuánta gente hace falta, qué perfil pedir, cómo evitar faltazos y cómo coordinar turnos cuando hay varios eventos a la vez. Y al final, cómo se hace todo eso en LABURO.
+El resto de la página va para quien contrata staff eventual seguido y suele tener varios eventos en la misma semana, por ejemplo una activación de marca con doce personas, un congreso con treinta y un casamiento con diez, cada uno con su grupo de WhatsApp y una planilla que quedó vieja el jueves. Explica cómo calcular cuánta gente hace falta, qué perfil pedir, cómo bajar los faltazos y cómo coordinar los turnos. Si todavía estás viendo qué puestos lleva tu evento, la lista completa está en [personal para eventos](/para/personal-para-eventos). Si querés comparar punto por punto la planilla con LABURO, está en [planilla y WhatsApp o LABURO](/para/planilla-y-whatsapp-o-laburo-para-convocar-staff).
 
-## Las cuatro preguntas que tenés que poder contestar
+## Lo que tenés que saber antes de convocar
 
-Antes de cualquier herramienta, el staff de un evento está bien armado cuando podés responder sin dudar:
-
-1. **¿Cuánta gente necesito, por rol?** No "unos veinte": diez mozos, cuatro de barra, cinco de accesos.
-2. **¿Quién es cada persona y qué hizo antes?** Un nombre y un teléfono no son un perfil.
-3. **¿Quién está confirmado de verdad?** Un "dale" en un grupo no es una confirmación.
-4. **¿Quién llegó?** Confirmado no es lo mismo que presente.
+Antes de elegir una herramienta conviene tener resueltas cuatro cosas. La primera es cuánta gente necesitás por rol, contada con números concretos: diez mozos, cuatro de barra y cinco de accesos, en lugar de «unos veinte». La segunda es quién es cada persona y qué trabajos hizo antes, algo que con un nombre y un teléfono todavía no sabés. La tercera es quién aceptó el turno por escrito, porque un «dale» en un grupo de WhatsApp después se olvida. La cuarta es quién llegó efectivamente el día del evento, que puede no coincidir con la lista de confirmados.
 
 ## Cuánta gente: se cuenta por puntos y por turnos
 
@@ -44,7 +39,7 @@ Partí el evento en momentos: montaje, apertura y acreditación, operación, cie
 
 ## Qué perfil pedir para cada rol
 
-Cuanto más preciso el rol, mejor el resultado. "Staff general" atrae a cualquiera y no le sirve a nadie. Esta es una guía rápida de qué mirar según la familia de roles:
+Conviene pedir cada rol por su nombre. Una búsqueda de «staff general» junta postulantes de perfiles muy distintos y después cuesta elegir. En la tabla está qué mirar en el perfil según el tipo de puesto:
 
 | Familia | Roles típicos | Qué mirar en el perfil |
 |---|---|---|
@@ -58,19 +53,15 @@ Para la parte de gastronomía y accesos tenemos páginas propias: [mozos y barte
 
 ## Cómo evitar faltazos
 
-El faltazo casi nunca es una sorpresa: es alguien que nunca estuvo tan confirmado como creías, o que no supo a quién avisar. Tres cosas lo reducen de verdad:
-
-- **Confirmación escrita con todo adentro.** Rol, fecha, lugar, horario, pago. Y una aceptación explícita, no un visto.
-- **Margen en los roles críticos.** Puerta, caja y barra no van con dotación justa: ahí un faltante se ve en treinta segundos.
-- **Que avisar sea fácil.** Un faltante avisado con horas de anticipación se cubre. Uno silencioso, no.
+La mayoría de los faltazos vienen de alguien que en realidad no había confirmado del todo o que no sabía a quién avisar que no podía ir. Lo que más ayuda es mandar la confirmación por escrito con el rol, la fecha, el lugar, el horario y el pago, y pedir que la persona la acepte, en lugar de dar por bueno un visto. También conviene sumar una o dos personas de más en la puerta, la caja y la barra, que son los puestos donde un faltante se nota enseguida. Y tiene que quedar claro a quién se avisa, porque un faltante que avisa con horas de anticipación se puede reemplazar a tiempo.
 
 Si igual te pasa, el plan de reemplazo está en [qué hacer si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 
-## Varios eventos a la vez: el problema de la productora
+## Varios eventos en la misma semana
 
-Una persona sola armando un evento se arregla con una lista. Una productora con tres eventos en la misma semana necesita otra cosa: saber quién está asignado dónde, para no ofrecerle a alguien un turno que se pisa con otro tuyo, y ver cada evento con su cobertura propia.
+Para un evento solo alcanza con una lista. Con tres eventos en la misma semana hace falta saber quién está asignado en cada uno, para no ofrecerle a alguien un turno que se pisa con otro, y ver cuántos lugares quedan sin cubrir en cada evento.
 
-Lo que funciona es tener el calendario y las confirmaciones en un solo lugar y armar la grilla por posición, no por persona. Primero los casilleros (rol, horario, cantidad), después los nombres. Más detalle en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
+A nosotros nos funciona tener el calendario y las confirmaciones en un mismo lugar y armar la grilla por puesto: primero se cargan el rol, el horario y la cantidad, y después se van poniendo los nombres. Más detalle en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
 ## La figura de contratación
 
@@ -89,9 +80,9 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar) para armar event
 5. **Antes del turno**, a quien está confirmado le llega un recordatorio. El día del evento, el staff puede fichar entrada y salida desde el celular.
 6. **Después**, marcás como favoritos a quienes rindieron y les dejás una nota, para tener la lista de confianza a mano en el próximo evento.
 
-Todo queda registrado. Si preferís que lo vea el equipo de SOMOS DER, dejás tu consulta o escribís por WhatsApp al 11 7154-0675. SOMOS DER lleva más de 100 eventos operados y más de 150.000 asistentes en 6 países.
+Las ofertas, las aceptaciones y los fichajes quedan guardados en la cuenta. Si preferís que lo vea el equipo de SOMOS DER, dejás tu consulta o escribís por WhatsApp al 11 7154-0675. SOMOS DER lleva más de 100 eventos operados y más de 150.000 asistentes en 6 países.
 
-## No es solo staff
+## Proveedores, salones y accesos
 
 El mismo evento necesita sonido, catering, seguridad o estructuras. En LABURO les pedís precio a los proveedores por formulario, te contestan por mail y comparás los presupuestos lado a lado. Los proveedores publican gratis en [servicios](/servicios) y los salones publican capacidad y zona en [salones](/salones).
 

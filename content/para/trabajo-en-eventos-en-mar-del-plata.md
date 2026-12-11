@@ -12,7 +12,7 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Hay trabajo en eventos en Mar del Plata a través de LABURO?"
-    a: "Las ofertas llegan cuando un evento pide tu rol en tu zona. El pool de Mar del Plata recién se está armando: hoy hay 9 fichas en la ciudad. No te prometemos una cantidad de eventos. Lo que sí es cierto es que, con un pool tan chico, cuando haya un evento en tu ciudad tenés menos gente con quien compartir las ofertas."
+    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Mar del Plata recién se está armando: hoy hay 9 fichas en la ciudad. No te prometemos una cantidad de eventos. Lo que sí es cierto es que, con un pool tan chico, cuando haya un evento en tu ciudad tenés menos gente con quien compartir las ofertas."
   - q: "¿Sirve solo para la temporada de verano?"
     a: "No. En tu perfil cargás tu disponibilidad real, y te pueden llegar ofertas en cualquier época del año. Si solo podés en verano, decilo; si vivís en Mar del Plata todo el año, también conviene que figure."
   - q: "¿Cuánto cuesta estar en LABURO?"
@@ -40,10 +40,9 @@ Los oficios que más aparecen en esas fichas son:
 
 Es decir: el pool de Mar del Plata hoy es, sobre todo, gente de puerta y de producción. Te lo contamos así porque te sirve:
 
-- **No te vamos a prometer trabajo.** Las ofertas llegan cuando un evento pide tu rol en tu zona. Si no hay evento, no hay oferta.
-- **Sí te podemos decir cómo quedás parado.** Con 9 fichas, cuando haya un evento en tu ciudad, tenés muy poca gente con quien compartir las ofertas. Y si lo tuyo es la barra, el salón, la técnica o la atención al público, hoy en Mar del Plata hay muy pocas fichas para esos roles.
+Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Con 9 fichas, cuando haya un evento en tu ciudad, tenés muy poca gente con quien compartir las ofertas. Y si lo tuyo es la barra, el salón, la técnica o la atención al público, hoy en Mar del Plata hay muy pocas fichas para esos roles.
 
-Por eso el mensaje es simple: **estamos armando el pool de Mar del Plata, y conviene estar desde el principio**. Podés sumarte en [/sumate](/sumate).
+Estamos armando el pool de Mar del Plata, y conviene estar desde el principio. Podés sumarte en [/sumate](/sumate).
 
 ## La temporada y el resto del año
 
@@ -71,7 +70,7 @@ Los oficios de LABURO están agrupados en familias, y son los mismos en todo el 
 | Salud y seguridad | Médico, enfermero, brigadista, socorrista |
 | Transporte | Chofer, conductor de shuttle, valet parking |
 
-Marcá lo que sabés hacer de verdad, no veinte oficios. Si lo tuyo es la puerta, como la mayoría del pool de hoy, leé [trabajar en control de accesos y acreditación](/para/trabajar-en-control-de-accesos-y-acreditacion) y [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso). Para el resto de las familias:
+Conviene marcar solo los puestos que ya hiciste o que sabés hacer. Si lo tuyo es la puerta, como la mayoría del pool de hoy, leé [trabajar en control de accesos y acreditación](/para/trabajar-en-control-de-accesos-y-acreditacion) y [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso). Para el resto de las familias:
 
 - [Trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos), y si vas a barra o cocina, el [carnet de manipulador de alimentos](/blog/carnet-de-manipulador-de-alimentos-para-eventos)
 - [Trabajar en montaje, técnica y producción](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos)
@@ -84,7 +83,7 @@ Marcá lo que sabés hacer de verdad, no veinte oficios. Si lo tuyo es la puerta
 3. **La aceptás o la rechazás desde el celular**, con un click. No hace falta crear una contraseña para responder.
 4. **Queda registrado** qué aceptaste, para qué evento y en qué condiciones.
 
-Es gratis: no pagás por estar ni por recibir ofertas.
+Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
@@ -93,8 +92,8 @@ Que te llegue una oferta depende de lo que tu perfil tenga adentro:
 - **Puestos marcados.** Si no marcaste "operador de escáner", cuando un evento pida ese rol no te llega.
 - **Ciudad y zonas bien cargadas.** Sobre todo si venís de otra ciudad para la temporada.
 - **Fechas claras.** "Del 20 de diciembre al 28 de febrero" vale más que "todo el verano".
-- **Experiencia concreta.** "Acreditación en congresos de 500 personas, con escáner y pulseras" le gana a "tengo experiencia en eventos".
-- **Contestar.** Rechazar una oferta no te juega en contra. Dejarla vencer sin responder, sí.
+- **Experiencia concreta.** Escribí algo como "Acreditación en congresos de 500 personas, con escáner y pulseras" en lugar de "tengo experiencia en eventos".
+- **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
 
 La guía completa está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y lo que hace que te vuelvan a convocar en [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos). Si nunca trabajaste en un evento, leé [trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia) y [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento). Y para las noches largas de verano, [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada).
 
@@ -119,4 +118,4 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 
 ## Sumate al pool de Mar del Plata
 
-Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando un evento en Mar del Plata pida lo que hacés, te llega la oferta con el pago, la fecha y los horarios escritos, y la respondés desde el celular. Hoy somos muy pocos en la ciudad, y eso juega a tu favor: [sumate a LABURO](/sumate).
+Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando se publique una búsqueda en Mar del Plata para lo que hacés, te postulás, y si te eligen te llega la oferta con el pago, la fecha y los horarios escritos, y la respondés desde el celular. El perfil se carga en [sumate](/sumate).

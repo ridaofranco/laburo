@@ -12,9 +12,9 @@ lang: es
 audiencia: trabaja
 faqs:
   - q: "¿Hay trabajo en eventos en Bahía Blanca a través de LABURO?"
-    a: "Las ofertas llegan cuando un evento pide tu rol en tu zona. El pool de Bahía Blanca se está armando: hoy hay 25 fichas en la ciudad. No te prometemos una cantidad de eventos. Lo que sí es cierto es que, con un pool chico, cuando haya un evento en tu ciudad tenés menos gente con quien compartir las ofertas."
+    a: "Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. El pool de Bahía Blanca se está armando: hoy hay 25 fichas en la ciudad. No te prometemos una cantidad de eventos. Lo que sí es cierto es que, con un pool chico, cuando haya un evento en tu ciudad tenés menos gente con quien compartir las ofertas."
   - q: "¿Sirve si vivo en Punta Alta, Ingeniero White u otra ciudad del sudoeste bonaerense?"
-    a: "Sí. En tu perfil cargás tu ciudad tal cual, y el staff de cada evento se arma por rol y zona. Vale para Bahía Blanca, Punta Alta, Ingeniero White o cualquier otra localidad de la región. Si podés viajar, marcalo."
+    a: "Sí. En tu perfil cargás tu ciudad tal cual, y las búsquedas se publican por puesto y ciudad. Vale para Bahía Blanca, Punta Alta, Ingeniero White o cualquier otra localidad de la región. Si podés viajar, marcalo."
   - q: "¿Cuánto cuesta estar en LABURO?"
     a: "Nada. Cargar tu perfil es gratis y no pagás por recibir ofertas. Si alguien te pide plata para darte un trabajo en un evento, desconfiá."
   - q: "¿Cómo me llega una oferta?"
@@ -40,10 +40,9 @@ Los oficios que más aparecen en esas fichas son:
 
 Son números chicos y te los mostramos igual, porque te sirven para decidir:
 
-- **No te vamos a prometer trabajo.** Las ofertas llegan cuando un evento pide tu rol en tu zona. Si no hay evento, no hay oferta.
-- **Sí te podemos decir cómo quedás parado.** Con un pool chico, cuando haya un evento en tu ciudad, tenés menos gente con quien compartir las ofertas. Y si tu oficio no está en la lista de arriba (bartender, mozo, montaje, fotografía, limpieza), hoy hay muy pocas fichas en la zona para ese rol.
+Las búsquedas aparecen cuando una productora arma un evento en tu zona y necesita tu puesto. Por eso no podemos prometerte una cantidad de trabajos. Como hoy hay poca gente anotada, cuando aparezca una búsqueda en tu ciudad vas a competir con pocos postulantes. Y si tu oficio no está en la lista de arriba (bartender, mozo, montaje, fotografía, limpieza), hoy hay muy pocas fichas en la zona para ese rol.
 
-Por eso el mensaje es simple: **estamos armando el pool de Bahía Blanca y el sudoeste bonaerense, y conviene estar desde el principio**. Podés sumarte en [/sumate](/sumate).
+Estamos armando el pool de Bahía Blanca y el sudoeste bonaerense, y conviene estar desde el principio. Podés sumarte en [/sumate](/sumate).
 
 ## Bahía Blanca, Punta Alta, Ingeniero White y la región
 
@@ -69,7 +68,7 @@ Los oficios de LABURO están agrupados en familias, y son los mismos en todo el 
 | Salud y seguridad | Médico, enfermero, brigadista, socorrista |
 | Transporte | Chofer, conductor de shuttle, valet parking |
 
-Marcá lo que sabés hacer de verdad, no veinte oficios. Como en Bahía Blanca hoy pesan el control de accesos, la gastronomía y la producción, estas guías te pueden servir:
+Conviene marcar solo los puestos que ya hiciste o que sabés hacer. Como en Bahía Blanca hoy pesan el control de accesos, la gastronomía y la producción, estas guías te pueden servir:
 
 - [Trabajar en control de accesos y acreditación](/para/trabajar-en-control-de-accesos-y-acreditacion)
 - [Trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos) y [trabajar de cocinero o ayudante de cocina en eventos](/blog/trabajar-de-cocinero-o-ayudante-de-cocina-en-eventos)
@@ -85,7 +84,7 @@ Si vas a cocina o catering, tené en cuenta el [carnet de manipulador de aliment
 3. **La aceptás o la rechazás desde el celular**, con un click. No hace falta crear una contraseña para responder.
 4. **Queda registrado** qué aceptaste, para qué evento y en qué condiciones.
 
-Es gratis: no pagás por estar ni por recibir ofertas.
+Cargar el perfil y recibir ofertas es gratis.
 
 ## Cómo hacer que tu perfil rinda
 
@@ -93,9 +92,9 @@ Que te llegue una oferta depende de lo que tu perfil tenga adentro:
 
 - **Puestos marcados.** Si no marcaste "control de accesos", cuando un evento pida ese rol no te llega.
 - **Ciudad bien cargada, y movilidad si la tenés.** Bahía Blanca, Punta Alta o Ingeniero White no son lo mismo cuando el evento termina a la noche.
-- **Experiencia concreta.** "Tres temporadas de ayudante de cocina en un servicio de catering para casamientos" le gana a "tengo experiencia en gastronomía".
-- **Disponibilidad real.** Si podés fines de semana, decilo. Si no, también.
-- **Contestar.** Rechazar una oferta no te juega en contra. Dejarla vencer sin responder, sí.
+- **Experiencia concreta.** Escribí algo como "Tres temporadas de ayudante de cocina en un servicio de catering para casamientos" en lugar de "tengo experiencia en gastronomía".
+- **Disponibilidad real.** Aclará si podés fines de semana y también los días en que no podés.
+- **Contestar.** Si no podés ir, rechazá la oferta, que no te perjudica. Lo que cae mal es dejarla vencer sin contestar, porque la productora se queda esperando tu respuesta.
 
 La guía completa está en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y lo que hace que te vuelvan a convocar en [cómo lograr que te llamen seguido](/blog/como-lograr-que-te-llamen-seguido-para-eventos). Si nunca trabajaste en un evento, leé [trabajar en eventos sin experiencia](/blog/trabajar-en-eventos-sin-experiencia) y [tu primer día trabajando en un evento](/blog/primer-dia-trabajando-en-un-evento). Y si te preguntás cómo se cobra, está en [cómo es trabajar en eventos y cómo se cobra](/blog/como-es-trabajar-en-eventos-y-como-se-cobra).
 
@@ -120,4 +119,4 @@ El funcionamiento es el mismo en todo el país. Si vivís en otra zona, o te mud
 
 ## Sumate al pool de Bahía Blanca
 
-Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando un evento en Bahía Blanca o en tu ciudad pida lo que hacés, te llega la oferta con el pago, la fecha y los horarios escritos, y la respondés desde el celular. Hoy somos pocos en el sudoeste bonaerense, y eso juega a tu favor: [sumate a LABURO](/sumate).
+Toma unos minutos y es gratis: elegís tus puestos, cargás tu ciudad y tu disponibilidad, contás tu experiencia y quedás en el pool. Cuando se publique una búsqueda en Bahía Blanca o en tu ciudad para lo que hacés, te postulás, y si te eligen te llega la oferta con el pago, la fecha y los horarios escritos, y la respondés desde el celular. El perfil se carga en [sumate](/sumate).

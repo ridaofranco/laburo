@@ -24,11 +24,13 @@ faqs:
     a: "Hay más de 1.200 fichas de gente que trabaja en eventos en todo el país. Donde más hay es en Buenos Aires: más de 170 en la Ciudad y más de 300 en la Provincia. Fuera del AMBA, las ciudades con más gente son Posadas (más de 100 fichas) y Bariloche (alrededor de 100), y después vienen Catamarca, Bahía Blanca, Rosario y Formosa, con entre 20 y 35 cada una. Son números de octubre de 2026."
 ---
 
-Personal para eventos es toda la gente que trabaja el día del evento y los días de armado: quien recibe en la puerta, quien acredita, quien sirve, quien atiende un stand, quien arma y desarma. Esta página junta qué puestos se piden, qué lleva cada tipo de evento, en qué ciudades hay gente y cómo se publica una búsqueda en LABURO, que es gratis.
+El personal para eventos se consigue publicando una búsqueda por cada puesto que te falta, y en LABURO eso es gratis: cargás el evento, decís cuántas personas necesitás en cada puesto y elegís entre la gente del pool que se postula. Se llama personal para eventos a toda la gente que trabaja el día del evento y en los días de armado, desde quien recibe y acredita en la puerta hasta quien sirve en la barra, atiende un stand o arma y desarma.
+
+Más abajo están los puestos que se piden, qué lleva cada tipo de evento, en qué ciudades hay gente anotada y el paso a paso para publicar la búsqueda.
 
 ## Qué personal se pide para un evento
 
-Pedir "staff" a secas no sirve: se pide por puesto. Estos son los que están en el catálogo de oficios de LABURO, agrupados como se arman en la práctica:
+La búsqueda se arma por puesto, porque cada uno pide una experiencia distinta. Estos son los puestos del catálogo de oficios de LABURO, agrupados como suelen trabajar juntos en un evento:
 
 | Para qué | Puestos | Guía |
 |---|---|---|
@@ -61,7 +63,7 @@ La cuenta sale de los puntos que hay que atender al mismo tiempo (cada puerta, c
 - **Misiones:** [staff para eventos en Misiones y Posadas](/para/staff-para-eventos-en-misiones).
 - **Río Negro:** [staff para eventos en Bariloche](/para/staff-para-eventos-en-bariloche).
 - **Catamarca y Formosa:** [staff para eventos en Catamarca](/para/staff-para-eventos-en-catamarca) y [staff para eventos en Formosa](/para/staff-para-eventos-en-formosa).
-- **El resto del país:** los números de cada ciudad están en [staff para eventos en el interior](/para/staff-para-eventos-en-el-interior). Donde el pool es chico lo decimos, para que lo sepas antes de cargar el evento.
+- **El resto del país:** los números de cada ciudad están en [staff para eventos en el interior](/para/staff-para-eventos-en-el-interior). En las ciudades donde hay poca gente anotada también lo aclaramos, así lo sabés antes de cargar el evento.
 
 ## Cómo se pide en LABURO
 

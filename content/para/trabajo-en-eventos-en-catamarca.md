@@ -42,7 +42,7 @@ Lo que sí es real:
 
 En LABURO hay **más de 40 fichas de personas que viven en la provincia de Catamarca**. Más de 20 están en **San Fernando del Valle de Catamarca**, y el resto se reparte en otras localidades. **Más de 25 marcaron movilidad propia.**
 
-Es un pool chico, y eso juega a tu favor: cuando una productora de otra provincia arma un evento en Catamarca, conviene armar el staff con gente que ya vive ahí, porque no hay que pagar pasaje ni hotel. Si estás cargado, tenés menos gente con quien compartir esas ofertas.
+Que el pool sea chico te conviene, porque cuando una productora de otra provincia arma un evento en Catamarca, conviene armar el staff con gente que ya vive ahí, porque no hay que pagar pasaje ni hotel. Si estás cargado, tenés menos gente con quien compartir esas ofertas.
 
 Los oficios que más marcó la gente de la provincia:
 
@@ -99,7 +99,7 @@ Quien contrata mira una lista de perfiles y decide rápido. Lo que pesa:
 
 - **Que hayas marcado el puesto.** Si no marcaste "control de accesos", para esa búsqueda no aparecés. Marcá lo que sabés hacer de verdad, no todo.
 - **Que tu ciudad esté bien cargada.** Si no vivís en la capital, poné tu localidad: muchas búsquedas se hacen por cercanía al lugar del evento.
-- **Que la experiencia sea concreta.** "Dos años de caja en un comercio y tres fiestas como ayudante de barra" le gana a "tengo experiencia".
+- **Que la experiencia sea concreta.** Escribí algo como "Dos años de caja en un comercio y tres fiestas como ayudante de barra" en lugar de "tengo experiencia".
 - **Que marques tu disponibilidad.** Fin de semana y movilidad propia son filtros que usan las productoras.
 - **Que contestes.** Rechazar una oferta no te juega en contra. Dejar que venza sin responder, sí.
 

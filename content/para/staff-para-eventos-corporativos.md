@@ -12,24 +12,24 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Qué staff necesita un evento corporativo?"
-    a: "Depende del formato, pero casi siempre aparecen cuatro familias: recepción y acreditación en la entrada, atención (hosts, azafatas, coordinación de invitados), gastronomía (mozos, barra, coffee break) y técnica (sonido, video, streaming). En congresos y convenciones se suman orientadores entre salas y, si hay público de otros países, intérpretes. La cantidad sale de los puntos que hay que atender al mismo tiempo, no del número de invitados."
+    a: "Depende del formato, pero casi siempre aparecen cuatro familias: recepción y acreditación en la entrada, atención (hosts, azafatas, coordinación de invitados), gastronomía (mozos, barra, coffee break) y técnica (sonido, video, streaming). En congresos y convenciones se suman orientadores entre salas y, si hay público de otros países, intérpretes. La cantidad sale de los puntos que hay que atender al mismo tiempo, más que del número de invitados."
   - q: "¿Cuánta gente hace falta en la acreditación de un evento corporativo?"
     a: "Se calcula con tres datos: cuántas personas tienen que entrar, en cuántos minutos querés que entren y a qué ritmo valida un puesto. Dividís la gente por los minutos y ese resultado por el ritmo de un puesto: eso da los puestos simultáneos. El ritmo cambia mucho si se escanea un QR o se busca un nombre en una lista impresa, así que conviene medirlo en tus propios eventos."
   - q: "¿Qué tiene que tener el brief para el staff de un evento de empresa?"
-    a: "Rol, fecha, lugar, horario de convocatoria y de salida, pago, vestimenta y qué tiene que decir o hacer la persona frente al invitado. En eventos corporativos suma una línea sobre el tono: cómo se presenta, a quién deriva consultas y qué no tiene que responder. Todo eso escrito antes de que la persona acepte, no explicado en la puerta."
+    a: "Rol, fecha, lugar, horario de convocatoria y de salida, pago, vestimenta y qué tiene que decir o hacer la persona frente al invitado. En eventos corporativos suma una línea sobre el tono: cómo se presenta, a quién deriva consultas y qué no tiene que responder. Conviene mandarlo escrito antes de que la persona acepte, para no tener que explicarlo en la puerta."
   - q: "¿Conviene contratar el staff directo o a través de una productora?"
     a: "Las dos opciones existen. Si contratás directo, la coordinación, la confirmación y el registro de horas quedan de tu lado; si lo hace una productora, es ella quien lo resuelve. En LABURO podés armar la dotación y mandar las ofertas vos mismo con una cuenta gratis, o dejar tu consulta para que el equipo de SOMOS DER lo vea."
   - q: "¿Qué pasa legalmente si contrato staff a través de una empresa de servicios eventuales?"
     a: "Según el artículo 29 bis de la Ley de Contrato de Trabajo, quien ocupa trabajadores a través de una empresa de servicios eventuales habilitada es solidariamente responsable con ella por las obligaciones laborales. Es un dato para tener en cuenta al elegir proveedor. La figura concreta para tu caso la define tu asesor legal o contable."
 ---
 
-Un evento corporativo suele llevar recepción y acreditación, orientación a salas, atención del coffee break y técnica, y lo que la empresa mira es cómo funciona cada uno de esos puntos. Un lanzamiento con la recepción desbordada, un congreso donde nadie sabe en qué sala es la charla o un coffee break que se termina a los diez minutos le quedan pegados a la marca que invita, no al proveedor.
+Un evento corporativo suele necesitar staff de recepción y acreditación, hosts que orienten a los invitados entre salas, mozos para el coffee break o el cóctel y técnica de sonido y video. En LABURO se publica una búsqueda gratis por cada uno de esos puestos y elegís entre la gente del pool que se postula.
 
-Esta página es para quien organiza eventos dentro de una empresa (marketing, recursos humanos, comunicación interna, el área comercial) o para la agencia que los produce: qué perfiles pedir, cuántos, cómo confirmarlos y cómo coordinarlos el día.
+Lo que sigue sirve para quien organiza eventos dentro de una empresa, desde marketing, recursos humanos, comunicación interna o el área comercial, y para la agencia que los produce. Cuenta qué perfiles pedir según el formato, cuántas personas, cómo confirmarlas y cómo coordinarlas el día del evento. Cuando la recepción se desborda o un congreso no tiene a nadie orientando entre salas, el invitado se lo atribuye a la empresa que lo invitó, y por eso vale la pena pensarlo antes.
 
 ## Los formatos y lo que cada uno pide
 
-No todos los eventos de empresa son iguales. Antes de pedir gente, ubicá el tuyo:
+Cada formato carga el trabajo en un lugar distinto. Antes de pedir gente, buscá el tuyo en la tabla:
 
 | Formato | Lo crítico | Perfiles que no pueden faltar |
 |---|---|---|
@@ -43,27 +43,27 @@ Todos esos roles existen como oficios en LABURO: en la familia **Atención y exp
 
 ## Cuánta gente: la cuenta de la puerta
 
-La acreditación es el momento que más se nota en un evento corporativo, porque es el primero. Y es el único que se puede calcular fino.
+La acreditación es lo primero que vive el invitado en un evento corporativo, y además es el puesto que mejor se puede calcular de antemano.
 
-Necesitás tres datos: cuántas personas tienen que entrar, en cuántos minutos y a qué ritmo valida un puesto. Por ejemplo, para ver la mecánica: si entran 600 personas en 30 minutos, tenés que procesar 20 por minuto; si un puesto valida 4 por minuto, necesitás 5 puestos en paralelo. El ritmo por puesto es tuyo: medilo una vez y te sirve para siempre.
+Necesitás tres datos: cuántas personas tienen que entrar, en cuántos minutos y a qué ritmo valida un puesto. Por ejemplo, para ver la mecánica: si entran 600 personas en 30 minutos, tenés que procesar 20 por minuto; si un puesto valida 4 por minuto, necesitás 5 puestos en paralelo. El ritmo por puesto conviene medirlo en uno de tus eventos, porque cambia según el sistema que uses, y después ese número te sirve para los siguientes.
 
 Para el resto del evento la lógica es la misma: puntos de servicio, turnos y margen. La explicación completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 ## Qué perfil pedir
 
-En un evento corporativo el staff es parte de la marca por unas horas. Eso cambia qué mirar:
+En un evento corporativo el invitado ve al staff como gente de la empresa durante esas horas, y eso cambia lo que conviene mirar en cada perfil:
 
-- **Experiencia en el formato.** No es lo mismo haber atendido una fiesta que un congreso con agenda. Mirá en qué tipo de eventos trabajó cada persona.
-- **Trato con el invitado.** Para recepción y hosts, pesa más que cualquier otra cosa.
-- **Idiomas**, si hay invitados de otros países. Pedilo explícito en el rol.
-- **Disponibilidad real para el horario.** Los eventos de empresa suelen empezar temprano y el montaje es el día anterior.
-- **Zona y traslado.** Un predio en las afueras con convocatoria a las 7 no es lo mismo para todos.
+- **Experiencia en el formato.** Quien atendió fiestas no necesariamente trabajó en un congreso con agenda y salas. Fijate en qué tipo de eventos estuvo cada persona.
+- **Trato con el invitado.** En recepción y hosts es lo que más pesa.
+- **Idiomas**, si vienen invitados de otros países. Ponelo en la búsqueda del puesto.
+- **Disponibilidad para el horario.** Los eventos de empresa suelen empezar temprano y el montaje se hace el día anterior.
+- **Zona y traslado.** Si el predio queda en las afueras y la convocatoria es a las 7, preguntá cómo llega cada persona.
 
 Si la parte más pesada es la recepción, mirá también [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones) y [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion). Si es el catering, [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos). Si el evento es una feria o una exposición con varios días, mirá [staff para ferias y exposiciones](/para/staff-para-ferias-y-exposiciones).
 
-## El brief: lo que se escribe antes, no en la puerta
+## El brief para el staff
 
-En eventos corporativos el error más común es explicar todo en la puerta, quince minutos antes de abrir. Lo que tiene que estar escrito antes de que la persona acepte:
+En eventos corporativos pasa seguido que todo se explica en la puerta, quince minutos antes de abrir. Conviene que estas cosas estén escritas antes de que la persona acepte:
 
 1. Rol, fecha, lugar y horario de convocatoria.
 2. Horario de salida y pago.
@@ -74,7 +74,7 @@ Los primeros tres van en la oferta. El cuarto, en una hoja corta que se manda an
 
 ## Cómo evitar faltazos y huecos
 
-En un evento de empresa el faltazo duele más porque hay menos margen para improvisar: la recepción tiene un número exacto de puestos y el cliente interno los cuenta.
+En un evento de empresa hay poco margen para improvisar cuando alguien falta, porque la recepción tiene una cantidad fija de puestos y el área que organiza los va a contar.
 
 - Contá como confirmado solo a quien aceptó por escrito.
 - Dejá margen en la puerta y en la barra.
@@ -99,7 +99,7 @@ Si preferís no armarlo vos, dejás tu consulta para que lo vea el equipo de [SO
 
 Esto no es asesoramiento legal. Si contratás staff a través de una empresa de servicios eventuales, el artículo 29 bis de la Ley de Contrato de Trabajo establece que quien ocupa trabajadores a través de una empresa habilitada es solidariamente responsable con ella por las obligaciones laborales. Y el artículo 99 define el contrato de trabajo eventual, poniendo en el empleador la carga de probar que el trabajo es eventual. Para tu caso puntual, consultá a tu asesor.
 
-## Para cerrar el circuito
+## Acreditación y entradas
 
 Si tu evento tiene acreditación, [PASE](https://pase.somosder.ar) hace la acreditación y el control de accesos con QR, que acelera el ritmo por puesto. Y si tenés que cobrar entradas, [ENTRÁ](https://www.entratickets.com) es la ticketera del mismo ecosistema.
 
