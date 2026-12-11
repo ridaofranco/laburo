@@ -22,11 +22,13 @@ faqs:
     a: "Você cria a conta de produtora grátis e declara a equipe por função do evento: Credenciador(a), Recepcionista, Orientador(a), Runner, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. A busca é publicada, as pessoas da base se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e o horário, e no painel você vê quantos lugares estão cobertos."
 ---
 
-A equipe de um congresso ou de uma convenção se monta por momento e por sala: credenciamento para o pico da manhã, recepção e orientação nos corredores, apoio em cada sala e uma coordenação que acompanha a programação. Na prática são várias sessões acontecendo ao mesmo tempo, em salas diferentes, com o mesmo público trocando de sala a cada quarenta minutos, e por isso a conta é diferente da de uma festa. Abaixo estão as funções, como distribuí-las ao longo do dia e os erros que mais se repetem.
+## Que equipe um congresso precisa?
 
-## Os momentos do dia, não o total de participantes
+Um congresso precisa de credenciamento, recepção e orientação, assistentes de sala, técnica de som e vídeo, runners, chapelaria e pessoal para o coffee break, e, se há palestrantes em outro idioma, de intérpretes. A quantidade se calcula por momento do dia, porque num congresso acontecem várias sessões ao mesmo tempo em salas diferentes e o mesmo público troca de sala a cada quarenta minutos, mais ou menos. Abaixo estão as funções, como a equipe se distribui ao longo do dia e os erros que mais se repetem.
 
-A primeira coisa é parar de pensar em «somos tantos». Um congresso tem momentos com necessidades muito diferentes:
+## Os momentos do dia
+
+O número total de participantes diz pouco, porque um congresso tem momentos com necessidades muito diferentes:
 
 - **A abertura da manhã.** Quase todo o público chega na mesma faixa e precisa se credenciar antes da primeira palestra. É o pico mais forte do dia.
 - **Os blocos de palestras.** O público se divide em salas. Cada sala precisa de alguém lá dentro.
@@ -40,15 +42,15 @@ Cada momento pede uma quantidade diferente de gente em cada posto. A forma de fa
 
 ### Credenciamento
 
-É a primeira impressão e o primeiro gargalo. O credenciador busca o participante no sistema, entrega credencial ou pulseira e resolve os casos que não aparecem na lista. Vale separar o balcão dos pré-credenciados do de inscrição no local e do de casos especiais (palestrantes, imprensa, convidados). O detalhe da função está em [o que faz um credenciador num congresso](/pt/blog/credenciamento-em-congresso-o-que-faz).
+É o primeiro contato do participante com o congresso e o lugar onde se formam as filas mais longas. O credenciador busca o participante no sistema, entrega credencial ou pulseira e resolve os casos que não aparecem na lista. Vale separar o balcão dos pré-credenciados do de inscrição no local e do de casos especiais (palestrantes, imprensa, convidados). O detalhe da função está em [o que faz um credenciador num congresso](/pt/blog/credenciamento-em-congresso-o-que-faz).
 
 ### Recepção e orientação
 
-Recepcionistas, hostess e orientadores recebem, indicam a que sala ir e respondem o que a programação não esclarece. Nas trocas de sala ficam nos corredores e bifurcações, não num balcão. Que perfil se pede está em [hostess e recepção em eventos corporativos](/pt/blog/hostess-e-recepcao-em-eventos-corporativos).
+Recepcionistas, hostess e orientadores recebem, indicam a que sala ir e respondem o que a programação não esclarece. Nas trocas de sala ficam nos corredores e nas bifurcações, onde as pessoas se perdem. Que perfil se pede está em [hostess e recepção em eventos corporativos](/pt/blog/hostess-e-recepcao-em-eventos-corporativos).
 
 ### Assistentes de sala
 
-Um por sala, no mínimo, durante cada bloco. Controla a entrada se a sala tem lotação, leva o microfone ao público nas perguntas, avisa o palestrante de quanto tempo resta, reporta qualquer falha técnica e deixa a sala pronta para o bloco seguinte. É a função mais subestimada: sem ela, a produção acaba correndo de sala em sala.
+Um por sala, no mínimo, durante cada bloco. Controla a entrada se a sala tem lotação, leva o microfone ao público nas perguntas, avisa o palestrante de quanto tempo resta, reporta qualquer falha técnica e deixa a sala pronta para o bloco seguinte. Muitas vezes é a função que se corta primeiro no orçamento, e aí a produção acaba correndo de sala em sala.
 
 ### Plenária e palco
 
@@ -56,7 +58,7 @@ Se há uma sala principal com palco, é preciso alguém responsável por fazer c
 
 ### Técnica
 
-Som, vídeo e, se o congresso é transmitido, streaming. Em congressos com várias salas, cada sala precisa de pelo menos alguém que resolva a técnica ou de um técnico que percorra várias salas próximas. Muitas vezes a técnica vem com o fornecedor de equipamentos ou com o local: pergunte por escrito antes de contar gente.
+Som, vídeo e, se o congresso é transmitido, streaming. Em congressos com várias salas, cada sala precisa de pelo menos alguém que resolva a técnica ou de um técnico que percorra várias salas próximas. Muitas vezes a técnica vem com o fornecedor de equipamentos ou com o local, então pergunte por escrito antes de contar gente.
 
 ### Tradução e interpretação
 
@@ -87,15 +89,15 @@ Esse movimento precisa estar escrito na escala e explicado no briefing. Se não 
 
 ## Erros comuns
 
-- **Dimensionar por participantes e não por momento.** A equipe que basta para as salas não basta para o credenciamento da manhã.
-- **Salas sem assistente.** O palestrante acaba pedindo o microfone aos gritos.
-- **Não prever as trocas de sala.** Corredores sem orientação e blocos que começam atrasados.
-- **Contar com a técnica do local sem confirmar por escrito.**
-- **Briefing genérico.** Cada posto precisa saber sua sala, seu horário, a quem se reporta e o que faz em cada momento do dia.
+- **Dimensionar pelo número de participantes.** A equipe que basta para as salas costuma ficar curta no credenciamento da manhã.
+- **Deixar salas sem assistente.** Quando ninguém leva o microfone, o palestrante acaba pedindo que o público fale mais alto e as perguntas se perdem.
+- **Esquecer as trocas de sala.** Se ninguém orienta nos corredores, as pessoas se perdem e os blocos começam atrasados.
+- **Contar com a técnica do local sem ter a confirmação por escrito.**
+- **Fazer um briefing genérico.** Cada posto precisa saber sua sala, seu horário, a quem se reporta e o que faz em cada momento do dia.
 
 ## Como se monta no LABURO
 
-No LABURO você declara a equipe por função do congresso e publica a busca, e as pessoas da base se candidatam. Credenciador(a), Recepcionista, Host / Anfitrião, Orientador(a), Runner, Stage manager, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. Cada pessoa recebe a oferta com a função, o pagamento e o horário, aceita pelo telefone, e no painel você vê quantos lugares estão cobertos e quantos seguem abertos.
+No LABURO você declara a equipe por função do congresso e publica a busca, e as pessoas da base se candidatam. Credenciador(a), Recepcionista, Host / Anfitrião, Orientador(a), Runner, Stage manager, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. Você escolhe entre quem se candidatou, cada pessoa escolhida recebe a oferta com a função, o pagamento e o horário e aceita pelo telefone, e no painel você vê quantos lugares estão cobertos e quantos seguem abertos.
 
 ## Vai fazer um evento na Argentina?
 
