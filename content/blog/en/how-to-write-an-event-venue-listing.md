@@ -22,13 +22,17 @@ faqs:
     a: "Yes. When you list it you get an email with a link to your dashboard, where you edit the details, upload photos and see inquiries. If you fill in the sign-up form again with the same email, your details aren't overwritten: to change anything, go to the dashboard."
 ---
 
-People looking for a venue don't visit twenty places: they look at a list, rule things out fast and inquire at two or three. What decides whether your venue gets past that first filter is how you described it. This guide is for owners and managers of event venues, country houses and event spaces who want the right people to find them, and want the inquiries they get to be for events that really fit.
+## How do you write an event venue listing that gets inquiries?
+
+State the real capacity for each layout, the province, city and access, upload photos that show the space as it is, and say clearly what the hire includes and what is charged separately. People looking for a venue usually scan a list, rule places out quickly and contact two or three, and an honest, complete listing is what gets yours onto that short list with inquiries that fit.
+
+This guide is for owners and managers of event venues, country houses and event spaces in Argentina, and follows the fields of the LABURO venue form.
 
 ## Capacity, stated honestly
 
 It's the first thing you'll be asked and the first thing people search by. On LABURO capacity is entered as two numbers: **maximum guests** (required) and **minimum guests** (optional). If someone searches for a venue for 180, we show them the venues where 180 sits between the minimum and the maximum.
 
-The problem is that a venue's capacity isn't a single number: it depends on the layout. The same number of people don't fit seated for a meal as standing at a cocktail or in rows of chairs facing a stage. To make the search work in your favour:
+A venue's capacity changes with the layout: fewer people fit seated for a meal than standing at a cocktail or in rows of chairs facing a stage. To make the search work in your favour:
 
 - **For the maximum, enter what really fits in your largest layout**, the one you offer and can support with your permit, your toilets and your exits. Inflating it brings inquiries you then have to turn down, and a tour where the client discovers their event doesn't fit.
 - **If you have a minimum for hiring it out, enter it as the minimum.** That way you don't get inquiries for 20-person parties at a 400-person venue.
@@ -51,7 +55,7 @@ If your venue is wheelchair accessible or has toilets for people with disabiliti
 
 ## Photos that help
 
-Photos are uploaded from your dashboard, after you sign up: **up to 8, and the first one is the cover**. A venue without photos appears in the list with text only, and next to one with photos it loses out.
+Photos are uploaded from your dashboard, after you sign up: **up to 8, and the first one is the cover**. A venue without photos appears in the list with text only, and people tend to skip it.
 
 What's worth showing:
 
@@ -70,7 +74,7 @@ The form has three places for this, and it's worth using all of them:
 - **Can outside catering be brought in?** Yes, no or not answered. It's one of the first things that decides whether a client keeps going, so if you know the answer, give it.
 - **Is there parking?** Same again.
 
-Anything charged separately or with conditions (closing time, whether the sound system is in-house or hired, whether cleaning is included) goes in the description, stated clearly. An inquiry that arrives knowing what the price includes is an inquiry that moves forward. How to handle it when it arrives is in [how to answer a venue inquiry](/en/blog/how-to-answer-a-venue-inquiry).
+Anything charged separately or with conditions (closing time, whether the sound system is in-house or hired, whether cleaning is included) goes in the description, stated clearly. When people already know what the price includes, their inquiry is far more likely to move forward. How to handle it when it arrives is in [how to answer a venue inquiry](/en/blog/how-to-answer-a-venue-inquiry).
 
 ## What it's hired for, and how people find you by keyword
 
@@ -78,9 +82,9 @@ Under event types you tick what the venue is hired for: wedding, quinceañera, c
 
 This matters because the keyword search in the LABURO venue directory looks at the name, your one-line description, the description, the city, the event types and what you ticked under "what the venue has". Someone who types "wedding" or "barbecue area" will see you if you entered it.
 
-That's why two text fields are worth their weight in gold:
+That's why two text fields matter a lot:
 
-- **"In one line, what it is".** It's the first thing read under the name in the list. Something concrete, like "Venue with garden and barbecue area", works better than a slogan.
+- **"In one line, what it is".** It's the first thing read under the name in the list. Something concrete, like "Venue with garden and barbecue area", works better than a catchy phrase.
 - **"Tell us what it's like".** This is where everything without a field goes: capacity by layout, access, what's charged separately, hours. Write it the way you'd tell someone over the phone.
 
 ## Do you run an event venue in Argentina?
