@@ -94,4 +94,4 @@ Si buscás fechas en AMBA, en [trabajo en eventos en Buenos Aires](/para/trabajo
 
 ## Cargá tu perfil
 
-Es gratis y toma unos minutos: subís tu CV, elegís los puestos a los que aplicás, marcás tu zona y tu disponibilidad, y quedás en el pool. Cuando haya un evento que necesite tu rol en tu zona, te llega una propuesta por mail con el rol, las fechas, los horarios y el pago antes de que aceptes: [sumate a LABURO](/sumate).
+Es gratis y toma unos minutos: subís tu CV, elegís los puestos a los que aplicás, marcás tu zona y tu disponibilidad, y quedás en el pool. Cuando una productora publica una búsqueda de tu rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta por mail con el rol, las fechas, los horarios y el pago antes de que aceptes: [sumate a LABURO](/sumate).

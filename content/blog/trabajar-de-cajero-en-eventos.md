@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo es el horario de un cajero en un evento?"
     a: "La caja abre un rato antes que las puertas, para contar el fondo y probar el posnet, y cierra después de la última venta, con el arqueo. En un recital o una fiesta el pico de trabajo es al principio y en los cortes, y en una feria la venta va más repartida durante el día. Preguntá siempre la hora de cierre de caja, no solo la del evento."
   - q: "¿Cómo consigo trabajo de cajero en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate, subís tu CV y marcás Cajero/a entre tus oficios (y Venta de merchandising si también lo hacés). Cuando un evento pide ese rol en tu zona, te llega una propuesta con las fechas, los horarios y el pago, y la respondés desde el teléfono."
+    a: "Te sumás gratis en /sumate, subís tu CV y marcás Cajero/a entre tus oficios (y Venta de merchandising si también lo hacés). Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con las fechas, los horarios y el pago, y la respondés desde el teléfono."
 ---
 
 En muchos eventos la plata no pasa por la barra ni por el puesto de comida: pasa por la caja. El público compra fichas o tickets, y con eso pide el trago o la hamburguesa. Ahí trabaja el cajero o la cajera, y de cómo funciona esa caja depende que la fila avance, que la barra no se trabe y que al final de la noche los números cierren.
@@ -84,4 +84,4 @@ Muchos que trabajan en caja también hacen barra, venta de merchandising o atenc
 
 Más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y una mirada general en [trabajo en eventos](/para/trabajo-en-eventos).
 
-Cuando hay un evento que pide cajero o cajera en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.100 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de cajero o cajera en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.100 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).

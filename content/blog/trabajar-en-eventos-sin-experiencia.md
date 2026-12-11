@@ -97,7 +97,7 @@ Cargar el perfil no es un empleo fijo ni garantiza una cantidad de eventos. Lo q
 
 ## Sumate al pool
 
-Es gratis y toma unos minutos: elegís tus puestos, tu zona y tu disponibilidad, y quedás en el pool. Cuando haya un evento que necesite tu rol, te llega la propuesta con el pago escrito antes de aceptar: [sumate a LABURO](/sumate).
+Es gratis y toma unos minutos: elegís tus puestos, tu zona y tu disponibilidad, y quedás en el pool. Cuando una productora publica una búsqueda de tu rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega la propuesta con el pago escrito antes de aceptar: [sumate a LABURO](/sumate).
 
 ## Fuentes
 

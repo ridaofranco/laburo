@@ -79,4 +79,4 @@ Si estás comparando dónde buscar trabajo en eventos, en [portales de empleo o 
 
 ## Sumate
 
-Anotarte es gratis. Subís tu CV en [/sumate](/sumate), marcás tus oficios, tu zona y «Disponible fines de semana», y quedás en el pool de más de 1.200 postulantes. Cuando hay un evento con tu rol en tu zona, te llega la propuesta y decidís vos. [Sumate a LABURO](/sumate).
+Anotarte es gratis. Subís tu CV en [/sumate](/sumate), marcás tus oficios, tu zona y «Disponible fines de semana», y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de tu rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega la propuesta y decidís vos. [Sumate a LABURO](/sumate).

@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué tipo de eventos contratan baristas?"
     a: "Los más comunes son congresos, convenciones y jornadas corporativas con coffee break, stands en ferias que ofrecen café para atraer visitantes y activaciones de marca. También aparecen en casamientos y fiestas con estación de café al final. Cada formato tiene su ritmo, así que conviene preguntar cuántas personas se esperan."
   - q: "¿Cómo consigo trabajo de barista en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Barista, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando hay un evento que pide ese rol en tu zona, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás."
+    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Barista, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás."
 ---
 
 Si ya trabajaste de barista en una cafetería, sabés moler, extraer y texturizar leche. En un evento vas a usar todo eso, pero en otras condiciones: una estación que se arma ese día, un público que llega en bloque y un turno que no se parece al de un local. Esta nota cuenta qué cambia, qué te piden y cómo cargar tu perfil para que te lleguen fechas.
@@ -87,7 +87,7 @@ Si algo de eso no está en la oferta, preguntalo antes de aceptar. Para el resto
 
 Más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y una mirada general del rubro en [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos).
 
-Cuando hay un evento que pide barista en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de barista en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
 
 ## Fuentes
 

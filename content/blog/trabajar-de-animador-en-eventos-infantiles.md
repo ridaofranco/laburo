@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué tengo que poner en mi perfil para trabajar de animador?"
     a: "Marcá Animador/a como oficio y contá en el texto libre con qué edades trabajaste, qué tipo de eventos hiciste (cumpleaños, jornadas de marca, colegios, clubes) y qué sabés hacer, como juegos, maquillaje artístico, globología o micrófono. Si tenés videos o fotos de tu trabajo, sumá el link de portfolio. Marcá también si estás disponible los fines de semana, que es cuando más se hacen estos eventos."
   - q: "¿Cómo consigo trabajo de animador en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate, marcás Animador/a, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando hay un evento que pide ese rol en tu zona, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás o la rechazás."
+    a: "Te sumás gratis en /sumate, marcás Animador/a, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás o la rechazás."
 ---
 
 Animar chicos en un cumpleaños de barrio y animar un evento infantil grande se parecen, pero no son lo mismo. En un evento con mucho público, una jornada de marca para familias o una fiesta de fin de año de colegio o de club, vos sos una parte de un equipo con reglas, cronograma y responsables. Esta nota es para quien quiere trabajar de animador o animadora en eventos infantiles: qué te van a pedir, cómo es la jornada y qué cargar en el perfil para que te llamen.
@@ -92,4 +92,4 @@ Si tu idea es armar tu propio servicio de animación, con precio por hora o por 
 
 ## Sumate
 
-Cuando hay un evento que pide Animador/a en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago, y la aceptás o la rechazás desde el teléfono. El día del evento fichás entrada y salida desde el celular. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de Animador/a en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago, y la aceptás o la rechazás desde el teléfono. El día del evento fichás entrada y salida desde el celular. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).

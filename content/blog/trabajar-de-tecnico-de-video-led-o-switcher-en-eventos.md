@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué roles de video hay en LABURO?"
     a: "En la categoría Técnica (sonido, luces, video) están Técnico/a de video / LED y Operador/a de switcher, junto con sonido, luces, stagehand, rigger, electricista y backline. En la categoría Audiovisual están Camarógrafo/a, Editor/a y Streaming / transmisión. Marcá solo los que hacés de verdad: podés elegir varios."
   - q: "¿Cómo consigo trabajo de técnico de video o switcher con LABURO?"
-    a: "Te sumás gratis en /sumate, marcás Técnico/a de video / LED u Operador/a de switcher, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando un evento pide ese rol en tu zona, te llega una propuesta con fechas, horarios y pago, y decidís si la aceptás."
+    a: "Te sumás gratis en /sumate, marcás Técnico/a de video / LED u Operador/a de switcher, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís si la aceptás."
 ---
 
 En muchos eventos, lo que el público más mira no es el escenario sino la pantalla. Ahí sale el orador en primer plano, la presentación, el video de la marca, la cuenta regresiva. Detrás de todo eso hay dos oficios: quien arma y cuida la imagen (técnico de video o LED) y quien decide qué imagen sale en cada momento (operador de switcher). Esta nota es para quien quiere trabajar de eso: qué hace cada uno, cómo se entra y cómo cargar el perfil para que te llegue la oferta.
@@ -90,4 +90,4 @@ Más ideas en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner
 
 ## Sumate
 
-Cuando un evento pide técnico de video, LED o switcher en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la confirmás desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que un perfil completo y claro es lo que te diferencia. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de técnico de video, LED o switcher en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la confirmás desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que un perfil completo y claro es lo que te diferencia. Es gratis: [sumate a LABURO](/sumate).

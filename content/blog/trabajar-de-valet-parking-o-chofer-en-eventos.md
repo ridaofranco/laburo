@@ -19,7 +19,7 @@ faqs:
   - q: "¿Puedo tomar algo de alcohol si trabajo de valet o chofer en un evento?"
     a: "No. La Ley 24.449, con el texto de la Ley 27.714, prohíbe conducir cualquier vehículo con una alcoholemia superior a cero. En un evento eso significa cero alcohol durante todo el turno, aunque haya barra libre y aunque solo muevas autos dentro del predio."
   - q: "¿Cómo consigo trabajo de valet parking o chofer en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate, marcás Valet parking, Chofer o Conductor/a de shuttle (podés marcar varios), tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando un evento pide ese rol en tu zona, te llega una propuesta con fechas, horarios y pago, y decidís si la aceptás."
+    a: "Te sumás gratis en /sumate, marcás Valet parking, Chofer o Conductor/a de shuttle (podés marcar varios), tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís si la aceptás."
 ---
 
 En un evento, la gente que maneja es la primera y la última que ve el invitado. El valet le abre la puerta del auto al llegar y se lo devuelve al irse. El chofer o el conductor del shuttle lo trae desde el hotel y lo lleva de vuelta. Esta nota es para quien quiere trabajar de eso: qué hace cada rol, qué licencia prevé la ley, qué te van a pedir y cómo cargar tu perfil para que te llegue la oferta.
@@ -88,7 +88,7 @@ Más ideas en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner
 
 ## Sumate
 
-Cuando un evento pide valet, chofer o shuttle en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la confirmás desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que un perfil completo, con la licencia a la vista, es lo que te diferencia. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de valet, chofer o shuttle en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la confirmás desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que un perfil completo, con la licencia a la vista, es lo que te diferencia. Es gratis: [sumate a LABURO](/sumate).
 
 ## Fuentes
 

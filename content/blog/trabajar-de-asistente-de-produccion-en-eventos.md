@@ -19,7 +19,7 @@ faqs:
   - q: "¿Cómo es el horario de un asistente de producción?"
     a: "Suele ser de los primeros en llegar y de los últimos en irse, porque el trabajo empieza con el montaje y termina cuando el último proveedor retira lo suyo. Por eso los días son largos y a veces hay jornadas de armado antes del evento. Preguntá siempre la hora de convocatoria y la de fin del desmontaje, no solo la del evento."
   - q: "¿Cómo consigo trabajo de asistente de producción con LABURO?"
-    a: "Te sumás gratis en /sumate, subís tu CV y marcás Asistente de producción entre tus oficios, junto con los otros que hagas. Cuando un evento pide ese rol en tu zona, te llega una propuesta con las fechas, los horarios y el pago, y la respondés desde el teléfono."
+    a: "Te sumás gratis en /sumate, subís tu CV y marcás Asistente de producción entre tus oficios, junto con los otros que hagas. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con las fechas, los horarios y el pago, y la respondés desde el teléfono."
 ---
 
 El asistente de producción es quien resuelve lo que la producción necesita para que el evento salga: recibe proveedores, controla que llegue lo pedido, sale a comprar lo que falta y ayuda a que el horario se cumpla. No tiene un solo puesto fijo: va donde haga falta. Esta nota es para quien quiere trabajar de asistente de producción en eventos: qué se hace, qué te van a pedir y cómo se arranca.
@@ -76,4 +76,4 @@ Para el contexto general de cómo se arreglan los pagos y los horarios, mirá [c
 
 Más ideas en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y una mirada sobre los puestos técnicos y de producción en [trabajar en montaje, técnica y producción de eventos](/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos).
 
-Cuando un evento pide asistente de producción en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.100 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de asistente de producción en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.100 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).

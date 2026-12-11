@@ -98,4 +98,4 @@ Si lo tuyo es el armado, la técnica o la producción, tu página es [trabajar e
 
 ## Sumate al pool
 
-Cargá tu perfil, subí tu CV, elegí tus puestos y marcá tu disponibilidad. Cuando haya un evento que necesite tu rol en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes: [sumate a LABURO](/sumate).
+Cargá tu perfil, subí tu CV, elegí tus puestos y marcá tu disponibilidad. Cuando una productora publica una búsqueda de tu rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes: [sumate a LABURO](/sumate).

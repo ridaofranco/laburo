@@ -19,7 +19,7 @@ faqs:
   - q: "¿Necesito carnet de manipulador de alimentos para trabajar en la cocina de un evento?"
     a: "Sí. El artículo 21 del Código Alimentario Argentino pide el carnet a toda persona que esté o pudiera estar en contacto con alimentos donde se elaboran o comercializan, y en cocina eso es todo el turno. El carnet dura tres años, vale en todo el país y el único requisito es aprobar un curso de al menos 7 horas."
   - q: "¿Cómo consigo trabajo de cocina en eventos con LABURO?"
-    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Cocinero/a, Ayudante de cocina o Bachero/a, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando hay un evento que pide ese rol en tu zona, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás."
+    a: "Te sumás gratis en /sumate subiendo tu CV, marcás Cocinero/a, Ayudante de cocina o Bachero/a, tu zona y tu disponibilidad, y quedás en el pool de más de 1.200 postulantes. Cuando una productora publica una búsqueda de ese rol en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con fechas, horarios y pago, y decidís desde el teléfono si la aceptás."
 ---
 
 En un evento, lo que ve el invitado es el salón. Lo que hace que el salón funcione está atrás: una cocina que tiene que sacar cientos de platos iguales, a la misma hora, muchas veces en un lugar que no es una cocina de todos los días. Esta nota es para quien quiere trabajar de cocinero, ayudante de cocina o bachero en eventos: qué cambia, qué hace cada puesto, qué papeles te piden y cómo cargar tu perfil.
@@ -93,7 +93,7 @@ Si algo de eso no está en la oferta, preguntalo antes de aceptar.
 
 Más detalle en [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos), y una mirada general del rubro en [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos).
 
-Cuando hay un evento que pide esos roles en tu zona, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
+Cuando una productora publica una búsqueda de esos roles en tu zona, te postulás desde la [bolsa de trabajo](/empleos) y, si te elige, te llega una propuesta con el rol, las fechas, los horarios y el pago antes de que aceptes, y la respondés desde el teléfono. Estás en un pool de más de 1.200 postulantes, así que lo que te diferencia es un perfil completo y claro. Es gratis: [sumate a LABURO](/sumate).
 
 ## Fuentes
 
