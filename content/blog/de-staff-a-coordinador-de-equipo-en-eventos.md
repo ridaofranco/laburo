@@ -30,7 +30,7 @@ En casi todos los equipos hay alguien a quien el resto le pregunta cuando algo n
 
 ## Qué hace un coordinador de staff
 
-El coordinador se ocupa de que todos los puestos estén cubiertos y funcionando, y por eso no se queda trabajando en ninguno. Su jornada empieza antes y termina después que la del resto.
+El coordinador se ocupa de que todos los puestos estén cubiertos y funcionando, y por eso no se queda trabajando en ninguno. Su jornada empieza antes y termina después que la del resto. Si armás eventos y querés saber si el tuyo necesita uno, está en [cuándo hace falta un coordinador de staff](/blog/cuando-hace-falta-un-coordinador-de-staff).
 
 - **Convoca.** Confirma quién viene, a qué hora y a qué puesto, y vuelve a confirmar el día anterior. Si alguien no contestó, lo cuenta como un puesto que puede quedar vacío y busca con tiempo quién lo cubre.
 - **Da el briefing.** Antes de abrir junta al equipo y explica en pocos minutos qué evento es, quién es el cliente para el staff (sin detalles que no hacen falta), qué puesto tiene cada uno, a quién se consulta y qué no se hace.
