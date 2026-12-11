@@ -22,14 +22,16 @@ faqs:
     a: "Depende de dónde está tu quinta y de cuánta sombra tenés, pero en general las horas de más sol son las más difíciles para estar afuera. Ofrecé franjas que aprovechen la tarde y el atardecer, y decí con honestidad qué partes del predio tienen sombra en cada momento del día."
 ---
 
-En verano, una quinta o un salón con parque y pileta tiene algo que un salón cerrado no tiene: el afuera. Pero ese afuera trae preguntas que un salón cerrado nunca recibe: qué pasa si llueve, dónde hay sombra, si la pileta se usa, dónde se estaciona y hasta qué hora se puede tener música. Esta nota es para dueños y encargados de quintas y espacios con exterior que quieren llegar a la temporada con esas respuestas listas.
+## ¿Qué tiene que preparar una quinta o un salón con pileta antes del verano?
 
-## Mostrá el exterior como es de verdad
+Fotos del exterior a la hora del evento, un plan de lluvia escrito con cuánta gente entra bajo techo, la sombra y los horarios pensados para el calor, las reglas de la pileta por escrito y los accesos y el estacionamiento bien explicados. El exterior es lo que diferencia a una quinta, y trae preguntas que un salón cerrado no recibe: qué pasa si llueve, dónde hay sombra, si la pileta se usa y hasta qué hora se puede tener música. Esta nota es para dueños y encargados de quintas y espacios con exterior que quieren llegar a la temporada con esas respuestas listas.
+
+## Fotos del exterior
 
 Quien busca una quinta para el verano decide mucho por las fotos. Las que mejor funcionan son las que se parecen al evento que esa persona imagina:
 
-- **El parque y la pileta a la hora del evento.** Si la mayoría de tus eventos son de tarde, sacá fotos de tarde. Una foto de mediodía con cielo perfecto no muestra cómo se ve a las 19 h.
-- **La sombra que existe.** Árboles, galería, pérgola, gazebo. Si hay poca sombra, mejor que se vea en la foto y no que lo descubran en la visita.
+- **El parque y la pileta a la hora del evento.** Si la mayoría de tus eventos son de tarde, sacá fotos de tarde. Una foto de mediodía con cielo perfecto se ve muy distinta de cómo queda a las 19 h.
+- **La sombra que existe.** Árboles, galería, pérgola, gazebo. Si hay poca sombra, conviene que se vea en la foto antes de la visita.
 - **El lugar techado.** Es la foto que más tranquiliza, porque responde la pregunta de la lluvia antes de que la hagan.
 - **Una foto armada para evento**, con mesas o con living, si tenés alguna de un evento propio.
 
@@ -37,16 +39,16 @@ En LABURO podés subir hasta 8 fotos desde tu panel, y **la primera es la portad
 
 Al cargar el salón, en **«Qué tiene»** podés marcar Espacio al aire libre, Pileta, Quincho o parrilla y Estacionamiento, entre otras opciones. La búsqueda por palabra mira lo que marcaste, así que conviene que esté completo. Cómo escribir el resto de la ficha está en [cómo describir tu salón para que te encuentren](/blog/como-describir-tu-salon-para-que-te-encuentren).
 
-## Plan de lluvia: escrito antes de reservar
+## Plan de lluvia
 
 La pregunta «¿y si llueve?» llega siempre. La respuesta tiene que ser concreta:
 
-- **Cuánta gente entra bajo techo** y con qué formato. No es lo mismo 100 personas sentadas que 100 de pie. Si el techado no alcanza para todo el evento, decilo antes de reservar.
+- **Cuánta gente entra bajo techo** y con qué formato. 100 personas sentadas ocupan mucho más que 100 de pie. Si el techado no alcanza para todo el evento, decilo antes de reservar.
 - **Qué se mueve y quién lo mueve.** Mesas, barra, sonido. Si hay que mudar todo adentro, alguien tiene que hacerlo y eso lleva tiempo.
 - **Hasta cuándo se decide.** Acordá con el cliente un horario límite para elegir entre armar afuera o adentro, así los proveedores no arman dos veces.
-- **Si existe la opción de carpa**, quién la contrata y quién la paga. No prometas una carpa que no tenés.
+- **Si existe la opción de carpa**, quién la contrata y quién la paga. Prometé la carpa solo si la tenés o sabés quién la pone.
 
-Si el exterior es la mitad de tu propuesta, el plan de lluvia es la otra mitad. Dejalo escrito en la propuesta, junto con lo que incluye el alquiler.
+Dejalo escrito en la propuesta, junto con lo que incluye el alquiler.
 
 ## Sombra, calor y horarios
 
@@ -60,7 +62,7 @@ El equipo del evento también trabaja al aire libre, muchas veces muchas horas. 
 
 ## Reglas de la pileta, siempre por escrito
 
-La pileta es lo que más se pregunta y lo que más se discute después. No hace falta inventar reglas: hace falta que las tuyas estén escritas y que el cliente las lea antes de pagar la seña. Lo mínimo:
+La pileta es lo que más se pregunta y lo que más se discute después. Las reglas son tuyas, y conviene que estén escritas y que el cliente las lea antes de pagar la seña. Lo mínimo:
 
 - **Si la pileta se puede usar o es solo decorativa** durante el evento.
 - **En qué horario** se puede usar, si se puede.
@@ -84,7 +86,7 @@ Pensá también en la vuelta. Un evento que termina tarde en una quinta deja a i
 
 El exterior también es lo que más escuchan los vecinos. Antes de la temporada, tené claro y por escrito hasta qué hora se puede tener música afuera, si hay que pasarla adentro a partir de cierto horario y qué volumen aceptás. Si tu quinta está en una zona con reglas propias (un barrio cerrado, por ejemplo), las condiciones del barrio también entran en la propuesta. Si estás en CABA y querés repasar papeles, mirá [habilitación de un salón de eventos en CABA](/blog/habilitacion-de-salon-de-eventos-en-caba).
 
-## Antes de que empiecen las consultas
+## Para empezar
 
 Las consultas de verano empiezan antes del verano. Si querés repasar cómo contestarlas, está [cómo contestar una consulta de salón](/blog/como-contestar-una-consulta-de-salon), y para la temporada que viene justo antes, [tu salón en la temporada de fin de año](/blog/salon-de-eventos-temporada-de-fin-de-ano).
 
