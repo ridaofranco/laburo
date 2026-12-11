@@ -11,7 +11,7 @@ order: 51
 lang: es
 faqs:
   - q: "¿Qué hace un coordinador de staff en un evento?"
-    a: "Se asegura de que todos los puestos estén cubiertos y funcionando: confirma quién viene, da el briefing, arma la grilla de turnos y descansos, controla quién llegó, resuelve bajas y es el nexo entre el equipo y producción. No hace el trabajo de cada puesto, mira el equipo entero."
+    a: "Se asegura de que todos los puestos estén cubiertos y funcionando: confirma quién viene, da el briefing, arma la grilla de turnos y descansos, controla quién llegó, resuelve bajas y es el nexo entre el equipo y producción. En lugar de atender un puesto, está pendiente del equipo entero."
   - q: "¿Cuándo necesito un coordinador de staff?"
     a: "Cuando vos o tu productor no van a poder estar pendientes del equipo durante el evento: porque tenés que atender al cliente o al escenario, porque hay varios sectores o turnos, o porque el equipo es nuevo para vos. Si en algún momento del evento nadie podría responder «quién está en la puerta ahora», necesitás a alguien en ese rol."
   - q: "¿Cuántas personas puede manejar un coordinador?"
@@ -22,25 +22,27 @@ faqs:
     a: "Sí. En el catálogo de puestos están Coordinador/a de logística, Coordinador/a de invitados y Coordinador/a de voluntarios, además de Productor/a de campo y Stage manager. Los cargás en la dotación de tu evento y publicás la búsqueda para que se postule la gente del pool que hace ese trabajo. Cada persona recibe la oferta con el pago, el horario y las condiciones, igual que en cualquier otro puesto."
 ---
 
-Hay un momento en que el evento deja de entrar en tu cabeza. Estás con el cliente, te llaman del escenario, falta hielo en una barra y alguien de la puerta te pregunta si puede salir a comer. Si todo eso pasa por vos, el equipo queda sin nadie a cargo justo cuando más lo necesita. Para eso existe el coordinador o coordinadora de staff. Esta nota explica qué hace, las señales de que tu evento lo necesita y cómo armar la cadena de mando para que funcione.
+## ¿Cuándo necesito un coordinador de staff?
+
+Hace falta un coordinador de staff cuando vos o tu productor no van a poder estar pendientes del equipo durante el evento, porque tienen que atender al cliente o al escenario, porque hay varios sectores o turnos, o porque el equipo es nuevo. Si en algún momento nadie podría decir quién está en la puerta, alguien tiene que ocupar ese rol. Abajo contamos qué hace, cómo se arma la cadena de mando y qué información hay que darle.
 
 ## Qué hace un coordinador de staff
 
-El coordinador no atiende un puesto: se ocupa de que **todos** los puestos estén cubiertos y funcionando.
+El coordinador no atiende un puesto. Se ocupa de que **todos** los puestos estén cubiertos y funcionando.
 
 - **Confirma la convocatoria.** Sabe quién viene, a qué hora y a qué puesto, y vuelve a chequearlo el día anterior.
 - **Da el briefing.** Antes de abrir, junta al equipo y explica qué evento es, qué hace cada uno, a quién se consulta y qué no se hace.
 - **Arma la grilla de turnos y descansos.** Quién está en cada posición, cuándo sale a comer y quién lo cubre.
 - **Controla quién llegó** y quién está en su puesto durante todo el evento.
 - **Resuelve las bajas.** Reacomoda la grilla y le avisa a producción si hace falta un reemplazo.
-- **Filtra las consultas.** El equipo le pregunta a él, no a vos. Él resuelve lo que puede y te sube lo que no.
+- **Filtra las consultas.** El equipo le pregunta a él, que resuelve lo que puede y te consulta lo demás.
 - **Cierra el día.** Devolución de equipos y credenciales, nadie que se fue sin avisar, y un reporte corto para producción.
 
 Si querés el detalle del puesto visto desde quien lo hace, está en [de staff a coordinador de equipo en eventos](/blog/de-staff-a-coordinador-de-equipo-en-eventos).
 
 ## Señales de que tu evento lo necesita
 
-No hay una cantidad de personas a partir de la cual sea obligatorio. Lo que sí hay son señales claras:
+No hay una cantidad de personas a partir de la cual sea obligatorio, pero hay señales que lo indican:
 
 1. **Vos vas a estar ocupado en otra cosa.** Si tu lugar durante el evento es con el cliente, en el escenario o en la técnica, nadie está mirando al equipo.
 2. **Hay varios sectores separados.** Puerta, barra, salón, guardarropa, backstage. Si no los ves a todos desde un mismo lugar, alguien tiene que recorrerlos.
@@ -49,7 +51,7 @@ No hay una cantidad de personas a partir de la cual sea obligatorio. Lo que sí 
 5. **El evento es largo.** Más horas significan descansos, comidas y cansancio que alguien tiene que administrar. La lógica está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 6. **El último evento te pasó esto:** puestos vacíos sin que nadie se diera cuenta, gente que salió a comer toda junta, consultas que te llegaban de a diez.
 
-Si te reconocés en dos o tres, el coordinador te evita pagarle a un equipo que trabaja a medias.
+Si te pasan dos o tres de estas cosas, conviene sumar a alguien que coordine.
 
 ## Cómo se arma la cadena de mando
 
@@ -64,11 +66,11 @@ Tres reglas para que la cadena funcione:
 
 1. **Cada persona tiene un solo jefe durante el evento.** Si producción le da órdenes directo a la barra mientras el coordinador le dice otra cosa, el equipo no sabe a quién hacerle caso.
 2. **Todos saben quién es quién.** Se dice en el briefing y se repite: «cualquier duda, a ella; si no la encontrás, a él».
-3. **El coordinador tiene que poder llegar a cada referente en pocos minutos.** Si no llega, hace falta sumar referentes, no correr más rápido.
+3. **El coordinador tiene que poder llegar a cada referente en pocos minutos.** Si no llega, hace falta sumar referentes.
 
 ## Qué tenés que darle al coordinador
 
-Un coordinador sin información es un staff más. Antes del evento, pasale:
+Para que el coordinador pueda trabajar, antes del evento pasale:
 
 - **La dotación por rol y por horario**, con nombres y contactos.
 - **El plano del lugar** con los sectores, el depósito, los baños y las salidas.
@@ -79,8 +81,8 @@ Un coordinador sin información es un staff más. Antes del evento, pasale:
 
 ## Errores comunes
 
-- **Poner de coordinador al que mejor atiende la barra.** Ser bueno en un puesto no es lo mismo que mirar el equipo. Si lo sacás de la barra, sacaste a tu mejor bartender.
-- **Coordinador que termina atendiendo un puesto.** Ayudar un rato está bien; quedarse, no.
+- **Poner de coordinador al que mejor atiende la barra.** Ser bueno en un puesto no garantiza saber manejar un equipo, y además te quedás sin tu mejor bartender.
+- **Coordinador que termina atendiendo un puesto.** Puede ayudar un rato, pero si se queda nadie mira al equipo.
 - **Saltear al coordinador.** Si le das indicaciones directas al equipo, le quitás autoridad delante de todos.
 - **No pedirle el reporte de cierre.** Es la mejor información que vas a tener para el próximo evento y para [evaluar al staff después del evento](/blog/como-evaluar-al-staff-despues-del-evento).
 
@@ -92,6 +94,6 @@ Si a alguien de tu equipo lo calificaste bien varias veces y lo tenés en Favori
 
 Para equipos de empresa, mirá [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Si armás equipos para varios clientes, está [staff para eventos: productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
 
-## Sumá a quien coordine tu equipo
+## Cómo publicar la búsqueda
 
 [Creá tu cuenta de productora en LABURO](/registrar-productora): es gratis. Cargás tu evento con los roles que te faltan y publicás la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar.
