@@ -23,7 +23,7 @@ faqs:
     a: "Te llega un link por mail. Lo abrís sin cuenta, cargás tu precio, qué incluye, qué no y hasta cuándo vale. Si el pedido viene en ítems, cotizás cada uno y marcás los que no hacés. Tu precio lo ve solo quien te invitó."
 ---
 
-Si transmitís congresos híbridos, lanzamientos, recitales o casamientos para la familia que mira desde lejos, o si sos técnico de streaming y producción audiovisual, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail. Acá está cómo se hace.
+Si transmitís congresos híbridos, lanzamientos, recitales o casamientos para la familia que mira desde lejos, o si sos técnico de streaming y producción audiovisual, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail, y abajo está cómo se hace.
 
 ## Que el evento llegue a los que no están
 
@@ -32,7 +32,7 @@ LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de e
 Quien arma el evento, sea una productora, una agencia, una empresa o una familia, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo.
 
 - **Publicar es gratis.**
-- **Las consultas te llegan a tu mail.** Arreglás directo, sin intermediario.
+- **Las consultas te llegan a tu mail.** El trato lo arreglás directo con quien te consulta.
 - **Quien te consulta no necesita crear cuenta.**
 - **Editás o sacás tu ficha cuando quieras** desde tu panel.
 

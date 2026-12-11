@@ -68,7 +68,7 @@ El error más caro del montaje es encadenar armado, evento y desarme en las mism
 
 Cómo ordenarlo:
 
-- **Dos equipos, no uno estirado.** Uno arma; otro, descansado, desarma. Si alguien hace los dos, que haya descanso de por medio.
+- **Un equipo para el armado y otro para el desarme.** Así quien desarma llega descansado. Si alguien hace los dos, que haya descanso de por medio.
 - **Turnos de armado por bloques.** Primero carga y armado general, después el apoyo al armado técnico. No todos tienen que estar desde la primera hora.
 - **Una referencia de montaje por equipo.** Alguien que decide el orden, reparte tareas y frena cuando algo no es seguro.
 - **Margen en el desarme.** Es el turno con más bajas de último momento. Uno o dos de más cuestan menos que una hora extra de todo el equipo.

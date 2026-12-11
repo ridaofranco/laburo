@@ -42,7 +42,7 @@ Para un equipo chico, fijo y de confianza, esta combinación es difícil de mejo
 
 Los problemas aparecen cuando convocás seguido, con gente que va rotando y con más de un evento por semana:
 
-1. **Versiones.** «Staff_sabado_FINAL_v3.xlsx» en un mail, otra copia en el Drive del coordinador, una captura en el grupo. Nadie sabe cuál vale.
+1. **Versiones.** «Staff_sabado_FINAL_v3.xlsx» en un mail, otra copia en el Drive del coordinador, una captura en el grupo. Y al final nadie sabe cuál es la vigente.
 2. **Confirmaciones perdidas en el grupo.** El «dale» de las 23:40 queda abajo de cuarenta mensajes. Alguien lo tiene que pasar a mano a la planilla, y ahí se pierde.
 3. **Quién dijo que sí, a qué.** Un pulgar arriba no dice si aceptó el turno de montaje o el de operación, ni el pago. Si después hay diferencias, no hay nada escrito.
 4. **Datos personales a la vista de todos.** En un grupo cada integrante ve el teléfono de todos los demás, incluida gente que trabajó una sola vez.

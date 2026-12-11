@@ -23,7 +23,7 @@ faqs:
     a: "Sí, y es bastante común. Muchas producciones dejan en una agencia la acción de marca con capacitación y supervisión, y convocan por su cuenta los roles operativos que ya conocen, como acreditación, runners o guardarropa. Lo importante es que cada rol tenga un único responsable de cubrirlo."
 ---
 
-Si tenés que poner promotoras, azafatas o staff en un evento, hay dos caminos: contratar una agencia que te entrega el equipo armado, o convocar vos a cada persona con una plataforma. Las dos funcionan. Esta página compara qué resuelve cada una, sin vender ninguna, para que elijas según tu caso.
+Si tenés que poner promotoras, azafatas o staff en un evento, hay dos caminos: contratar una agencia que te entrega el equipo armado, o convocar vos a cada persona con una plataforma. Las dos sirven, y abajo comparamos qué resuelve cada una para que elijas según tu caso.
 
 ## Qué compra cada camino
 
@@ -38,7 +38,7 @@ Si tenés que poner promotoras, azafatas o staff en un evento, hay dos caminos: 
 
 Qué incluye exactamente cambia de agencia a agencia: pedilo por escrito antes de cerrar.
 
-**Con una plataforma comprás control.** La coordinación en el lugar es tuya (o de tu productora), y la convocatoria queda ordenada en una herramienta: cada persona recibe la oferta por escrito y sabés en todo momento quién confirmó. En LABURO la convocatoria es la búsqueda que publicás: la ve la gente del pool, se postula quien hace ese trabajo y vos elegís.
+**Con una plataforma.** La coordinación en el lugar es tuya (o de tu productora), y la convocatoria queda ordenada en una herramienta: cada persona recibe la oferta por escrito y sabés en todo momento quién confirmó. En LABURO la convocatoria es la búsqueda que publicás: la ve la gente del pool, se postula quien hace ese trabajo y vos elegís.
 
 ## Punto por punto
 
@@ -84,7 +84,7 @@ Si comparás también con la forma de siempre, está la página [planilla y What
 
 ## Las dos cosas a la vez
 
-No es una elección para siempre. Una combinación que funciona: la acción de marca con capacitación, en manos de una agencia, y los roles operativos que ya conocés (acreditación, runners, guardarropa, montaje) convocados por vos. La única regla es que **cada rol tenga un solo responsable de cubrirlo**, para que nadie dé por hecho que lo cubre el otro.
+Tampoco hace falta elegir una sola. Una combinación que suele funcionar es esta: la acción de marca con capacitación, en manos de una agencia, y los roles operativos que ya conocés (acreditación, runners, guardarropa, montaje) convocados por vos. La única regla es que **cada rol tenga un solo responsable de cubrirlo**, para que nadie dé por hecho que lo cubre el otro.
 
 ## Para arrancar
 

@@ -23,7 +23,7 @@ faqs:
     a: "Las dos cosas. Te pueden llegar ofertas directas de productoras que te encuentran en el pool, y además en la pantalla de trabajos disponibles ves las búsquedas abiertas y tocás «Me postulo» en las que te interesan."
 ---
 
-Si buscás trabajo en eventos, seguramente ya probaste los portales de empleo de siempre: cargás el CV, buscás «eventos», «promotora» o «mozo» y te postulás a lo que aparece. Funciona, y conviene seguir ahí. Esta página compara qué te da cada camino para que elijas dónde poner energía, sin decirte que dejes nada.
+Si buscás trabajo en eventos, seguramente ya probaste los portales de empleo de siempre: cargás el CV, buscás «eventos», «promotora» o «mozo» y te postulás a lo que aparece. Conviene seguir ahí, y abajo comparamos qué te da cada camino para que sepas dónde poner más tiempo.
 
 ## Lo que los portales de empleo hacen bien
 
@@ -67,7 +67,7 @@ Para que el perfil trabaje a tu favor, leé [qué poner en tu perfil para trabaj
 
 ## La recomendación: los dos
 
-No es una elección. Tené tu CV en los portales generales para los trabajos de temporada y las agencias grandes, y tu perfil en LABURO para las fechas de eventos que llegan con todo escrito. Lo único que no se negocia: no aceptes dos trabajos que se pisan y, si no podés ir, avisá con tiempo.
+Podés usar los dos a la vez: tené tu CV en los portales generales para los trabajos de temporada y las agencias grandes, y tu perfil en LABURO para las fechas de eventos que llegan con todo escrito. Lo importante es no aceptar dos trabajos que se pisan y avisar con tiempo si no podés ir.
 
 ## Para arrancar
 
