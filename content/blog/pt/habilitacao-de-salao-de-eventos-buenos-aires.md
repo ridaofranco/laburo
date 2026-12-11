@@ -1,7 +1,7 @@
 ---
 title: "Habilitação de um salão de eventos em Buenos Aires (CABA): o que é e o que perguntar"
 seoTitle: "Habilitação de Salão de Eventos em Buenos Aires | LABURO"
-description: "O que é a habilitação de um salão na cidade de Buenos Aires, as ferramentas oficiais da AGC para consultá-la."
+description: "O que é a habilitação de um salão na cidade de Buenos Aires, como consultá-la nas ferramentas oficiais da AGC e o que perguntar ao salão."
 slug: "habilitacao-de-salao-de-eventos-buenos-aires"
 traduccionDe: "habilitacion-de-salon-de-eventos-en-caba"
 kicker: "Guia"
@@ -22,15 +22,17 @@ faqs:
     a: "Para que atividade está habilitado, se a habilitação vale para o formato do seu evento (por exemplo, com música ou dança), que capacidade consta e se pode enviar a documentação por escrito. Se o seu evento passa de mil pessoas, pergunte também quem faz o pedido de permissão de evento massivo."
 ---
 
+## Como saber se um salão em Buenos Aires está habilitado?
+
 Para saber se um salão da Cidade de Buenos Aires (CABA) está habilitado para eventos, consulte as ferramentas oficiais da cidade e peça ao salão a habilitação para a atividade e a capacidade permitida. Abaixo está o que é a habilitação segundo as fontes oficiais da cidade, onde consultar e o que perguntar ao salão. Se você tem um salão lá, serve para saber o que vão pedir e ter tudo pronto.
 
-Um esclarecimento antes de seguir: **aqui você não vai encontrar requisitos técnicos nem capacidades por metro quadrado.** Eles dependem do ramo, da zona e do caso, e para o seu salão vale o que disser a Agência Governamental de Controle (AGC) ou um profissional habilitado. O que vem a seguir é o que publicam as páginas oficiais da cidade, consultadas em 30/10/2026.
+Esta nota não traz requisitos técnicos nem capacidades por metro quadrado, porque eles dependem do ramo, da zona e do caso, e para o seu salão vale o que disser a Agência Governamental de Controle (AGC) ou um profissional habilitado. O que vem a seguir é o que publicam as páginas oficiais da cidade, consultadas em 30/10/2026.
 
 ## O que é a habilitação
 
 A página de habilitação do Governo da Cidade diz que **toda atividade comercial precisa ter uma "Autorização de Atividade Econômica" antes de começar a funcionar**, e que cumprir isso serve para evitar sanções como multas ou a proibição da atividade. O órgão responsável é a AGC.
 
-Para quem aluga um salão, isso se traduz numa pergunta concreta: não basta o lugar "ter habilitação", ele precisa estar habilitado **para a atividade que você vai fazer**. Um espaço pode estar habilitado para um ramo e não para outro.
+Para quem aluga um salão, a pergunta concreta é se o lugar está habilitado **para a atividade que você vai fazer**, porque um espaço pode estar habilitado para um ramo e não para outro.
 
 ## Como saber que habilitação corresponde
 
@@ -59,13 +61,13 @@ A cidade tem um trâmite próprio para eventos massivos. Segundo a página, um *
 - Quem tramita é a AGC. Se o evento é num **espaço privado**, o processo entra direto na AGC; se é em espaço público, no Ministério de Espaço Público e Higiene Urbana.
 - Entre a documentação exige, entre outras coisas: o certificado de inscrição no Registro Público de Produtoras de Eventos Massivos, a planta com capacidade por setor, saídas e sanitários, seguro de responsabilidade civil, relatório de impacto acústico, a aprovação da Defesa Civil do Sistema de Autoproteção, a documentação do direito de ocupação do espaço e **o certificado de habilitação do local**.
 
-Esse último ponto é o que une as duas coisas: se você vai fazer um evento massivo num salão, a habilitação do salão faz parte do seu processo. O que é preciso saber sobre a segurança desses eventos está em [segurança privada em eventos em Buenos Aires](/pt/blog/seguranca-privada-eventos-buenos-aires).
+Por isso, se você vai fazer um evento massivo num salão, a habilitação do salão faz parte do seu processo. O que é preciso saber sobre a segurança desses eventos está em [segurança privada em eventos em Buenos Aires](/pt/blog/seguranca-privada-eventos-buenos-aires).
 
 ## O que perguntar ao salão antes de reservar
 
 Se você está organizando, some estas perguntas às de capacidade e formato que já vimos em [como escolher um salão pela capacidade](/pt/blog/escolher-salao-de-eventos-por-capacidade):
 
-1. **Para que atividade o lugar está habilitado?** Peça que digam com o nome da atividade, não com um "sim, está tudo em ordem".
+1. **Para que atividade o lugar está habilitado?** Peça o nome exato da atividade que consta na habilitação.
 2. **A habilitação cobre o formato do seu evento?** Se vai haver música ao vivo, dança, um show ou venda de ingressos, pergunte assim, com essas palavras.
 3. **Que capacidade consta na documentação?** Que coincida com a que prometem para a sua montagem.
 4. **Podem enviar a documentação por escrito?** Uma cópia ou o número do processo. Se o seu cliente é uma empresa, provavelmente vai pedir a você.
@@ -74,7 +76,7 @@ Se você está organizando, some estas perguntas às de capacidade e formato que
 
 ## Se você tem um salão
 
-Tenha a documentação de habilitação pronta para enviar em PDF no mesmo dia em que pedirem, e diga no seu perfil para que tipo de evento é o seu espaço. Se uma empresa pede e você leva uma semana para conseguir, a consulta vai para outro salão. Em [como descrever o seu salão](/pt/blog/como-descrever-seu-salao-de-festas) está o que escrever para receber consultas dos eventos que você pode fazer.
+Tenha a documentação de habilitação pronta para enviar em PDF no mesmo dia em que pedirem, e diga no seu perfil para que tipo de evento é o seu espaço. Quando uma empresa pede e a resposta demora uma semana, é comum que a consulta acabe indo para outro salão. Em [como descrever o seu salão](/pt/blog/como-descrever-seu-salao-de-festas) está o que escrever para receber consultas dos eventos que você pode fazer.
 
 ## Fontes
 

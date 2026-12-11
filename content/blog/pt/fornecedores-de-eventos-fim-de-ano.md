@@ -22,13 +22,15 @@ faqs:
     a: "Não. Publicar o seu serviço no diretório de fornecedores do LABURO é grátis. Você se cadastra, registra um serviço para cada coisa que faz com a sua categoria e as suas províncias, e quem procura fornecedores pode encontrar você e pedir orçamento."
 ---
 
-Para um fornecedor de eventos chegar a novembro e dezembro preparado, o essencial é ter uma agenda única com status (consultado, com sinal, confirmado), a equipe reservada antes, um texto-base de condições e prazos de resposta curtos. Nessas semanas se juntam as festas de empresas, os encerramentos de ciclo e os eventos sociais. Abaixo está o método, para quem oferece som, buffet, estruturas, foto e vídeo ou qualquer outro serviço. Não damos números de quanto a demanda cresce porque não temos uma fonte séria para eles.
+## Como um fornecedor de eventos se prepara para o fim de ano?
 
-## A agenda: uma só e com status claros
+Um fornecedor de eventos chega preparado a novembro e dezembro quando tem uma agenda única com status (consultado, com sinal, confirmado), a equipe de reforço reservada antes, um texto-base de condições e o perfil em dia para responder rápido. Nessas semanas se juntam as festas de empresas, os encerramentos de ciclo e os eventos sociais, e muitas datas caem nos mesmos fins de semana. Abaixo está o método, que serve para quem oferece som, buffet, estruturas, foto e vídeo ou qualquer outro serviço.
+
+## A agenda, uma só e com status claros
 
 O problema típico do fim de ano é prometer a mesma data duas vezes. Para evitar:
 
-- **Uma única agenda,** compartilhada com quem também recebe pedidos (sócio, encarregado, quem atende o telefone). Duas agendas são duas versões da verdade.
+- **Uma única agenda,** compartilhada com quem também recebe pedidos (sócio, encarregado, quem atende o telefone). Com duas agendas, cedo ou tarde uma data fica prometida em uma e livre na outra.
 - **Três status:** *consultado* (pediram preço), *reservado* (cumpriu-se o que você pede para tomar a data, por exemplo um sinal) e *confirmado* (tudo fechado). Só os dois últimos bloqueiam.
 - **Datas de validade.** Cada orçamento precisa dizer quantos dias vale. Se vence, a data volta a ficar livre e quem sabe é você, sem adivinhar.
 - **Capacidade real por dia.** Se você tem um equipamento de som completo, são tantos eventos por dia quantos equipamentos e pessoas você tiver, não quantos pedirem. Escreva quantos você consegue fazer ao mesmo tempo e não passe disso.
@@ -36,18 +38,18 @@ O problema típico do fim de ano é prometer a mesma data duas vezes. Para evita
 
 ## A equipe de reforço, antes de precisar
 
-Na alta temporada, quem falha não é o equipamento técnico: são as pessoas. Alguém fica doente, alguém conseguiu outra data, alguém não chega.
+Na alta temporada o que mais costuma falhar é a equipe: alguém fica doente, alguém aceitou outra data ou alguém simplesmente não chega.
 
 - **Monte a lista de reforços em outubro,** com nome, função, região e disponibilidade de cada um para as datas fortes.
 - **Confirme por escrito** cada diária com horário de chegada, de encerramento e pagamento combinado.
 - **Tenha um substituto pensado para cada posto-chave,** não para todos: o técnico principal, o chefe de cozinha, a pessoa que comanda a estrutura.
-- **Revise o equipamento físico** antes da primeira data: cabos, luzes, louça, tendas, baterias e cartões de memória. O que quebra em dezembro se conserta em janeiro.
+- **Revise o equipamento físico** antes da primeira data: cabos, luzes, louça, tendas, baterias e cartões de memória, porque em dezembro quase não sobra tempo para consertar nada.
 
-Se você precisa somar pessoal para técnica, montagem ou buffet, no LABURO há uma base de mais de 1.200 perfis: você publica a busca e se candidata quem faz esse trabalho; o método para reservar gente com tempo está em [reservar equipe para dezembro](/pt/blog/reservar-equipe-para-dezembro).
+Se você precisa somar pessoal para técnica, montagem ou buffet, no LABURO há uma base de mais de 1.200 perfis: você publica a busca, se candidata quem faz esse trabalho e você escolhe quem contratar. O método para reservar gente com tempo está em [reservar equipe para dezembro](/pt/blog/reservar-equipe-para-dezembro).
 
 ## As condições, escritas antes de cotar
 
-Na alta temporada cada data vale mais, e um cancelamento tardio deixa você com a data vazia. Por isso convém ter um texto-base de condições, que se adapta mas não se inventa a cada vez:
+Na alta temporada cada data vale mais, e um cancelamento tardio deixa você com a data vazia. Por isso convém ter um texto-base de condições, que você ajusta a cada cliente em vez de escrever do zero:
 
 - **O que inclui e o que não inclui** o preço: deslocamento, montagem, horas, pessoal, consumíveis.
 - **Validade do orçamento,** em dias.

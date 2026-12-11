@@ -11,9 +11,9 @@ order: 93
 lang: pt
 faqs:
   - q: "Quando preciso de um gerador de energia para um evento?"
-    a: "Quando o local não tem rede elétrica, quando a que tem não dá conta do que você vai ligar, ou quando uma queda de energia pararia o evento e você não pode se dar esse luxo. Em espaços ao ar livre, praças, campos e praias costuma ser a única fonte. Em salões com rede própria é usado como reserva para o que é crítico."
+    a: "Quando o local não tem rede elétrica, quando a que tem não dá conta do que você vai ligar, ou quando uma queda de energia pararia o evento. Em espaços ao ar livre, praças, campos e praias costuma ser a única fonte. Em salões com rede própria é usado como reserva para o que é crítico."
   - q: "Como sei que potência de gerador pedir?"
-    a: "Não adivinhe: faça uma lista de tudo o que vai ser ligado (som, luzes, telões, buffet, bares, tendas, iluminação de circulação) com a potência que consta em cada equipamento ou que cada fornecedor técnico passa, e em que horário funciona. Essa lista vai para o fornecedor do gerador, que calcula o equipamento e a margem. Equipamentos com motor ou com partida forte, como geladeiras e câmaras frias, precisam de mais potência ao ligar do que em funcionamento: avise."
+    a: "Faça uma lista de tudo o que vai ser ligado (som, luzes, telões, buffet, bares, tendas, iluminação de circulação) com a potência que consta em cada equipamento ou que cada fornecedor técnico passa, e em que horário funciona. Essa lista vai para o fornecedor do gerador, que calcula o equipamento e a margem. Equipamentos com motor ou com partida forte, como geladeiras e câmaras frias, precisam de mais potência ao ligar do que em funcionamento, e isso também tem que estar na lista."
   - q: "Onde fica o gerador num evento?"
     a: "Ao ar livre, longe do público, das tendas, dos camarins e de qualquer entrada de ar, com o escapamento apontando para onde não há gente. Os geradores a gasolina ou diesel podem produzir monóxido de carbono, como alerta o Ministério da Saúde da província de Río Negro (Argentina), então nunca dentro de uma tenda ou de um espaço fechado. Coloque grades em volta e um extintor por perto."
   - q: "Quem opera o gerador durante o evento?"
@@ -22,21 +22,23 @@ faqs:
     a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com as funções de que precisa (por exemplo, limpeza ou eletricista); a busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e os horários e aceita pelo celular. Os fornecedores (banheiros químicos, geradores) você encontra no diretório de serviços e pede orçamento por formulário."
 ---
 
-Para alugar um gerador para um evento, passe ao fornecedor a lista de tudo o que vai ligado com a potência de cada equipamento, combine o combustível para as horas de evento, defina onde ele fica e quem o opera durante o evento. Quando um gerador desliga no meio do show, quase sempre é por um cálculo de potência feito no olho, um tanque pequeno demais ou um benjamim a mais no quadro. Abaixo está quando é necessário, o que pedir ao fornecedor, onde colocá-lo e quem cuida dele.
+## O que pedir ao alugar um gerador para um evento?
+
+Ao alugar um gerador para um evento, passe ao fornecedor a lista de tudo o que vai ser ligado com a potência de cada equipamento, combine o combustível para todas as horas de uso, defina onde ele fica e quem o opera durante o evento. Quando um gerador desliga no meio do show, a causa costuma ser um cálculo de potência feito no olho, um tanque pequeno demais ou um benjamim a mais no quadro. Abaixo está quando é necessário, o que pedir ao fornecedor, onde colocá-lo e quem cuida dele.
 
 ## Quando é necessário
 
-Três situações:
+O gerador costuma ser necessário em três situações:
 
 - **Não há rede.** Espaços ao ar livre, campos, praias, praças, estacionamentos. O gerador é a única fonte.
 - **A rede não dá conta.** O local tem energia, mas o quadro não aguenta som, luzes, telões e buffet juntos. Pergunte ao local que potência tem disponível e em que quadro, por escrito.
 - **Você não pode ficar sem energia.** Mesmo havendo rede, uma queda pararia o evento. Aí o gerador entra como reserva do que é crítico: luzes de circulação e saídas, som do palco, caixas e controle de acesso.
 
-Se estiver em dúvida entre rede e gerador, peça o dado ao local antes de pedir orçamento. Poupa idas e vindas.
+Se estiver em dúvida entre rede e gerador, peça o dado ao local antes de pedir orçamento, e assim você evita idas e vindas com o fornecedor.
 
 ## Como passar a potência ao fornecedor
 
-O erro mais comum é pedir "um gerador grande". O fornecedor precisa de uma lista. Monte assim:
+O erro mais comum é pedir "um gerador grande" sem mais dados. O fornecedor precisa de uma lista de consumos, que você monta assim:
 
 1. **Tudo o que vai ser ligado.** Som, luzes, telões ou LED, vídeo, buffet (geladeiras, cafeteiras, chapas, fornos elétricos), bares, tendas com iluminação ou climatização, iluminação de circulação e de banheiros, carga de equipamentos, escritório de produção.
 2. **A potência de cada coisa.** A que consta na plaqueta do equipamento ou no manual, ou a que cada fornecedor técnico passa. Aos de som, luz e telões, peça o consumo total por escrito: ter esse dado faz parte do trabalho deles.
@@ -44,7 +46,7 @@ O erro mais comum é pedir "um gerador grande". O fornecedor precisa de uma list
 4. **O que liga com tranco.** Geladeiras, câmaras frias, bombas e equipamentos com motor puxam mais ao ligar do que em funcionamento. Marque na lista.
 5. **O que é crítico.** O que nunca pode desligar, para separar num circuito próprio ou num equipamento de reserva.
 
-Com essa lista o fornecedor calcula o equipamento e a margem adequada. Não coloque um número você: passe os consumos e peça a proposta de volta com o cálculo. Se som e luz vêm de um fornecedor à parte, coordene com ele; como essa área trabalha está em [som e iluminação para eventos](/pt/blog/som-e-iluminacao-para-eventos-clientes).
+Com essa lista o fornecedor calcula o equipamento e a margem adequada. Em vez de propor você um número, passe os consumos e peça a proposta de volta com o cálculo. Se som e luz vêm de um fornecedor à parte, coordene com ele; como essa área trabalha está em [som e iluminação para eventos](/pt/blog/som-e-iluminacao-para-eventos-clientes).
 
 ## Reserva
 
@@ -58,7 +60,7 @@ O que você escolher, que fique escrito no orçamento.
 
 ## Combustível
 
-- **Para quantas horas.** Conte desde a passagem de som até a desmontagem, não só o horário do show. A montagem e os testes também consomem.
+- **Para quantas horas.** Conte desde a passagem de som até a desmontagem, porque a montagem e os testes também consomem.
 - **Quem abastece e quem reabastece.** Se o tanque não dá para o evento inteiro, quem traz combustível, a que horas e por onde entra.
 - **Onde fica guardado.** Longe do público e de qualquer fonte de calor, em recipientes adequados e com extintor por perto.
 
@@ -109,4 +111,4 @@ Peça tudo por escrito e compare sobre a mesma lista de consumos. Como montar es
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Funções como eletricista ou limpeza saem de uma base de mais de 1.200 candidatos, e cada pessoa aceita a oferta pelo celular. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20gerador%20de%20energia%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca de funções como eletricista ou limpeza, as pessoas da base da região se candidatam e você escolhe quem contratar; cada pessoa escolhida aceita a oferta pelo celular. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20gerador%20de%20energia%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
