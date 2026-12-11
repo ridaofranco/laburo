@@ -11,20 +11,22 @@ order: 100
 lang: it
 faqs:
   - q: "Cosa fa un cassiere in un evento?"
-    a: "Incassa dal pubblico e consegna quello che è stato comprato: gettoni o ticket per il bar, cibo, merchandising o biglietti all'ingresso. Apre la cassa con un fondo cassa contato, incassa in contanti, con POS o con QR e alla fine fa il conteggio con il responsabile. In molti eventi il bar non tocca soldi: tutto passa dalla cassa."
+    a: "Incassa dal pubblico e consegna quello che è stato comprato: gettoni o ticket per il bar, cibo, merchandising o biglietti all'ingresso. Apre la cassa con un fondo cassa contato, incassa in contanti, con POS o con QR e alla fine fa il conteggio con il responsabile. In molti eventi il bar non maneggia soldi e tutti i pagamenti passano dalla cassa."
   - q: "Serve esperienza per lavorare come cassiere negli eventi?"
     a: "Aiuta aver lavorato alla cassa di un negozio, di un supermercato o di un bar, perché sai già dare il resto in fretta e usare il POS. Se non l'hai mai fatto si impara, ma conviene iniziare da eventi piccoli o da una cassa con qualcuno accanto. Quello che conta di più è la precisione con i soldi e la calma con la coda."
   - q: "Cosa succede se alla chiusura mancano soldi in cassa?"
-    a: "Dipende da ogni evento e da ogni datore di lavoro, quindi chiedilo prima di accettare. Quello che dipende da te è contare il fondo cassa con il responsabile all'apertura, annotare subito ogni storno o errore e fare il conteggio finale con qualcuno presente. Così ogni differenza ha una spiegazione e non è la tua parola contro quella di un altro."
+    a: "Dipende da ogni evento e da ogni datore di lavoro, quindi chiedilo prima di accettare. Quello che dipende da te è contare il fondo cassa con il responsabile all'apertura, annotare subito ogni storno o errore e fare il conteggio finale con qualcuno presente. Così, se c'è una differenza, resta scritto da dove viene."
   - q: "Com'è l'orario di un cassiere a un evento?"
-    a: "La cassa apre un po' prima delle porte, per contare il fondo e provare il POS, e chiude dopo l'ultima vendita, con il conteggio. A un concerto o a una festa il picco è all'inizio e nelle pause; in una fiera le vendite sono più distribuite nella giornata. Chiedi sempre l'orario di chiusura della cassa, non solo quello dell'evento."
+    a: "La cassa apre un po' prima delle porte, per contare il fondo e provare il POS, e chiude dopo l'ultima vendita, con il conteggio. A un concerto o a una festa il picco è all'inizio e nelle pause; in una fiera le vendite sono più distribuite nella giornata. Conviene chiedere l'orario di chiusura della cassa oltre a quello dell'evento."
   - q: "Vale anche se non sono in Argentina?"
-    a: "Il funzionamento di una cassa è simile quasi ovunque, quindi gran parte di questa guida vale anche altrove. LABURO è una piattaforma di staff per eventi che opera in Argentina: le proposte che invia sono per eventi lì."
+    a: "Il funzionamento di una cassa è simile quasi ovunque, quindi gran parte di questa guida vale anche altrove. LABURO è una piattaforma di staff per eventi che opera in Argentina, e le ricerche che le case di produzione pubblicano lì sono per eventi in Argentina."
 ---
 
-In molti eventi i soldi non passano dal bar né dallo stand del cibo: passano dalla cassa. Il pubblico compra gettoni o ticket e con quelli ordina il drink o l'hamburger. Lì lavora il cassiere o la cassiera, e da come funziona quella cassa dipende se la coda scorre, se il bar si blocca e se a fine serata i conti tornano.
+## Cosa fa un cassiere in un evento?
 
-Questa guida è per chi vuole lavorare come cassiere negli eventi: cosa si fa, cosa ti chiederanno e cosa conviene chiedere prima di accettare.
+Il cassiere incassa dal pubblico in contanti, con POS o con QR e consegna gettoni o ticket per il bar e il cibo, oppure merchandising o biglietti all'ingresso. Apre la cassa contando il fondo con il responsabile e alla chiusura fa il conteggio finale, sempre con qualcuno presente.
+
+In molti eventi il bar e lo stand del cibo non toccano soldi e il pubblico paga tutto alla cassa, quindi da come lavora la cassa dipende anche la velocità della coda al bar. Qui spieghiamo cosa si fa nel turno, cosa ti chiederanno e cosa conviene chiedere prima di accettare.
 
 ## Dove c'è una cassa in un evento
 
@@ -39,25 +41,25 @@ Ognuno ha il suo ritmo. A un concerto la coda si forma tutta insieme all'apertur
 
 ## Cosa fai nel turno
 
-**Prima di aprire.** Ti danno un fondo cassa e lo conti con il responsabile, banconota per banconota, e lo annotate tutti e due. Provi il POS e il QR, controlli che ci sia carta se si stampano ticket e guardi dov'è il listino prezzi. Se qualcosa non funziona, dillo subito, non quando ci sono già venti persone in attesa.
+**Prima di aprire.** Ti danno un fondo cassa e lo conti con il responsabile, banconota per banconota, e lo annotate tutti e due. Provi il POS e il QR, controlli che ci sia carta se si stampano ticket e guardi dov'è il listino prezzi. Se qualcosa non funziona, conviene dirlo subito, prima che si formi la coda.
 
-**Durante l'evento.** Incassi, dai il resto e consegni i gettoni o il ticket. Sembra semplice, ma con una coda lunga, musica alta e poca luce si complica. Aiuta avere una routine fissa: dire il totale ad alta voce, contare il resto davanti alla persona e non mettere via la banconota finché non hai dato il resto. Se sbagli, annotalo subito e avvisa il responsabile.
+**Durante l'evento.** Incassi, dai il resto e consegni i gettoni o il ticket. Con una coda lunga, la musica alta e poca luce è facile sbagliare. Aiuta avere una routine fissa: dire il totale ad alta voce, contare il resto davanti alla persona e non mettere via la banconota finché non hai dato il resto. Se sbagli, annotalo subito e avvisa il responsabile.
 
 **Alla chiusura.** Si fa il conteggio: si contano i contanti, si chiude il POS e si confronta con il venduto. L'ideale è farlo con il responsabile presente, come all'apertura.
 
 ## Cosa ti chiederanno di più
 
 - **Precisione con i soldi.** Banconote ordinate per taglio, niente sparso sul bancone e la cassa sempre in vista.
-- **Velocità senza fretta.** La coda mette pressione, ma un resto sbagliato costa più di dieci secondi di attesa.
+- **Velocità senza perdere la precisione.** La coda mette pressione, ma conviene prendersi qualche secondo in più per dare il resto giusto.
 - **Saper usare POS e QR.** Si paga sempre meno in contanti, e se il POS si blocca devi sapere cosa fare (e chi avvisare).
-- **Calma con il pubblico.** Chi dice di aver pagato con una banconota più grande, chi ha perso i gettoni, chi vuole indietro i soldi. Non si risolve discutendo: si chiama il responsabile.
-- **Mai lasciare la cassa da sola.** Se devi andare in bagno o mangiare, chiedi il cambio e chiudi la cassa. Non lasciarla mai a «qualcuno che era lì».
+- **Calma con il pubblico.** Chi dice di aver pagato con una banconota più grande, chi ha perso i gettoni, chi vuole indietro i soldi. In questi casi non si discute con la persona e si chiama il responsabile.
+- **Mai lasciare la cassa da sola.** Se devi andare in bagno o mangiare, chiedi il cambio e chiudi la cassa, senza affidarla a chi capita di essere lì vicino.
 
 ## Cosa chiedere prima di accettare
 
 Prima di dire sì, fatti dire:
 
-1. **Orario di arrivo e di chiusura della cassa**, non solo quello dell'evento. Il conteggio richiede tempo.
+1. **Orario di arrivo e di chiusura della cassa**, oltre a quello dell'evento, perché il conteggio richiede tempo.
 2. **Come si incassa**: contanti, POS, QR o tutto insieme.
 3. **Se sarai da solo alla cassa o con qualcuno**, e chi è il responsabile.
 4. **Cosa succede se c'è una differenza alla chiusura.** Ogni datore di lavoro lo gestisce a modo suo ed è meglio saperlo prima.
@@ -67,9 +69,9 @@ Per capire meglio come funzionano di solito paga e orari, leggi [lavorare negli 
 
 ## Come tutelarti
 
-La cassa è l'unico ruolo dell'evento in cui un errore si vede in un numero. Per questo conviene che resti tutto registrato: il fondo contato all'apertura, gli storni annotati sul momento, il conteggio finale fatto con qualcuno accanto. È quello che permette di capire perché, se manca o avanza qualcosa.
+Alla cassa un errore si vede subito nel conteggio finale. Per questo conviene registrare il fondo contato all'apertura, annotare gli storni sul momento e fare il conteggio finale con qualcuno accanto, così se manca o avanza qualcosa si riesce a capire perché.
 
-E pensa al ritorno. Molte casse chiudono tardi, a evento finito. Se è notte fonda, organizza prima come torni: in [tornare a casa dopo un evento notturno](/it/blog/tornare-a-casa-dopo-evento-notturno) trovi idee concrete.
+Conviene pensare anche al ritorno. Molte casse chiudono tardi, a evento finito. Se è notte fonda, organizza prima come torni: in [tornare a casa dopo un evento notturno](/it/blog/tornare-a-casa-dopo-evento-notturno) trovi idee concrete.
 
 ## Cassa, bar o merchandising
 
@@ -84,7 +86,7 @@ Molti che lavorano in cassa fanno anche bar, vendita di merchandising o accoglie
 
 Più dettagli in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un'azienda pubblica una ricerca per un cassiere nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
+Quando un'azienda pubblica una ricerca per un cassiere nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga, e rispondi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
 
 ## Vuoi lavorare negli eventi in Argentina?
 

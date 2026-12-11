@@ -15,24 +15,28 @@ faqs:
   - q: "Cosa fa un aiuto cuoco in un evento?"
     a: "Prepara la mise en place (tagliare, pelare, porzionare), aiuta nell'impiattamento in linea, rifornisce i cuochi e tiene in ordine la sua postazione. È il ruolo dove si impara di più su come si organizza una grande produzione. Quello che ti tocca deve essere scritto nell'offerta prima che tu accetti."
   - q: "Cosa fa un lavapiatti in un evento?"
-    a: "Lava stoviglie, pentole e utensili per tutto il servizio perché cucina e sala non restino mai senza materiale. Tiene anche in ordine la zona di lavaggio e separa i rifiuti. In un evento grande è un ruolo chiave: se il lavaggio resta indietro, si ferma l'impiattamento."
+    a: "Lava stoviglie, pentole e utensili per tutto il servizio perché cucina e sala non restino mai senza materiale. Tiene anche in ordine la zona di lavaggio e separa i rifiuti. In un evento grande il suo lavoro conta molto, perché se il lavaggio resta indietro la cucina non ha piatti per impiattare."
   - q: "Serve l'attestato per alimentaristi per lavorare nella cucina di un evento?"
     a: "In Argentina sì. L'articolo 21 del Codice Alimentare Argentino chiede il «carnet de manipulador de alimentos» a chiunque sia o possa essere a contatto con alimenti dove si producono o si vendono, e in cucina questo vale per tutto il turno. Il carnet dura tre anni, vale in tutto il paese e l'unico requisito è superare un corso di almeno 7 ore. Se lavori in un altro paese, chiedi all'ente locale quali sono i requisiti."
   - q: "Come si trova lavoro in cucina negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Cuoco, Aiuto cuoco o Lavapiatti, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando c'è un evento che chiede quel ruolo nella sua zona, riceve una proposta con date, orari e paga, e decide dal telefono se accettarla."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì si iscrive gratis caricando il CV, segna Cuoco, Aiuto cuoco o Lavapiatti, la sua zona e la sua disponibilità, ed entra nel bacino di oltre 1.200 candidati. Quando una casa di produzione pubblica una ricerca per quel ruolo nella sua zona, si candida; se la scelgono, riceve una proposta con date, orari e paga, e decide dal telefono se accettarla."
 ---
 
-In un evento, quello che vede l'invitato è la sala. Quello che fa funzionare la sala sta dietro: una cucina che deve far uscire centinaia di piatti uguali, alla stessa ora, molte volte in un posto che non è una cucina di tutti i giorni. Questa guida è per chi vuole lavorare come cuoco, aiuto cuoco o lavapiatti negli eventi: cosa cambia, cosa fa ogni ruolo, quali documenti ti chiedono e come compilare il profilo.
+## Cosa ti chiedono per lavorare in cucina negli eventi?
+
+Per lavorare come cuoco, aiuto cuoco o lavapiatti in un evento ti chiedono puntualità, igiene, ordine nella postazione, saper ripetere lo stesso piatto cento volte come è stato definito e attenzione agli allergeni. In Argentina ti chiedono anche il carnet de manipulador de alimentos, perché in cucina si è a contatto con alimenti per tutto il turno.
+
+La cucina di un evento deve far uscire centinaia di piatti uguali alla stessa ora, spesso in uno spazio montato per quel giorno. Qui spieghiamo cosa cambia rispetto a un ristorante, cosa fa ogni ruolo, quali documenti servono e come compilare il profilo.
 
 ## Cosa cambia rispetto a un ristorante
 
-In un ristorante cucini su ordinazione. In un evento cucini **per produzione**:
+In un ristorante cucini su ordinazione, mentre in un evento cucini **per produzione**:
 
-- **Menù fisso e chiuso in anticipo.** Non ci sono comande: sai dall'inizio cosa esce, quanti piatti e in che ordine.
-- **Tutto insieme.** Quando la sala dà il via a una portata, la cucina deve impiattare tutto insieme. Non c'è margine perché un gruppo di piatti esca dieci minuti dopo.
+- **Menù fisso e chiuso in anticipo.** Non ci sono comande e sai dall'inizio cosa esce, quanti piatti e in che ordine.
+- **Tutto insieme.** Quando la sala dà il via a una portata, la cucina deve impiattare tutti i piatti nello stesso momento, senza gruppi che escono dieci minuti dopo.
 - **Molta preparazione prima.** Buona parte del lavoro si fa ore prima del servizio: tagliare, porzionare, cuocere le basi, lasciare tutto pronto per finire al momento.
-- **Cucina da campo.** Molte volte si lavora in una cucina montata per quel giorno in un'area all'aperto, una tensostruttura o l'office di una sala, con forni e fornelli che non sono i tuoi. Risolvere con quello che c'è fa parte del mestiere.
-- **Coordinamento con la sala.** Chi coordina dà il via a ogni portata. Cucina e camerieri lavorano come una sola squadra; come la vivono dall'altra parte lo raccontiamo in [lavorare come cameriere negli eventi](/it/blog/lavorare-come-cameriere-negli-eventi).
+- **Cucina da campo.** Molte volte si lavora in una cucina montata per quel giorno in un'area all'aperto, una tensostruttura o l'office di una sala, con forni e fornelli che non sono i tuoi. Bisogna saper lavorare con l'attrezzatura che si trova.
+- **Coordinamento con la sala.** Chi coordina dà il via a ogni portata. Cucina e camerieri lavorano insieme, e come la vivono dall'altra parte lo raccontiamo in [lavorare come cameriere negli eventi](/it/blog/lavorare-come-cameriere-negli-eventi).
 
 ## I tre ruoli
 
@@ -40,7 +44,7 @@ Nel catalogo di LABURO, dentro bar e ristorazione, la cucina ha tre ruoli.
 
 ### Cuoco/Cuoca
 
-Esegue il menù definito dal catering o dallo chef responsabile. Si occupa delle cotture, del fatto che ogni piatto esca uguale e di gestire i tempi della sua postazione. Si apprezza l'esperienza sui grandi numeri: cucinare per quaranta coperti non è come cucinare per quattrocento.
+Esegue il menù definito dal catering o dallo chef responsabile. Si occupa delle cotture, del fatto che ogni piatto esca uguale e di gestire i tempi della sua postazione. Si apprezza l'esperienza sui grandi numeri, perché organizzare una cucina per quattrocento coperti richiede un altro metodo rispetto a quaranta.
 
 ### Aiuto cuoco
 
@@ -48,7 +52,7 @@ Fa la mise en place (pelare, tagliare, porzionare, preparare vassoi), aiuta nell
 
 ### Lavapiatti
 
-Lava stoviglie, pentole, vassoi e utensili per tutto il servizio, e tiene in ordine la zona di lavaggio. Sembra il ruolo più semplice ed è tra i più decisivi: se il lavaggio resta indietro, la cucina resta senza vassoi e la sala senza piatti puliti per la portata successiva.
+Lava stoviglie, pentole, vassoi e utensili per tutto il servizio, e tiene in ordine la zona di lavaggio. Se il lavaggio resta indietro, la cucina resta senza vassoi e la sala senza piatti puliti per la portata successiva.
 
 ## Cosa ti chiedono
 
@@ -56,8 +60,8 @@ Quello che si ripete di più quando si convoca gente per la cucina di un evento:
 
 - **Puntualità.** La produzione comincia ore prima del primo invitato. Arrivare tardi in cucina ritarda tutto quello che viene dopo.
 - **Igiene e presenza.** Capelli raccolti o cuffia, unghie corte, niente anelli né braccialetti, vestiti puliti. La divisa (giacca, pantaloni, scarpe chiuse e antiscivolo) la indica chi ingaggia: confermala prima.
-- **Ordine nella postazione.** Lavorare pulito e in ordine è quello che permette di fare grandi numeri senza errori.
-- **Saper seguire un'indicazione.** In un evento il menù e l'impiattamento sono definiti. Si apprezza farlo uguale cento volte, non improvvisare.
+- **Ordine nella postazione.** Lavorare pulito e in ordine aiuta a fare grandi numeri senza errori.
+- **Saper seguire un'indicazione.** In un evento il menù e l'impiattamento sono già definiti, e si apprezza chi li ripete uguali cento volte.
 - **Attenzione agli allergeni.** Se ci sono piatti speciali (senza glutine, vegetariani), si preparano a parte e si segnalano. Chiedi come si identificano prima che cominci il servizio.
 - **Resistenza.** Sono turni lunghi in piedi e al caldo. Come si organizzano gli orari in una giornata lunga è spiegato in [turni dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 
@@ -72,7 +76,7 @@ Quello che dice la norma, in breve:
 - Ha **validità in tutto il paese**.
 - È responsabilità del datore di lavoro garantire le condizioni perché chi manipola alimenti lo ottenga.
 
-Come si ottiene in pratica e dove si richiede è spiegato in [attestato per alimentaristi negli eventi](/it/blog/attestato-alimentarista-per-eventi). Averlo valido e caricato nel profilo ti evita di restare fuori da una convocazione. Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente locale.
+Come si ottiene in pratica e dove si richiede è spiegato in [attestato per alimentaristi negli eventi](/it/blog/attestato-alimentarista-per-eventi). Conviene averlo valido e scriverlo nel profilo, perché chi forma la squadra della cucina lo chiede. Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente locale.
 
 ## Cosa chiedere prima di accettare
 
@@ -95,7 +99,7 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Più dettagli in [cosa mettere nel profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un'azienda pubblica una ricerca per quei ruoli nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga prima che tu accetti, e rispondi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
+Quando un'azienda pubblica una ricerca per quei ruoli nella tua zona, ti candidi e, se ti sceglie, ti arriva una proposta con il ruolo, le date, gli orari e la paga, e rispondi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro. Iscriversi è gratis.
 
 ## Fonti
 

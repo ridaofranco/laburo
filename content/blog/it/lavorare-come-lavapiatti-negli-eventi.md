@@ -11,30 +11,32 @@ order: 107
 lang: it
 faqs:
   - q: "Cosa fa un lavapiatti in un evento?"
-    a: "Lava piatti, posate, bicchieri e utensili da cucina per tutto il servizio, così la cucina e i camerieri non restano mai senza piatti né calici. Mette anche in ordine il pulito, separa quello che si è rotto e, alla fine, lascia le stoviglie contate e pronte da restituire se sono a noleggio. In un grande evento è il ruolo che regge il ritmo della cucina senza che nessuno lo veda."
+    a: "Lava piatti, posate, bicchieri e utensili da cucina per tutto il servizio, così la cucina e i camerieri non restano mai senza piatti né calici. Mette anche in ordine il pulito, separa quello che si è rotto e, alla fine, lascia le stoviglie contate e pronte da restituire se sono a noleggio. In un grande evento il ritmo della cucina dipende molto da come va il lavaggio."
   - q: "Serve esperienza per fare il lavapiatti negli eventi?"
     a: "Non sempre. È uno dei ruoli da cui molte persone entrano nella ristorazione per eventi, perché si impara al primo turno se qualcuno ti spiega come è organizzato il lavaggio. Quello che conta dal primo giorno è la resistenza fisica, l'ordine e la puntualità. Se hai già lavato piatti in un ristorante o in un bar, scrivilo nel profilo."
   - q: "Cosa devo portare per lavorare come lavapiatti a un evento?"
     a: "Scarpe chiuse e antiscivolo, perché il pavimento della zona lavaggio è quasi sempre bagnato, e vestiti che si possano bagnare o un cambio. Chiedi prima se ti danno grembiule impermeabile e guanti o se li devi portare tu. Una giacca per l'uscita aiuta, perché finisci sudato e spesso a notte fonda."
   - q: "Com'è l'orario di un lavapiatti in un evento?"
-    a: "Arrivi prima del servizio per montare la postazione e lavare quello che arriva dal magazzino, ed esci dopo tutti, perché l'ultima cosa da lavare è quello che torna alla chiusura. Il picco arriva dopo ogni sparecchiata e alla fine, quando torna tutto insieme. Chiedi sempre l'orario di fine stimato, non solo quello dell'evento."
+    a: "Arrivi prima del servizio per montare la postazione e lavare quello che arriva dal magazzino, ed esci dopo tutti, perché l'ultima cosa da lavare è quello che torna alla chiusura. Il picco arriva dopo ogni sparecchiata e alla fine, quando torna tutto insieme. Conviene chiedere l'orario di fine stimato oltre a quello dell'evento."
   - q: "Vale anche se non sono in Argentina?"
-    a: "Il modo in cui funziona il lavaggio in un evento è simile quasi ovunque, quindi gran parte di questa guida resta valida. LABURO è una piattaforma di staff per eventi che opera in Argentina, e le offerte che invia sono per eventi lì."
+    a: "Il modo in cui funziona il lavaggio in un evento è simile quasi ovunque, quindi gran parte di questa guida resta valida. LABURO è una piattaforma di staff per eventi che opera in Argentina, e le ricerche che le case di produzione pubblicano lì sono per eventi in Argentina."
 ---
 
-In una cena per trecento persone, ogni invitato usa diversi piatti, posate e bicchieri nel corso della serata. Quasi mai ci sono stoviglie per tutte le portate senza lavare nel mezzo, e anche quando ci sono, alla fine tutto deve tornare pulito. Di questo si occupa il lavapiatti: è il ruolo che nessuno vede dalla sala e quello che si nota di più quando va in difficoltà, perché se il lavaggio resta indietro la cucina rimane senza piatti e i camerieri senza calici.
+## Cosa fa un lavapiatti in un evento?
 
-Questa guida è per chi vuole lavorare come lavapiatti negli eventi: dove si lavora, cosa si fa nel turno, cosa ti chiederanno e cosa conviene domandare prima di accettare.
+Il lavapiatti lava piatti, posate, bicchieri e utensili da cucina per tutto il servizio, così la cucina e i camerieri hanno sempre il materiale pulito per la portata successiva. Alla chiusura lava quello che torna dalla sala e, se le stoviglie sono a noleggio, le conta e le sistema nelle casse del fornitore.
+
+In una cena per trecento persone quasi mai ci sono stoviglie per tutte le portate senza lavare nel mezzo, e se il lavaggio resta indietro la cucina rimane senza piatti. Qui spieghiamo dove si lavora, cosa si fa nel turno, cosa ti chiederanno e cosa conviene domandare prima di accettare.
 
 ## Dove si monta il lavaggio
 
-In un ristorante la zona lavaggio è fissa e ha tutto a portata di mano. In un evento quasi mai è così. A volte la location ha una cucina con lavelli e lavastoviglie industriale, e a volte il lavaggio si monta da zero in un cortile o dietro una tensostruttura, con lavelli portatili, tubi e vasche. Il lavoro cambia molto a seconda del caso:
+In un ristorante la zona lavaggio è fissa e ha tutto a portata di mano, mentre in un evento cambia ogni volta. A volte la location ha una cucina con lavelli e lavastoviglie industriale, e a volte il lavaggio si monta da zero in un cortile o dietro una tensostruttura, con lavelli portatili, tubi e vasche. Il lavoro cambia molto a seconda del caso:
 
 - **Sale con cucina propria**, dove si usa la lavastoviglie del posto e tu la carichi, la scarichi e tieni in ordine.
 - **Ville, tenute o spazi senza cucina**, dove il catering monta una cucina da campo e si lava tutto a mano.
 - **Fiere e festival**, dove a volte si lava solo l'attrezzatura della cucina e il pubblico usa materiale monouso.
 
-Chiedi prima di andare che tipo di lavaggio avrai. Otto ore a caricare una lavastoviglie non sono come otto ore con le mani in un lavello.
+Prima di andare chiedi che tipo di lavaggio avrai, perché otto ore a caricare una lavastoviglie sono molto meno faticose di otto ore a lavare a mano.
 
 ## Cosa fai nel turno
 
@@ -46,8 +48,8 @@ Chiedi prima di andare che tipo di lavaggio avrai. Otto ore a caricare una lavas
 
 ## Cosa ti chiederanno di più
 
-- **Resistenza.** Tante ore in piedi, con le mani bagnate e casse da portare. È un lavoro fisico ed è meglio saperlo prima.
-- **Ordine.** Un lavaggio ordinato lava più in fretta. Il pulito non si mescola mai con lo sporco, e ogni cosa torna al suo posto.
+- **Resistenza.** Si sta tante ore in piedi, con le mani bagnate e casse da portare.
+- **Ordine.** Un lavaggio ordinato va più in fretta, con il pulito sempre separato dallo sporco e ogni cosa al suo posto.
 - **Attenzione al vetro.** I calici si rompono facilmente, e un vetro rotto in un lavello pieno di schiuma è pericoloso. Se si rompe qualcosa, toglilo con cura e avvisa.
 - **Coordinamento con cucina e camerieri.** Il lavapiatti ascolta cosa servirà alla cucina e avvisa il responsabile se qualcosa sta per finire, senza aspettare che glielo chiedano.
 - **Igiene.** Lavi quello che poi servirà per servire cibo. In Argentina molti eventi con ristorazione chiedono l'attestato di manipolatore di alimenti; in [attestato alimentarista per eventi](/it/blog/attestato-alimentarista-per-eventi) c'è cos'è.
@@ -56,7 +58,7 @@ Chiedi prima di andare che tipo di lavaggio avrai. Otto ore a caricare una lavas
 
 Prima di dire sì, fatti dire:
 
-1. **Orario di entrata e orario di fine stimato.** Il lavaggio è l'ultima cosa che finisce.
+1. **Orario di entrata e orario di fine stimato**, perché il lavaggio è l'ultima cosa che finisce.
 2. **Se c'è la lavastoviglie o è tutto a mano**, e se c'è acqua calda.
 3. **Se ti danno grembiule impermeabile e guanti** o li porti tu.
 4. **Se le stoviglie sono a noleggio**, perché allora vanno contate alla fine e ci vuole tempo.
@@ -66,7 +68,7 @@ Per il quadro generale su pagamenti e orari, c'è [com'è lavorare negli eventi 
 
 ## Come proteggerti
 
-Il pavimento del lavaggio è quasi sempre bagnato, quindi scarpe chiuse e antiscivolo non sono un dettaglio. Porta un cambio, perché finirai bagnato anche con il grembiule. Se i detersivi ti irritano la pelle, usa i guanti e dillo. E bevi acqua durante il turno: in una cucina per eventi fa caldo ed è facile dimenticarsene.
+Il pavimento del lavaggio è quasi sempre bagnato, quindi servono scarpe chiuse e antiscivolo. Porta un cambio, perché finirai bagnato anche con il grembiule. Se i detersivi ti irritano la pelle, usa i guanti e dillo. E bevi acqua durante il turno: in una cucina per eventi fa caldo ed è facile dimenticarsene.
 
 Pensa anche al ritorno. Il lavaggio chiude tardi, quando l'evento è già finito. Se è notte fonda, organizza prima come torni a casa: in [tornare a casa dopo un evento notturno](/it/blog/tornare-a-casa-dopo-evento-notturno) ci sono idee concrete. E per non dimenticare niente, [cosa portare se lavori nello staff di un evento](/it/blog/cosa-portare-se-lavori-staff-eventi).
 
@@ -83,7 +85,7 @@ Molti iniziano al lavaggio e poi passano ad aiuto cuoco, perché conoscono già 
 
 Più dettagli in [profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi).
 
-Quando un'azienda pubblica una ricerca per un lavapiatti nella tua zona, ti candidi e, se ti sceglie, ti arriva un'offerta con ruolo, date, orari e paga prima di accettare, e rispondi dal telefono. Sei in un bacino di oltre 1.100 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
+Quando un'azienda pubblica una ricerca per un lavapiatti nella tua zona, ti candidi e, se ti sceglie, ti arriva un'offerta con ruolo, date, orari e paga, e rispondi dal telefono. Sei in un bacino di oltre 1.200 candidati, quindi quello che ti distingue è un profilo completo e chiaro.
 
 ## Vuoi lavorare negli eventi in Argentina?
 

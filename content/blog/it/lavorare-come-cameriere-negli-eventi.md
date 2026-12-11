@@ -11,7 +11,7 @@ order: 82
 lang: it
 faqs:
   - q: "Cosa cambia tra fare il cameriere in un ristorante e in un evento?"
-    a: "In un ristorante ogni tavolo ordina al suo ritmo; in un evento tutti gli invitati mangiano nello stesso momento, con un menù fisso, e la sala serve ogni portata in blocco, coordinata con la cucina. C'è meno improvvisazione e più sincronia. In più il turno comprende l'allestimento prima e la chiusura dopo."
+    a: "In un ristorante ogni tavolo ordina al suo ritmo; in un evento tutti gli invitati mangiano nello stesso momento, con un menù fisso, e la sala serve ogni portata in blocco, coordinata con la cucina. Per questo conta molto andare a tempo con il resto della sala, e il turno comprende l'allestimento prima e la chiusura dopo."
   - q: "Cos'è il servizio cocktail con vassoio?"
     a: "È il formato in cui gli invitati stanno in piedi e il cameriere gira con il vassoio offrendo finger food o bevande. Non c'è un tavolo assegnato: devi coprire la tua zona, rifornirti in cucina senza lasciarla vuota e ritirare bicchieri e tovaglioli usati. Si apprezzano la postura, il sorriso e sapere cosa stai offrendo."
   - q: "Serve l'attestato per alimentaristi per fare il cameriere negli eventi?"
@@ -19,18 +19,22 @@ faqs:
   - q: "Cosa mi chiedono per lavorare come cameriere a un evento?"
     a: "Quello che si ripete di più è puntualità, presenza curata e la divisa indicata da chi ingaggia, molte volte camicia bianca o nera, pantaloni neri e scarpe nere chiuse. Confermala sempre prima dell'evento. Si apprezza anche conoscere le portate del servizio e saper lavorare in squadra con cucina e bar."
   - q: "Come si trova lavoro da cameriere negli eventi con LABURO?"
-    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì crea il profilo gratis: allega il CV e l'app ne estrae i dati. Poi sceglie il ruolo Cameriere e completa la sua disponibilità. Lo staff di ogni evento si forma per ruolo e zona, e arrivano offerte con paga e orari che si accettano dal telefono."
+    a: "LABURO opera in Argentina e l'app è in spagnolo. Chi vive lì crea il profilo gratis: allega il CV e l'app ne estrae i dati. Poi sceglie il ruolo Cameriere e completa la sua disponibilità. Le case di produzione pubblicano le ricerche per ruolo e zona, chi è nel pool si candida e la casa di produzione sceglie. Chi viene scelto riceve un'offerta con paga e orari e la accetta dal telefono."
 ---
 
-Se hai già lavorato come cameriere in un ristorante, in un evento userai quasi tutto quello che sai. Quello che cambia è il ritmo: invece di tavoli che ordinano ognuno con i suoi tempi, hai una sala intera che mangia insieme. Questa guida racconta quali formati di servizio troverai, cosa ti chiede chi ingaggia e come compilare il profilo perché ti arrivino date.
+## Cosa fa un cameriere in un evento e cosa gli chiedono?
+
+In un evento il cameriere serve un menù fisso a una sala intera che mangia nello stesso momento, portata per portata e al segnale di chi coordina, e il turno comprende anche l'allestimento prima e la chiusura dopo. Gli chiedono puntualità, la divisa indicata, presenza curata, conoscere le portate del servizio e lavorare in squadra con cucina e bar.
+
+Se hai già lavorato in un ristorante, in un evento usi quasi tutto quello che sai. Qui raccontiamo quali formati di servizio troverai, cosa ti chiede chi ingaggia e come compilare il profilo.
 
 ## Cosa cambia rispetto a un ristorante
 
 In un ristorante il lavoro è per tavolo e per ordinazione. In un evento è **per portata e in blocco**:
 
 - **Menù fisso.** Non prendi ordinazioni; sai in anticipo cosa esce e in che ordine.
-- **Tutti insieme.** L'antipasto si serve in tutta la sala nello stesso momento, poi il principale, poi il dolce. Se un tavolo resta indietro, si nota.
-- **Coordinamento con la cucina.** Chi coordina la sala dà il via; nessuno esce per conto suo.
+- **Tutti insieme.** L'antipasto si serve in tutta la sala nello stesso momento, poi il principale e poi il dolce, e un tavolo che resta indietro si nota subito.
+- **Coordinamento con la cucina.** Si esce dalla cucina quando chi coordina la sala dà il via.
 - **Turno più lungo del servizio.** Arrivi prima per allestire (tovagliato, posate, bicchieri, tovaglioli) e resti dopo per sparecchiare e chiudere.
 - **Squadra che forse non conosci.** Molte volte lavori con persone nuove a ogni evento, quindi la comunicazione deve essere breve e chiara.
 
@@ -42,15 +46,15 @@ In un ristorante il lavoro è per tavolo e per ordinazione. In un evento è **pe
 
 ### Piatti impiattati
 
-I piatti escono pronti dalla cucina e tu li porti al tavolo. Sembra la cosa più semplice, ma richiede cura: portare più piatti senza rovinare la composizione, appoggiare ognuno dal lato giusto e con il piatto ben orientato, e non metterci troppo perché non si raffreddi.
+I piatti escono pronti dalla cucina e tu li porti al tavolo. Richiede cura: portare più piatti senza rovinare la composizione, appoggiare ognuno dal lato giusto e con il piatto ben orientato, e non metterci troppo perché non si raffreddi.
 
 ### Banchetto
 
-Si usa negli eventi grandi. Può essere servizio al tavolo in blocco o vassoi da cui servi ogni invitato. Qui pesa la **sincronia**: molti camerieri entrano insieme in sala ed escono insieme, come una coreografia.
+Si usa negli eventi grandi. Può essere servizio al tavolo in blocco o vassoi da cui servi ogni invitato. Qui conta la **sincronia**, perché molti camerieri entrano in sala ed escono nello stesso momento.
 
 ### Cocktail con vassoio
 
-Gli invitati stanno in piedi e tu giri con il vassoio offrendo finger food o bevande. Non c'è un tavolo: hai una zona. Quello che si apprezza:
+Gli invitati stanno in piedi e tu giri con il vassoio offrendo finger food o bevande. Invece di un tavolo hai una zona da coprire, e si apprezza:
 
 - **Sapere cosa offri.** Se ti chiedono cos'è un finger food, devi poterlo dire, soprattutto se qualcuno chiede degli allergeni o se è adatto ai celiaci. Se non lo sai, chiedi in cucina prima di uscire.
 - **Postura e vassoio fermo.** Una mano per il vassoio, l'altra libera per i tovaglioli.
@@ -61,7 +65,7 @@ Gli invitati stanno in piedi e tu giri con il vassoio offrendo finger food o bev
 
 Quello che si ripete di più quando si ingaggiano camerieri per eventi:
 
-- **Puntualità.** L'allestimento comincia a una certa ora e la sala deve essere pronta prima che arrivi il primo invitato. Arrivare tardi a un evento è più grave che in un ristorante: non c'è margine.
+- **Puntualità.** L'allestimento comincia a una certa ora e la sala deve essere pronta prima che arrivi il primo invitato. In un evento un ritardo pesa più che in un ristorante, perché l'orario di arrivo degli invitati non si sposta.
 - **Divisa.** La indica chi ingaggia. Molte volte è camicia bianca o nera, pantaloni neri e scarpe nere chiuse, ma confermala sempre prima. Stirata e pulita.
 - **Presenza curata.** Capelli raccolti se sono lunghi, unghie corte e pulite, niente profumo forte.
 - **Conoscere le portate del servizio** e i termini base (da che lato si serve, da che lato si sparecchia).
@@ -86,9 +90,9 @@ LABURO opera in Argentina e l'app è in spagnolo. Se vivi lì, i passi sono ques
 
 Le aziende pubblicano le loro ricerche per ruolo e zona e le persone del pool, che conta oltre 1.200 candidati, si candidano. Se l'azienda ti sceglie, ti arriva un'offerta con la paga e gli orari, e la accetti dal telefono.
 
-Perché ti richiamino, quello che pesa di più è mantenere la parola: arrivare, fare bene il servizio e restare fino alla chiusura. Le case di produzione possono salvarti come preferito per la volta successiva. Altre idee in [come farsi chiamare spesso per gli eventi](/it/blog/farsi-chiamare-spesso-per-eventi).
+Perché ti scelgano di nuovo pesa soprattutto mantenere la parola, cioè arrivare in orario, fare bene il servizio e restare fino alla chiusura. Le case di produzione possono salvarti come preferito per la volta successiva. Altre idee in [come farsi chiamare spesso per gli eventi](/it/blog/farsi-chiamare-spesso-per-eventi).
 
-Se sei tu a ingaggiare e cerchi camerieri, LABURO ti aiuta anche dall'altra parte: lo staff si richiede per ruolo e quantità.
+Se invece sei tu a cercare camerieri, su LABURO pubblichi una ricerca per ruolo e quantità e scegli tra chi si candida.
 
 ## Fonti
 
