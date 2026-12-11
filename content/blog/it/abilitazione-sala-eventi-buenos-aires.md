@@ -22,15 +22,19 @@ faqs:
     a: "Per quale attività è abilitata, se l'abilitazione copre il formato del tuo evento (per esempio con musica o ballo), che capienza risulta e se può mandarti i documenti per iscritto. Se il tuo evento supera le mille persone, chiedi anche chi si occupa del permesso per evento di massa."
 ---
 
-Quando un'azienda o un'agenzia deve fare un evento in una sala della Città di Buenos Aires, prima o poi arriva la domanda: il luogo è abilitato per questo? Questa guida spiega cos'è l'abilitazione secondo le fonti ufficiali della Città, quali strumenti esistono per verificarla e cosa conviene chiedere alla sala. Se hai una sala a Buenos Aires, ti serve per sapere cosa ti chiederanno e averlo pronto.
+## Cos'è l'abilitazione di una sala eventi a Buenos Aires?
 
-Una precisazione prima di continuare: **qui non troverai requisiti tecnici né capienze per metro quadro.** Dipendono dalla categoria, dalla zona e dal caso, e per la tua sala vale quello che dice l'Agencia Gubernamental de Control (AGC), l'ente di controllo della città, o un professionista abilitato. Quello che segue è ciò che pubblicano le pagine ufficiali della Città, consultate il 30/10/2026. Tutto vale solo per Buenos Aires: se lavori in un altro paese o in un'altra città, nome e requisiti dipendono dal tuo comune.
+È l'Autorización de Actividad Económica che il Governo della Città chiede a ogni attività commerciale prima di iniziare a funzionare, e la rilascia l'Agencia Gubernamental de Control (AGC). Per chi affitta una sala, conta che il luogo sia abilitato per l'attività del suo evento, perché uno spazio può essere abilitato per una categoria e non per un'altra.
+
+Qui spieghiamo cosa dicono le fonti ufficiali della Città, quali strumenti esistono per verificarla e cosa conviene chiedere alla sala prima di prenotare. Se hai una sala a Buenos Aires, ti serve per sapere cosa ti chiederanno e averlo pronto.
+
+Una precisazione: qui non trovi requisiti tecnici né capienze per metro quadro. Dipendono dalla categoria, dalla zona e dal caso, e per la tua sala vale quello che dice l'Agencia Gubernamental de Control (AGC), l'ente di controllo della città, o un professionista abilitato. Quello che segue è ciò che pubblicano le pagine ufficiali della Città, consultate il 30/10/2026. Tutto vale solo per Buenos Aires: se lavori in un altro paese o in un'altra città, nome e requisiti dipendono dal tuo comune.
 
 ## Cos'è l'abilitazione
 
 La pagina sull'abilitazione del Governo della Città dice che **ogni attività commerciale deve avere una "Autorización de Actividad Económica" prima di iniziare a funzionare**, e che rispettarla serve a evitare sanzioni come multe o il divieto dell'attività. L'ente che se ne occupa è l'AGC.
 
-Per chi affitta una sala, questo si traduce in una domanda concreta: non basta che il luogo "abbia l'abilitazione", deve essere abilitato **per l'attività che farai**. Uno spazio può essere abilitato per una categoria e non per un'altra.
+Per chi affitta una sala, la domanda concreta è se il luogo è abilitato **per l'attività che farai**, perché uno spazio può essere abilitato per una categoria e non per un'altra.
 
 ## Come sapere quale abilitazione serve
 
@@ -49,7 +53,7 @@ Ci sono due vie ufficiali:
 - **Richiesta dei precedenti di abilitazione dei locali commerciali.** È una pratica gratuita, online sulla piattaforma TAD, che richiede un utente miBA di livello 3 (l'identità digitale della città). Inserisci l'indirizzo con i numeri civici catastali, piano o unità e il periodo in cui è stata fatta l'abilitazione. La pagina non indica i tempi di risposta, quindi non lasciarla alla settimana dell'evento.
 - **Libro Digital dell'AGC.** L'Agenzia lo descrive come uno strumento per conoscere le informazioni sull'attività economica abilitata e quelle di natura ispettiva. Si accede con Clave Fiscal di livello 2 o 3 (la credenziale fiscale argentina), quindi in pratica lo consulta il titolare del locale.
 
-Per questo, la cosa più semplice quasi sempre è **chiedere i documenti alla sala**. Una sala che li ha in ordine li manda senza problemi.
+Per questo, quasi sempre la cosa più semplice è **chiedere i documenti alla sala**, che di solito li ha in PDF.
 
 ## Se l'evento supera le mille persone
 
@@ -65,7 +69,7 @@ Quest'ultimo punto è quello che collega le due cose: se farai un evento di mass
 
 Se stai organizzando, aggiungi queste domande a quelle su capienza e formato che abbiamo visto in [come scegliere una location in base alla capienza](/it/blog/scegliere-location-eventi-per-capienza):
 
-1. **Per quale attività è abilitato il luogo?** Chiedi che te lo dicano con il nome dell'attività, non con un "sì, è tutto in regola".
+1. **Per quale attività è abilitato il luogo?** Chiedi che ti scrivano il nome dell'attività com'è nei documenti.
 2. **L'abilitazione copre il formato del tuo evento?** Se ci saranno musica dal vivo, ballo, uno spettacolo o biglietti a pagamento, chiedilo così, con queste parole.
 3. **Che capienza risulta nei documenti?** Deve coincidere con quella che ti promettono per il tuo allestimento.
 4. **Possono mandarti i documenti per iscritto?** Una copia o il numero di pratica. Se il tuo cliente è un'azienda, probabilmente li chiederà a te.
@@ -74,7 +78,7 @@ Se stai organizzando, aggiungi queste domande a quelle su capienza e formato che
 
 ## Se hai una sala
 
-Tieni i documenti di abilitazione pronti da mandare in PDF lo stesso giorno in cui te li chiedono, e scrivi nella tua scheda per che tipo di eventi è il tuo spazio. Se un'azienda te li chiede e ci metti una settimana a trovarli, la richiesta va a un'altra sala. In [come descrivere la tua sala eventi](/it/blog/descrivere-la-tua-sala-eventi) trovi cosa scrivere perché ti contattino per gli eventi che puoi fare davvero.
+Conviene tenere i documenti di abilitazione pronti in PDF, così li mandi lo stesso giorno in cui te li chiedono, e scrivere nella tua scheda per che tipo di eventi è il tuo spazio. Un'azienda che sta confrontando più sale di solito va avanti con quella che le risponde per prima. In [come descrivere la tua sala eventi](/it/blog/descrivere-la-tua-sala-eventi) trovi cosa scrivere perché ti contattino per gli eventi che puoi fare davvero.
 
 Se stai per aprire una sala o firmare un affitto, guarda la questione anche dal lato del titolare: categoria, pratica, capienza, piano di evacuazione e assicurazione vanno chiariti prima di firmare, con un professionista abilitato.
 

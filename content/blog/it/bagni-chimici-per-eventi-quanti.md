@@ -15,23 +15,27 @@ faqs:
   - q: "È obbligatorio mettere un bagno chimico accessibile?"
     a: "In molti comuni argentini sì. Per esempio, l'Ordinanza 2.140/2021 di Malargüe impone di includere sempre unità adattate per persone con disabilità, in numero proporzionale all'evento, collocate in punti accessibili, senza barriere e segnalate. Anche se il tuo comune non lo dice con queste parole, chiedi almeno un'unità accessibile e mettila su un fondo solido, vicino a un percorso senza gradini."
   - q: "Ogni quanto si puliscono i bagni chimici durante un evento?"
-    a: "Dipende dall'uso, non dall'orologio. Un evento breve con poca gente può funzionare con l'unità come arriva e un servizio al ritiro; uno lungo o con alcol ha bisogno di pulizie e di rifornimento di carta e sapone nel mezzo. Concorda con il fornitore quanti servizi include il prezzo e a che ora, e aggiungi personale tuo addetto ai servizi igienici che controlli tra un servizio e l'altro."
+    a: "Dipende da quanto vengono usati. Un evento breve con poca gente può funzionare con l'unità come arriva e un servizio al ritiro; uno lungo o con alcol ha bisogno di pulizie e di rifornimento di carta e sapone nel mezzo. Concorda con il fornitore quanti servizi include il prezzo e a che ora, e aggiungi personale tuo addetto ai servizi igienici che controlli tra un servizio e l'altro."
   - q: "Quando devono arrivare ed essere ritirati i bagni chimici?"
     a: "Prima che inizi l'allestimento per il pubblico e dopo che se ne sono andati tutti. Alcuni comuni fissano un termine: l'ordinanza di Malargüe chiede di installarli con dodici ore di anticipo e di ritirarli entro le dodici ore successive. Fissa per iscritto l'orario di consegna e di ritiro e verifica che il camion arrivi fino al punto dove vanno messi."
   - q: "Come trovo il personale di pulizia e dei servizi igienici su LABURO?"
     a: "LABURO opera in Argentina: lì crei l'account gratis come casa di produzione o azienda e carichi l'evento con i ruoli che ti servono (per esempio, pulizie o elettricista); la ricerca viene pubblicata, le persone del pool, che conta più di 1.200 candidati, si candidano e l'azienda che l'ha pubblicata sceglie chi ingaggiare. Ogni persona scelta riceve l'offerta con compenso e orari e la accetta dal telefono. I fornitori (bagni chimici, generatori) li trovi nell'elenco dei servizi e chiedi loro un prezzo con un modulo."
 ---
 
-In un evento all'aperto, i bagni sono tra le prime cose che la gente giudica e tra le ultime che si pianificano. Una coda di venti minuti, un'unità senza carta alle undici di sera o un bagno chiuso perché il camion non è riuscito a entrare a svuotarlo rovinano una buona produzione. Questa guida è per case di produzione, aziende e organizzatori che devono noleggiare bagni chimici: come calcolare la quantità, dove posizionarli, come mantenerli durante l'evento e cosa chiedere al fornitore prima di firmare. Gli esempi normativi sono argentini, perché è lì che opera LABURO.
+## Quanti bagni chimici servono per un evento?
 
-## Prima di tutto: cosa chiede il tuo comune
+In Argentina non c'è un numero unico nazionale: il minimo lo stabilisce il comune dove si svolge l'evento, e da lì si corregge verso l'alto in base alle persone presenti nel momento di picco, alle ore di evento, all'alcol servito e alla divisione per genere. Con questi dati il fornitore propone una quantità, che si confronta con quella del comune tenendo la più alta.
+
+Questa guida è per case di produzione, aziende e organizzatori che devono noleggiare bagni chimici per un evento all'aperto. Spiega come calcolare la quantità, dove posizionarli, come mantenerli durante l'evento e cosa chiedere al fornitore prima di firmare. Gli esempi normativi sono argentini, perché è lì che opera LABURO.
+
+## Cosa chiede il tuo comune
 
 In Argentina non esiste una cifra nazionale di bagni per persona. Ogni comune la definisce per gli eventi del proprio territorio, e spesso presentare il contratto di noleggio è un requisito per il permesso. Due esempi ufficiali (in spagnolo):
 
 - L'[Ordinanza 2.140/2021 di Malargüe (Mendoza)](https://hcd.malargue.gov.ar/hcdpdf/On%202140%202021%20banos%20quimicos%20en%20eventos%20publicos.pdf) obbliga a installare bagni chimici negli eventi di massa quando i servizi igienici del luogo non bastano, lascia la quantità e la posizione all'autorità comunale in base al pubblico, chiede la prova del contratto per autorizzare l'evento ed esige unità adattate per persone con disabilità.
 - Il [Decreto 70/2018 di Neuquén](https://e-legis-ar.msal.gov.ar/htdocs/legisalud/migration/pdf/29904.pdf) chiede ai comuni di esigere servizi igienici adeguati allo svolgimento dell'evento, acqua potabile gratuita in quantità proporzionale ai partecipanti e un servizio di pulizia dell'area alla fine.
 
-Prima di chiedere un preventivo, chiedi al comune dove si svolge l'evento quale quantità esige e se bisogna presentare qualcosa. Se lavori in un altro paese, nomi e requisiti dipendono dalla tua città: chiedi all'ente locale. Quella è la tua base: quello che segue serve a correggere verso l'alto in base al tuo evento.
+Prima di chiedere un preventivo, chiedi al comune dove si svolge l'evento quale quantità esige e se bisogna presentare qualcosa. Se lavori in un altro paese, nomi e requisiti dipendono dalla tua città: chiedi all'ente locale. Quella quantità è il minimo, e quello che segue serve a correggerla verso l'alto in base al tuo evento.
 
 ## Come si calcola la quantità
 
@@ -44,29 +48,29 @@ Il fornitore ti chiederà questi dati. Tienili pronti prima di chiamare:
 5. **Unità accessibili.** Almeno una, anche se il tuo comune non fissa un numero. Di più se l'evento è grande o l'area è estesa.
 6. **Staff e artisti.** Il personale e i camerini hanno bisogno di bagni propri, separati dal pubblico, per non fare la coda con i partecipanti.
 
-Con questi dati il fornitore ti propone una quantità. Confrontala con ciò che chiede il comune e tieni la più alta. Nel dubbio, costa meno aggiungere un'unità che gestire una coda che trabocca.
+Con questi dati il fornitore ti propone una quantità. Confrontala con ciò che chiede il comune e tieni la più alta. Se sei in dubbio tra due numeri, conviene noleggiare un'unità in più, perché una coda lunga si nota subito e durante l'evento non si risolve.
 
 ## Dove posizionarli
 
-- **Distribuiti, non in un solo blocco**, se l'area è grande. La gente non cammina fino all'altro capo: usa quello che ha vicino o quello che non dovrebbe.
+- **Distribuiti in più punti**, se l'area è grande, perché la gente usa i bagni che ha vicino e difficilmente attraversa tutta l'area per arrivare a un blocco unico.
 - **Lontani dalla zona del cibo e dai bar**, per l'odore, ma non così lontani da dover attraversare il pubblico.
 - **Su un fondo solido e piano.** Sul prato, dopo una pioggia, la zona dei bagni è la prima a infangarsi. Se c'è possibilità di pioggia, guarda il [piano B per la pioggia dello staff](/it/blog/piano-pioggia-staff-evento-aperto).
 - **Con luce.** Se l'evento continua di sera, la zona dei bagni deve essere illuminata.
-- **Con accesso per il camion.** Quello che consegna, quello che fa il servizio nel mezzo e quello che ritira. Se il camion non arriva, il bagno non si svuota.
+- **Con accesso per il camion** che consegna, che fa il servizio durante l'evento e che ritira, perché senza accesso le unità non si possono svuotare.
 - **L'unità accessibile** vicino a un percorso senza gradini né erba alta, e segnalata.
 
 ## Lavandini, carta e sapone
 
-Il bagno chimico da solo non basta. Chiedi a parte:
+Oltre alle unità, conviene chiedere a parte:
 
 - **Lavandini o lavamani** con acqua e sapone vicino ai bagni. Alcune unità hanno il lavandino integrato e altre no: chiedilo.
-- **Gel igienizzante** come complemento, non come sostituto.
+- **Gel igienizzante** da mettere in più rispetto ai lavandini.
 - **Carta e sapone di scorta** per tutto l'evento, e chi li rifornisce.
 - **Cestini per i rifiuti** accanto all'uscita dei bagni.
 
 ## Pulizia e rifornimento durante l'evento
 
-Qui si nota di più la differenza. Ci sono due livelli:
+La manutenzione durante l'evento si organizza su due livelli:
 
 - **Il servizio del fornitore.** Il camion che svuota, pulisce e rifornisce. Concorda quanti servizi include il prezzo e in quali orari, soprattutto negli eventi lunghi o con alcol. Che non coincida con il momento di maggior pubblico.
 - **Il tuo personale per i servizi igienici.** Una o più persone che girano nella zona tra un servizio e l'altro: riforniscono la carta, fanno le pulizie rapide, ordinano la coda, chiudono un'unità se si rompe e avvisano il coordinamento. Su LABURO fa parte del ruolo di pulizia e manutenzione.
@@ -90,13 +94,7 @@ Chiedi tutto per iscritto e confronta i preventivi sulla stessa base: stessa qua
 
 ## Errori comuni
 
-- **Calcolare sui biglietti venduti** e non sulle persone nel picco.
-- **Dimenticare l'alcol** nel conto.
-- **Un solo blocco di bagni** in un'area grande.
-- **Nessun servizio nel mezzo** in un evento lungo.
-- **Camion senza accesso** il giorno del ritiro o del servizio.
-- **Nessuna unità accessibile**, o accessibile sulla carta ma messa sul prato o con un gradino.
-- **Nessuno responsabile dei bagni** tra un servizio e l'altro.
+Gli errori che si vedono più spesso sono calcolare la quantità sui biglietti venduti invece che sulle persone presenti nel picco, lasciare fuori dal conto l'alcol e mettere un solo blocco di bagni in un'area grande. Negli eventi lunghi capita anche di non prevedere nessun servizio di pulizia nel mezzo, o che il camion non riesca a entrare il giorno del servizio o del ritiro. Altri due errori frequenti sono non avere un'unità accessibile, o metterla sul prato o dietro un gradino, e non avere nessuno responsabile dei bagni tra un servizio e l'altro.
 
 ## Componi la squadra
 

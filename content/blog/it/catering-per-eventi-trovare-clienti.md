@@ -11,9 +11,9 @@ order: 9
 lang: it
 faqs:
   - q: "Cosa deve mostrare un catering per ricevere richieste di preventivo?"
-    a: "I formati che fai (cocktail, banchetto, coffee break, altri), un menù tipo per formato, cosa include il servizio e qual è il tuo numero minimo di persone. Con questo, chi organizza capisce in due minuti se fai al caso suo. Quello che non è scritto te lo chiederanno comunque, e alcuni nemmeno lo chiedono."
+    a: "I formati che fai (cocktail, banchetto, coffee break, altri), un menù tipo per formato, cosa include il servizio e qual è il tuo numero minimo di persone. Con questo chi organizza capisce subito se fai al caso suo, mentre quello che non è scritto te lo deve chiedere, e a volte passa direttamente a un altro catering."
   - q: "Conviene pubblicare un menù tipo se ogni evento è diverso?"
-    a: "Sì, perché è il modo più rapido per mostrare il tuo stile e la tua scala. Specifica che è un riferimento e che si costruisce su misura. Chi ingaggia non cerca il menù finale nella scheda: cerca di capire se cucini quello che immagina per il suo evento."
+    a: "Sì, perché è il modo più rapido per mostrare il tuo stile e la tua scala. Specifica che è un riferimento e che si costruisce su misura. Chi ingaggia usa il menù tipo per capire se cucini quello che immagina per il suo evento, e il menù finale lo definite dopo insieme."
   - q: "Cosa deve dire un catering su ciò che include?"
     a: "Se ci sono stoviglie, tovagliato, camerieri, cuochi, lavapiatti, attrezzatura da cucina e bevande, o se qualcosa di tutto questo si aggiunge a parte o lo mette la sala. È la differenza che confonde di più quando si confrontano i preventivi: due prezzi a persona possono non riferirsi alla stessa cosa."
   - q: "Il personale di un catering ha bisogno del carnet de manipulador de alimentos?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO opera in Argentina: lì ti registri gratis come fornitore, carichi un servizio per formato con la categoria Catering y gastronomía (o Barras y bebidas, o Food trucks) e segni per ciascuno le province dove lavori. Puoi indicare un prezzo di partenza con la sua unità. Chi cerca nell'elenco ti trova e ti chiede un preventivo dalla tua scheda."
 ---
 
-Un catering compete su una domanda molto concreta: «quanto costa a persona?». Il problema è che a quella domanda non si può rispondere senza conoscere il formato, il numero di persone, cosa include e il luogo. Questa guida serve a far sì che la tua scheda e le tue risposte risolvano tutto questo da subito, così ti chiede un prezzo chi fa davvero al caso tuo e chiudi più contratti tra quelli che ti scrivono. Non dà prezzi di mercato: ognuno conosce i propri.
+## Come fa un catering a ricevere richieste di preventivo per eventi?
+
+Un catering riceve richieste di preventivo quando la sua scheda mostra i formati che fa, un menù tipo per ciascuno, cosa include il servizio e il numero minimo di persone, e quando risponde a ogni richiesta con il prezzo a persona e le condizioni scritte. Chi organizza un evento parte dal formato, e se lo trova descritto chiede un prezzo a chi fa al caso suo.
+
+La domanda che arriva più spesso a un catering è quanto costa a persona, e non si può rispondere senza conoscere formato, numero di persone, cosa include e luogo. Qui vediamo come scrivere la scheda e le risposte perché quei dati siano chiari da subito. Non diamo prezzi di mercato, perché ogni catering conosce i propri costi.
 
 ## I tuoi formati, uno per uno
 
@@ -41,11 +45,11 @@ Un menù tipo per formato è il miglior esempio del tuo stile e della tua scala.
 
 Quello che non può mancare:
 
-- **Opzioni speciali.** Vegetariano, vegano, senza glutine (in Argentina si dice «sin TACC»), altre restrizioni. Indica quali fai e se si cucinano a parte. Se non puoi garantire qualcosa, dillo: meglio perdere una richiesta che avere un problema con un invitato.
+- **Opzioni speciali.** Vegetariano, vegano, senza glutine (in Argentina si dice «sin TACC»), altre restrizioni. Indica quali fai e se si cucinano a parte. Se non puoi garantire qualcosa, per esempio una cucina separata per il senza glutine, scrivilo nella scheda, così chi ha quell'esigenza lo sa prima di chiederti un prezzo.
 - **Per i bambini**, se lo offri (feste di 15 anni, matrimoni con famiglie).
 - **Bevande:** se sono incluse, se sono a parte o se lavori con un bar.
 
-## Cosa include (e cosa no)
+## Cosa include il servizio
 
 Questa è la parte che confonde di più chi confronta i preventivi. Due prezzi a persona possono riferirsi a cose diverse. Scrivi, per ogni formato:
 
@@ -80,7 +84,7 @@ Chi cerca entra nell'elenco dei servizi e filtra per **categoria** (Catering y g
 - **Un servizio per formato**, con la categoria corretta.
 - **Le province segnate in ogni servizio**, che è ciò che guarda il filtro (non la provincia della tua azienda).
 - **Le parole del tuo cliente** nel titolo o nel dettaglio: «coffee break», «cóctel», «finger food», «sin TACC», «asado». La piattaforma è in spagnolo, quindi contano le parole che usa il cliente argentino.
-- **Prezzo di partenza, con un'unità chiara**, a persona nella maggior parte dei casi. È facoltativo e indicativo, e nella scheda si specifica che il preventivo reale lo mandi tu. Fa da filtro a tuo favore.
+- **Prezzo di partenza, con un'unità chiara**, a persona nella maggior parte dei casi. È facoltativo e indicativo, e nella scheda si specifica che il preventivo reale lo mandi tu. Serve perché chi cerca un servizio molto più economico del tuo non ti scrive.
 - **Il tuo Instagram e il tuo sito**, perché la scheda del fornitore non ha una galleria fotografica: i tuoi piatti si vedono lì.
 
 Il resto è in [la scheda del fornitore che fa arrivare richieste di preventivo](/it/blog/scheda-fornitore-eventi).

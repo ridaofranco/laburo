@@ -1,5 +1,5 @@
 ---
-title: "Il carnet de manipulador de alimentos per lavorare negli eventi in Argentina: chi lo deve avere e come si ottiene"
+title: "Carnet de manipulador de alimentos per lavorare negli eventi in Argentina"
 seoTitle: "Carnet Alimentarista per Eventi in Argentina | LABURO"
 description: "Cosa dice l'articolo 21 del Codice Alimentare Argentino, chi deve avere il carnet in un evento, come si ottiene a Buenos Aires e quanto dura."
 slug: "attestato-alimentarista-per-eventi"
@@ -22,7 +22,11 @@ faqs:
     a: "Nella Città di Buenos Aires la pratica è gratuita secondo la pagina ufficiale del Governo della Città. La gestisce l'Agencia Gubernamental de Control (AGC): ti registri sulla sua piattaforma, fai il corso online o in presenza e sostieni l'esame in presenza nei suoi uffici. In altre giurisdizioni la procedura e il costo li definisce ogni autorità sanitaria."
 ---
 
-Se lavori o vuoi lavorare nella ristorazione di un evento in Argentina, prima o poi qualcuno ti chiederà se hai il carnet de manipulador de alimentos (il tesserino da alimentarista). Questa guida spiega cos'è, chi deve averlo, come si ottiene e quanto dura, con quello che dicono le fonti ufficiali argentine e niente di più. Se lavori in un altro paese, nome e requisiti dipendono dalla tua città: chiedi all'ente sanitario locale.
+## Chi deve avere il carnet de manipulador de alimentos in un evento in Argentina?
+
+Deve averlo chiunque lavori a contatto con alimenti o bevande, come stabilisce l'articolo 21 del Codice Alimentare Argentino: in un evento sono cuoche e cuochi, il personale del bar, camerieri, runner, lavapiatti e chi distribuisce cibo in una degustazione. Si ottiene superando un corso di manipolazione sicura degli alimenti di almeno 7 ore con un esame in presenza, e vale tre anni in tutto il paese.
+
+Se lavori o vuoi lavorare nella ristorazione di un evento in Argentina, prima o poi qualcuno ti chiederà questo tesserino. Qui spieghiamo cos'è, chi deve averlo, come si ottiene e quanto dura, con quello che dicono le fonti ufficiali argentine. Se lavori in un altro paese, nome e requisiti dipendono dalla tua città e conviene chiedere all'ente sanitario locale.
 
 ## Cos'è e da dove viene
 
@@ -85,7 +89,7 @@ Se vivi in un'altra provincia o in un altro comune argentino, la procedura la de
 - **Rinnovo obbligatorio** alla scadenza, con un esame di conoscenze. L'autorità sanitaria può chiedere anche un corso di aggiornamento.
 - **Se bocci l'esame di rinnovo due volte di seguito**, devi rifare e superare il corso completo.
 
-Un consiglio pratico: annota la data di scadenza. Un carnet scaduto, per chi ti convoca, è come non averlo.
+Conviene annotare la data di scadenza, perché chi organizza la ristorazione chiede il carnet valido e uno scaduto non lo accetta.
 
 ## Validità nazionale: perché conta negli eventi
 
@@ -97,7 +101,7 @@ Per chi lavora negli eventi è particolarmente utile: se ti chiamano per un even
 
 Se lavori al bar o in cucina, il carnet è un dato concreto che conviene tenere in vista. Su LABURO puoi scriverlo nel dettaglio della tua esperienza, insieme ai ruoli che svolgi. Chi cerca staff per la ristorazione lo legge quando apre il tuo profilo.
 
-LABURO non rilascia né convalida il carnet: lo fa sempre l'autorità sanitaria. Quello che puoi fare è creare il tuo profilo gratis, scegliere i tuoi ruoli nella ristorazione e la tua zona, e ricevere proposte con compenso e orari scritti prima di accettare.
+LABURO non rilascia né convalida il carnet: lo fa sempre l'autorità sanitaria. Quello che puoi fare è creare il tuo profilo gratis, scegliere i tuoi ruoli nella ristorazione e la tua zona e candidarti alle ricerche che pubblicano le case di produzione. Se scelgono te, la proposta che ricevi ha compenso e orari scritti, e la leggi prima di accettare.
 
 ## Fonti (in spagnolo)
 

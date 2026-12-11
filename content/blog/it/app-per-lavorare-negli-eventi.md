@@ -13,7 +13,7 @@ faqs:
   - q: "Cosa devo controllare prima di inserire i miei dati in un'app per lavorare negli eventi?"
     a: "Chi c'è dietro e come contattarlo, se ha un'informativa sulla privacy che dica quali dati conserva e per cosa, se ti fa pagare qualcosa per candidarti e come ti cancelli. Se sulla piattaforma stessa non trovi risposta a una di queste domande, è un motivo per fermarti prima di caricare il tuo documento o il tuo telefono."
   - q: "È normale che mi facciano pagare per candidarmi a un lavoro negli eventi?"
-    a: "Che ti chiedano soldi per iscriverti, per un corso obbligatorio o per riservarti un posto prima di lavorare è un campanello d'allarme. Chi lavora è chi viene pagato. Se un'offerta ti chiede un pagamento anticipato, non farlo finché non ti è chiaro chi è l'azienda, che lavoro è e quanto ti pagano."
+    a: "Che ti chiedano soldi per iscriverti, per un corso obbligatorio o per riservarti un posto prima di lavorare è un campanello d'allarme. Chi lavora riceve il compenso, non lo paga. Se un'offerta ti chiede un pagamento anticipato, non farlo finché non ti è chiaro chi è l'azienda, che lavoro è e quanto ti pagano."
   - q: "Posso chiedere che cancellino i miei dati da una piattaforma di lavoro?"
     a: "In Argentina sì: la Legge 25.326 sulla Protezione dei Dati Personali ti dà diritto ad accedere ai tuoi dati e a chiederne la rettifica, l'aggiornamento o la cancellazione. Per la rettifica o la cancellazione il responsabile ha un termine massimo di cinque giorni lavorativi, e la procedura è gratuita. Se vivi in un altro paese, i tuoi diritti dipendono dalla legge locale."
   - q: "LABURO fa pagare l'iscrizione per lavorare negli eventi?"
@@ -22,7 +22,11 @@ faqs:
     a: "Le email di LABURO hanno un link di cancellazione che ti toglie dal pool con un clic, con il motivo facoltativo. Questa cancellazione conserva la tua scheda nel caso tu voglia tornare. Se vuoi che cancellino i tuoi dati, scrivi a hola@laburo.somosder.ar, come indicano i termini e l'informativa sulla privacy."
 ---
 
-Per trovare lavoro negli eventi oggi quasi sempre bisogna inserire i propri dati da qualche parte: un'app, un modulo, un gruppo WhatsApp, un foglio di calcolo che qualcuno condivide. Spesso ti chiedono nome, telefono, documento, foto e dove vivi prima di dirti qual è il lavoro. Questa guida è un elenco di domande da farti prima di dare quei dati, che valga per LABURO o per qualsiasi altra piattaforma. Alla fine raccontiamo come lo risolve LABURO, con quello che si può verificare nelle sue pagine.
+## Cosa controllare in un'app per lavorare negli eventi prima di dare i tuoi dati?
+
+Prima di inserire documento e telefono conviene sapere chi c'è dietro l'app e come contattarlo, cosa dice la sua informativa sulla privacy, se ti chiede soldi per candidarti e come ti cancelli. Se sulla piattaforma non trovi la risposta a una di queste domande, conviene fermarsi prima di caricare i dati.
+
+Oggi, per trovare lavoro negli eventi, quasi sempre bisogna inserire i propri dati in un'app, in un modulo, in un gruppo WhatsApp o in un foglio di calcolo che qualcuno condivide, e spesso ti chiedono nome, telefono, documento, foto e dove vivi prima di dirti qual è il lavoro. Qui vediamo una per una le domande da farti, che valgono per LABURO o per qualsiasi altra piattaforma, e alla fine raccontiamo come lo risolve LABURO, con quello che si può verificare nelle sue pagine.
 
 ## Chi c'è dietro
 
@@ -55,7 +59,7 @@ La legge argentina distingue inoltre i dati sensibili (origine razziale o etnica
 
 ## Se ti fanno pagare per candidarti
 
-Questo è il campanello d'allarme più chiaro. Che ti chiedano soldi per iscriverti, per «riservarti il posto», per un corso obbligatorio per poter lavorare o per la divisa prima del primo evento non è normale. Chi lavora è chi viene pagato.
+Questo è il campanello d'allarme più chiaro. Che ti chiedano soldi per iscriverti, per «riservarti il posto», per un corso obbligatorio per poter lavorare o per la divisa prima del primo evento non è normale, perché in un lavoro negli eventi è chi ingaggia che paga chi lavora.
 
 Attenzione anche alle offerte che non dicono quanto pagano. Un'offerta vera ti dice il ruolo, la data, l'orario, il luogo e il compenso prima che tu dica di sì. Se il compenso appare come «da concordare» fino al giorno dell'evento, chiedilo prima. In [com'è lavorare negli eventi e come si viene pagati](/it/blog/lavorare-negli-eventi-come-si-viene-pagati) trovi le basi di come si accorda.
 
@@ -72,17 +76,17 @@ LABURO è la piattaforma di SOMOS DER per trovare staff, fornitori e sale per ev
 - **Chi c'è dietro.** I termini dicono che LABURO è fatto da SOMOS DER, casa di produzione di eventi, e che LABURO non è il datore di lavoro di nessuno: il rapporto di lavoro e il pagamento sono tra chi ingaggia e chi lavora. L'email di contatto è hola@laburo.somosder.ar.
 - **È gratis.** Oggi non applica commissioni né costi di accesso. I termini chiariscono che è una decisione commerciale e che, se un giorno farà pagare, lo comunicherà prima.
 - **Cosa conserva.** La pagina sulla privacy elenca ciò che si inserisce quando ci si iscrive: nome, email, telefono, documento e data di nascita se li inserisci, zona, mestieri, esperienza, CV e disponibilità. Dice che non vende dati, che non c'è pubblicità e che, se carichi il CV, lo legge un servizio di intelligenza artificiale per completare il tuo profilo.
-- **Chi vede il tuo contatto.** Chi cerca personale vede il tuo profilo e la tua esperienza; email, telefono e documento li vede solo quando c'è un lavoro concreto, e solo se ha un ruolo che lo abilita.
-- **Come arrivano le offerte.** Ti arriva un link con il ruolo, l'evento, quando, il luogo, il compenso e le condizioni. Accetti o rifiuti da lì.
-- **Come te ne vai.** Le email hanno un link di cancellazione: un clic, motivo facoltativo, e smetti di ricevere email e di comparire nelle ricerche. Questa cancellazione non elimina la tua scheda, così puoi tornare senza inserire tutto di nuovo. Se vuoi che la eliminino, lo chiedi per email a hola@laburo.somosder.ar, come dicono i termini e l'informativa sulla privacy.
+- **Chi vede il tuo contatto.** La casa di produzione che pubblica una ricerca vede il profilo e l'esperienza di chi si candida; email, telefono e documento li vede solo quando c'è un lavoro concreto, e solo se ha un ruolo che lo abilita.
+- **Come arrivano le offerte.** La casa di produzione pubblica una ricerca per ruolo, tu ti candidi e lei sceglie. Se scelgono te, ti arriva un link con il ruolo, l'evento, quando, il luogo, il compenso e le condizioni, e da lì accetti o rifiuti.
+- **Come te ne vai.** Le email hanno un link di cancellazione: con un clic, e il motivo se vuoi darlo, smetti di ricevere email e di comparire nel pool. Questa cancellazione non elimina la tua scheda, così puoi tornare senza inserire tutto di nuovo. Se vuoi che la eliminino, lo chiedi per email a hola@laburo.somosder.ar, come dicono i termini e l'informativa sulla privacy.
 
-Non è perfetto né pretende di esserlo: i termini stessi dicono che è un prodotto giovane e che non promettono che non vada mai giù. Ma tutte le domande di questa guida hanno una risposta scritta.
+I termini dicono anche che è un prodotto giovane e che non garantiscono che il servizio non si interrompa mai. Le risposte a tutte le domande di questa guida sono scritte nei termini e nell'informativa sulla privacy.
 
 Se lo stai confrontando con i portali di lavoro tradizionali, tieni a mente queste stesse domande: valgono per qualsiasi sito dove carichi il tuo CV.
 
 ## Prima di creare il tuo profilo
 
-Se hai già deciso dove iscriverti, il passo successivo è costruire un buon profilo. In [cosa mettere nel tuo profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi) trovi come farlo, e se stai iniziando ora, leggi [lavorare negli eventi senza esperienza](/it/blog/lavorare-negli-eventi-senza-esperienza). Se ti interessa il lavoro nelle attivazioni di marca, è un buon punto di partenza anche per chi vuole fare promoter o hostess.
+Se hai già deciso dove iscriverti, il passo successivo è costruire un buon profilo. In [cosa mettere nel tuo profilo per lavorare negli eventi](/it/blog/profilo-per-lavorare-negli-eventi) trovi come farlo, e se stai iniziando ora, leggi [lavorare negli eventi senza esperienza](/it/blog/lavorare-negli-eventi-senza-esperienza).
 
 ## Fonti (in spagnolo)
 
