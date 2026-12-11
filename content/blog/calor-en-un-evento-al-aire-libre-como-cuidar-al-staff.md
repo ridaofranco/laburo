@@ -17,12 +17,14 @@ faqs:
   - q: "¿Qué hago si alguien del staff tiene un golpe de calor durante el evento?"
     a: "El Ministerio de Salud indica llamar de inmediato a un servicio de emergencia o llevar a la persona sin demora al centro de salud más cercano. Mientras tanto, pasarla a un lugar fresco y ventilado, sacarle ropa, enfriarla mojando el cuerpo con agua y darle agua solo si está consciente. No hay que darle antifebriles ni frotarle la piel con alcohol."
   - q: "¿El staff puede tomar alcohol o energizantes para aguantar el calor?"
-    a: "No es buena idea. El Ministerio de Salud recomienda evitar el alcohol porque deshidrata y las bebidas con cafeína o mucha azúcar en los días de calor. En la práctica, la regla del evento es simple: agua segura para todo el equipo, a mano y sin pedirla."
+    a: "Conviene que no. El Ministerio de Salud recomienda evitar el alcohol porque deshidrata y las bebidas con cafeína o mucha azúcar en los días de calor. En el evento, lo que sirve es tener agua segura para todo el equipo, a mano y sin que la tengan que pedir."
   - q: "¿Cómo aviso al staff que el evento es al sol cuando lo armo en LABURO?"
     a: "Al cargar cada búsqueda del evento hay un campo de otros requisitos donde podés pedir qué llevar: gorra, protector solar, botella de agua o ropa clara. Así quien recibe la oferta sabe antes de aceptar que va a trabajar al aire libre y en qué horario."
 ---
 
-En un evento al aire libre en verano, el calor es un riesgo de trabajo para el staff, no un detalle. La gente de accesos, de barras, de estacionamiento o de montaje pasa horas al sol, se mueve mucho y muchas veces no puede dejar su puesto. Esta nota es para quien arma el equipo: qué prever antes, cómo organizar el día y qué hacer si alguien se descompone, con las recomendaciones oficiales del Ministerio de Salud.
+## ¿Cómo se cuida al staff de un evento al aire libre cuando hace calor?
+
+Con agua disponible en cada puesto durante todo el día, un lugar con sombra para descansar y turnos que roten a quienes están al sol, todo resuelto antes del evento. Además conviene avisar en la convocatoria que lleven gorra y protector, elegir un uniforme liviano y claro y nombrar a alguien que mire al equipo durante la jornada. Abajo va cómo organizarlo y qué hacer si alguien se descompone, con las recomendaciones del Ministerio de Salud.
 
 ## Por qué el calor es un tema de organización
 
@@ -44,7 +46,7 @@ Por eso el calor se resuelve en la planificación, igual que la lluvia. Si ya ar
 
 **Rotá a quienes están al sol.** El puesto de estacionamiento o el de fila de ingreso no puede ser el mismo durante ocho horas a pleno sol. Armá turnos que alternen sol y sombra, con relevos para que cada persona pueda ir a tomar agua y sentarse un rato. Para eso hace falta un poco más de gente de la que pondrías un día templado; las ideas para dimensionar los relevos están en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
-**Que el agua llegue al puesto.** La recomendación oficial es tomar agua con frecuencia aun sin tener sed. Si el staff tiene que dejar su lugar para buscarla, no la va a tomar. Un runner que recorra los puestos con agua resuelve buena parte del problema.
+**Que el agua llegue al puesto.** La recomendación oficial es tomar agua con frecuencia aun sin tener sed. Si el staff tiene que dejar su lugar para buscarla, casi nunca la toma. Un runner que recorra los puestos con agua resuelve buena parte del problema.
 
 **Nada de alcohol ni energizantes.** El Ministerio de Salud recomienda evitar el alcohol porque deshidrata, y también las bebidas con cafeína o mucha azúcar. En un evento con barra, que quede claro en el briefing.
 
@@ -76,15 +78,15 @@ Ante un golpe de calor, las indicaciones oficiales son:
 3. **Sacarle ropa y enfriarla** mojando el cuerpo con agua.
 4. **Darle agua solo si está consciente.**
 
-Lo que no hay que hacer: darle antifebriles o frotarle la piel con alcohol.
+Tampoco hay que darle antifebriles ni frotarle la piel con alcohol.
 
-## Avisalo en la convocatoria
+## Cómo se hace en LABURO
 
 El staff se prepara mejor si sabe antes de aceptar que el trabajo es al sol. En LABURO, cuando cargás el evento, cada búsqueda tiene un campo de otros requisitos donde podés pedir qué llevar: gorra, protector solar, botella de agua o ropa clara. La oferta le llega a cada persona con el rol, las fechas, los horarios y el pago, así que el horario de exposición también queda claro desde el principio.
 
 Si estás armando un evento grande al aire libre, mirá también cómo se organiza el [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre) y la página de [staff para festivales y recitales](/para/staff-para-festivales-y-recitales).
 
-Para armar el equipo, creá tu cuenta gratis, cargá el evento con los roles y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.100 postulantes, y vos elegís a quién contratar: [registrá tu productora](/registrar-productora).
+Para armar el equipo, creá tu cuenta gratis, cargá el evento con los roles y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar: [registrá tu productora](/registrar-productora).
 
 ## Fuentes
 

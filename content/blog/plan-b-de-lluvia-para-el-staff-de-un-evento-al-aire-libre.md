@@ -19,14 +19,16 @@ faqs:
   - q: "¿Qué tareas nuevas aparecen para el staff cuando llueve?"
     a: "Tapar o mover equipos, cajas y material de acreditación, secar y señalizar pisos resbalosos, reordenar filas bajo techo y reforzar la limpieza, porque el barro y el agua la multiplican. También aparece el guardarropa de paraguas y pilotos si hay sector cubierto. Conviene tener asignado de antemano quién hace cada cosa."
   - q: "¿Cómo armo el staff de un evento al aire libre con LABURO?"
-    a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles, la zona y los horarios, aclarando que es a la intemperie y qué pasa si llueve. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
+    a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles, la zona y los horarios, aclarando que es a la intemperie y qué pasa si llueve. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
-En un evento al aire libre la lluvia es una de las dos cosas que pueden pasar. Se vuelve un problema es que el equipo se entere en el momento de qué tiene que hacer, qué se le paga y dónde refugiarse. Esta nota es para quien contrata: qué cambia para el staff si llueve y qué dejar decidido antes para que el día no se caiga.
+## ¿Qué hay que prever para el staff si llueve en un evento al aire libre?
+
+Hay que dejar decidido antes quién resuelve si se sigue, se pausa o se suspende, qué pasa con el turno y el pago en cada caso, qué ropa tiene que traer el equipo y dónde se refugia. Si eso no está escrito en la convocatoria, el staff se entera en el momento y el día se desordena. Esta nota es para quien contrata.
 
 ## Quién decide, y cuándo
 
-Lo primero que tiene que estar escrito no es qué ropa traer, sino quién decide. En un evento al aire libre hay tres decisiones posibles: **seguir**, **pausar** o **suspender**. Cada una tiene que tener un responsable con nombre y teléfono.
+Lo primero que tiene que estar escrito es quién decide. En un evento al aire libre hay tres decisiones posibles: **seguir**, **pausar** o **suspender**. Cada una tiene que tener un responsable con nombre y teléfono.
 
 Algunas decisiones no son tuyas. Si hay carpas, escenarios o estructuras, quien las arma define hasta qué condiciones se usan, y eso debería estar en su presupuesto (lo contamos para proveedores en [carpas y estructuras para eventos](/blog/carpas-y-estructuras-para-eventos-que-te-pidan-precio)). Si hay una autoridad local o un responsable del predio, su indicación manda.
 
@@ -43,7 +45,7 @@ Es la pregunta que más se discute y la que menos se escribe. Antes de convocar,
 - **Si se pausa:** si el tiempo de espera cuenta como turno y dónde se espera.
 - **Si pasa a otra fecha:** si la persona mantiene el lugar y qué pasa si ese día no puede.
 
-Todo eso tiene que estar en la oferta que la persona acepta, no en un audio del mismo día. Cómo ordenar los pagos del equipo en general está en [cómo organizar los pagos del staff de un evento](/blog/como-organizar-los-pagos-del-staff-de-un-evento).
+Todo eso tiene que estar en la oferta que la persona acepta, antes del evento. Cómo ordenar los pagos del equipo en general está en [cómo organizar los pagos del staff de un evento](/blog/como-organizar-los-pagos-del-staff-de-un-evento).
 
 Si el evento se pausa y se estira, revisá la grilla: un turno que iba a durar seis horas puede terminar en nueve. Relevos y solapamientos están en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 
@@ -71,7 +73,7 @@ Con lluvia, el trabajo de cada puesto cambia, y aparecen tareas que no estaban e
 | Limpieza | Secar y señalizar pisos, barro en accesos y baños: es el puesto que más crece |
 | Guardarropa | Recibir paraguas y pilotos si hay sector cubierto |
 
-Asigná esas tareas antes, con nombre: el plan B no funciona si todos esperan a que alguien diga qué hacer. Para limpieza, mirá [personal de limpieza en un evento](/blog/personal-de-limpieza-en-un-evento).
+Asigná esas tareas antes y con nombre, así nadie se queda esperando a que le digan qué hacer. Para limpieza, mirá [personal de limpieza en un evento](/blog/personal-de-limpieza-en-un-evento).
 
 ## Dónde se refugia el equipo
 
@@ -89,9 +91,9 @@ Si alguien no puede venir por el cambio de fecha, tenés que poder reemplazarlo 
 
 Todo lo que hace falta para el resto del evento (calor, puestos, hidratación) lo desarrollamos en [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre), y hay más sobre el tipo de evento en [staff para festivales y recitales](/para/staff-para-festivales-y-recitales).
 
-## Armá el equipo
+## Cómo se hace en LABURO
 
-Si sos productora o agencia, [registrate gratis](/registrar-productora) y cargá tu evento con los roles, la zona y los horarios, aclarando que es a la intemperie y cómo se maneja la lluvia. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y confirma desde el teléfono.
+Si sos productora o agencia, [registrate gratis](/registrar-productora) y cargá tu evento con los roles, la zona y los horarios, aclarando que es a la intemperie y cómo se maneja la lluvia. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona que elegís recibe la oferta con el pago y los horarios y confirma desde el teléfono.
 
 ## Fuentes
 
