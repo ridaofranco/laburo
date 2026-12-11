@@ -22,6 +22,8 @@ faqs:
     a: "Chi coordina lo staff quel giorno, perché è la persona che la squadra cercherà quando succede qualcosa. Se qualcuno della produzione o del cliente vuole dire due parole, lo faccia all'inizio e in breve. La parte operativa la tiene il coordinatore."
 ---
 
+## Come si fa il briefing dello staff prima di un evento?
+
 Il briefing è la breve riunione con tutto lo staff prima dell'apertura: di che evento si tratta, cosa fa ognuno, a chi chiedere e cosa non si fa. Dura dai 10 ai 20 minuti e, fatto bene, evita la maggior parte degli errori della giornata. Questa guida è per agenzie, società di produzione e aziende che mettono insieme una squadra per un evento e vogliono che inizi a lavorare sapendo tutti le stesse cose.
 
 ## Perché il briefing conta così tanto
@@ -51,7 +53,7 @@ Un ordine che funziona:
 - **Breve e in piedi.** Dai 10 ai 20 minuti. Se si allunga, la gente si distrae.
 - **Sul posto, non in una sala a parte.** Se puoi, percorri le postazioni mentre parli: l'ingresso, il bar, il guardaroba, l'uscita di emergenza.
 - **Con i nomi, non con i ruoli.** «Martina, tu all'ingresso con la lista» si ricorda meglio di «le hostess all'entrata».
-- **Anche per iscritto.** Manda prima un riassunto con orari, indirizzo, dress code e a chi si fa riferimento, e ripeti lo stesso nel briefing. Quello che si legge e poi si ascolta resta.
+- **Anche per iscritto.** Manda prima un riassunto con orari, indirizzo, dress code e a chi si fa riferimento, e ripeti lo stesso nel briefing. Un'indicazione letta e poi ascoltata si ricorda meglio.
 - **Con spazio per le domande.** Chiudi con «domande?» e aspetta davvero. Le domande di quel momento ti evitano problemi alle undici di sera.
 
 ## Cosa mandare prima per iscritto

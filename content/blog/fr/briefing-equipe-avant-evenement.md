@@ -19,8 +19,10 @@ faqs:
   - q: "Quels sujets ne peuvent pas manquer dans le briefing ?"
     a: "De quel événement il s'agit et qui est le public, le déroulé de la journée avec ses moments clés, ce que fait chaque poste, qui coordonne et à qui s'adresser, comment fonctionnent les pauses et que faire en cas d'urgence ou face à un invité difficile. Terminez par ce qu'on ne fait pas : téléphone en main, manger au poste, répondre à une question dont on ne connaît pas la réponse."
   - q: "Qui doit mener le briefing ?"
-    a: "La personne qui coordonne le personnel ce jour là, car c'est elle que l'équipe ira chercher quand quelque chose arrive. Si quelqu'un de la production ou du client veut dire quelques mots, qu'il parle en premier et brièvement. La partie opérationnelle revient au coordinateur."
+    a: "La personne qui coordonne le personnel ce jour-là, car c'est elle que l'équipe ira chercher quand quelque chose arrive. Si quelqu'un de la production ou du client veut dire quelques mots, qu'il parle en premier et brièvement. La partie opérationnelle revient au coordinateur."
 ---
+
+## Comment faire le briefing de l'équipe avant un événement ?
 
 Le briefing est la courte réunion avec tout le personnel avant l'ouverture des portes : de quel événement il s'agit, ce que fait chacun, à qui poser ses questions et ce qu'on ne fait pas. Il dure de 10 à 20 minutes et, bien mené, évite la plupart des erreurs de la journée. Ce guide s'adresse aux agences, sociétés de production et entreprises qui montent une équipe pour un événement et veulent qu'elle commence à travailler en sachant toutes les mêmes choses.
 
@@ -51,8 +53,8 @@ Un ordre qui fonctionne :
 - **Court et debout.** De 10 à 20 minutes. S'il traîne, l'équipe décroche.
 - **Sur place, pas dans une salle à part.** Si possible, faites le tour des postes en parlant : l'entrée, le bar, le vestiaire, la sortie de secours.
 - **Avec des prénoms, pas des fonctions.** « Martina, toi à l'entrée avec la liste » se retient mieux que « l'accueil à l'entrée ».
-- **Par écrit aussi.** Envoyez avant un résumé avec les horaires, l'adresse, la tenue et à qui chacun rend compte, puis répétez la même chose au briefing. Ce qu'on lit puis qu'on entend reste.
-- **Avec de la place pour les questions.** Terminez par « des questions ? » et attendez vraiment. Les questions posées à ce moment vous évitent des problèmes à vingt trois heures.
+- **Par écrit aussi.** Envoyez avant un résumé avec les horaires, l'adresse, la tenue et à qui chacun rend compte, puis répétez la même chose au briefing. Une consigne qu'on a lue puis entendue se retient mieux.
+- **Avec de la place pour les questions.** Terminez par « des questions ? » et attendez vraiment. Les questions posées à ce moment vous évitent des problèmes à 23 h.
 
 ## Ce qu'il faut envoyer par écrit avant
 
@@ -65,7 +67,7 @@ Le briefing marche mieux si l'équipe arrive en connaissant déjà l'essentiel. 
 
 ## Qui le mène
 
-La personne qui coordonne le personnel ce jour là, parce que c'est elle que l'équipe ira chercher quand quelque chose arrive. Si quelqu'un de la production ou du client veut dire quelques mots, qu'il le fasse au début et brièvement ; le coordinateur termine avec l'opérationnel. Si l'équipe est grande et que personne n'a ce rôle, voyez [quand prévoir un coordinateur du personnel](/fr/blog/quand-prevoir-coordinateur-personnel-evenement).
+La personne qui coordonne le personnel ce jour-là, parce que c'est elle que l'équipe ira chercher quand quelque chose arrive. Si quelqu'un de la production ou du client veut dire quelques mots, qu'il le fasse au début et brièvement ; le coordinateur termine avec l'opérationnel. Si l'équipe est grande et que personne n'a ce rôle, voyez [quand prévoir un coordinateur du personnel](/fr/blog/quand-prevoir-coordinateur-personnel-evenement).
 
 ## Erreurs fréquentes
 
