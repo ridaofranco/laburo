@@ -103,6 +103,8 @@ Si preferís que lo arme el equipo de [SOMOS DER](https://www.somosder.ar), dej�
 
 ## El resto del evento
 
+Si el evento es en Córdoba o en Rosario, hay una página para cada ciudad con cuánta gente de gastronomía está anotada ahí y qué experiencia trae: [bartenders y mozos en Córdoba](/para/bartenders-y-mozos-en-cordoba) y [mozos para eventos en Rosario](/para/mozos-para-eventos-en-rosario).
+
 Para la puerta, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion), y si el evento es de empresa, [staff para eventos corporativos](/para/staff-para-eventos-corporativos). Para acreditar con QR está [PASE](https://pase.somosder.ar), y para vender entradas, [ENTRÁ](https://www.entratickets.com).
 
 Para empezar, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)). Si trabajás de mozo o bartender, tu página es [trabajar en gastronomía de eventos](/para/trabajar-en-gastronomia-de-eventos) y el registro está en [sumate](/sumate).

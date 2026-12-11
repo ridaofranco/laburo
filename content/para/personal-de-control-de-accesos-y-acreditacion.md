@@ -120,6 +120,8 @@ Si preferís que lo vea el equipo de [SOMOS DER](https://www.somosder.ar), dejá
 
 Antes de sumar gente en la puerta, mirá el sistema. [PASE](https://pase.somosder.ar) es la herramienta de acreditación y control de accesos con QR del ecosistema SOMOS DER, y si el evento vende entradas, [ENTRÁ](https://www.entratickets.com) emite los tickets. Con un sistema que valida más rápido, la misma fila se atiende con menos puestos.
 
+Si el evento es en Córdoba o en Rosario, hay una página para cada ciudad con cuánta gente de la puerta está anotada ahí y qué experiencia trae: [personal de acreditación en Córdoba](/para/personal-de-acreditacion-en-cordoba) y [personal de acreditación en Rosario](/para/personal-de-acreditacion-en-rosario).
+
 Para empezar, [creá tu cuenta gratis en LABURO](/registrar-productora) (si ya tenés una, [entrá](/entrar)). Si el evento es de empresa, mirá también [staff para eventos corporativos](/para/staff-para-eventos-corporativos); si es un festival o un recital, [staff para festivales y recitales](/para/staff-para-festivales-y-recitales); si es una carrera, [staff para eventos deportivos y carreras](/para/staff-para-eventos-deportivos-y-carreras). Y si buscás trabajo en la puerta, [trabajar en control de accesos y acreditación](/para/trabajar-en-control-de-accesos-y-acreditacion).
 
 ## Fuentes

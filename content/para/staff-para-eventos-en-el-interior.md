@@ -50,6 +50,7 @@ Con esos números, esto es lo que se puede esperar en cada lugar:
 
 - **Posadas y Bariloche** tienen gente para armar equipos medianos y también grandes. Tienen página propia: [staff para eventos en Misiones](/para/staff-para-eventos-en-misiones) y [staff para eventos en Bariloche](/para/staff-para-eventos-en-bariloche).
 - **Catamarca y Formosa** también tienen la suya: [Catamarca](/para/staff-para-eventos-en-catamarca) y [Formosa](/para/staff-para-eventos-en-formosa). Un equipo chico o mediano puede salir con gente local.
+- **Córdoba y Rosario** crecieron después de esa fecha: al 11 de diciembre de 2026 hay 76 fichas en la provincia de Córdoba y 60 en la de Santa Fe. Para la puerta y la gastronomía tienen páginas con la gente anotada en cada ciudad: [personal de acreditación en Córdoba](/para/personal-de-acreditacion-en-cordoba), [bartenders y mozos en Córdoba](/para/bartenders-y-mozos-en-cordoba), [personal de acreditación en Rosario](/para/personal-de-acreditacion-en-rosario) y [mozos para eventos en Rosario](/para/mozos-para-eventos-en-rosario).
 - **En el resto**, con 10 a 25 personas, un equipo chico (accesos, acreditación, recepción) puede salir; uno grande de barra o de técnica probablemente no.
 
 Son los números de hoy: a medida que se suma gente en cada ciudad, los vamos a actualizar.
@@ -84,7 +85,7 @@ Si además necesitás dónde hacerlo o quién te provea, los [salones](/salones)
 
 ## Si vivís en una de estas ciudades y trabajás en eventos
 
-Cada ciudad con pool tiene su página para quien trabaja, con lo que conviene cargar en el perfil para postularte a las búsquedas. Por ejemplo, [Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca), [La Plata](/para/trabajo-en-eventos-en-la-plata), [Rosario](/para/trabajo-en-eventos-en-rosario), [Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes) o [Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata). Sumarse es gratis, en [/sumate](/sumate).
+Cada ciudad con pool tiene su página para quien trabaja, con lo que conviene cargar en el perfil para postularte a las búsquedas. Por ejemplo, [Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca), [La Plata](/para/trabajo-en-eventos-en-la-plata), [Rosario](/para/trabajo-en-eventos-en-rosario), [Córdoba](/para/trabajo-en-eventos-en-cordoba), [Mendoza](/para/trabajo-en-eventos-en-mendoza), [Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes) o [Mar del Plata](/para/trabajo-en-eventos-en-mar-del-plata). Sumarse es gratis, en [/sumate](/sumate).
 
 ## Cargá tu evento en el interior
 
