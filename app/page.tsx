@@ -393,10 +393,10 @@ export default async function LandingPage() {
                   Staff y trabajo en eventos en toda Argentina // por SOMOS DER
                 </span>
                 <span className="block font-[family-name:var(--font-syne)] font-extrabold uppercase tracking-tighter leading-[0.88] text-[clamp(40px,8vw,116px)] mt-6">
-                  <span className="block whitespace-normal lg:whitespace-nowrap">
+                  <span className="block whitespace-normal">
                     Personal para
                   </span>
-                  <span className="block whitespace-normal lg:whitespace-nowrap text-transparent [-webkit-text-stroke:1.5px_#f5f5f5]">
+                  <span className="block whitespace-normal text-transparent [-webkit-text-stroke:1.5px_#f5f5f5]">
                     eventos.
                   </span>
                 </span>
