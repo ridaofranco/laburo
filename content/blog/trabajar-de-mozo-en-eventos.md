@@ -19,7 +19,7 @@ faqs:
   - q: "¿Qué me piden para trabajar de mozo en un evento?"
     a: "Lo que más se repite es puntualidad, presencia cuidada y el uniforme que indique quien contrata, muchas veces camisa blanca o negra, pantalón negro y zapatos negros cerrados. Confirmalo siempre antes del evento. También se valora conocer los pasos del servicio y saber trabajar en equipo con cocina y barra."
   - q: "¿Cómo consigo trabajo de mozo en eventos con LABURO?"
-    a: "Cargás tu perfil gratis en LABURO desde la página Sumate: adjuntás tu CV y la app saca los datos. Después elegís el rol Mozo / Camarero y completás tu disponibilidad. El staff de cada evento se arma por rol y zona, y te llegan ofertas con el pago y los horarios que aceptás desde el teléfono."
+    a: "Cargás tu perfil gratis en LABURO desde la página Sumate: adjuntás tu CV y la app saca los datos. Después elegís el rol Mozo / Camarero y completás tu disponibilidad. Las productoras publican búsquedas por puesto, te postulás a las de tu zona y, si te eligen, te llega la oferta con el pago y los horarios, que aceptás desde el teléfono."
 ---
 
 Si ya trabajaste de mozo en un restaurante, en un evento vas a usar casi todo lo que sabés. Lo que cambia es el ritmo: en lugar de mesas que piden cada una a su tiempo, tenés un salón entero que come junto. Esta nota cuenta qué formatos de servicio vas a encontrar, qué te piden quienes contratan y cómo cargar tu perfil para que te lleguen fechas.
@@ -84,7 +84,7 @@ Cómo se saca, cuánto dura y qué dice la norma está en [carnet de manipulador
 3. **Completás tu disponibilidad.** En el perfil podés marcar si estás disponible fines de semana, si podés viajar y si tenés movilidad propia.
 4. **Contá tu experiencia concreta.** Qué formatos hiciste (por pasos, banquete, cóctel), en qué tipo de eventos y si tenés el carnet. En [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos) hay ejemplos.
 
-El equipo se arma por rol y zona con gente de un pool de más de 1.200 postulantes. Cuando te eligen, te llega una oferta con el pago y los horarios, y la aceptás desde el teléfono.
+Las productoras publican búsquedas por puesto y se postula la gente del pool, que tiene más de 1.200 postulantes. Cuando te eligen, te llega una oferta con el pago y los horarios, y la aceptás desde el teléfono.
 
 Para que te vuelvan a llamar, lo que más pesa es cumplir: llegar, hacer bien el servicio y quedarte hasta el cierre. Las productoras pueden guardarte como favorito para la próxima. Más ideas en [cómo lograr que te llamen seguido para eventos](/blog/como-lograr-que-te-llamen-seguido-para-eventos).
 

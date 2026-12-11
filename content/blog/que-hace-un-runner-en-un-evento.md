@@ -86,7 +86,7 @@ En la experiencia, contá en concreto qué hiciste: qué tipo de evento, de qué
 
 ## Para empezar
 
-Si querés arrancar como runner o usar ese puesto para llegar a producción, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, y las ofertas te llegan con el pago y el horario antes de decidir.
+Si querés arrancar como runner o usar ese puesto para llegar a producción, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario antes de decidir.
 
 ## Fuentes
 

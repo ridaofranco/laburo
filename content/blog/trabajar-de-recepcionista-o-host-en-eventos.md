@@ -87,4 +87,4 @@ Separá en el brief lo que es acreditación, recepción y orientación adentro, 
 
 ## Sumate
 
-Si querés trabajar de recepcionista o host en eventos, [cargá tu perfil en LABURO](/sumate): es gratis, elegís el rol y la zona, y las ofertas te llegan con el pago y el horario antes de decidir.
+Si querés trabajar de recepcionista o host en eventos, [cargá tu perfil en LABURO](/sumate): es gratis, elegís el rol y la zona, te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario antes de decidir.

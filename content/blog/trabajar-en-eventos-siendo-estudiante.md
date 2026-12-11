@@ -57,7 +57,7 @@ En el perfil de LABURO, en la sección «Experiencia y disponibilidad», hay opc
 - **Movilidad propia.**
 - **Con cuánta anticipación podés tomar un trabajo:** disponibilidad inmediata, con 24 a 48 horas de aviso, con una semana de aviso o a coordinar.
 
-Además elegís **dónde querés trabajar** y **los puestos a los que aplicás.** La regla es una sola: **marcá lo que podés cumplir, no lo que suena mejor.** Si cursás los sábados a la mañana, no tildes fines de semana sin aclararlo en tu experiencia. Si vivís lejos y dependés del transporte público, no marques movilidad propia. El equipo se arma por rol y zona con gente de un pool de más de 1.200 postulantes, con lo que dice tu perfil: si después no podés, el problema es de los dos.
+Además elegís **dónde querés trabajar** y **los puestos a los que aplicás.** La regla es una sola: **marcá lo que podés cumplir, no lo que suena mejor.** Si cursás los sábados a la mañana, no tildes fines de semana sin aclararlo en tu experiencia. Si vivís lejos y dependés del transporte público, no marques movilidad propia. Las productoras publican búsquedas por puesto y, entre las personas del pool que se postulan, eligen mirando lo que dice cada perfil. Si marcaste una disponibilidad que después no podés cumplir, quedás mal vos y la productora se queda sin gente.
 
 Para el resto del perfil (foto, experiencia, CV), mirá [qué poner en tu perfil para trabajar en eventos](/blog/que-poner-en-tu-perfil-para-trabajar-en-eventos).
 
@@ -74,7 +74,7 @@ Un buen criterio: si estudiás idiomas, turismo, comunicación, diseño o gastro
 
 ## Exámenes: cómo decir que no sin quemarte
 
-En LABURO las ofertas te llegan con el pago y los horarios, y desde el panel las aceptás o las rechazás. Rechazar una oferta que no podés cumplir está bien. Lo que daña tu reputación es aceptar y faltar, o avisar a último momento.
+En LABURO te postulás a las búsquedas que publican las productoras; si te eligen, la oferta te llega con el pago y los horarios, y desde el panel las aceptás o las rechazás. Rechazar una oferta que no podés cumplir está bien. Lo que daña tu reputación es aceptar y faltar, o avisar a último momento.
 
 - **Respondé rápido,** aunque sea que no.
 - **Si aceptaste y surge un examen que no tenías previsto,** avisá apenas lo sabés, no el día anterior.

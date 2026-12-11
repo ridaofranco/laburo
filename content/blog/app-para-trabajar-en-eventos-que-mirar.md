@@ -86,7 +86,7 @@ Si ya decidiste dónde anotarte, lo que sigue es armar un buen perfil. En [qué 
 
 ## Sumate
 
-Si después de leer todo esto te cierra, cargá tu perfil en [LABURO](/sumate): es gratis, alcanza con el CV para empezar y las ofertas te llegan con el pago y el horario antes de decidir.
+Si después de leer todo esto te cierra, cargá tu perfil en [LABURO](/sumate): es gratis, alcanza con el CV para empezar, te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario antes de decidir.
 
 ## Fuentes
 

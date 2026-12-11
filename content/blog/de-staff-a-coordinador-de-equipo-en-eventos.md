@@ -94,7 +94,7 @@ El paso siguiente para algunos coordinadores es trabajar por su cuenta. Lo que h
 
 ## Sumate
 
-Si querés dar el salto a coordinar, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, y las ofertas te llegan con el pago y el horario antes de decidir.
+Si querés dar el salto a coordinar, cargá tu perfil en [LABURO](/sumate): es gratis, elegís tus puestos y tu zona, te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario antes de decidir.
 
 ## Fuentes
 

@@ -103,7 +103,7 @@ Si ya no trabajás solo por jornada sino que tenés tu propio negocio de eventos
 
 ## Sumate
 
-Si querés trabajar en eventos, [cargá tu perfil en LABURO](/sumate): es gratis, elegís tus roles y tu zona, y las ofertas te llegan con el pago y el horario a la vista.
+Si querés trabajar en eventos, [cargá tu perfil en LABURO](/sumate): es gratis, elegís tus roles y tu zona, te postulás a las búsquedas que publican las productoras y, si te eligen, la oferta te llega con el pago y el horario a la vista.
 
 ## Fuentes
 
