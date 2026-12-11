@@ -22,7 +22,7 @@ faqs:
     a: "Quem coordena a equipe naquele dia, porque é essa pessoa que todos vão procurar quando algo acontecer. Se alguém da produção ou do cliente quiser dizer algumas palavras, que fale no começo e rápido. A parte operacional fica com o coordenador."
 ---
 
-O briefing é a reunião curta com toda a equipe antes de abrir as portas: que evento é, o que cada um faz, a quem perguntar e o que não se faz. Dura de 10 a 20 minutos e, bem feito, evita a maioria dos erros do dia. Este guia é para produtoras, agências e empresas que montam uma equipe para um evento e querem que essa equipe comece a trabalhar sabendo as mesmas coisas.
+O briefing é a reunião curta com toda a equipe antes de abrir as portas: que evento é, o que cada um faz, a quem perguntar e o que não se faz. Dura de 10 a 20 minutos, se faz no local com a equipe já trocada e antes da abertura, e é o que garante que todo mundo comece o turno sabendo as mesmas coisas. Abaixo está quando fazer, o que precisa dizer, o que mandar antes por escrito e quem conduz.
 
 ## Por que o briefing importa tanto
 
@@ -51,7 +51,7 @@ Uma ordem que funciona:
 - **Curto e em pé.** De 10 a 20 minutos. Se se alonga, as pessoas desligam.
 - **No local, não em uma sala separada.** Se puder, percorra os postos enquanto fala: a porta, o bar, a chapelaria, a saída de emergência.
 - **Com nomes, não com funções.** «Martina, você na porta com a lista» se lembra mais do que «as recepcionistas na entrada».
-- **Por escrito também.** Mande antes um resumo com horários, endereço, dress code e a quem se reporta, e repita o mesmo no briefing. O que se lê e depois se escuta fica.
+- **Por escrito também.** Mande antes um resumo com horários, endereço, dress code e a quem se reporta, e repita o mesmo no briefing, para que a equipe ouça de novo o que já leu.
 - **Com espaço para perguntas.** Feche com «alguma dúvida?» e espere de verdade. As perguntas desse momento evitam problemas às onze da noite.
 
 ## O que mandar antes por escrito

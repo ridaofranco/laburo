@@ -1,7 +1,7 @@
 ---
 title: "Como avaliar a equipe depois do evento e montar sua lista de confiança"
 seoTitle: "Como Avaliar a Equipe Depois do Evento | LABURO"
-description: "O que observar na equipe (pontualidade, postura, iniciativa), como anotar logo que o evento termina, como montar sua lista para a próxima data e dar retorno."
+description: "O que observar na equipe (pontualidade, postura, iniciativa), como anotar logo que o evento termina, montar sua lista para a próxima data e dar retorno."
 slug: "avaliar-equipe-depois-do-evento"
 traduccionDe: "como-evaluar-al-staff-despues-del-evento"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Em particular, logo e com exemplos concretos: o que fez bem, o que precisa mudar e o que você espera da próxima vez. Se vai chamar a pessoa de novo, diga: é o melhor sinal de que o retorno é para melhorar e não para dispensá-la."
 ---
 
-O evento terminou, tudo foi desmontado e a produtora já está pensando na próxima data. É justamente o momento em que se perde a informação mais valiosa: quem trabalhou bem, quem chegou atrasado, quem resolveu um problema sem que ninguém pedisse. Este guia é para quem contrata equipe e quer que cada evento deixe algo anotado para o seguinte.
+Para avaliar a equipe depois do evento, anote no mesmo dia, para cada pessoa, o posto que cobriu, um fato concreto de pontualidade, postura ou iniciativa e se você a chamaria de novo. Com essas notas você monta uma lista de confiança por posto para a próxima data. Se ninguém anota, em uma semana ninguém lembra mais quem trabalhou bem, quem chegou atrasado ou quem resolveu um problema sem que pedissem.
 
 ## Por que avaliar no mesmo dia
 
@@ -32,17 +32,17 @@ Se a equipe é grande, apoie-se em quem coordenou no local. O coordenador viu co
 
 ## O que observar: três coisas que se veem
 
-Avaliar não é dar uma opinião. É registrar o que dá para observar e que serve para decidir se você volta a chamar alguém.
+Na avaliação vale registrar o que você viu e que ajuda a decidir se vai chamar a pessoa de novo, mais do que uma impressão geral.
 
 - **Pontualidade.** Se chegou no horário de convocação, não no de abertura das portas. Se avisou com tempo quando teve um problema. Se ficou até o fim do turno ou foi embora antes.
 - **Postura.** Se estava com a roupa pedida, atento ao público e no seu posto. Se parecia disponível ou olhando o celular. Em funções de contato com o público (recepção, promotoras, bar), isso pesa mais.
-- **Iniciativa.** Se resolveu coisas pequenas sem que pedissem: repor, avisar que faltava algo, ajudar um colega no pico, ficar para desmontar. É o que separa alguém que cumpre de alguém a quem você pode dar mais responsabilidade.
+- **Iniciativa.** Se resolveu coisas pequenas sem que pedissem: repor, avisar que faltava algo, ajudar um colega no pico, ficar para desmontar. Quem faz isso costuma estar pronto para um posto com mais responsabilidade.
 
 Some a isso uma pergunta de base: **a pessoa cumpriu as orientações do briefing?** Se o briefing não dizia com clareza o que se esperava, a falha pode ser sua e não da pessoa. Em [o que olhar antes de contratar equipe para um evento](/pt/blog/antes-de-contratar-equipe-para-evento) revisamos o que vale deixar escrito antes.
 
 ## Como registrar logo que termina
 
-A regra que mais funciona: **fatos, não adjetivos.** «Chegou 20 minutos antes e montou sozinha a mesa de credenciamento» se entende daqui a seis meses. «Muito boa» não diz para que posto nem por quê.
+O que mais ajuda é **anotar fatos em vez de adjetivos**. «Chegou 20 minutos antes e montou sozinha a mesa de credenciamento» se entende daqui a seis meses. «Muito boa» não diz para que posto nem por quê.
 
 Um roteiro simples para cada pessoa:
 
@@ -60,14 +60,14 @@ Se você convoca pelo LABURO, a avaliação fica junto ao perfil de cada pessoa,
 - **Favorita com nota privada.** No mesmo perfil você pode marcá-la como favorita e deixar uma nota geral («ideal para credenciamento, não para bar»).
 - **Seção Favoritos.** Todas as pessoas que você marcou ficam juntas numa lista, com experiência e disponibilidade, e um atalho para o perfil para mandar a próxima proposta.
 
-Tudo isso é **privado da sua produtora**: a pessoa não vê nem a nota nem as estrelas, e outra produtora também não. É a sua memória da equipe, não uma resenha pública.
+Tudo isso é **privado da sua produtora**: a pessoa não vê nem a nota nem as estrelas, e outra produtora também não.
 
 ## Como montar sua lista de confiança para a próxima data
 
 Com as notas em dia, a lista de confiança se monta sozinha. Algumas ideias para ela funcionar de verdade:
 
 - **Organize por posto, não só por pessoa.** Alguém excelente na recepção pode não render igual no bar. A nota da favorita é o lugar para deixar isso claro.
-- **Tenha substitutos.** Uma lista de confiança com uma pessoa só por posto não é uma lista: é um risco. Quando alguém falha na última hora, o que salva o evento é ter para quem ligar. Contamos isso em [o que fazer se falta alguém da equipe no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento).
+- **Tenha substitutos.** Se a lista tem uma pessoa só por posto, qualquer falta de última hora deixa o posto descoberto. Tenha pelo menos duas ou três pessoas de confiança para cada função crítica. Contamos isso em [o que fazer se falta alguém da equipe no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento).
 - **Revise de tempos em tempos.** As pessoas mudam de disponibilidade, se mudam ou deixam de trabalhar em eventos. Tire das favoritas quem já não corresponde e some quem trabalhou bem no último evento.
 - **Convoque primeiro a sua lista.** Para a próxima data, mande as propostas para suas favoritas antes de abrir a busca para gente nova. Assim o núcleo da equipe já conhece como você trabalha.
 

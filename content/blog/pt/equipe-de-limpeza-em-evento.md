@@ -1,7 +1,7 @@
 ---
 title: "Equipe de limpeza num evento: antes, durante e depois"
 seoTitle: "Equipe de Limpeza em Evento: Como Organizar | LABURO"
-description: "Como se organiza a limpeza de um evento: pontos críticos como banheiros, alimentação e resíduos, e como calcular a equipe pelo ritmo e pelos trajetos medidos."
+description: "Como se organiza a limpeza de um evento: pontos críticos como banheiros, alimentação e resíduos, e como calcular a equipe pelas rondas medidas."
 slug: "equipe-de-limpeza-em-evento"
 traduccionDe: "personal-de-limpieza-en-un-evento"
 kicker: "Guia"
@@ -22,15 +22,15 @@ faqs:
     a: "Você cria a conta grátis de produtora e cadastra o evento com a função Equipe de limpeza. Publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita com um clique pelo celular. Se você procura uma empresa de limpeza ou banheiros químicos, no diretório de serviços filtra fornecedores por categoria e província."
 ---
 
-A limpeza é o posto que ninguém olha quando funciona e todo mundo nota quando falha: um banheiro sem papel na hora do brinde, um bar grudento, um saco estourado no corredor. Este guia é para quem contrata e para quem trabalha nisso: o que acontece antes, durante e depois, quais são os pontos críticos e como calcular a equipe sem inventar uma regra.
+A limpeza de um evento se organiza em três momentos: a passada fina depois da montagem, as rondas por área durante o evento (com banheiros, bares e resíduos como pontos críticos) e a limpeza final para devolver o local como o salão pediu. A quantidade de pessoas sai de medir quanto tempo leva cada ronda e de quanto em quanto tempo alguém precisa passar por cada ponto no pico. Abaixo está cada etapa, para quem contrata e para quem trabalha na limpeza, com a conta passo a passo.
 
 ## Antes do evento
 
-A limpeza começa na montagem, não quando as pessoas entram.
+O trabalho de limpeza começa já na montagem, antes de o público entrar.
 
 - **Percorra o local com a planta.** Marque banheiros, bares, área de comida, entrada, camarins, área de serviço e pontos de resíduos. Isso define as rondas.
 - **Pergunte ao salão o que está incluído.** Há salões que entregam o espaço limpo e pedem que seja devolvido igual; outros têm equipe própria para algumas áreas. Que fique por escrito o que cada um faz.
-- **Combine com o buffet quem limpa o quê.** Louça, mesas de comida, cozinha e resíduos da alimentação costumam ser deles, mas nem sempre. O que não se combina fica no meio do caminho.
+- **Combine com o buffet quem limpa o quê.** Louça, mesas de comida, cozinha e resíduos da alimentação costumam ser deles, mas nem sempre, e o que ninguém combinou acaba sem ninguém para fazer.
 - **Monte o depósito de insumos:** papel, sabonete, sacos de cada tamanho, luvas, panos, rodos, carrinho. Perto dos banheiros e com alguém responsável por repor.
 - **Limpeza fina depois da montagem.** A montagem deixa pó, fita, papelão e lacres. Essa passada é feita com a montagem terminada e antes de abrir as portas.
 
@@ -46,11 +46,11 @@ O trabalho é de **rondas**: cada pessoa tem uma área e um circuito que repete 
 Duas regras que organizam tudo:
 
 1. **Os sacos são trocados antes de encher,** não quando transbordam.
-2. **Um derramamento é sinalizado na hora** e limpo assim que possível. É questão de segurança, não de estética.
+2. **Um derramamento é sinalizado na hora** e limpo assim que possível, porque alguém pode escorregar.
 
 ## Resíduos e separação
 
-Os resíduos se resolvem com **pontos fixos e sinalizados**, não com lixeiras soltas.
+Os resíduos se organizam com **pontos fixos e sinalizados**, em vez de lixeiras soltas pelo local.
 
 - **Coloque-os onde o lixo é gerado:** bares, comida, entrada e área de serviço.
 - **Um recipiente por tipo,** com cartaz claro, se o evento separa.

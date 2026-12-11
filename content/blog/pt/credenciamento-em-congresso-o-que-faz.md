@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis e cadastra o congresso com quantos credenciadores precisa. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular e fica confirmada para aquele evento."
 ---
 
-Num congresso ou num evento corporativo, a primeira impressão não vem do palco: vem da mesa de credenciamento. Se a fila anda, o evento começa bem. Se trava, a primeira palestra começa com metade da sala vazia. Este guia explica o que faz um credenciador ou credenciadora, que perfil se procura e como o trabalho se organiza para que a abertura não vire um funil.
+O credenciador ou credenciadora de um congresso confirma que quem chega está cadastrado, valida o acesso e entrega a credencial da sua categoria. Chega antes da abertura para montar e testar o posto, atende o pico de entrada e depois fica com um posto reduzido para atrasados e credenciais perdidas. Se a fila da porta trava, a primeira palestra começa com metade da sala vazia, por isso abaixo está também que perfil se pede e como se montam os postos para o pico.
 
 ## O que faz um credenciador
 
@@ -64,7 +64,7 @@ Se você quer trabalhar nisso, a experiência em recepção, atendimento ao púb
 
 ## Como se organizam os postos no pico de entrada
 
-A maioria dos participantes de um congresso chega na hora anterior à primeira palestra. Esse pico, e não o total de inscritos, é o que define quantos postos são necessários. A chave é separar tarefas:
+A maioria dos participantes de um congresso chega na hora anterior à primeira palestra. É esse pico que define quantos postos são necessários, mais do que o total de inscritos. O que mais ajuda é separar tarefas:
 
 1. **Postos de leitura** para quem traz o QR ou está na lista. É a fila rápida.
 2. **Um posto de exceções:** quem não se cadastrou, quem usou outro e-mail, quem chegou sem bateria. Se esses casos são atendidos na fila rápida, travam a fila inteira.
@@ -87,7 +87,7 @@ A conta completa, posto por posto, está em [quantas pessoas de equipe para um e
 - **Misturar exceções com a fila rápida.** Um único caso complicado trava todos que vêm atrás.
 - **Não fazer o teste prévio.** O problema de conexão ou de impressora aparece justo quando a porta abre.
 - **Convocar para o horário de abertura.** O credenciador precisa estar com o posto montado antes de chegar o primeiro participante.
-- **Dimensionar por inscritos e não pelo pico.** Mil inscritos distribuídos ao longo do dia não são o mesmo que mil numa hora.
+- **Dimensionar pelo total de inscritos e não pelo pico.** Mil inscritos que chegam ao longo do dia pedem bem menos postos do que mil que chegam na mesma hora.
 - **Não definir quem decide.** Diante de um convidado que não está na lista, o credenciador precisa saber a quem consultar, não improvisar.
 
 ## A ferramenta também conta

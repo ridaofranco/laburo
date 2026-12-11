@@ -1,7 +1,7 @@
 ---
 title: "App para trabalhar em eventos: o que olhar antes de colocar seus dados"
 seoTitle: "App para Trabalhar em Eventos: O Que Olhar | LABURO"
-description: "Antes de colocar documento e telefone num app ou grupo para trabalhar em eventos, faça estas perguntas: quem está por trás, o que pede, se cobra e como sair."
+description: "Antes de pôr documento e telefone num app ou grupo para trabalhar em eventos, veja quem está por trás, que dados pede, se cobra e como você sai."
 slug: "app-para-trabalhar-em-eventos"
 traduccionDe: "app-para-trabajar-en-eventos-que-mirar"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Os e-mails do LABURO trazem um link de descadastro que tira você da base com um clique, com motivo opcional. Esse descadastro guarda seu perfil caso você queira voltar. Se quiser que apaguem seus dados, escreva para hola@laburo.somosder.ar, como dizem os termos e a política de privacidade."
 ---
 
-Para conseguir trabalho em eventos hoje quase sempre é preciso colocar dados em algum lugar: um app, um formulário, um grupo de WhatsApp, uma planilha que alguém compartilha. Muitas vezes pedem nome, telefone, documento, fotos e onde você mora antes de dizer qual é o trabalho. Este guia é uma lista de perguntas para fazer antes de entregar esses dados, sirva para o LABURO ou para qualquer outra plataforma. No final contamos como o LABURO resolve isso, com o que dá para comprovar nas páginas dele.
+Antes de colocar seus dados num app para trabalhar em eventos, confira quem está por trás e como falar com essa empresa, o que diz a política de privacidade, se cobram alguma coisa para você se candidatar e como você sai e apaga seus dados. Hoje quase sempre é preciso deixar nome, telefone, documento, fotos e endereço em algum lugar (um app, um formulário, um grupo de WhatsApp ou uma planilha compartilhada), muitas vezes antes de saber qual é o trabalho. As perguntas abaixo servem para o LABURO ou para qualquer outra plataforma, e no final contamos como o LABURO responde a cada uma, com o que dá para comprovar nas páginas dele.
 
 ## Quem está por trás
 
@@ -55,7 +55,7 @@ A lei argentina também separa os dados sensíveis (origem racial ou étnica, op
 
 ## Se cobram para você se candidatar
 
-Este é o sinal de alerta mais claro. Pedirem dinheiro para você se inscrever, para "reservar sua vaga", para um curso obrigatório para poder trabalhar ou pelo uniforme antes do primeiro evento não é o normal. Quem trabalha é quem recebe.
+Este é o sinal de alerta mais claro. Pedirem dinheiro para você se inscrever, para "reservar sua vaga", para um curso obrigatório para poder trabalhar ou pelo uniforme antes do primeiro evento não é o normal, porque num trabalho de eventos o dinheiro vai de quem contrata para quem trabalha.
 
 Cuidado também com as ofertas que não dizem quanto pagam. Uma oferta real diz a função, a data, o horário, o local e o pagamento antes de você dizer sim. Se o pagamento aparece como "a combinar" até o dia do evento, pergunte antes. Em [como é trabalhar em eventos e como se recebe](/pt/blog/como-e-trabalhar-em-eventos-e-receber) está o básico de como isso se acerta.
 
@@ -76,7 +76,7 @@ O LABURO é a plataforma da SOMOS DER para conseguir equipe, fornecedores e sal�
 - **Como chegam as ofertas.** Chega um link com a função, o evento, quando, o local, o pagamento e as condições. Você aceita ou recusa por ali.
 - **Como você sai.** Os e-mails trazem um link de descadastro: um clique, motivo opcional, e você deixa de receber e-mails e de aparecer nas buscas. Esse descadastro não apaga seu perfil, para você poder voltar sem preencher tudo de novo. Se quiser que apaguem, peça por e-mail para hola@laburo.somosder.ar, como dizem os termos e a privacidade.
 
-Não é perfeito nem pretende ser: os próprios termos dizem que é um produto jovem e que não prometem que nunca vai cair. Mas todas as perguntas deste guia têm resposta escrita.
+Os próprios termos dizem que é um produto jovem e que não garantem que o serviço nunca vai cair. Mesmo assim, todas as perguntas desta lista têm resposta escrita nas páginas do LABURO.
 
 ## Antes de montar seu perfil
 
@@ -90,4 +90,4 @@ Se você já decidiu onde se inscrever, o próximo passo é montar um bom perfil
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e entrar na base é grátis. Se você mora na Argentina e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20apps%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e entrar na base é grátis. Se você mora na Argentina, pode se cadastrar em [trabalhar em eventos com o LABURO](/sumate), onde sobe o currículo e marca suas funções (a página está em espanhol). Se tiver dúvidas antes, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20apps%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

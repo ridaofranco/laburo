@@ -1,7 +1,7 @@
 ---
 title: "Chácara ou salão com piscina para eventos no verão: o que preparar antes da temporada"
 seoTitle: "Chácara com Piscina para Eventos no Verão | LABURO"
-description: "Para donos de chácaras e salões com área externa: como mostrar o espaço, plano de chuva e sombra, horários pelo calor, regras da piscina por escrito e vizinhos."
+description: "Para donos de chácaras e salões com área externa: como mostrar o espaço, plano de chuva e sombra, horários pelo calor, regras da piscina e vizinhos."
 slug: "chacara-com-piscina-para-eventos-verao"
 traduccionDe: "quinta-o-salon-con-pileta-para-eventos-en-verano"
 kicker: "Guia"
@@ -22,14 +22,14 @@ faqs:
     a: "Depende de onde fica a sua chácara e de quanta sombra você tem, mas em geral as horas de mais sol são as mais difíceis para ficar do lado de fora. Ofereça faixas que aproveitem a tarde e o pôr do sol, e diga com honestidade que partes do terreno têm sombra em cada momento do dia."
 ---
 
-No verão, uma chácara ou um salão com jardim e piscina tem algo que um salão fechado não tem: a área externa. Mas essa área externa traz perguntas que um salão fechado nunca recebe: o que acontece se chover, onde tem sombra, se a piscina é usada, onde se estaciona e até que horas pode ter música. Este texto é para donos e responsáveis por chácaras e espaços com área externa que querem chegar à temporada com essas respostas prontas.
+Para alugar uma chácara ou um salão com piscina no verão, chegue à temporada com cinco respostas escritas: o plano de chuva (quantas pessoas cabem sob teto), onde há sombra em cada horário, as regras da piscina, o estacionamento e até que horas pode ter música do lado de fora. São as perguntas que quem procura um espaço com jardim faz antes de reservar, e que um salão fechado quase nunca recebe. Abaixo está como mostrar a área externa nas fotos e como deixar cada uma dessas respostas pronta.
 
 ## Mostre a área externa como ela é de verdade
 
 Quem procura uma chácara para o verão decide muito pelas fotos. As que funcionam melhor são as que se parecem com o evento que essa pessoa imagina:
 
 - **O jardim e a piscina no horário do evento.** Se a maioria dos seus eventos é à tarde, tire fotos à tarde. Uma foto ao meio-dia com céu perfeito não mostra como fica às 19 h.
-- **A sombra que existe.** Árvores, varanda, pérgola, gazebo. Se há pouca sombra, é melhor que apareça na foto do que descobrirem na visita.
+- **A sombra que existe.** Árvores, varanda, pérgola, gazebo. Se há pouca sombra, mostre assim mesmo, para que o cliente não se surpreenda na visita.
 - **O lugar coberto.** É a foto que mais tranquiliza, porque responde a pergunta da chuva antes que a façam.
 - **Uma foto montada para evento**, com mesas ou com lounge, se você tiver alguma de um evento seu.
 
@@ -46,7 +46,7 @@ A pergunta «e se chover?» chega sempre. A resposta precisa ser concreta:
 - **Até quando se decide.** Combine com o cliente um horário limite para escolher entre montar fora ou dentro, assim os fornecedores não montam duas vezes.
 - **Se existe a opção de tenda**, quem contrata e quem paga. Não prometa uma tenda que você não tem.
 
-Se a área externa é metade da sua proposta, o plano de chuva é a outra metade. Deixe escrito na proposta, junto com o que inclui a locação.
+Deixe o plano de chuva escrito na proposta, junto com o que inclui a locação.
 
 ## Sombra, calor e horários
 
@@ -60,7 +60,7 @@ A equipe do evento também trabalha ao ar livre, muitas vezes por muitas horas. 
 
 ## Regras da piscina, sempre por escrito
 
-A piscina é o que mais se pergunta e o que mais se discute depois. Não é preciso inventar regras: é preciso que as suas estejam escritas e que o cliente as leia antes de pagar o sinal. O mínimo:
+A piscina é o que mais se pergunta e o que mais se discute depois. Escreva as regras que você já aplica e mande para o cliente ler antes de pagar o sinal. O mínimo:
 
 - **Se a piscina pode ser usada ou é só decorativa** durante o evento.
 - **Em que horário** pode ser usada, se puder.

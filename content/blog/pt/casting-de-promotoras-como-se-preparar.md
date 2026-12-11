@@ -22,16 +22,16 @@ faqs:
     a: "Você cadastra seu perfil de graça e marca Promotor/a e as outras funções de atendimento que sabe fazer. Quem contrata encontra você por função e região e manda uma proposta com o pagamento e os horários, que você aceita ou recusa pelo celular."
 ---
 
-Um casting de promotoras dura pouco, mas nesses minutos quem contrata decide se coloca você na frente da marca. Não é preciso uma longa experiência para passar: é preciso chegar preparada (ou preparado: a função é para qualquer pessoa), mostrar como você fala com as pessoas e saber o que perguntar antes de dizer sim.
+Num casting de promotoras se avalia a presença, a forma de falar com as pessoas, a rapidez para aprender um produto, a calma diante do inesperado e a disponibilidade real. Para se preparar, pesquise a marca, leve uma apresentação de trinta segundos e pratique explicar um produto em voz alta. O casting dura poucos minutos e não exige muita experiência, mas vale chegar preparada (ou preparado, porque a função é para qualquer pessoa) e saber o que perguntar sobre pagamento e horários antes de dizer sim.
 
 ## O que se avalia
 
 Cada marca e cada agência tem seu jeito, mas em geral se olha isto:
 
-- **Presença.** Não se trata de um tipo de corpo: trata-se de chegar no horário, bem cuidada, com boa postura e com vontade. A primeira impressão no casting é a que o público vai ter na ativação.
+- **Presença.** Quer dizer chegar no horário, bem cuidada, com boa postura e com vontade; um tipo de corpo não deveria entrar na avaliação. Quem avalia imagina você atendendo o público na ativação.
 - **Comunicação.** Como você cumprimenta, como se apresenta, se olha nos olhos, se sabe escutar. Numa ativação você vai falar com centenas de pessoas que não conhecem você.
-- **Domínio do produto.** Podem dar um produto ou uma orientação e pedir que você explique em poucas palavras. Não querem que você saiba tudo: querem que aprenda rápido e transmita com clareza.
-- **Atitude diante do inesperado.** Uma pergunta que você não esperava, alguém que não quer parar, uma orientação que muda. Manter a calma vale tanto quanto o discurso.
+- **Domínio do produto.** Podem dar um produto ou uma orientação e pedir que você explique em poucas palavras. O que observam é se você aprende rápido e explica com clareza.
+- **Atitude diante do inesperado.** Pode ser uma pergunta que você não esperava, alguém que não quer parar ou uma orientação que muda na hora, e eles olham se você mantém a calma.
 - **Disponibilidade real.** Vão perguntar que dias e horários você pode. Responda o que consegue cumprir.
 
 Para entender o que a marca pede à agência antes do casting, vale ler [como montar o briefing para promotoras de uma ativação](/pt/blog/briefing-para-promotoras-de-ativacao): ali estão o perfil, a mensagem e o que se mede.
@@ -46,7 +46,7 @@ A primeira coisa é ler a convocatória inteira. O habitual é:
 - **Roupa simples e bem cuidada,** a não ser que indiquem um dress code. Se disserem algo específico (por exemplo, roupa preta ou calçado confortável), respeite. Mais detalhes em [dress code da equipe de eventos](/pt/blog/dress-code-da-equipe-de-eventos).
 - **Algo para anotar,** porque podem passar dados da marca ou do horário.
 
-Se a convocatória não esclarece o que levar, pergunte antes. É melhor isso do que chegar sem algo que pediam.
+Se a convocatória não esclarece o que levar, pergunte antes por mensagem.
 
 ## Como se preparar
 
@@ -76,7 +76,7 @@ Vale ter tudo isso **por escrito,** nem que seja numa mensagem. No LABURO, quand
 
 Algumas coisas indicam que a convocatória não é séria ou que não vale para você:
 
-- **Pedem dinheiro para você trabalhar.** Um curso obrigatório pago, um book de fotos com um fotógrafo escolhido por eles, uma inscrição ou um uniforme que você precisa comprar. Quem contrata paga você: não o contrário.
+- **Pedem dinheiro para você trabalhar.** Um curso obrigatório pago, um book de fotos com um fotógrafo escolhido por eles, uma inscrição ou um uniforme que você precisa comprar. Num trabalho sério, quem paga é quem contrata.
 - **Não dizem quanto pagam** ou dizem que «depois se vê».
 - **O horário não tem fim** ou muda o tempo todo sem explicação.
 - **O casting é num lugar privado sem dados da empresa,** ou pedem que você vá sozinha a uma residência.
@@ -87,7 +87,7 @@ Se algo não fecha, não aceite. Você sempre pode dizer que vai pensar e respon
 
 ## Depois do casting
 
-Se você passou, confirme por escrito, anote horários e contatos e revise [seu primeiro dia trabalhando num evento](/pt/blog/primeiro-dia-trabalhando-em-evento). Se não passou, não é pessoal: muitas vezes se procura um perfil muito específico para uma marca. O que soma é que cada experiência fique bem contada no seu perfil, como explica [o que colocar no seu perfil para trabalhar em eventos](/pt/blog/perfil-para-trabalhar-em-eventos).
+Se você passou, confirme por escrito, anote horários e contatos e revise [seu primeiro dia trabalhando num evento](/pt/blog/primeiro-dia-trabalhando-em-evento). Se não passou, lembre que muitas vezes a marca procura um perfil muito específico. O que soma é que cada experiência fique bem contada no seu perfil, como explica [o que colocar no seu perfil para trabalhar em eventos](/pt/blog/perfil-para-trabalhar-em-eventos).
 
 ## Procura trabalho em eventos na Argentina?
 

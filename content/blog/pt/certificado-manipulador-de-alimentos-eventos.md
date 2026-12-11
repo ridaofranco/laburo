@@ -22,7 +22,7 @@ faqs:
     a: "Na Cidade de Buenos Aires (CABA) o trâmite é gratuito, segundo a página oficial do governo da cidade. Quem gerencia é a Agencia Gubernamental de Control (AGC): você se cadastra na plataforma, faz o curso online ou presencial e presta a prova presencialmente nos escritórios da agência. Em outras jurisdições, o procedimento e o custo são definidos por cada autoridade sanitária."
 ---
 
-Se você trabalha ou quer trabalhar na gastronomia de eventos na Argentina, cedo ou tarde alguém vai perguntar se você tem a carteira de manipulador (o "carnet de manipulador de alimentos"). Este guia explica o que é, quem precisa, como se tira e quanto dura, com o que dizem as fontes oficiais argentinas e nada mais. Em outros países existe algo parecido, mas o nome e os requisitos dependem do seu país ou cidade.
+Na Argentina, quem trabalha em eventos em contato com comida ou bebida (cozinha, bar, garçom, louça, degustação) precisa da carteira de manipulador de alimentos, o "carnet de manipulador de alimentos". Ela se tira com um curso de no mínimo 7 horas e uma prova presencial, dura três anos e vale no país inteiro; na Cidade de Buenos Aires o trâmite é gratuito. Abaixo está cada passo com o que dizem as fontes oficiais argentinas. Em outros países existe algo parecido, mas o nome e os requisitos dependem do país ou da cidade.
 
 ## O que é e de onde vem
 
@@ -83,7 +83,7 @@ Se você mora em outra província ou município argentino, o procedimento é def
 - **Renovação obrigatória** ao vencer, com uma prova de conhecimentos. A autoridade sanitária pode pedir também um curso de atualização.
 - **Se você reprovar duas vezes seguidas na prova de renovação**, precisa refazer e ser aprovado no curso completo.
 
-Um conselho prático: anote a data de vencimento. Uma carteira vencida, para quem convoca você, é o mesmo que não ter.
+Anote a data de vencimento, porque quem convoca costuma pedir a carteira em dia e uma vencida não serve.
 
 ## Validade nacional: por que importa em eventos
 

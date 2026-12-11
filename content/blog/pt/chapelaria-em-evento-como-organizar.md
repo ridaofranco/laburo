@@ -22,20 +22,20 @@ faqs:
     a: "Você cria a conta grátis e cadastra o evento com os postos de chapelaria. Publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo celular e fica confirmada para aquele evento."
 ---
 
-A chapelaria parece o posto mais simples de um evento até que, na saída, todo mundo quer o casaco ao mesmo tempo. Este guia explica como ela se organiza, como calcular quanta gente é preciso e o que fazer quando algo se perde. No final há uma seção para quem trabalha nisso.
+A chapelaria de um evento se organiza com ticket numerado em duas partes, araras com cabides numerados por trechos e uma lista escrita do que não se recebe. A quantidade de gente se calcula pelo pico de saída, quando quase todos querem o casaco ao mesmo tempo, medindo quantas peças um posto entrega por minuto. Abaixo está cada parte, a conta dos postos, o que fazer com ticket perdido e, no final, uma seção para quem trabalha na chapelaria.
 
 ## Como funciona uma chapelaria
 
-A lógica é uma só: **cada coisa que entra tem um número, e esse número está na mão da pessoa.**
+Tudo funciona a partir de um princípio: **cada coisa que entra recebe um número, e a pessoa leva a outra metade desse número.**
 
 - **Ticket numerado em duas partes.** Uma metade vai com a peça (presa, pendurada no cabide ou colada na sacola) e a outra fica com a pessoa. Os números precisam ser sequenciais e não se repetir em todo o evento.
-- **Araras e cabides numerados.** Se o cabide tem número fixo e a arara está organizada por trechos (do 1 ao 100, do 101 ao 200), encontrar uma peça é ir a um endereço, não procurar.
+- **Araras e cabides numerados.** Se o cabide tem número fixo e a arara está organizada por trechos (do 1 ao 100, do 101 ao 200), quem busca vai direto ao lugar da peça.
 - **Sacolas para o que não se pendura.** Mochilas, guarda-chuvas, sacolas de compras, capacetes. Uma sacola com o mesmo número evita que coisas pequenas se misturem.
 - **Objetos que não se recebem.** Dinheiro, documentos, celulares, computadores, joias, chaves soltas, remédios. A lista é definida por quem organiza, escrita num cartaz e aplicada pela chapelaria sem exceções. Se uma peça tem algo nos bolsos, pede-se à pessoa que tire antes de entregar.
 
 ## O pico de entrada e, sobretudo, o de saída
 
-Na entrada, as pessoas chegam aos poucos e pendurar é rápido. Na saída vão quase todas juntas, quando termina o show ou acendem as luzes, e entregar leva mais tempo que receber: ler o número, ir até o lugar, tirar do cabide e voltar. Por isso **a chapelaria se dimensiona pela saída, não pela entrada.**
+Na entrada, as pessoas chegam aos poucos e pendurar é rápido. Na saída vão quase todas juntas, quando termina o show ou acendem as luzes, e entregar leva mais tempo que receber: ler o número, ir até o lugar, tirar do cabide e voltar. Por isso **a quantidade de gente da chapelaria se calcula pelo pico de saída.**
 
 Duas coisas diminuem esse pico:
 
@@ -75,7 +75,7 @@ Convém ter o procedimento decidido antes:
 
 - **Dimensionar pela entrada.** A equipe que dá conta de pendurar não dá conta de devolver.
 - **Ticket que não fica preso à peça ou araras sem trechos numerados.** Cada entrega vira uma busca.
-- **Não avisar o que não se recebe.** A discussão no balcão custa mais que o cartaz.
+- **Não avisar o que não se recebe.** Sem cartaz, cada caso vira uma discussão no balcão e a fila para.
 - **Fechar a chapelaria junto com o resto da equipe.** Ela precisa ficar aberta até o último convidado ir embora.
 
 ## Se você trabalha na chapelaria

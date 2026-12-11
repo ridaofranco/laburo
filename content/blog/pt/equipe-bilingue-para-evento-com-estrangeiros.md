@@ -1,7 +1,7 @@
 ---
 title: "Equipe bilíngue para evento com estrangeiros: quais funções e como pedir"
 seoTitle: "Equipe Bilíngue para Evento com Estrangeiros | LABURO"
-description: "Quais funções da equipe precisam falar outro idioma quando vêm convidados de fora, como pedir o nível certo, como testar antes e como montar o time do evento."
+description: "Quais funções da equipe precisam falar outro idioma quando vêm convidados de fora, como pedir o nível certo, como testar antes e como preparar o time."
 slug: "equipe-bilingue-para-evento-com-estrangeiros"
 traduccionDe: "staff-bilingue-para-un-evento-con-extranjeros"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e a base tem mais de 1.100 candidatos. Cada busca tem um campo de outros requisitos onde você escreve o idioma e o que a pessoa precisa fazer nele, para que quem se candidata saiba desde o início. O app é em espanhol, então de fora o mais fácil é falar com a equipe pelo WhatsApp."
 ---
 
-Quando vêm convidados de outros países a um evento, a primeira pergunta de quem produz é se a equipe precisa falar inglês. A resposta curta é que algumas funções sim e a maioria não, e o que mais importa é pedir o idioma onde ele faz falta e no nível que a função realmente precisa. Este guia é para produtoras, agências e empresas que montam o time de um congresso, uma convenção, uma feira, uma viagem de incentivo ou um evento de marca com público de fora.
+Quando vêm convidados de outros países a um evento, a primeira pergunta de quem produz é se a equipe precisa falar inglês. A resposta curta é que algumas funções sim e a maioria não: credenciamento, recepção, informações, acompanhamento de palestrantes e coordenação precisam do idioma, e no bar ou na limpeza basta uma pessoa bilíngue por setor. O que mais importa é pedir o idioma onde ele faz falta e no nível que a função realmente precisa, seja num congresso, numa convenção, numa feira, numa viagem de incentivo ou num evento de marca com público de fora.
 
 ## Em quais funções o idioma faz falta
 
@@ -50,9 +50,9 @@ Um erro comum é preparar a equipe bilíngue só no idioma local. A pessoa sabe 
 
 Ajuda entregar uma folha com as frases e os dados que mais vão se repetir: o nome das salas, os horários, onde fica a chapelaria, o wifi, para quem ligar se houver um problema. Se o organizador usa nomes em inglês para as salas ou atividades, a equipe deve aprendê-los exatamente como aparecem na programação. Mais sobre como preparar o time está em [briefing da equipe antes do evento](/pt/blog/briefing-da-equipe-antes-do-evento).
 
-## Equipe bilíngue não é o mesmo que intérprete
+## Equipe bilíngue e intérprete
 
-A equipe bilíngue atende, orienta e resolve o que surge no momento. Se o evento tem palestras, painéis ou reuniões em outro idioma que o público precisa entender, isso não é coberto por uma recepcionista que fala inglês: é preciso um intérprete profissional e, em geral, cabines e equipamento de tradução simultânea. São duas contratações diferentes, com perfis e tempos de preparação diferentes. O que cada um faz e quando é necessário está em [intérpretes e tradutores em congresso](/pt/blog/interpretes-e-tradutores-em-congresso).
+A equipe bilíngue atende, orienta e resolve o que surge no momento. Se o evento tem palestras, painéis ou reuniões em outro idioma que o público precisa entender, é preciso contratar um intérprete profissional e, em geral, cabines e equipamento de tradução simultânea. São duas contratações diferentes, com perfis e tempos de preparação diferentes. O que cada um faz e quando é necessário está em [intérpretes e tradutores em congresso](/pt/blog/interpretes-e-tradutores-em-congresso).
 
 ## Vai fazer um evento na Argentina?
 

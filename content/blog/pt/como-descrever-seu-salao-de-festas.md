@@ -1,7 +1,7 @@
 ---
 title: "Como descrever seu salão de festas para ser encontrado e receber consultas"
 seoTitle: "Como Descrever seu Salão de Festas | LABURO"
-description: "Como cadastrar seu salão com capacidade honesta por formato, localização e acessos, fotos que funcionam, o que inclui e o que não, para quem procura achar você."
+description: "Como cadastrar seu salão com a capacidade real por formato, localização e acessos, fotos que funcionam e o que inclui, para quem procura encontrar você."
 slug: "como-descrever-seu-salao-de-festas"
 traduccionDe: "como-describir-tu-salon-para-que-te-encuentren"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Sim. Ao publicar, chega por e-mail um link para entrar no seu painel, onde você edita os dados, sobe as fotos e vê as consultas. Se você preencher de novo o formulário de cadastro com o mesmo e-mail, os dados não são sobrescritos: para mudar algo, entre no painel."
 ---
 
-Quem procura salão para um evento não percorre vinte lugares: olha uma lista, descarta rápido e consulta dois ou três. O que decide se o seu salão passa nesse primeiro filtro é como você o descreveu. Este guia é para donos e responsáveis por salões, chácaras e espaços para eventos que querem ser encontrados pelas pessoas certas, e que as consultas que chegam sejam de eventos que de fato cabem.
+Para que encontrem o seu salão e as consultas sejam de eventos que cabem nele, cadastre a capacidade real (máximo e mínimo, e na descrição quantos cabem por formato), a província e o endereço, até 8 fotos com uma boa capa e o que o aluguel inclui. Quem procura salão olha uma lista, descarta rápido e consulta dois ou três, e decide por essa descrição. Abaixo está como preencher cada parte no LABURO, para salões, chácaras e espaços para eventos.
 
 ## A capacidade, dita com honestidade
 
@@ -70,7 +70,7 @@ O formulário tem três lugares para isso, e vale usar todos:
 - **Pode trazer buffet de fora?** Sim, não ou sem resposta. É uma das primeiras coisas que define se um cliente segue ou não, então, se você sabe a resposta, responda.
 - **Tem estacionamento?** O mesmo.
 
-O que se cobra à parte ou tem condições (horário de encerramento, se o som é próprio ou contratado, se a limpeza está incluída) vai na descrição, dito com clareza. Uma consulta que chega sabendo o que o preço inclui é uma consulta que anda.
+O que se cobra à parte ou tem condições (horário de encerramento, se o som é próprio ou contratado, se a limpeza está incluída) vai na descrição, dito com clareza, para que quem consulta já saiba o que o preço inclui.
 
 ## Para que se aluga e como encontram você por palavra
 
@@ -78,7 +78,7 @@ Em «Para qué se alquila» (para que se aluga) você marca os tipos de evento: 
 
 Isso importa porque a busca por palavra do diretório de salões olha o nome, a linha que descreve você, a descrição, a cidade, os tipos de evento e o que você marcou em «Qué tiene». Quem escreve «casamiento» ou «quincho» vai ver você se você cadastrou isso (a busca é em espanhol, como o diretório).
 
-Por isso, dois campos de texto valem ouro:
+Por isso, os dois campos de texto merecem atenção:
 
 - **«En una línea, qué es» (em uma linha, o que é).** É o primeiro que se lê embaixo do nome na lista. Algo concreto, como «Salão com jardim e área de churrasco», funciona melhor do que um slogan.
 - **«Contá cómo es» (conte como é).** Aqui vai tudo o que não tem campo: a capacidade por formato, os acessos, o que se cobra à parte, os horários. Escreva como contaria para alguém por telefone.

@@ -1,7 +1,7 @@
 ---
 title: "Como montar uma equipe de sampling ou degustação para uma marca"
 seoTitle: "Equipe de Sampling e Degustação para Marcas | LABURO"
-description: "O que faz uma equipe de sampling ou degustação, quantas pessoas colocar por ponto e horário, que perfil pedir, que documentos olhar e o que reportar no final."
+description: "O que faz uma equipe de sampling ou degustação, quantas pessoas colocar por ponto e horário, que perfil pedir, que documentos olhar e o que reportar."
 slug: "equipe-de-sampling-e-degustacao"
 traduccionDe: "equipo-de-sampling-o-degustacion"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis como produtora ou marca e cadastra a ação com a função Sampling / degustação (ou Promotor/a e Brand ambassador, conforme o caso). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita pelo celular e fica confirmada para aquela data."
 ---
 
-Uma ação de sampling parece simples: alguém com uma bandeja e um sorriso. Na prática é uma operação com estoque, ritmo, mensagem e relatório. Se a equipe está bem montada, a marca sabe no fim do dia quantas unidades saíram, onde e o que as pessoas disseram. Se está mal montada, sobram caixas num ponto, faltam em outro e ninguém sabe o que aconteceu. Este guia é para agências e marcas que precisam montar essa equipe.
+Para montar uma equipe de sampling ou degustação, calcule as pessoas por ponto pelo movimento da melhor hora e pelas entregas que uma pessoa faz por hora, some rendições para as pausas e uma pessoa que coordena e repõe, e peça um relatório igual em todos os pontos. Quem trabalha oferece o produto, conta a mensagem da marca e registra o que foi entregue, e no fim do dia a marca precisa saber quantas unidades saíram, onde e o que as pessoas disseram. Abaixo está a conta com um exemplo, o perfil, os documentos (carteira de manipulador e regras para álcool) e o modelo de relatório.
 
 ## O que a equipe faz
 
@@ -30,13 +30,13 @@ Três tarefas, nesta ordem de importância:
 
 - **Oferecer o produto.** Aproximar-se, convidar para provar, entregar a amostra na dose que a marca definiu. Não perseguir ninguém e não dar demais.
 - **Contar a mensagem.** Uma ou duas frases que a marca escolheu (o que é, o que tem de diferente, onde se encontra). A equipe não improvisa benefícios nem promete coisas que não estão no briefing.
-- **Registrar o que foi entregue.** Unidades no início, reposições, unidades no fechamento e perdas. É o dado que a marca vai usar para medir a ação, e se não é anotado na hora, depois é inventado.
+- **Registrar o que foi entregue.** Unidades no início, reposições, unidades no fechamento e perdas. É o dado que a marca vai usar para medir a ação, e precisa ser anotado na hora para que os números fechem.
 
 Em volta disso: manter o ponto limpo, cuidar da cadeia de frio se o produto precisa, repor antes de zerar e avisar a coordenação quando algo sai do plano.
 
 ## Quantas pessoas colocar
 
-A conta sai do ritmo, não do pico imaginado. Você precisa de três dados por ponto:
+A conta sai do ritmo real de entrega. Você precisa de três dados por ponto:
 
 1. **Quanta gente passa** na hora de maior movimento (quem diz é o local, uma visita prévia ou a experiência de ações anteriores naquele ponto).
 2. **Quantas entregas por hora uma pessoa faz** com o seu produto. Não é o mesmo entregar um sachê que servir uma dose, explicar e limpar.

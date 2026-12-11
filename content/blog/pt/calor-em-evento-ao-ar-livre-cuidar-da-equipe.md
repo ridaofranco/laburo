@@ -22,11 +22,11 @@ faqs:
     a: "Coloque isso nos detalhes da vaga antes de alguém aceitar: o horário de exposição, o que levar (boné, protetor solar, garrafa de água, roupa clara) e onde vai descansar. Quando a pessoa sabe antes que vai trabalhar ao ar livre e em que horário, chega preparada e há menos desistências no dia."
 ---
 
-Em um evento ao ar livre no verão, o calor é um risco de trabalho para a equipe, não um detalhe. Quem trabalha em acessos, bares, estacionamento ou montagem passa horas no sol, se movimenta muito e muitas vezes não pode sair do posto. Este guia é para quem monta a equipe: o que prever antes, como organizar o dia e o que fazer se alguém passar mal, com as recomendações oficiais do Ministério da Saúde da Argentina.
+Para cuidar da equipe num evento ao ar livre com calor, garanta água potável em cada setor, um lugar com sombra para descansar, turnos que alternem sol e sombra, uniforme claro e leve, e alguém encarregado de olhar a equipe e reconhecer os sinais de insolação. Quem trabalha em acessos, bares, estacionamento ou montagem passa horas no sol, se movimenta muito e muitas vezes não pode sair do posto. Abaixo está o que prever antes, como organizar o dia e o que fazer se alguém passar mal, com as recomendações oficiais do Ministério da Saúde da Argentina.
 
 ## Por que o calor é uma questão de organização
 
-O Ministério da Saúde inclui as pessoas expostas ao calor no ambiente de trabalho entre os grupos que precisam tomar precauções quando há alerta de calor. Em um evento, isso é quase toda a equipe de área externa. O problema raramente é alguém não se cuidar: é não ter onde tomar água, não ter sombra por perto ou ninguém para substituir.
+O Ministério da Saúde inclui as pessoas expostas ao calor no ambiente de trabalho entre os grupos que precisam tomar precauções quando há alerta de calor. Em um evento, isso é quase toda a equipe de área externa. Quando alguém passa mal, quase sempre é porque não tinha onde tomar água, não havia sombra por perto ou não havia ninguém para substituí-lo no posto.
 
 Por isso o calor se resolve no planejamento, igual à chuva. Se você já tem um [plano B de chuva para a equipe](/pt/blog/plano-b-de-chuva-evento-ao-ar-livre), o de calor é muito parecido: olhar a previsão, prever recursos e decidir quem avisa o quê.
 
@@ -72,8 +72,8 @@ Com exaustão pelo calor, a pessoa sai do posto, vai para a sombra, toma água e
 Diante de uma insolação, as orientações oficiais são:
 
 1. **Chamar imediatamente um serviço de emergência** ou levar a pessoa sem demora ao centro de saúde mais próximo. Se o evento tem serviço médico, avisar primeiro.
-2. **Levá la para um lugar fresco e ventilado**, com ar condicionado se houver.
-3. **Tirar roupa e resfriá la** molhando o corpo com água.
+2. **Levá-la para um lugar fresco e ventilado**, com ar condicionado se houver.
+3. **Tirar roupa e resfriá-la** molhando o corpo com água.
 4. **Dar água só se estiver consciente.**
 
 O que não fazer: dar antitérmicos ou esfregar a pele com álcool.
@@ -82,7 +82,7 @@ O que não fazer: dar antitérmicos ou esfregar a pele com álcool.
 
 A equipe se prepara melhor se sabe antes de aceitar que o trabalho é no sol. Coloque nos detalhes da vaga o horário de exposição e o que levar (boné, protetor solar, garrafa de água, roupa clara). Para um evento grande ao ar livre, veja também como se organiza a [equipe para um festival ao ar livre](/pt/blog/equipe-para-festival-ao-ar-livre).
 
-Fontes (Ministério da Saúde da Argentina, em espanhol): [Ondas de calor](https://www.argentina.gob.ar/salud/verano/olas-de-calor), [Exaustão pelo calor e insolação](https://www.argentina.gob.ar/salud/glosario/golpedecalor), [Proteja se do sol e do calor](https://www.argentina.gob.ar/salud/verano/consejosprotegersesol).
+Fontes (Ministério da Saúde da Argentina, em espanhol): [Ondas de calor](https://www.argentina.gob.ar/salud/verano/olas-de-calor), [Exaustão pelo calor e insolação](https://www.argentina.gob.ar/salud/glosario/golpedecalor), [Proteja-se do sol e do calor](https://www.argentina.gob.ar/salud/verano/consejosprotegersesol).
 
 ## Vai fazer um evento na Argentina?
 

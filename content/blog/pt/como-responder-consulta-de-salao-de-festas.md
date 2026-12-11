@@ -22,7 +22,7 @@ faqs:
     a: "Diga por escrito e em ordem: até quando você segura a data sem compromisso, de quanto é o sinal e quando se paga, o que acontece se a pessoa cancelar e quando se paga o restante. Quanto mais claro estiver desde o primeiro e-mail, menos discussão depois."
 ---
 
-Uma consulta de salão é alguém que já olhou seu perfil, viu suas fotos e decidiu escrever para você. O que acontece na sua resposta define se essa pessoa vem conhecer o salão ou segue para o próximo da lista. Este guia vai em ordem: o que responder primeiro, o que perguntar de volta, como oferecer a visita, como dizer os prazos e o sinal, e como fazer o acompanhamento.
+Ao responder uma consulta de salão de festas, diga nas primeiras linhas se a data está livre, se o salão serve para essa quantidade de gente nesse formato e o que o aluguel inclui; depois ofereça dois ou três horários concretos para a visita. Quem consulta já viu seu perfil e suas fotos e costuma escrever para vários salões no mesmo dia, então essa primeira resposta pesa muito. Abaixo está a ordem completa: o que responder primeiro, o que perguntar de volta, como oferecer a visita, como dizer os prazos e o sinal e como fazer o acompanhamento.
 
 ## Como a consulta chega no LABURO
 
@@ -45,7 +45,7 @@ Se sempre falta o mesmo dado (se precisam de cozinha, se trazem o próprio buffe
 Quem consulta costuma escrever para vários salões no mesmo dia. As primeiras linhas do seu e-mail precisam responder três coisas, nesta ordem:
 
 1. **Se a data está livre.** Se não estiver, diga na primeira frase e ofereça a data livre mais próxima ou o outro turno do mesmo dia, se tiver.
-2. **Se o salão serve para essa quantidade nesse formato.** Não é o mesmo 120 pessoas sentadas à mesa e 120 num coquetel em pé com bar. Diga para que formato o número pedido funciona. Se não funciona, diga também: é melhor perder a consulta hoje do que ter um salão lotado demais no dia do evento. A lógica completa de capacidade está em [como escolher um salão de eventos pela capacidade](/pt/blog/escolher-salao-de-eventos-por-capacidade).
+2. **Se o salão serve para essa quantidade nesse formato.** Não é o mesmo 120 pessoas sentadas à mesa e 120 num coquetel em pé com bar. Diga para que formato o número pedido funciona. Se não funciona, diga também, porque um salão lotado demais vira reclamação no dia do evento. A lógica completa de capacidade está em [como escolher um salão de eventos pela capacidade](/pt/blog/escolher-salao-de-eventos-por-capacidade).
 3. **O que inclui e o que não.** Mobiliário, som, cozinha, equipe de limpeza, estacionamento, horário de montagem. Se algo o cliente precisa trazer ou contratar à parte, coloque aqui e não no contrato.
 
 Depois disso vem o preço, se você já pode dar, ou o que falta saber para dar. Para montar a proposta em si (itens, condições, validade) serve [como responder um pedido de orçamento de evento](/pt/blog/responder-pedido-de-orcamento-de-evento).
@@ -60,7 +60,7 @@ Perguntar de volta é bom se cada pergunta serve para orçar. As que mais costum
 - **Se há menores**, em festas de 15 anos ou aniversários.
 - **Como os convidados vão chegar**: de carro, com transporte contratado ou de transporte público.
 
-Junte todas as perguntas numa mensagem só, numeradas. Cinco perguntas num e-mail são respondidas; cinco e-mails com uma pergunta cada cansam.
+Junte todas as perguntas numa mensagem só, numeradas, para que a pessoa responda tudo de uma vez.
 
 ## Como oferecer a visita
 
@@ -82,7 +82,7 @@ As condições são suas. O que importa é que estejam escritas, com datas e nã
 
 ## O acompanhamento
 
-Se você mandou o preço e não responderam, uma mensagem de retorno não incomoda: muitas vezes a pessoa está esperando a resposta do chefe, da família ou de outro salão. Que seja curta e com um dado novo: «Continuo com a data livre até sexta; depois eu libero». Se não houver resposta, uma segunda mensagem alguns dias depois basta. Mais do que isso já não é acompanhamento.
+Se você mandou o preço e não responderam, uma mensagem de retorno não incomoda: muitas vezes a pessoa está esperando a resposta do chefe, da família ou de outro salão. Que seja curta e com um dado novo: «Continuo com a data livre até sexta; depois eu libero». Se não houver resposta, mande uma segunda mensagem alguns dias depois e pare por aí.
 
 Se disserem não, pergunte por quê numa linha só: preço, data, capacidade ou localização. Essa resposta diz o que mudar no seu perfil. E confira de vez em quando se o seu perfil diz o que você responde nos e-mails: [como descrever seu salão de festas](/pt/blog/como-descrever-seu-salao-de-festas) tem o passo a passo.
 

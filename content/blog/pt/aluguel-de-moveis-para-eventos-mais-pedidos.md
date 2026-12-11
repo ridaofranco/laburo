@@ -1,7 +1,7 @@
 ---
 title: "Aluguel de móveis para eventos: como receber mais pedidos"
 seoTitle: "Aluguel de Móveis para Eventos: Mais Pedidos | LABURO"
-description: "Se você aluga mesas, cadeiras, lounges ou tendas para eventos: o que mostrar, como informar seu estoque, frete, montagem, avarias, sinal e regiões de entrega."
+description: "Para quem aluga mesas, cadeiras, lounges ou tendas para eventos: o que mostrar, como informar o estoque, frete, montagem, avarias, sinal e regiões."
 slug: "aluguel-de-moveis-para-eventos-mais-pedidos"
 traduccionDe: "alquiler-de-mobiliario-para-eventos-como-conseguir-mas-pedidos"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Costuma valer, porque filtra: quem consulta já está na sua faixa. O importante é que a unidade fique clara (por peça, por conjunto, por dia ou por evento) e que o número corresponda ao mais básico que você descreveu. O preço final você combina com cada cliente."
 ---
 
-Quem aluga mesas, cadeiras, lounges ou tendas vive de uma pergunta que chega sempre igual: "você tem para tal data, quanto custa e entrega?". Este guia é para que essa pergunta chegue com mais frequência e com os dados de que você precisa para responder rápido. Não fala de preços de mercado: fala do que mostrar, como informar seu estoque e suas condições, e como marcar suas regiões.
+Para receber mais pedidos alugando móveis para eventos, o que mais pesa é mostrar fotos de trabalhos próprios, informar o estoque livre por data e deixar escritas as condições de frete, montagem e avarias antes de orçar. Quem aluga mesas, cadeiras, lounges ou tendas recebe quase sempre a mesma pergunta: "você tem para tal data, quanto custa e entrega?". Abaixo está o que mostrar, como informar o estoque e as condições e como marcar as regiões onde você entrega, para responder essa pergunta rápido e com os dados certos.
 
 ## O que procura quem contrata você
 
@@ -32,7 +32,7 @@ Do outro lado há alguém organizando um casamento, uma festa de empresa, uma fe
 2. **Se o estilo serve.** Uma cadeira dobrável não é o mesmo que uma de madeira para um casamento.
 3. **Se você chega.** Entrega na região dela e monta?
 
-Se o seu perfil ou a sua primeira resposta resolvem essas três coisas, você já está na frente da maioria.
+Se o seu perfil ou a sua primeira resposta já respondem isso, o cliente consegue pedir orçamento sem ficar trocando mensagens.
 
 ## O que mostrar: catálogo e fotos
 
@@ -50,7 +50,7 @@ O erro mais caro do setor é prometer peças que no dia do evento não estão l�
 
 - **Informe a quantidade disponível por data**, não o total. Se você tem 300 cadeiras mas 100 saem para outro evento naquele sábado, para aquele sábado você tem 200.
 - **Separe o que está em conserto.** Peça quebrada não se aluga.
-- **Se o pedido passa do seu estoque, diga na primeira resposta** e ofereça o que você cobre. Misturar modelos sem avisar é pior do que dizer não.
+- **Se o pedido passa do seu estoque, diga na primeira resposta** e ofereça o que você cobre. Se for preciso misturar modelos, avise antes e mande foto de cada um.
 - **Uma agenda só, com status.** Consultado, com sinal, confirmado. Se você anota em dois lugares, algum dia vai vender duas vezes a mesma cadeira. Em [como se preparar para o fim de ano](/pt/blog/fornecedores-de-eventos-fim-de-ano) há mais sobre a agenda na temporada.
 
 ## As condições, claras antes de orçar
@@ -65,7 +65,7 @@ Quase todas as discussões com clientes de móveis nascem do que não foi escrit
 - **Mudanças de quantidade.** Até quando dá para somar ou tirar peças sem custo.
 - **Clima, para tendas e áreas externas.** O que acontece se chover ou ventar, e quem decide se monta.
 
-Escreva isso uma vez, num texto curto, e cole em cada resposta. Coloque também no detalhe de cada serviço do seu perfil: o que vão perguntar de qualquer jeito, melhor que leiam antes.
+Escreva isso uma vez, num texto curto, e cole em cada resposta. Coloque também no detalhe de cada serviço do seu perfil, porque assim o cliente já lê as condições antes de escrever.
 
 ## Suas regiões de entrega
 
@@ -89,4 +89,4 @@ Responda com a disponibilidade para aquela data, o preço detalhado (peças, fre
 
 ## Tem um serviço para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar seu serviço é grátis. Se você aluga móveis, tendas ou louças na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20aluguel%20de%20m%C3%B3veis%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar seu serviço é grátis. O cadastro está em espanhol: entre em [publicar meus serviços no LABURO](/registrar-proveedor), crie um serviço para cada coisa que você aluga e marque as províncias onde entrega. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20aluguel%20de%20m%C3%B3veis%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

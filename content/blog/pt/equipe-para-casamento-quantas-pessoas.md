@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o casamento com as funções que faltam. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe uma proposta com o pagamento, o horário e as condições. Ela aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
-Um casamento é um evento longo, com momentos muito marcados (chegada, jantar, brinde, pista, saída) e com vários fornecedores que já trazem gente própria. Por isso o erro mais comum não é faltar pessoal, mas sobrar de um lado e faltar do outro. Este texto repassa as funções, como calcular cada uma e o que perguntar antes para não pagar duas vezes a mesma coisa.
+A equipe de um casamento se calcula função por função (recepção, garçons, bar, chapelaria, coordenação e limpeza), descontando primeiro o pessoal que o salão e o buffet já incluem e dimensionando cada função pelo seu pico: a chegada para a recepção, o serviço do jantar para os garçons, a recepção e a pista para o bar, a saída para a chapelaria. Como há vários fornecedores com gente própria, o erro mais comum é sobrar gente de um lado e faltar do outro. Abaixo está como calcular cada função, como montar as rendições e o que perguntar antes para não pagar duas vezes a mesma coisa.
 
 ## Primeiro: o que o salão traz e o que o buffet traz
 
@@ -59,7 +59,7 @@ Se o bar não vem com o buffet, é preciso dimensioná-lo pelo pico, que num cas
 
 ### Chapelaria
 
-No inverno é imprescindível e no verão às vezes basta um posto pequeno para bolsas. Dimensiona-se pela saída, não pela entrada: no fim da festa todo mundo quer o casaco ao mesmo tempo. O passo a passo está em [chapelaria num evento](/pt/blog/chapelaria-em-evento-como-organizar).
+No inverno é imprescindível e no verão às vezes basta um posto pequeno para bolsas. Dimensiona-se pela saída, porque no fim da festa todo mundo quer o casaco ao mesmo tempo. O passo a passo está em [chapelaria num evento](/pt/blog/chapelaria-em-evento-como-organizar).
 
 ### Coordenação
 
@@ -87,7 +87,7 @@ Como se monta a escala, com sobreposição entre turnos para a passagem, está e
 - Se há comida para a equipe e a que horas.
 - Pagamento e condições.
 
-O que não está escrito se discute no dia do evento. E tenha um plano se alguém não chegar: em [se alguém da equipe falta no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento) há um procedimento.
+Com isso escrito, ninguém discute horário nem tarefa no dia do evento. E tenha um plano se alguém não chegar: em [se alguém da equipe falta no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento) há um procedimento.
 
 ## Erros comuns
 

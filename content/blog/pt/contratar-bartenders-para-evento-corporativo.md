@@ -1,7 +1,7 @@
 ---
 title: "Como contratar bartenders para um evento corporativo: perfil, quantidade e o que combinar antes"
 seoTitle: "Bartenders para Evento Corporativo | LABURO"
-description: "Que perfil de bartender pedir para um evento de empresa, como calcular bares e posições pelo ritmo de serviço, o que perguntar antes e o que cada parte fornece."
+description: "Que perfil de bartender pedir para um evento de empresa, como calcular bares e posições pelo ritmo de serviço, o que perguntar e o que cada parte fornece."
 slug: "contratar-bartenders-para-evento-corporativo"
 traduccionDe: "como-contratar-bartenders-para-evento-corporativo"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora de graça, cadastra o evento e declara a quantidade de pessoas por função, por exemplo bartenders e auxiliares de bar separados. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a proposta com pagamento e horários e aceita com um clique pelo celular."
 ---
 
-Num evento de empresa, o bar é o lugar onde os convidados fazem fila sem que ninguém tenha pedido. Se trava, é a primeira coisa que se comenta. Este guia é para quem contrata (produtoras, agências, áreas de marketing ou de recursos humanos): que perfil pedir, como calcular quantos bares e bartenders, o que perguntar antes e o que cada parte precisa fornecer.
+Para contratar bartenders para um evento corporativo, peça bartenders e auxiliares de bar como funções separadas, calcule as posições pelo pico de pedidos e pelo ritmo da sua carta, e deixe escrito quem fornece bebidas, gelo, copos e ferramentas. Num evento de empresa o bar costuma ter fila no começo da recepção, e quando ele trava os convidados percebem na hora. Abaixo está, para produtoras, agências e áreas de marketing ou de recursos humanos, que perfil pedir, como fazer a conta, o que perguntar antes de confirmar e o que cada parte fornece.
 
 ## Primeiro: bartenders avulsos ou bar terceirizado?
 
@@ -88,9 +88,9 @@ Uma regra para escrever no briefing: na Argentina, a Lei 24.788 proíbe em todo 
 
 ## Erros comuns
 
-- **Calcular por convidados e não pelo pico.** Quinhentos convidados distribuídos em quatro horas não são quinhentos na primeira meia hora.
+- **Calcular pelo total de convidados e não pelo pico.** Quinhentos convidados que chegam ao longo de quatro horas pedem bem menos posições do que quinhentos que chegam ao bar na primeira meia hora.
 - **Não contratar auxiliares de bar.** O bartender sai para buscar gelo e o bar para de servir no pior momento.
-- **Carta de coquetelaria com equipe de cerveja.** A carta define o ritmo; se a carta muda, a conta se refaz.
+- **Carta de coquetelaria com equipe pensada para cerveja.** Se a carta muda, refaça a conta de posições.
 - **Convocar na hora da abertura.** Sem tempo de montagem, o primeiro convidado espera a fruta ser cortada.
 - **Não deixar margem.** O bar é uma das funções em que uma falta se nota na hora. Se acontecer, veja [o que fazer se falta alguém da equipe no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento).
 

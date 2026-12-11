@@ -22,15 +22,13 @@ faqs:
     a: "Diga antes de aceitar, não no dia do evento. Às vezes dá para resolver (a produtora empresta uma peça ou aceita uma alternativa parecida) e às vezes não. O que não convém é aceitar e chegar com outra coisa: é um dos motivos mais evitáveis para não ser chamado de novo."
 ---
 
-Num evento, a roupa da equipe não é detalhe. É o que diz ao convidado a quem perguntar, o que faz a técnica não aparecer no palco e o que a marca paga quando monta uma ativação. Por isso quase toda proposta traz algo sobre roupa, e por isso é uma das coisas que mais vale esclarecer antes de dizer sim.
-
-Este guia repassa o que podem pedir, o que ter pronto e o que perguntar.
+Para a equipe de eventos, os códigos de roupa mais pedidos são o preto total (técnica, backstage, salão e bar), o uniforme da marca (ativações, sampling e estandes) e a roupa formal de salão (casamentos e galas), sempre com calçado fechado e confortável. Antes de aceitar, pergunte exatamente que roupa vai, o que entregam a você e se há onde se trocar. A roupa ajuda o convidado a saber a quem perguntar e, numa ativação, faz parte do que a marca contratou, por isso quase toda proposta traz alguma indicação sobre isso.
 
 ## Preto total
 
 É o código mais comum. Significa que **tudo o que aparece é preto**: camiseta ou camisa, calça, meias e calçado. Sem estampas, sem logos, sem detalhes brilhantes.
 
-É pedido sobretudo em postos que precisam passar despercebidos: técnica, backstage, montagem durante o evento, salão e bar em muitos casos. A ideia é que o convidado veja o evento, não a equipe.
+É pedido sobretudo em postos que precisam passar despercebidos: técnica, backstage, montagem durante o evento, salão e bar em muitos casos, para que a equipe não chame atenção no palco nem nas fotos.
 
 Dúvidas típicas que vale perguntar antes:
 
@@ -66,7 +64,7 @@ O calçado é o mais subestimado e o que mais faz sofrer. Você vai passar muita
 - **Na montagem e na técnica** podem pedir calçado de segurança. Se for o caso, pergunte se te dão ou se você leva. Mais sobre isso em [montagem e desmontagem de eventos](/pt/blog/montagem-e-desmontagem-de-eventos).
 - **No salão e na recepção** costuma-se pedir sapato fechado e alinhado.
 - **Se pedirem salto,** pergunte por quantas horas, se há um momento para trocar e onde deixar o outro par.
-- **Ao ar livre** (grama, areia, tablados), um calçado estável vale mais que um bonito.
+- **Ao ar livre** (grama, areia, tablados), escolha um calçado estável, com sola que não escorregue.
 
 Teste o calçado antes. Estrear sapato numa jornada de dez horas é má ideia.
 
@@ -80,7 +78,7 @@ Além da roupa, quem contrata repara em como você chega:
 - **Acessórios mínimos.** Se o posto é de técnica ou montagem, nada que possa enganchar.
 - **Credencial ou identificação** visível se te derem.
 
-Apresentação não é beleza: é capricho. O que importa é que se note que você chegou preparado para trabalhar.
+Quem contrata olha se você chegou arrumado e pronto para trabalhar, e não a sua aparência física.
 
 ## O que perguntar antes de aceitar
 
@@ -96,7 +94,7 @@ Se pedirem algo que você não tem, diga naquele momento. Às vezes se resolve c
 
 ## No LABURO
 
-Cada proposta que você recebe no LABURO traz o pagamento, a data, o local, os horários e um campo de **condições**: ali a produtora pode escrever a roupa, o calçado e o que você precisa levar. Leia na noite anterior, não no ônibus, como diz [primeiro dia trabalhando em um evento](/pt/blog/primeiro-dia-trabalhando-em-evento). E se não diz nada sobre roupa, pergunte antes de aceitar: é uma pergunta que mostra que você é profissional.
+Cada proposta que você recebe no LABURO traz o pagamento, a data, o local, os horários e um campo de **condições**: ali a produtora pode escrever a roupa, o calçado e o que você precisa levar. Leia na noite anterior, não no ônibus, como diz [primeiro dia trabalhando em um evento](/pt/blog/primeiro-dia-trabalhando-em-evento). E se não diz nada sobre roupa, pergunte antes de aceitar.
 
 ## Procura trabalho em eventos na Argentina?
 

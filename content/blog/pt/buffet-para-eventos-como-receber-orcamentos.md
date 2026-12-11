@@ -1,7 +1,7 @@
 ---
 title: "Buffet para eventos: como aparecer e receber pedidos de orçamento"
 seoTitle: "Buffet para Eventos: Como Receber Orçamentos | LABURO"
-description: "Para empresas de buffet: como apresentar seus formatos, o cardápio de referência, o que o serviço inclui, as quantidades mínimas e como responder cada pedido."
+description: "Para empresas de buffet: como apresentar os formatos, o cardápio de referência, o que o serviço inclui, as quantidades mínimas e como responder pedidos."
 slug: "buffet-para-eventos-como-receber-orcamentos"
 traduccionDe: "catering-para-eventos-como-aparecer-y-que-te-pidan-precio"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você se cadastra de graça como fornecedor, cria um serviço por formato na categoria Catering e gastronomia (ou Bares e bebidas, ou Food trucks) e marca em cada um as províncias onde trabalha. Dá para colocar um preço a partir de, com a sua unidade. Quem procura no diretório encontra você e pede orçamento pelo seu perfil."
 ---
 
-Um buffet compete numa pergunta muito concreta: «quanto sai por pessoa?». O problema é que essa pergunta não tem resposta sem saber o formato, a quantidade, o que está incluído e o local. Este guia é para que o seu perfil e as suas respostas resolvam isso de cara, assim quem pede orçamento é quem realmente precisa de você, e você fecha mais com quem escreve. Não traz preços de mercado: cada um sabe os seus.
+Para um buffet receber pedidos de orçamento que fecham, o perfil precisa mostrar cada formato separado (coquetel, banquete, coffee break), um cardápio de referência, o que o serviço inclui e as quantidades mínimas. A pergunta que mais chega é «quanto sai por pessoa?», e ela só tem resposta quando se sabe o formato, o número de convidados, o que está incluído e o local. Abaixo está como deixar isso escrito no perfil e nas respostas, para que quem escreve já chegue com esses dados. Aqui não entram preços de mercado, porque cada buffet calcula os seus.
 
 ## Seus formatos, um por um
 
@@ -41,7 +41,7 @@ Um cardápio de referência por formato é a melhor amostra do seu estilo e da s
 
 O que não pode faltar:
 
-- **Opções especiais.** Vegetariano, vegano, sem glúten (na Argentina se diz «sin TACC»), outras restrições. Diga quais você faz e se são preparadas à parte. Se não puder garantir algo, diga: é melhor perder um pedido do que ter um problema com um convidado.
+- **Opções especiais.** Vegetariano, vegano, sem glúten (na Argentina se diz «sin TACC»), outras restrições. Diga quais você faz e se são preparadas à parte. Se não puder garantir uma cozinha sem contaminação cruzada, por exemplo, diga isso ao cliente antes de orçar.
 - **Para crianças**, se você oferece (festas de 15 anos, casamentos com famílias).
 - **Bebidas:** se estão incluídas, se são à parte ou se você trabalha com um bar.
 
@@ -80,7 +80,7 @@ Quem procura entra no diretório de serviços e filtra por **categoria** (Cateri
 - **Um serviço por formato**, na categoria certa.
 - **As províncias marcadas em cada serviço**, que é o que o filtro olha (não a província da sua empresa).
 - **As palavras do seu cliente** no título ou no detalhe: «coffee break», «coquetel», «finger food», «sem glúten», «churrasco».
-- **Preço a partir de, com unidade clara**, por pessoa na maioria dos casos. É opcional e orientativo, e o perfil esclarece que o orçamento real é você quem passa. Filtra a seu favor.
+- **Preço a partir de, com unidade clara**, por pessoa na maioria dos casos. É opcional e orientativo, e o perfil esclarece que o orçamento real é você quem passa. Ajuda porque quem escreve já viu a faixa em que você trabalha.
 - **Seu Instagram e seu site**, porque o perfil de fornecedor não tem galeria de fotos: seus pratos aparecem ali.
 
 O resto está em [perfil de fornecedor: o que preencher para receber pedidos de orçamento](/pt/blog/perfil-de-fornecedor-de-eventos).

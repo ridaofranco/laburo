@@ -1,7 +1,7 @@
 ---
 title: "Como passar de staff a coordenador ou coordenadora de equipe em eventos"
 seoTitle: "De Staff a Coordenador de Equipe em Eventos | LABURO"
-description: "O que faz um coordenador de equipe num evento, que habilidades o diferenciam, como saber se você está pronto e como dar o salto sem erros na sua primeira data."
+description: "O que faz um coordenador de equipe num evento, que habilidades pesam, como saber se você está pronto e como evitar os erros da sua primeira data no comando."
 slug: "de-staff-a-coordenador-de-eventos"
 traduccionDe: "de-staff-a-coordinador-de-equipo-en-eventos"
 kicker: "Guia"
@@ -22,13 +22,13 @@ faqs:
     a: "No catálogo do LABURO há três postos de coordenação: Coordenador/a de logística (em Produção e logística), Coordenador/a de convidados (em Atendimento e experiência) e Coordenador/a de voluntários (em Outros perfis). Também há Produtor/a de campo e Stage manager, que são os passos seguintes dentro da produção. Você os escolhe ao preencher o seu perfil, junto com os postos que já faz."
 ---
 
-Em quase todas as equipes de eventos existe uma pessoa para quem os outros olham quando algo não está claro. Nem sempre ela tem o título, mas já faz parte do trabalho: organiza, explica, avisa. Se essa pessoa é você, o próximo passo é coordenar. Este guia explica o que faz um coordenador ou coordenadora de equipe, o que o diferencia, como perceber que você está pronto e como dar o salto sem que a sua primeira data no comando vire uma lembrança ruim.
+Para passar de staff a coordenador ou coordenadora de equipe em eventos, o caminho mais seguro é liderar primeiro um setor pequeno (um bar, uma porta, a chapelaria) ou trabalhar como braço direito de um coordenador, com um histórico sem faltas nem atrasos. O coordenador convoca, dá o briefing, monta a escala de pausas, controla a presença, resolve as faltas e é o contato da equipe com a produção. Se em quase todo evento os colegas já procuram você quando algo não está claro, abaixo está o que o posto pede, como perceber que você está pronto e os erros mais comuns da primeira data.
 
 ## O que faz um coordenador de equipe
 
-O coordenador não faz o trabalho de cada posto: garante que todos os postos estejam cobertos e funcionando. A jornada dele começa antes e termina depois da dos outros.
+O trabalho do coordenador é garantir que todos os postos estejam cobertos e funcionando, sem ficar preso a nenhum deles. A jornada dele começa antes e termina depois da dos outros.
 
-- **Convoca.** Confirma quem vem, a que horas e para que posto, e confirma de novo na véspera. Uma convocação sem resposta é um buraco possível, não um sim.
+- **Convoca.** Confirma quem vem, a que horas e para que posto, e confirma de novo na véspera. Quem não respondeu entra na conta como possível falta.
 - **Dá o briefing.** Antes de abrir, reúne a equipe e explica em poucos minutos que evento é, quem é o cliente para a equipe (sem detalhes desnecessários), que posto cada um tem, a quem se consulta e o que não se faz.
 - **Monta a escala de turnos e pausas.** Quem está em cada posição, quando sai para comer e quem cobre enquanto isso. A lógica completa está em [turnos da equipe num evento longo](/pt/blog/turnos-da-equipe-em-evento-longo).
 - **Controla a presença.** Sabe a todo momento quem chegou, quem está no seu posto e quem foi embora. Se o evento usa registro de ponto, ele acompanha; se não, leva a própria lista.
@@ -38,12 +38,12 @@ O coordenador não faz o trabalho de cada posto: garante que todos os postos est
 
 ## Que habilidades o diferenciam
 
-Ser bom no seu posto é a base, mas não basta. O que separa um bom staff de um bom coordenador é outra coisa:
+Ser bom no seu posto é a base. Para coordenar, pesam também estas habilidades:
 
 - **Ver o evento inteiro.** O coordenador sabe onde ficam o bar, a porta, o banheiro, o depósito e a saída de emergência, e quando cada lugar enche.
 - **Dar instruções claras e curtas.** "Você fica na porta dois até as dez, depois ela te cobre" serve mais que uma explicação longa.
 - **Dizer não sem brigar.** Para um colega que quer sair antes, para um convidado que pede algo fora do previsto, às vezes para o próprio cliente.
-- **Calma quando algo quebra.** A equipe copia o tom do coordenador. Se o coordenador corre, todos correm.
+- **Calma quando algo quebra.** A equipe costuma reagir do jeito que vê o coordenador reagir, então vale falar devagar e dar uma instrução de cada vez.
 - **Reportar sem que peçam.** A produção quer saber das coisas antes de descobri-las.
 
 ## Sinais de que você está pronto
@@ -54,7 +54,7 @@ Ser bom no seu posto é a base, mas não basta. O que separa um bom staff de um 
 - Resolve problemas pequenos sem escalar cada um.
 - Tem um histórico sem faltas nem atrasos. Sem isso, nenhuma produtora vai colocar gente sob a sua responsabilidade.
 
-Se você se reconhece na maioria, já está fazendo parte do trabalho de coordenação. Falta alguém dar isso a você de maneira formal.
+Se você se reconhece na maioria, já faz parte do trabalho de coordenação e vale dizer à produtora que quer assumir um setor.
 
 ## Como ganhar a confiança de uma produtora
 
@@ -62,7 +62,7 @@ Uma produtora entrega uma equipe a quem já demonstrou que não precisa de super
 
 1. **Pontualidade.** Chegar no horário de convocação, que não é o de abertura. O coordenador chega até antes dos outros.
 2. **Reportar.** Avisar o que acontece (de bom e de ruim) sem esperar que perguntem. Uma mensagem curta no fim do dia com as novidades vale muito.
-3. **Resolver.** Quando aparece um problema, chegar com o problema e uma proposta, não só com o problema.
+3. **Resolver.** Quando aparece um problema, levar junto uma proposta de solução.
 
 O resto está em [como ser chamado sempre para eventos](/pt/blog/ser-chamado-sempre-para-eventos): as atitudes que fazem você ser convocado de novo são as mesmas que fazem colocarem gente sob a sua responsabilidade.
 
@@ -82,7 +82,7 @@ Se o seu caminho vai para a produção e o palco, os passos seguintes são outro
 - **Não montar as pausas.** Se ninguém sabe quando cada um come, saem todos juntos ou não sai ninguém.
 - **Não ter substituto pensado.** Antes de abrir, saiba quem pode mudar de posto se alguém faltar.
 - **Ser difícil de encontrar.** A equipe e a produção precisam saber onde você está e como te achar.
-- **Ir embora sem fechar.** O dia termina quando tudo foi devolvido e a produção tem o relatório, não quando sai o último convidado.
+- **Ir embora sem fechar.** O coordenador só sai depois que tudo foi devolvido e a produção recebeu o relatório.
 
 ## Como isso aparece no LABURO
 

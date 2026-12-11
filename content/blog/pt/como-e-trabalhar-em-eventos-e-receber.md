@@ -1,7 +1,7 @@
 ---
 title: "Como é trabalhar em eventos e como se recebe"
 seoTitle: "Como É Trabalhar em Eventos e Como se Recebe | LABURO"
-description: "Como é de verdade o trabalho temporário em eventos, como se entra na base, como as propostas chegam e quando se recebe. Sem rodeios e sem promessas vazias."
+description: "Como é o trabalho temporário em eventos na Argentina, como se entra na base do LABURO, como se candidatar às buscas, como chega a proposta e quando se recebe."
 slug: "como-e-trabalhar-em-eventos-e-receber"
 traduccionDe: "como-es-trabajar-en-eventos-y-como-se-cobra"
 kicker: "Guia"
@@ -20,13 +20,11 @@ faqs:
     a: "Não. É trabalho temporário: contrata-se por evento, com datas e horários definidos. Estar na base não garante que você seja chamado, e aceitar um evento não significa fazer parte de uma equipe permanente: você fica confirmado para aquele evento. O que funciona é que quem cumpre é quem volta a ser chamado."
 ---
 
-Se você está pensando em trabalhar em eventos, isto é o que vale saber antes: como é o trabalho de verdade, como se entra, como as propostas chegam e (a pergunta que todo mundo faz e poucos respondem com clareza) **quando se recebe**.
-
-Este guia descreve como funciona o LABURO, que opera na Argentina.
+Trabalhar em eventos é um trabalho temporário, por evento, com horários de fim de semana e de noite e turnos longos. No LABURO, que opera na Argentina, você entra na base com um formulário grátis, se candidata às buscas que as produtoras publicam para a sua função e a sua região, e quando uma produtora escolhe você chega uma proposta com a função, as datas, os horários e o pagamento antes de aceitar. Abaixo está cada passo e, com clareza, **quando se recebe**.
 
 ## Como é o trabalho, sem enfeites
 
-O trabalho em eventos é **temporário**. Não é um emprego fixo com horário de escritório: contrata-se por evento, com datas e horários definidos.
+O trabalho em eventos é **temporário**: contrata-se por evento, com datas e horários definidos, e não há horário fixo de escritório.
 
 Algumas coisas que vale ter claras desde o início:
 
@@ -36,7 +34,7 @@ Algumas coisas que vale ter claras desde o início:
 - **A demanda não é constante.** Há semanas com vários eventos e semanas sem nenhum.
 - **A pontualidade é quase tudo.** Num evento não há margem: se a porta abre às 20, às 20 precisa ter alguém.
 
-Nada disso é para desanimar. É para você decidir com a informação real: muita gente faz disso sua renda principal e dá certo, mas dá certo sabendo como é.
+Vale saber disso antes de decidir. Muita gente faz dos eventos sua renda principal, e quem dura costuma ser quem já entrou sabendo como é.
 
 ## Como se entra na base
 
@@ -53,7 +51,7 @@ Uma dica prática: perfil vago não é escolhido. «Tenho experiência em gastro
 
 ## Como o trabalho chega
 
-Quando um evento precisa da sua função, na sua região e no seu horário de disponibilidade, **chega uma proposta por e-mail**.
+As produtoras que usam o LABURO publicam uma busca para cada evento, com a função, a região, as datas e o pagamento. Quando sai uma busca para a sua função e a sua região, você fica sabendo e se candidata; a produtora que publicou vê os perfis de quem se candidatou e escolhe quem contratar. Se escolher você, **chega uma proposta por e-mail**.
 
 Essa proposta traz, antes de você aceitar: **a função, as datas, os horários e quanto se paga**. Não é preciso descobrir nada depois nem negociar por WhatsApp: está tudo escrito ali.
 
@@ -83,9 +81,9 @@ Preferimos dizer antes:
 - **Não é um emprego permanente.** Quando você aceita uma proposta, fica confirmado **para aquele evento**.
 - **Não há uma quantidade de eventos garantida** por mês.
 
-O que é verdade, e é a única coisa que você realmente controla: **quem chega no horário, faz bem o trabalho e avisa quando não pode volta a ser chamado.** Num meio em que a maioria dos problemas vem de gente que não aparece, ser confiável é a melhor carta que você tem.
+O que depende de você é outra coisa: **quem chega no horário, faz bem o trabalho e avisa quando não pode costuma voltar a ser chamado**, porque a maioria dos problemas de quem contrata vem de gente que não aparece.
 
-Do outro lado dessas contratações há uma produtora concreta: a [SOMOS DER](https://somosder.com/pt/), que produz eventos em Buenos Aires e monta sua equipe com o LABURO. Os prazos e as formas de pagamento que aparecem neste guia são os que ela pratica de verdade, não uma média do mercado.
+Do outro lado dessas contratações há uma produtora concreta: a [SOMOS DER](https://somosder.com/pt/), que produz eventos em Buenos Aires e monta sua equipe com o LABURO. Os prazos e as formas de pagamento que aparecem neste guia são os que ela pratica nos próprios eventos.
 
 ## Procura trabalho em eventos na Argentina?
 

@@ -1,7 +1,7 @@
 ---
 title: "Como montar o briefing para promotoras de uma ativação de marca"
 seoTitle: "Briefing para Promotoras de Ativação | LABURO"
-description: "O que o briefing de promotoras de uma ativação precisa ter: mensagem, objetivo, horários, uniforme, produto, o que dizer, incidentes e fechamento. Com modelo."
+description: "O que o briefing de promotoras de uma ativação precisa ter: mensagem, objetivo, horários, uniforme, produto, o que dizer, incidentes e fechamento."
 slug: "briefing-para-promotoras-de-ativacao"
 traduccionDe: "como-armar-el-brief-para-promotoras-de-una-activacion"
 kicker: "Guia"
@@ -22,11 +22,11 @@ faqs:
     a: "Você cria a conta de produtora de graça, cadastra o evento com a quantidade de pessoas por função (por exemplo, promotoras, sampling ou brand ambassador) e publica a busca: as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a proposta com o valor, a data, o local e as condições, e aceita com um clique pelo celular."
 ---
 
-Numa ativação de marca, durante aquelas horas, a marca é a promotora. O que ela diz e como resolve um imprevisto depende de algo que se monta antes: o briefing. Este guia é para agências, marcas e produtoras que contratam promotoras: o que o briefing precisa ter, um modelo para copiar e os erros que mais se repetem.
+O briefing para promotoras de uma ativação de marca precisa dizer a mensagem principal, o objetivo e como ele se mede, os horários e as pausas, o uniforme, o produto, o que pode e o que não pode ser dito, a quem reportar, o que fazer diante de um incidente e como se fecha o dia. Durante a ativação, quem fala com o público em nome da marca é a promotora, e o que ela diz e como resolve um imprevisto depende desse papel. Abaixo está cada item, um modelo para copiar e os erros que mais se repetem.
 
-## Briefing não é a apresentação da campanha
+## O briefing e a apresentação da campanha
 
-A apresentação da campanha serve para o cliente e para a agência. A promotora precisa de outra coisa: o que fazer, quando, com o quê, o que dizer e para quem ligar.
+A apresentação da campanha foi feita para o cliente e para a agência. A promotora precisa saber o que fazer, quando, com o quê, o que dizer e para quem ligar.
 
 Um bom briefing cabe em uma ou duas páginas e se lê no celular. Tem duas partes:
 
@@ -41,7 +41,7 @@ Quem é a marca e o que precisa ficar na cabeça das pessoas, em uma ou duas fra
 
 ### Objetivo e métrica da ativação
 
-Para que a ação existe (experimentar, cadastrar, vender, dar a conhecer) e como se mede: amostras entregues, cadastros, vendas. Quem sabe o que se mede sabe onde colocar o esforço.
+Para que a ação existe (experimentar, cadastrar, vender, dar a conhecer) e como se mede: amostras entregues, cadastros, vendas. Se a promotora sabe que o que conta são os cadastros, ela não vai passar a tarde só entregando amostras.
 
 ### Horários e pausas
 
@@ -57,7 +57,7 @@ Que produto se mostra ou se entrega, quantas unidades há, como se repõe e o qu
 
 ### O que pode e o que não pode ser dito
 
-As frases aprovadas, os dados do produto que podem ser dados e, sobretudo, o que não se promete: preços, descontos, brindes, prazos ou benefícios que não estão confirmados. Não é detalhe: na Argentina, segundo o artigo 8 da Lei 24.240 de Defesa do Consumidor, as informações dadas na publicidade e em outros meios de divulgação obrigam quem oferece. E uma linha para o que a promotora não sabe responder: «vou verificar e já te digo», e a quem se consulta.
+As frases aprovadas, os dados do produto que podem ser dados e, sobretudo, o que não se promete: preços, descontos, brindes, prazos ou benefícios que não estão confirmados. Isso pesa porque, na Argentina, segundo o artigo 8 da Lei 24.240 de Defesa do Consumidor, as informações dadas na publicidade e em outros meios de divulgação obrigam quem oferece. E uma linha para o que a promotora não sabe responder: «vou verificar e já te digo», e a quem se consulta.
 
 Se a ação coleta dados (nome, e-mail, telefone), o briefing precisa dizer que texto se lê ou se mostra para a pessoa antes de cadastrar. Na Argentina, a Lei 25.326 de Proteção de Dados Pessoais exige consentimento livre, expresso e informado, e informar antes para que os dados vão ser usados e quem é o responsável.
 
@@ -96,9 +96,9 @@ O que se conta (amostras que sobraram, cadastros, vendas), a quem se entrega, o 
 ## Erros comuns
 
 - **Não definir métrica.** Sem um número, cada promotora decide sozinha o que é fazer bem o trabalho.
-- **Esquecer as pausas.** Elas acontecem do mesmo jeito, mas sem rendição.
+- **Esquecer as pausas.** As promotoras param igual, só que sem ninguém cobrindo o posto.
 - **«Roupa preta» como única orientação de uniforme.**
-- **Não escrever o que não se promete.** A frase improvisada do sábado é a reclamação da segunda.
+- **Não escrever o que não se promete.** Um desconto inventado na hora pode virar reclamação do consumidor na semana seguinte.
 - **Trocar a promotora a cada data.** Em ações de várias datas, a mesma pessoa aprende o produto e a mensagem não muda.
 
 Para escolher para quem mandar o briefing, veja [o que olhar antes de contratar equipe para um evento](/pt/blog/antes-de-contratar-equipe-para-evento). Como o outro lado vive isso está em [casting de promotoras: como se preparar](/pt/blog/casting-de-promotoras-como-se-preparar).

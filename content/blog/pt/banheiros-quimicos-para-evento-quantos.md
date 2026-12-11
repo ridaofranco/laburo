@@ -1,7 +1,7 @@
 ---
 title: "Banheiros químicos para um evento: quantos alugar e o que pedir"
 seoTitle: "Banheiros Químicos para Evento: Quantos Alugar | LABURO"
-description: "Como calcular quantos banheiros químicos alugar para um evento ao ar livre, onde posicioná-los, de quanto em quanto tempo limpar e o que pedir ao fornecedor."
+description: "Como calcular quantos banheiros químicos alugar para um evento ao ar livre, onde colocá-los, a cada quanto tempo limpar e o que pedir ao fornecedor."
 slug: "banheiros-quimicos-para-evento-quantos"
 traduccionDe: "banos-quimicos-para-un-evento-cuantos-y-que-pedir"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Na Argentina, você cria a conta grátis como produtora ou empresa e cadastra o evento com as funções de que precisa (por exemplo, limpeza ou eletricista); a busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e os horários e aceita pelo celular. Os fornecedores (banheiros químicos, geradores) você encontra no diretório de serviços e pede orçamento por formulário."
 ---
 
-Num evento ao ar livre, os banheiros são das primeiras coisas que o público julga e das últimas que se planejam. Uma fila de vinte minutos, uma unidade sem papel às onze da noite ou um banheiro fechado porque o caminhão não conseguiu entrar para esvaziar estragam uma boa produção. Este guia é para produtoras, empresas e organizadores que vão alugar banheiros químicos: como calcular a quantidade, onde posicionar, como manter durante o evento e o que perguntar ao fornecedor antes de fechar.
+A quantidade de banheiros químicos de um evento sai de duas coisas: o mínimo que a prefeitura exige e a conta pelo público no pico, as horas de evento e se há bebida alcoólica. Das duas, fica a maior. Uma fila de vinte minutos, uma unidade sem papel às onze da noite ou um banheiro fechado porque o caminhão não conseguiu entrar para esvaziar são das reclamações mais comuns em eventos ao ar livre. Abaixo está como calcular, onde colocar as unidades, como mantê-las durante o evento e o que perguntar ao fornecedor antes de fechar.
 
 ## Primeiro: o que exige a sua prefeitura
 
@@ -66,7 +66,7 @@ Só o banheiro químico não basta. Peça à parte:
 
 ## Limpeza e reposição durante o evento
 
-É aqui que mais se nota a diferença. Há dois níveis:
+A manutenção tem duas partes:
 
 - **O serviço do fornecedor.** O caminhão que esvazia, limpa e repõe. Combine quantos serviços o preço inclui e em quais horários, sobretudo em eventos longos ou com bebida alcoólica. Que não coincida com o momento de maior público.
 - **A equipe própria de sanitários.** Uma ou mais pessoas que percorrem a área entre um serviço e outro: repõem papel, fazem a limpeza rápida, organizam a fila, fecham uma unidade se quebrar e avisam a coordenação. No LABURO isso faz parte da função de limpeza e manutenção.

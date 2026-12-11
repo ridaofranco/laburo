@@ -1,7 +1,7 @@
 ---
 title: "Equipe para uma ativação em shopping: time, horários e regras do centro"
 seoTitle: "Equipe para Ativação em Shopping: Horários e Regras | LABURO"
-description: "Como montar a equipe de uma ativação em shopping: promotoras, sampling, montagem do estande fora do horário, regras do centro por escrito e turnos com rendição."
+description: "Como montar a equipe de uma ativação em shopping: promotoras, sampling, montagem fora do horário, regras do centro por escrito e turnos com rendição."
 slug: "equipe-para-ativacao-em-shopping"
 traduccionDe: "staff-para-una-activacion-en-un-shopping"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis e cadastra a ativação com as funções (Promotor(a), Sampling / degustação, Montagem e desmontagem). Você publica a busca, as pessoas da base da sua cidade se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e o horário do seu turno, aceita com um clique pelo telefone e fica confirmada."
 ---
 
-Uma ativação num shopping parece fácil de produzir: o público já está ali, há luz, há teto e há segurança. Mas o centro comercial tem seus próprios horários e suas próprias regras, e a equipe trabalha jornadas longas em pé num corredor. Este texto repassa de que gente você precisa, como se monta o estande e como se organizam os turnos para que o último dia pareça igual ao primeiro.
+A equipe de uma ativação em shopping costuma ter promotoras, gente de sampling se há produto para provar, uma equipe de montagem que trabalha fora do horário do centro e, em ações de vários dias, alguém que coordena e fala com a administração. Antes de convocar, peça por escrito o regulamento do shopping, a faixa de carga e descarga e a lista de quem entra pelo serviço, e divida o dia em turnos com rendição, porque o centro abre muitas horas seguidas. Abaixo está cada parte em detalhe.
 
 ## Que equipe é necessária
 
@@ -40,7 +40,7 @@ A quantidade de gente depende do tamanho do espaço, de quantas pessoas passam p
 
 Na maioria dos centros comerciais a carga e descarga não é feita com o público dentro. Entra-se por um acesso de serviço, num horário fixado pelo shopping, e muitas vezes com um elevador de carga que vários lojistas compartilham. Isso tem consequências para a equipe de montagem:
 
-- **Quem define o horário é o shopping, não você.** Antes de convocar, peça por escrito o dia e a faixa de carga, o acesso correspondente e se é preciso reservar o elevador de carga.
+- **O horário de carga é definido pelo shopping.** Antes de convocar, peça por escrito o dia e a faixa de carga, o acesso correspondente e se é preciso reservar o elevador de carga.
 - **Lista de quem entra.** Muitos centros pedem com antecedência os nomes e documentos de quem vai entrar pelo serviço. Se alguém não está na lista, não entra, mesmo com o estande pela metade.
 - **Horário de madrugada ou à noite.** Ofereça como tal, com hora de início e de fim, e pense em como cada pessoa volta para casa.
 - **A desmontagem também é fora do horário.** Se a ativação termina num domingo no fechamento, a desmontagem pode ser na mesma noite ou na madrugada seguinte. Que isso esteja na oferta desde o começo.
@@ -58,7 +58,7 @@ Cada shopping tem seu regulamento para ativações e não há dois iguais. O que
 - **Som.** Se é permitido música ou microfone e em que volume.
 - **Uniforme e conduta.** Alguns centros têm regras para o pessoal que trabalha nos seus corredores.
 
-A regra prática é uma: **peça o regulamento por escrito** à administração do centro, guarde e repasse à equipe antes do primeiro turno. Discutir uma regra no corredor, com a marca olhando, é o pior que pode acontecer a uma ativação.
+**Peça o regulamento por escrito** à administração do centro, guarde e repasse à equipe antes do primeiro turno, para não ter que discutir uma regra no corredor com a marca olhando.
 
 ## Turnos longos com rendição
 
@@ -77,7 +77,7 @@ O passo a passo da escala está em [como organizar os turnos e horários da equi
 - **Convocar a equipe de montagem sem o horário de carga confirmado.** Se o shopping muda a faixa, as pessoas já têm outro compromisso.
 - **Não mandar a lista de entrada a tempo.** Quem não está na lista não passa.
 - **Turnos de jornada completa.** O último trecho do dia fica fraco e é justo quando há mais público.
-- **Regras combinadas de boca.** O que não está escrito se discute no estande.
+- **Regras combinadas de boca.** Sem nada escrito, cada dúvida vira discussão no estande.
 - **Sem uma única pessoa de contato com o centro.** Se todos falam com a administração, ninguém sabe o que foi combinado.
 
 ## Como se resolve no LABURO

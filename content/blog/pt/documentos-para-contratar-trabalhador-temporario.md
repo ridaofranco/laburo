@@ -20,9 +20,9 @@ faqs:
     a: "São dados pessoais e alguém é responsável por eles. No LABURO cada pessoa se cadastra dando o seu consentimento expresso, sabe que a responsável pela base é a SOMOS DER e pode acessar, retificar ou excluir os seus dados escrevendo para rrhh@somosder.com.ar (Lei 25.326, da Argentina). Além disso, pode sair da base com um clique. Uma planilha de Excel que circula por e-mail não oferece nada disso."
 ---
 
-Antes de começar, um esclarecimento importante: **isto não é assessoria jurídica nem contábil**. A forma de contratação, as coberturas e as obrigações fiscais são definidas pelo seu advogado ou contador conforme o seu caso, o seu país ou cidade e o tipo de evento. Procure essa resposta lá, não num blog.
+Quando você contrata trabalhador temporário para um evento, tenha de cada pessoa o documento e a data de nascimento, a situação para trabalhar, a confirmação das condições aceita por escrito, as horas de entrada e saída e o consentimento para guardar os dados. Essa **pasta operacional mínima** é o que você mostra quando há uma reclamação, quando o cliente audita, quando o local pede a lista ou quando alguém discute quantas horas trabalhou.
 
-O que vem a seguir é outra coisa: a **pasta operacional mínima** que você precisa conseguir abrir para cada pessoa que pisou no seu evento. É o que salva você quando há uma reclamação, quando o cliente audita, quando o local pede a lista ou quando alguém discute quantas horas trabalhou.
+Um esclarecimento: **isto não é assessoria jurídica nem contábil**. A forma de contratação, as coberturas e as obrigações fiscais são definidas pelo seu advogado ou contador conforme o seu caso, o seu país ou cidade e o tipo de evento.
 
 ## 1. Identidade e idade
 
@@ -32,23 +32,23 @@ Parece óbvio e falha o tempo todo: você precisa ter **quem é cada pessoa**, c
 - Data de nascimento, que é o que permite verificar a maioridade antes de designar alguém para um posto.
 - País e cidade de residência.
 
-No LABURO esses campos são preenchidos no cadastro e o produtor os vê no perfil do candidato antes de enviar qualquer coisa. Não é burocracia: é a diferença entre saber quem você está colocando na porta e supor.
+No LABURO esses campos são preenchidos no cadastro e o produtor os vê no perfil do candidato antes de enviar qualquer coisa, então você sabe quem está colocando na porta.
 
 ## 2. A situação da pessoa para trabalhar
 
 Este é o dado mais pulado, sobretudo em eventos com equipe internacional ou em produções que mudam de país.
 
-No cadastro do LABURO cada pessoa declara a sua **situação para trabalhar**: se é cidadã ou residente com autorização, se tem permissão de trabalho, se precisaria de sponsor ou visto, ou se não tem certeza. Esse último caso também é informação útil: diz que ali há algo a verificar antes de confirmar, não depois.
+No cadastro do LABURO cada pessoa declara a sua **situação para trabalhar**: se é cidadã ou residente com autorização, se tem permissão de trabalho, se precisaria de sponsor ou visto, ou se não tem certeza. Quando a resposta é «não tenho certeza», vale verificar antes de confirmar a pessoa.
 
 ## 3. As condições, por escrito e aceitas
 
-Um "beleza" num grupo não é documentação. O que é: uma confirmação que contenha **função, data, local, horário, valor e prazo de pagamento**, e uma aceitação explícita da pessoa.
+Um "beleza" num grupo de WhatsApp não serve como registro. O que serve é uma confirmação que contenha **função, data, local, horário, valor e prazo de pagamento**, com uma aceitação explícita da pessoa.
 
 No LABURO a proposta chega por e-mail com um link próprio que expira. A pessoa abre, vê a função, as datas, os horários, o valor e as condições particulares, e aceita ou recusa ali mesmo. Ao aceitar, **fica confirmada para aquele evento**, e do lado do produtor o status da oferta fica visível o tempo todo: enviada, vista, aceita, recusada ou expirada.
 
 Isso resolve duas coisas ao mesmo tempo: a pessoa sabe exatamente com o que se comprometeu, e você tem registrado que ela aceitou.
 
-O prazo de pagamento também vai por escrito: no LABURO o pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho. Não é uma promessa verbal diferente para cada pessoa.
+O prazo de pagamento também vai por escrito: no LABURO o pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho.
 
 ## 4. O registro de horas
 
@@ -74,7 +74,7 @@ Estas três nenhum software responde, e vale tê-las resolvidas antes de assinar
 
 1. **Ao seu assessor jurídico ou contábil:** com que forma você contrata cada pessoa e que coberturas correspondem nesse esquema. Muda conforme a função, a duração e o lugar.
 2. **Ao local:** o que ele exige para deixar o pessoal entrar. Muitos pedem lista nominal com antecedência, e esse pedido tem data de corte.
-3. **Ao seu cliente:** que documentos ele vai pedir a você para liberar o pagamento. Descobrir depois do evento é a pior versão.
+3. **Ao seu cliente:** que documentos ele vai pedir a você para liberar o pagamento, de preferência antes do evento.
 
 ## A pasta mínima, por pessoa
 
@@ -86,9 +86,9 @@ Estas três nenhum software responde, e vale tê-las resolvidas antes de assinar
 - Horas de entrada e saída registradas.
 - Consentimento para o tratamento de dados.
 
-Se de alguém você não consegue abrir essa pasta, essa pessoa não deveria estar na sua escala.
+Se de alguém falta algum desses dados, complete antes de colocar a pessoa na escala.
 
-Esta é a pasta que a [SOMOS DER](https://somosder.com/pt/) monta antes de cada evento. Não é um conselho teórico: é o que é preciso poder mostrar se aparece uma fiscalização ou se alguém se machuca trabalhando.
+Esta é a pasta que a [SOMOS DER](https://somosder.com/pt/) monta antes de cada evento, porque é o que precisa mostrar se aparece uma fiscalização ou se alguém se machuca trabalhando.
 
 Para saber quanta gente convocar e como dimensionar cada função, veja [quantas pessoas de equipe para um evento](/pt/blog/quantas-pessoas-de-equipe-para-um-evento).
 

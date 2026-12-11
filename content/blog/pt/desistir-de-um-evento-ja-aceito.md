@@ -22,7 +22,7 @@ faqs:
     a: "A proposta fica recusada e não dá para aceitá-la de novo pelo mesmo link. A tela oferece um botão de WhatsApp para avisar: escreva o quanto antes, porque quem contrata pode já ter chamado outra pessoa para essa vaga."
 ---
 
-Acontece: você aceitou um evento há duas semanas e agora ficou doente, mudaram a data de uma prova ou surgiu um problema familiar. Desistir de um evento não é o ideal, mas existe um jeito de fazer isso que cuida de quem contratou você e cuida de você para a próxima. Este guia é esse jeito, e no final explica como recusar a tempo uma proposta no LABURO se você ainda não aceitou, que é a melhor maneira de não precisar desistir.
+Se você já aceitou um evento e não vai poder ir, avise quem contratou o quanto antes, pelo mesmo canal em que combinaram (e ligue se faltar pouco), diga em uma linha o motivo e ofereça alguém para cobrir só se pedirem. Quem avisa com tempo costuma continuar sendo chamado; o que pesa é sumir ou avisar em cima da hora. Abaixo está cada passo, um exemplo de mensagem e, no final, como recusar a tempo uma proposta no LABURO quando você ainda não aceitou.
 
 ## Quando acontece
 
@@ -42,7 +42,7 @@ Não espere ter certeza absoluta se você já sabe que o mais provável é não 
 
 ## Pelo canal combinado
 
-Use o canal pelo qual combinaram com você: se falaram por WhatsApp, por WhatsApp; se escreveram por e-mail, por e-mail. Se estiver muito perto do evento, além da mensagem, ligue. Uma mensagem que ninguém lê a tempo é quase o mesmo que não avisar.
+Use o canal pelo qual combinaram com você: se falaram por WhatsApp, por WhatsApp; se escreveram por e-mail, por e-mail. Se estiver muito perto do evento, além da mensagem, ligue, porque uma mensagem lida tarde não dá tempo de cobrir a vaga.
 
 No LABURO, uma proposta aceita fica confirmada e **não existe um botão para desistir pelo app**. O aviso vai direto para quem contratou você. Quando você aceita, a tela de confirmação oferece um botão de WhatsApp para combinar os detalhes: é um bom canal para usar também se depois você não puder ir.
 
@@ -58,7 +58,7 @@ Algo assim: «Oi, estou escrevendo sobre o evento de sábado. Surgiu um problema
 
 ## Sugerir alguém para cobrir, se pedirem
 
-Tem produtor que agradece a sugestão de alguém e tem quem prefira escolher. Ofereça, não imponha: não mande outra pessoa ao evento sem que quem contrata aceite, porque essa pessoa não está na lista, não tem a proposta e não conhece as condições. Se disserem que sim, passe o contato e deixe que combinem entre eles.
+Tem produtor que agradece a sugestão de alguém e tem quem prefira escolher. Ofereça o contato, mas não mande outra pessoa ao evento sem que quem contrata aceite, porque essa pessoa não está na lista, não tem a proposta e não conhece as condições. Se disserem que sim, passe o contato e deixe que combinem entre eles.
 
 ## O que não fazer
 
@@ -71,7 +71,7 @@ Tem produtor que agradece a sugestão de alguém e tem quem prefira escolher. Of
 
 Quem contrata lembra de duas coisas: se você avisou e com quanto tempo. Um aviso a tempo, com uma solução oferecida, costuma ser entendido; o que pesa é repetir ou fazer mal. O guia sobre [como ser chamado sempre para eventos](/pt/blog/ser-chamado-sempre-para-eventos) explica por que responder rápido e cumprir pesam tanto quando um produtor escolhe quem volta a chamar.
 
-## O melhor jeito de não desistir: recusar a tempo
+## Recusar a tempo uma proposta no LABURO
 
 Muitas desistências se evitam dizendo não antes. No LABURO, cada proposta traz a função, o evento, a data, o local, o pagamento e as condições. Se algo não fecha para você, **recuse**:
 
