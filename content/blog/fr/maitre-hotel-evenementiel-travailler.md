@@ -11,34 +11,32 @@ order: 81
 lang: fr
 faqs:
   - q: "Que fait un maître d'hôtel sur un événement ?"
-    a: "C'est lui qui commande la salle pendant le service. Il répartit les tables entre les serveurs, annonce la sortie de chaque plat, fait le lien avec la cuisine et le bar, et règle ce qui se passe aux tables sans que l'invité s'en aperçoive. Sur un événement, il ne prend pas de réservations et ne tient pas une salle qui revient chaque jour : il construit le service pour cette soirée."
+    a: "C'est lui qui commande la salle pendant le service. Il répartit les tables entre les serveurs, annonce la sortie de chaque plat, fait le lien avec la cuisine et le bar, et règle ce qui se passe aux tables sans que l'invité s'en aperçoive. Sur un événement, il ne gère pas de réservations et ne connaît pas forcément la salle à l'avance, puisqu'il organise le service d'une seule soirée."
   - q: "Comment devenir maître d'hôtel quand on est serveur dans l'événementiel ?"
-    a: "On y arrive presque toujours depuis la salle. D'abord on vous confie une zone plus grande ou on vous demande de guider des nouveaux, puis vous devenez référent d'un secteur, et seulement ensuite on vous confie une salle entière. Ce qui vous rapproche du poste : connaître tous les formats de service, bien s'entendre avec la cuisine et être vu calme au moment du pic."
+    a: "On y arrive presque toujours depuis la salle. D'abord on vous confie une zone plus grande ou on vous demande de guider des nouveaux, puis vous devenez référent d'un secteur, et seulement ensuite on vous confie une salle entière. Pour y arriver, il faut connaître tous les formats de service, bien travailler avec la cuisine et garder son calme au moment du pic."
   - q: "En quoi le maître d'hôtel diffère-t-il du coordinateur du personnel ?"
     a: "Le coordinateur du personnel regarde en général toute l'équipe de l'événement : accueil, vestiaire, bar, nettoyage, horaires et relèves. Le maître d'hôtel s'occupe du service à table : serveurs, temps de chaque plat et relation avec la cuisine. Sur les petits événements, la même personne peut faire les deux, et cela doit être écrit dans l'offre."
   - q: "Que me demande-t-on pour être maître d'hôtel lors d'un mariage ou d'un dîner de gala ?"
     a: "Une expérience vérifiable du service événementiel, savoir lire un plan de table et un minutage, et diriger un groupe de serveurs que vous ne connaissez souvent pas. On vous demande aussi une présentation soignée et d'arriver avant votre équipe pour parcourir la salle. S'il y a des menus avec restrictions (sans gluten, végétariens), c'est vous qui contrôlez que chaque assiette arrive à la bonne table."
   - q: "Comment trouver du travail de maître d'hôtel avec LABURO ?"
-    a: "Vous vous inscrivez gratuitement en déposant votre CV, cochez maître d'hôtel et aussi serveur si vous le faites encore, et renseignez votre zone et vos disponibilités. Vous rejoignez le vivier de plus de 1 200 candidats. Quand une entreprise publie une recherche pour ce poste dans votre zone, vous postulez depuis votre profil et, si elle vous retient, vous recevez l'offre avec les dates, les horaires et la rémunération, que vous acceptez ou non depuis votre téléphone."
+    a: "Vous vous inscrivez gratuitement en déposant votre CV, cochez maître d'hôtel et aussi serveur si vous le faites encore, et renseignez votre zone et vos disponibilités. Vous rejoignez le vivier de plus de 1 200 candidats. Quand une entreprise publie une recherche pour ce poste dans votre zone, vous postulez depuis votre profil et, si elle vous choisit, vous recevez l'offre avec les dates, les horaires et la rémunération, que vous acceptez ou non depuis votre téléphone."
 ---
 
-Lors d'un mariage ou d'un dîner de gala, l'invité voit des serveurs qui entrent et sortent en synchronisation, des assiettes qui arrivent chaudes à toutes les tables à la fois et un toast qui commence juste quand tout le monde a son verre rempli. Derrière cela, une personne donne le tempo : le maître d'hôtel ou chef de salle. Ce guide s'adresse à ceux qui travaillent dans l'événementiel et veulent accéder à ce poste : ce qu'il coordonne, comment y arriver depuis serveur et comment l'indiquer dans votre profil.
+## Que fait un maître d'hôtel sur un événement ?
 
-Si vous êtes encore en salle avec un plateau, les bases du métier (service par plats, dressage, cocktail) sont dans [travailler comme serveur dans l'événementiel](/fr/blog/serveur-evenementiel-travailler). Ici, on commence là où ce guide s'arrête.
+Il dirige le service à table pendant la soirée : il répartit les tables entre les serveurs, donne à la cuisine et à la salle le signal de sortie de chaque plat, vérifie que les menus spéciaux arrivent à la bonne place et règle les problèmes des tables sans interrompre le service. Lors d'un mariage ou d'un dîner de gala, c'est lui qui fait entrer les serveurs ensemble et qui s'assure que les verres sont remplis avant le toast.
 
-## Ce que fait un maître d'hôtel sur un événement
+Ce guide s'adresse à ceux qui travaillent dans l'événementiel et veulent accéder à ce poste, qu'on appelle aussi chef de salle. Il explique ce que le maître d'hôtel coordonne dans un mariage et dans un dîner de gala, comment on y arrive depuis le poste de serveur et comment l'indiquer dans votre profil. Si vous êtes encore en salle avec un plateau, les bases du métier (service par plats, dressage, cocktail) sont dans [travailler comme serveur dans l'événementiel](/fr/blog/serveur-evenementiel-travailler).
 
-Dans un restaurant, le maître d'hôtel accueille, place et gère une salle qu'il connaît. Sur un événement, le travail est autre : **construire et conduire le service d'une seule soirée**, avec un menu fixe, une salle peut-être nouvelle pour vous et une équipe qui souvent se découvre le jour même.
-
-Ce qui est entre vos mains :
+Dans un restaurant, le maître d'hôtel accueille, place les clients et gère une salle qu'il connaît. Sur un événement, il organise et conduit le service d'une seule soirée, avec un menu fixe, une salle parfois nouvelle pour lui et une équipe qu'il rencontre souvent le jour même. Ses tâches sont les suivantes :
 
 - **La répartition de la salle.** Quelles tables prend chaque serveur, qui couvre la table d'honneur, qui reste en soutien.
-- **Les temps de chaque plat.** C'est vous qui donnez le signal de sortie à la cuisine et à la salle. Personne ne sort de lui-même.
+- **Les temps de chaque plat.** C'est vous qui donnez le signal de sortie à la cuisine et à la salle, et aucun serveur ne sort avant ce signal.
 - **Le lien avec la cuisine et le bar.** Si la cuisine prend du retard, vous le savez avant tout le monde et vous réorganisez.
 - **Les restrictions.** Plats sans gluten, végétariens, allergies : vous contrôlez que chacun arrive à la bonne chaise.
-- **Ce qui se passe à table.** Un verre cassé, un invité qui demande quelque chose hors menu, une chaise de trop. Vous le réglez sans que le reste s'en aperçoive.
+- **Les imprévus aux tables.** Quand un verre se casse, qu'un invité demande quelque chose hors menu ou qu'il y a une chaise de trop, vous le réglez sans que les autres tables le remarquent.
 
-## Ce qu'il coordonne lors d'un mariage
+## Que coordonne-t-il lors d'un mariage ?
 
 Un mariage a un scénario, et le service doit l'accompagner. Avant l'événement, mieux vaut avoir :
 
@@ -46,31 +44,31 @@ Un mariage a un scénario, et le service doit l'accompagner. Avant l'événement
 - **Le minutage** : vin d'honneur, entrée des mariés, chaque plat, valse, soirée dansante, buffet sucré, fin.
 - **Ce que fournit la salle et ce que fournit le traiteur**, pour savoir qui réassortit la vaisselle ou le linge s'il en manque.
 
-Pendant la soirée, votre travail est que le service n'empiète pas sur les moments forts. Qu'on ne débarrasse pas le plat principal en pleine valse, que les verres soient servis avant le toast, que le dessert ne sorte pas pendant que tout le monde danse. Cela se discute avant avec le coordinateur de l'événement, car le tempo de la fête est donné par quelqu'un d'autre et vous le traduisez en salle. Le dimensionnement de l'équipe d'un mariage, vu par celui qui recrute, est dans [le personnel d'un mariage](/fr/blog/personnel-pour-un-mariage).
+Pendant la soirée, vous veillez à ce que le service ne gêne pas les moments importants : on ne débarrasse pas le plat principal pendant la valse, les verres sont servis avant le toast et le dessert ne sort pas pendant que tout le monde danse. Cela se discute avant avec le coordinateur de l'événement, car le tempo de la fête est donné par quelqu'un d'autre et vous le traduisez en salle. Le dimensionnement de l'équipe d'un mariage, vu par celui qui recrute, est dans [le personnel d'un mariage](/fr/blog/personnel-pour-un-mariage).
 
-## Ce qu'il coordonne lors d'un dîner de gala
+## Que coordonne-t-il lors d'un dîner de gala ?
 
 Lors d'un dîner de gala ou d'un dîner d'entreprise, l'horloge est plus stricte. Il y a souvent des discours, une remise de prix ou un spectacle à heure fixe, et le service s'organise autour.
 
 - **Les pauses de service.** Quand quelqu'un parle sur scène, la salle ne bouge pas. C'est vous qui décidez quand arrêter et quand reprendre.
-- **Le service en bloc.** Beaucoup de serveurs qui entrent et sortent ensemble : la synchronisation se voit davantage qu'en soirée festive.
+- **Le service en bloc.** Beaucoup de serveurs entrent et sortent ensemble, et un décalage se remarque davantage que dans une soirée festive.
 - **Des tables protocolaires.** La table des autorités ou de la direction est souvent servie en premier, et cela doit être réglé avant.
-- **Moins de marge pour improviser.** Si le plat principal doit être débarrassé avant un discours, le calcul se fait avec la cuisine avant de commencer.
+- **Le calcul avec la cuisine.** Si le plat principal doit être débarrassé avant un discours, le calcul se fait avec la cuisine avant de commencer.
 
-## Comment y arriver depuis serveur
+## Comment devient-on maître d'hôtel quand on est serveur ?
 
-Presque personne ne commence maître d'hôtel. On y arrive depuis la salle, et le chemin suit souvent les mêmes étapes :
+Presque personne ne commence comme maître d'hôtel. On y arrive depuis la salle, en général par les étapes suivantes :
 
 1. **Une zone plus grande.** On vous donne plus de tables ou la table d'honneur parce qu'on sait que vous ne prenez pas de retard.
 2. **Référent d'un secteur.** On vous demande de guider des nouveaux ou de couvrir un secteur entier.
 3. **Second du maître d'hôtel.** Vous accompagnez celui qui conduit la salle et apprenez comment il construit la répartition et comment il parle à la cuisine.
 4. **Votre propre salle.** D'abord sur de petits événements, ensuite sur les grands.
 
-Ce qui vous rapproche : connaître tous les formats de service, bien vous entendre avec la cuisine, savoir lire un plan de table et garder votre calme au pic. Ce qui vous éloigne : perdre patience avec l'équipe devant les invités.
+Pour avancer, il faut connaître tous les formats de service, bien travailler avec la cuisine, savoir lire un plan de table et garder son calme au pic. Perdre patience avec l'équipe devant les invités vous fait reculer.
 
-Coordonner des personnes a sa part propre (donner des consignes courtes, gérer quelqu'un qui ne s'est pas présenté, gagner la confiance du recruteur). Nous en parlons dans [devenir coordinateur d'équipe dans l'événementiel](/fr/blog/devenir-coordinateur-equipe-evenementiel). La différence, c'est que le maître d'hôtel fait tout cela à l'intérieur de la salle, avec le service à table au centre.
+Diriger des personnes demande aussi de donner des consignes précises, de gérer une absence et de gagner la confiance du recruteur. Nous en parlons dans [devenir coordinateur d'équipe dans l'événementiel](/fr/blog/devenir-coordinateur-equipe-evenementiel) ; le maître d'hôtel fait la même chose, mais limité à la salle et au service à table.
 
-## Ce qu'il vaut mieux savoir avant d'accepter
+## Que demander avant d'accepter ?
 
 Avant de confirmer une date comme maître d'hôtel, demandez ce qui ne figure pas dans l'offre :
 
@@ -80,7 +78,7 @@ Avant de confirmer une date comme maître d'hôtel, demandez ce qui ne figure pa
 - **Si vous coordonnez aussi d'autres postes** (accueil, vestiaire). Si c'est le cas, cela doit être écrit.
 - **La rémunération** et les modalités de paiement.
 
-## Comment remplir votre profil sur LABURO
+## Que mettre dans votre profil LABURO ?
 
 1. **Déposez votre CV.** Une bonne partie du formulaire se remplit seule ; ensuite, vous relisez ce qui est mal rempli.
 2. **Cochez maître d'hôtel** et, si vous le faites encore, **serveur**. On peut cocher plusieurs métiers.

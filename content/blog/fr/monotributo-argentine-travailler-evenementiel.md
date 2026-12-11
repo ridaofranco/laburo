@@ -22,9 +22,13 @@ faqs:
     a: "ARCA indique que la recatégorisation est semestrielle et se fait en février et en août de chaque année. Si vos revenus ont augmenté ou baissé, la catégorie peut changer, et avec elle la cotisation mensuelle."
 ---
 
-Si vous travaillez dans l'événementiel en Argentine, tôt ou tard un producteur vous dira : « envoie-moi la facture ». Ce guide explique ce qu'est le monotributo, quand on vous le demande, comment facturer une journée et quoi regarder au moment de l'inscription. Il ne remplace pas un comptable : pour votre cas précis (autre emploi, statut de salarié, province de résidence), consultez-en un. Hors d'Argentine, le statut et les démarches dépendent de votre pays.
+## Faut-il le monotributo pour travailler dans l'événementiel en Argentine ?
 
-## Ce qu'est le monotributo
+Cela dépend de la façon dont chaque producteur vous recrute : certains demandent une facture par journée ou par événement, et pour l'émettre il faut être inscrit au monotributo, le régime simplifié de l'administration fiscale argentine (ARCA). Posez la question avant d'accepter l'offre, pour ne pas découvrir après l'événement qu'on attendait une facture de votre part.
+
+Ce guide explique ce qu'est le monotributo, comment facturer une journée, quelle activité choisir à l'inscription et comment fonctionnent les catégories. Il ne remplace pas un comptable : pour votre cas précis (autre emploi, statut de salarié, province de résidence), consultez-en un. Hors d'Argentine, le statut et les démarches dépendent de votre pays.
+
+## Qu'est-ce que le monotributo ?
 
 ARCA, l'administration fiscale argentine, le définit comme un **régime simplifié pour les petits contribuables** qui réunit le paiement des impôts et des cotisations en une seule cotisation mensuelle. Au lieu de déclarer chaque impôt séparément, vous payez un montant fixe selon votre catégorie.
 
@@ -36,17 +40,17 @@ Pour y entrer, le parcours indiqué par ARCA comporte ces étapes :
 
 ARCA propose aussi un **monotributo social** avec ses propres conditions. Si vous pensez y avoir droit, l'information se trouve dans la même section du site.
 
-## Quand on vous le demande
+## Quand vous le demande-t-on ?
 
 Tous les producteurs ne recrutent pas de la même façon. Certains demandent une facture par journée, d'autres par événement, d'autres recrutent autrement. L'important est de **le savoir avant d'accepter** :
 
 - **Demandez si l'on attend une facture** et à quel nom.
 - **Demandez quand on vous paie** contre cette facture.
-- **Si vous ne facturez pas encore**, dites-le d'emblée. Mieux vaut régler cela avant que d'avoir l'argent bloqué après l'événement.
+- **Si vous ne facturez pas encore**, dites-le d'emblée, pour régler la question avant l'événement et ne pas retarder votre paiement.
 
 Le parcours complet, de l'offre au paiement, est dans [comment on travaille et comment on est payé dans l'événementiel](/fr/blog/travailler-dans-evenementiel-remuneration).
 
-## Comment facturer une journée
+## Comment facturer une journée ?
 
 Une fois l'adhésion faite et le point de vente activé, facturer un événement suit toujours la même logique :
 
@@ -58,19 +62,19 @@ Une fois l'adhésion faite et le point de vente activé, facturer un événement
 
 **Un détail qui évite des problèmes :** gardez l'offre acceptée et l'enregistrement de votre horaire. Si quelque chose ne correspond pas, ces deux documents sont votre justificatif.
 
-## Quelle activité choisir
+## Quelle activité choisir à l'inscription ?
 
 À l'inscription, vous devez enregistrer l'activité que vous exercez. Dans l'événementiel, presque tout le travail du personnel (accréditation, animation, service en salle, montage, runner, plateau) est une **prestation de services**, et dans le barème d'ARCA les services et la vente de biens ont des montants différents.
 
 Ce qu'il faut savoir, en général :
 
-- **Choisissez l'activité qui décrit vraiment ce que vous faites,** pas celle qui vous semble la moins chère.
+- **Choisissez l'activité qui décrit vraiment ce que vous faites,** même si une autre vous semble moins chère.
 - **Si vous faites plusieurs choses** (par exemple, vous travaillez comme personnel et vendez aussi vos propres produits), le choix change. Là, consultez un comptable.
 - **Si vous avez un autre emploi salarié,** le monotributo s'ajoute à ce que vous avez déjà et il faut regarder l'ensemble.
 
 Nous ne donnons pas ici le code exact d'activité, car il dépend de votre cas : un comptable le règle en une courte consultation, et le moteur de recherche d'activités se trouve dans la démarche d'inscription d'ARCA.
 
-## Catégories et montants
+## Comment fonctionnent les catégories ?
 
 La catégorie est définie par vos revenus bruts annuels, avec des plafonds fixés par ARCA. Selon le **barème d'ARCA applicable depuis le 1/08/2026** (montants en pesos argentins) :
 
@@ -85,17 +89,17 @@ Deux dates indiquées par ARCA :
 - **La cotisation mensuelle** se paie jusqu'au 20 de chaque mois (la première échéance est le dernier jour du mois de l'adhésion).
 - **La recatégorisation est semestrielle,** en février et en août. Si un été chargé en dates a fait monter vos revenus, votre catégorie peut changer.
 
-## Erreurs fréquentes
+## Quelles erreurs éviter ?
 
 - **Apprendre après l'événement** qu'on attendait une facture.
 - **Facturer avec de mauvaises données du producteur.** Demandez-les toujours par écrit.
 - **Arrêter de payer la cotisation les mois sans événement.** Le monotributo se paie tous les mois, que vous travailliez ou non.
 - **Ne pas vous recatégoriser** quand vos revenus ont augmenté.
-- **Prendre ce guide pour un conseil.** C'est un guide général ; votre cas, c'est un comptable qui l'examine.
+- **Prendre ce guide pour un conseil personnel.** C'est une information générale, et votre cas doit être examiné par un comptable.
 
-## Ce que vous voyez sur LABURO
+## Comment cela se passe sur LABURO ?
 
-Sur LABURO, l'offre que vous recevez indique le poste, les dates, les horaires et la rémunération, et vous l'acceptez ou la refusez depuis le lien. C'est le moment de demander si l'on attend une facture. Sur les événements où c'est activé, vous pointez votre arrivée et votre départ depuis votre espace, et cet horaire justifie ensuite ce que vous facturez.
+Sur LABURO, vous postulez aux recherches publiées pour votre poste et votre zone, et c'est l'entreprise qui choisit qui engager. Si elle vous choisit, l'offre que vous recevez indique le poste, les dates, les horaires et la rémunération, et vous l'acceptez ou la refusez depuis le lien. C'est le moment de demander si l'on attend une facture. Sur les événements où c'est activé, vous pointez votre arrivée et votre départ depuis votre espace, et cet horaire justifie ensuite ce que vous facturez.
 
 Si vous débutez, [travailler dans l'événementiel sans expérience](/fr/blog/travailler-evenementiel-sans-experience) vous aide à organiser vos premiers pas.
 

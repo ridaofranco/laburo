@@ -22,9 +22,13 @@ faqs:
     a: "Dans la ville de Buenos Aires, la démarche est gratuite selon la page officielle du gouvernement de la Ville. Elle est gérée par l'Agence gouvernementale de contrôle (AGC) : vous vous inscrivez sur sa plateforme, suivez le cours en ligne ou en présentiel et passez l'examen en présentiel dans ses bureaux. Dans les autres juridictions, la procédure et le coût sont fixés par chaque autorité sanitaire."
 ---
 
-Si vous travaillez ou voulez travailler dans la restauration d'un événement en Argentine, tôt ou tard quelqu'un vous demandera si vous avez le carnet de manipulateur d'aliments (« carnet de manipulador de alimentos »). Ce guide explique ce que c'est, qui en a besoin, comment l'obtenir et combien de temps il dure, avec ce que disent les sources officielles argentines et rien de plus. Hors d'Argentine, le nom et les exigences de la formation en hygiène alimentaire dépendent de votre pays ou de votre ville.
+## Qu'est-ce que le carnet de manipulateur d'aliments et comment l'obtenir ?
 
-## Ce que c'est et d'où il vient
+C'est le document que l'article 21 du Code alimentaire argentin exige de toute personne qui travaille au contact d'aliments, et sur un événement cela concerne la cuisine, le bar, les serveurs et les runners. Pour l'obtenir, il faut réussir un cours de manipulation sûre des aliments d'au moins 7 heures, avec un examen final en présentiel ; le carnet dure trois ans et vaut dans toute l'Argentine.
+
+Si vous travaillez ou voulez travailler dans la restauration d'un événement en Argentine, on vous demandera tôt ou tard si vous avez le « carnet de manipulador de alimentos ». Ce guide explique qui en a besoin, comment l'obtenir, en particulier dans la ville de Buenos Aires, et comment le renouveler, en s'appuyant sur les sources officielles argentines. Hors d'Argentine, le nom et les exigences de la formation en hygiène alimentaire dépendent de votre pays ou de votre ville.
+
+## Que dit la norme ?
 
 Le carnet de manipulateur d'aliments est prévu par l'**article 21 du Code alimentaire argentin**, dans la rédaction issue de la **résolution conjointe 12/2019** (publiée au Bulletin officiel le 30 avril 2019).
 
@@ -37,7 +41,7 @@ Ce que dit l'article, en résumé :
 - L'employeur doit garantir les conditions pour que le personnel puisse l'obtenir.
 - Chaque autorité sanitaire tient un registre public des formateurs reconnus et des manipulateurs formés.
 
-## Qui en a besoin sur un événement
+## Qui en a besoin sur un événement ?
 
 La règle s'applique à quiconque est ou peut être en contact avec des aliments là où ils sont élaborés, fractionnés, stockés, transportés ou vendus. Traduit en postes d'événement :
 
@@ -51,7 +55,7 @@ La règle s'applique à quiconque est ou peut être en contact avec des aliments
 
 En pratique, celui qui organise la restauration d'un événement (un traiteur, un bar sous-traité, la salle elle-même) répond devant l'autorité sanitaire, c'est pourquoi il demande souvent le carnet en cours de validité au moment de convoquer. Si vous visez ces postes, l'avoir à jour vous évite d'être écarté d'une convocation.
 
-## Comment l'obtenir (règle nationale)
+## Comment l'obtenir selon la règle nationale ?
 
 Selon l'ANMAT (l'agence sanitaire argentine) et le texte de l'article 21, le chemin est le même dans tout le pays :
 
@@ -64,7 +68,7 @@ Si vous avez un diplôme supérieur ou universitaire incluant une formation en m
 
 Les analyses médicales ne sont pas une exigence nationale, mais les autorités sanitaires provinciales peuvent demander celles qu'elles jugent nécessaires.
 
-## Comment l'obtenir dans la ville de Buenos Aires
+## Comment l'obtenir dans la ville de Buenos Aires ?
 
 Dans la ville de Buenos Aires (CABA), la démarche est gérée par l'**Agence gouvernementale de contrôle (AGC)** et, selon la page officielle du gouvernement de la Ville, elle est **gratuite**. Les étapes :
 
@@ -75,27 +79,27 @@ Dans la ville de Buenos Aires (CABA), la démarche est gérée par l'**Agence go
 
 Dans la Ville, le renouvellement peut se faire en ligne si vous vous êtes inscrit au registre après 2014.
 
-Si vous vivez dans une autre province ou municipalité argentine, la procédure est définie par votre autorité sanitaire locale. La règle nationale, elle, ne change pas : cours de 7 heures minimum, examen en présentiel, validité de trois ans et validité dans tout le pays.
+Si vous vivez dans une autre province ou municipalité argentine, la procédure est définie par votre autorité sanitaire locale. La règle nationale reste la même partout : un cours de 7 heures minimum, un examen en présentiel, une validité de trois ans et une reconnaissance dans tout le pays.
 
-## Durée et renouvellement
+## Combien de temps dure-t-il et comment le renouveler ?
 
 - **Validité : trois ans** à partir de la délivrance.
 - **Renouvellement obligatoire** à l'échéance, avec un examen de connaissances. L'autorité sanitaire peut aussi demander un cours de mise à jour.
 - **Si vous échouez deux fois de suite à l'examen de renouvellement**, vous devez refaire et réussir le cours complet.
 
-Un conseil pratique : notez la date d'échéance. Pour celui qui vous convoque, un carnet périmé équivaut à ne pas en avoir.
+Notez la date d'échéance, parce qu'un employeur qui demande le carnet ne peut pas accepter un carnet périmé.
 
-## Validité nationale : pourquoi c'est important dans l'événementiel
+## Le carnet vaut-il dans toute l'Argentine ?
 
-Depuis la résolution conjointe 12/2019, le carnet **est valable sur tout le territoire argentin**, même si vous déménagez ou travaillez dans une autre province.
+Oui. Depuis la résolution conjointe 12/2019, le carnet est valable sur tout le territoire argentin, même si vous déménagez ou travaillez dans une autre province.
 
-Pour qui travaille dans l'événementiel, c'est particulièrement utile : si on vous convoque pour un événement hors de votre ville, le carnet obtenu dans votre juridiction reste valable.
+Dans l'événementiel, c'est utile : si on vous engage pour un événement hors de votre ville, le carnet obtenu dans votre juridiction reste valable.
 
-## Indiquez-le dans votre profil
+## Où l'indiquer sur LABURO ?
 
-Si vous travaillez au bar ou en restauration, le carnet est une information concrète qui doit être visible. Sur LABURO, vous pouvez l'indiquer dans le détail de votre expérience, avec les postes que vous occupez. Celui qui cherche du personnel de restauration le lit en ouvrant votre profil.
+Si vous travaillez au bar ou en restauration, faites en sorte que le carnet soit visible. Sur LABURO, vous pouvez l'indiquer dans le détail de votre expérience, avec les postes que vous occupez. Celui qui cherche du personnel de restauration le lit en ouvrant votre profil.
 
-LABURO ne délivre ni ne valide le carnet : c'est toujours l'autorité sanitaire qui le fait. Ce que vous pouvez faire, c'est créer gratuitement votre profil, choisir vos postes de restauration et votre zone, et recevoir des propositions avec la rémunération et les horaires écrits avant d'accepter. Pour préparer ce profil, lisez [quoi mettre dans votre profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel).
+LABURO ne délivre ni ne valide le carnet : c'est toujours l'autorité sanitaire qui le fait. Vous pouvez créer gratuitement votre profil, choisir vos postes de restauration et votre zone, et postuler quand une entreprise publie une recherche pour ces postes ; si elle vous choisit, vous recevez une proposition avec la rémunération et les horaires écrits avant d'accepter. Pour préparer ce profil, lisez [quoi mettre dans votre profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel).
 
 ## Sources
 

@@ -15,32 +15,36 @@ faqs:
   - q: "Que fait un commis de cuisine sur un événement ?"
     a: "Il prépare la mise en place (couper, éplucher, portionner), aide au dressage à la chaîne, réassortit les cuisiniers et garde son poste en ordre. C'est le poste où l'on apprend le plus comment s'organise une grosse production. Ce qui vous revient doit être écrit dans l'offre avant que vous acceptiez."
   - q: "Que fait un plongeur sur un événement ?"
-    a: "Il lave vaisselle, casseroles et ustensiles pendant tout le service pour que la cuisine et la salle ne manquent jamais de matériel. Il range aussi la zone de lavage et trie les déchets. Sur un grand événement, c'est un poste clé : si la plonge prend du retard, le dressage s'arrête."
+    a: "Il lave vaisselle, casseroles et ustensiles pendant tout le service pour que la cuisine et la salle ne manquent jamais de matériel. Il range aussi la zone de lavage et trie les déchets. Sur un grand événement, ce poste compte beaucoup, parce que si la plonge prend du retard, la cuisine n'a plus de plateaux pour dresser."
   - q: "Faut-il le carnet de manipulateur d'aliments pour travailler en cuisine sur un événement ?"
     a: "En Argentine, oui. L'article 21 du Code alimentaire exige le carnet de toute personne qui est ou pourrait être en contact avec des aliments là où ils sont élaborés ou vendus, et en cuisine, c'est toute la vacation. Le carnet dure trois ans, vaut dans tout le pays et la seule condition est de réussir un cours d'au moins 7 heures. Ailleurs, les exigences dépendent de votre pays."
   - q: "Comment trouver du travail en cuisine événementielle avec LABURO ?"
     a: "Vous vous inscrivez gratuitement en déposant votre CV, cochez cuisinier, commis de cuisine ou plongeur, votre zone et vos disponibilités, et rejoignez le vivier de plus de 1 200 candidats. Quand un organisateur publie une recherche pour ce poste dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec les dates, les horaires et la rémunération, et vous décidez depuis votre téléphone si vous l'acceptez."
 ---
 
-Sur un événement, ce que voit l'invité, c'est la salle. Ce qui fait fonctionner la salle est derrière : une cuisine qui doit sortir des centaines d'assiettes identiques, à la même heure, souvent dans un lieu qui n'est pas une cuisine du quotidien. Ce guide s'adresse à ceux qui veulent travailler comme cuisinier, commis de cuisine ou plongeur dans l'événementiel : ce qui change, ce que fait chaque poste, les papiers demandés et comment remplir votre profil.
+## Comment travailler en cuisine sur un événement ?
 
-## Ce qui change par rapport à un restaurant
+On y travaille comme cuisinier, commis de cuisine ou plongeur, dans une cuisine qui doit sortir des centaines d'assiettes identiques à la même heure, souvent installée pour la journée sur le lieu de l'événement. On vous demandera d'être ponctuel, de suivre le menu et le dressage tels qu'ils ont été définis et, en Argentine, d'avoir le carnet de manipulateur d'aliments à jour.
 
-Dans un restaurant, on cuisine à la commande. Sur un événement, on cuisine **en production** :
+Ce guide explique ce qui change par rapport à un restaurant, ce que fait chaque poste, les papiers demandés et comment remplir votre profil.
 
-- **Un menu fixe et arrêté à l'avance.** Pas de bons de commande : vous savez dès le départ ce qui sort, combien d'assiettes et dans quel ordre.
-- **Tout en même temps.** Quand la salle annonce la sortie d'un plat, la cuisine doit tout dresser ensemble. Pas question qu'une série sorte dix minutes après.
+## En quoi la cuisine d'un événement diffère-t-elle d'un restaurant ?
+
+Dans un restaurant, on cuisine à la commande. Sur un événement, on cuisine en production :
+
+- **Un menu fixe et arrêté à l'avance.** Il n'y a pas de bons de commande, et vous savez dès le départ ce qui sort, combien d'assiettes et dans quel ordre.
+- **Tout sort en même temps.** Quand la salle annonce la sortie d'un plat, la cuisine dresse toutes les assiettes ensemble pour que chaque table soit servie au même moment.
 - **Beaucoup de préparation en amont.** Une bonne partie du travail se fait des heures avant le service : couper, portionner, cuire les bases, tout laisser prêt pour finir au dernier moment.
-- **Une cuisine de campagne.** Souvent, on travaille dans une cuisine installée pour la journée sur un site, sous une tente ou dans l'office d'une salle, avec des fours et des réchauds qui ne sont pas les vôtres. Faire avec ce qu'on a fait partie du métier.
-- **La coordination avec la salle.** Le coordinateur annonce quand sort chaque plat. La cuisine et les serveurs travaillent comme une seule équipe ; comment ils le vivent de l'autre côté est raconté dans [travailler comme serveur dans l'événementiel](/fr/blog/serveur-evenementiel-travailler).
+- **Une cuisine de campagne.** Souvent, on travaille dans une cuisine installée pour la journée sur un site, sous une tente ou dans l'office d'une salle, avec des fours et des réchauds qui ne sont pas les vôtres. Il faut apprendre à travailler avec l'équipement qu'on trouve.
+- **La coordination avec la salle.** Le coordinateur annonce quand sort chaque plat. La cuisine et les serveurs doivent rester coordonnés tout le service ; la façon dont les serveurs le vivent de l'autre côté est raconté dans [travailler comme serveur dans l'événementiel](/fr/blog/serveur-evenementiel-travailler).
 
-## Les trois postes
+## Quels postes y a-t-il en cuisine ?
 
 Dans le catalogue de LABURO, dans la famille bar et restauration, la cuisine compte trois postes.
 
 ### Cuisinier
 
-Il exécute le menu défini par le traiteur ou le chef responsable. Il s'occupe des cuissons, de la régularité de chaque assiette et des temps de son poste. On apprécie l'expérience du volume : cuisiner pour quarante couverts n'est pas cuisiner pour quatre cents.
+Il exécute le menu défini par le traiteur ou le chef responsable. Il s'occupe des cuissons, de la régularité de chaque assiette et des temps de son poste. On apprécie l'expérience du volume, parce que l'organisation pour quatre cents couverts n'a rien à voir avec celle d'un service de quarante.
 
 ### Commis de cuisine
 
@@ -48,22 +52,19 @@ Il fait la mise en place (éplucher, couper, portionner, préparer des plateaux)
 
 ### Plongeur
 
-Il lave vaisselle, casseroles, plateaux et ustensiles pendant tout le service, et garde la zone de lavage en ordre. Cela paraît le poste le plus simple et c'est l'un des plus décisifs : si la plonge prend du retard, la cuisine manque de plateaux et la salle d'assiettes propres pour le plat suivant.
+Il lave vaisselle, casseroles, plateaux et ustensiles pendant tout le service, et garde la zone de lavage en ordre. Le poste paraît simple, mais si la plonge prend du retard, la cuisine manque de plateaux et la salle n'a plus d'assiettes propres pour le plat suivant.
 
-## Ce qu'on vous demande
+## Qu'attend-on de vous en cuisine ?
 
-Ce qui revient le plus souvent quand on convoque du monde pour la cuisine d'un événement :
+D'abord la ponctualité, parce que la production commence des heures avant l'arrivée du premier invité et qu'un retard en cuisine décale tout ce qui suit. On vous demandera aussi une hygiène stricte : cheveux attachés ou charlotte, ongles courts, ni bagues ni bracelets et vêtements propres. L'uniforme (veste, pantalon, chaussures fermées et antidérapantes) est indiqué par le recruteur, et il vaut mieux le confirmer avant.
 
-- **La ponctualité.** La production commence des heures avant le premier invité. Arriver en retard en cuisine décale tout ce qui suit.
-- **Hygiène et présentation.** Cheveux attachés ou charlotte, ongles courts, sans bagues ni bracelets, vêtements propres. L'uniforme (veste, pantalon, chaussures fermées et antidérapantes) est indiqué par le recruteur : confirmez-le avant.
-- **L'ordre au poste.** Travailler propre et organisé est ce qui permet de sortir du volume sans erreur.
-- **Savoir suivre une consigne.** Sur un événement, le menu et le dressage sont définis. On apprécie de faire la même chose cent fois, pas d'improviser.
-- **L'attention aux allergènes.** S'il y a des plats spéciaux (sans gluten, végétariens), ils se préparent à part et se signalent. Demandez comment on les identifie avant le début du service.
-- **L'endurance.** Ce sont de longues vacations debout et dans la chaleur. L'organisation des horaires sur une longue journée est dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
+Il faut garder le poste propre et organisé pour sortir du volume sans erreur. Sur un événement, le menu et le dressage sont définis à l'avance, et on attend que vous fassiez la même assiette cent fois de la même façon. Les plats spéciaux, sans gluten ou végétariens par exemple, se préparent à part et se signalent ; demandez comment on les identifie avant le début du service.
 
-## Le carnet de manipulateur d'aliments
+Enfin, ce sont de longues vacations debout et dans la chaleur. L'organisation des horaires sur une longue journée est dans [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
 
-En Argentine, l'article 21 du Code alimentaire exige le carnet de manipulateur de toute personne qui est ou pourrait être en contact avec des aliments dans des établissements où ils sont élaborés, stockés ou vendus. En cuisine, c'est toute la vacation.
+## Faut-il le carnet de manipulateur d'aliments ?
+
+En Argentine, oui : l'article 21 du Code alimentaire exige le carnet de manipulateur de toute personne qui est ou pourrait être en contact avec des aliments dans des établissements où ils sont élaborés, stockés ou vendus. En cuisine, c'est toute la vacation.
 
 Ce que dit la norme, en bref :
 
@@ -74,7 +75,7 @@ Ce que dit la norme, en bref :
 
 Comment l'obtenir en pratique et où faire la démarche est expliqué dans [le carnet de manipulateur d'aliments](/fr/blog/formation-hygiene-alimentaire-evenementiel). L'avoir à jour et l'indiquer dans votre profil vous évite d'être écarté d'une convocation. Ailleurs, les exigences d'hygiène dépendent de votre pays.
 
-## Quoi demander avant d'accepter
+## Que demander avant d'accepter ?
 
 - **L'horaire complet**, avec la production en amont et le nettoyage final.
 - **Où se trouve la cuisine** : fixe ou de campagne, et quel équipement il y a.
@@ -84,7 +85,7 @@ Comment l'obtenir en pratique et où faire la démarche est expliqué dans [le c
 
 Si l'un de ces points ne figure pas dans l'offre, demandez avant d'accepter.
 
-## Comment remplir votre profil sur LABURO
+## Que mettre dans votre profil LABURO ?
 
 1. **Déposez votre CV.** Une bonne partie du formulaire se remplit seule ; ensuite, vous relisez et corrigez ce qui est mal rempli.
 2. **Cochez cuisinier, commis de cuisine ou plongeur.** On peut cocher plusieurs métiers ; si vous en exercez plusieurs, ajoutez-les.

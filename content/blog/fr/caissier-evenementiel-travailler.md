@@ -11,22 +11,24 @@ order: 100
 lang: fr
 faqs:
   - q: "Que fait un caissier dans un événement ?"
-    a: "Il encaisse le public et remet ce qui a été acheté : jetons ou tickets pour le bar, nourriture, merchandising ou billets à l'entrée. Il ouvre la caisse avec un fond de caisse compté, encaisse en espèces, par carte ou par QR, et à la fin fait le comptage avec le responsable. Dans beaucoup d'événements, le bar ne touche jamais l'argent : tout passe par la caisse."
+    a: "Il encaisse le public et remet ce qui a été acheté : jetons ou tickets pour le bar, nourriture, merchandising ou billets à l'entrée. Il ouvre la caisse avec un fond de caisse compté, encaisse en espèces, par carte ou par QR, et à la fin fait le comptage avec le responsable. Dans beaucoup d'événements, le bar ne touche jamais l'argent, parce que tous les paiements passent par la caisse."
   - q: "Faut-il de l'expérience pour être caissier en événementiel ?"
-    a: "Avoir tenu une caisse dans un commerce, un supermarché ou un café aide, car vous savez déjà rendre la monnaie vite et utiliser un TPE. Sinon, cela s'apprend, mais mieux vaut commencer sur de petits événements ou à une caisse avec quelqu'un à côté. Ce qui compte le plus, c'est la rigueur avec l'argent et le calme face à la file."
+    a: "Avoir tenu une caisse dans un commerce, un supermarché ou un café aide, car vous savez déjà rendre la monnaie vite et utiliser un TPE. Sinon, cela s'apprend, mais mieux vaut commencer sur de petits événements ou à une caisse avec quelqu'un à côté. Celui qui recrute regarde surtout si vous êtes rigoureux avec l'argent et si vous gardez votre calme quand la file s'allonge."
   - q: "Que se passe-t-il s'il manque de l'argent à la fermeture ?"
-    a: "Cela dépend de chaque événement et de chaque employeur, donc posez la question avant d'accepter. Ce qui dépend de vous : compter le fond de caisse avec le responsable à l'ouverture, noter chaque annulation ou erreur sur le moment et faire le comptage final avec quelqu'un présent. Ainsi, tout écart est expliqué et ce n'est pas votre parole contre celle d'un autre."
+    a: "Cela dépend de chaque événement et de chaque employeur, donc posez la question avant d'accepter. Ce qui dépend de vous : compter le fond de caisse avec le responsable à l'ouverture, noter chaque annulation ou erreur sur le moment et faire le comptage final avec quelqu'un présent. Ainsi, chaque écart a une explication écrite et personne ne doit s'en remettre à la parole de l'autre."
   - q: "Quels sont les horaires d'un caissier en événementiel ?"
     a: "La caisse ouvre un peu avant les portes, pour compter le fond et tester le TPE, et ferme après la dernière vente, avec le comptage. Dans un concert ou une soirée, le rush est au début et aux pauses ; dans un salon, les ventes sont plus étalées sur la journée. Demandez toujours l'heure de fermeture de la caisse, pas seulement celle de l'événement."
   - q: "Est-ce utile si je ne suis pas en Argentine ?"
-    a: "Le fonctionnement d'une caisse est semblable presque partout, donc l'essentiel de ce guide vaut ailleurs. LABURO est une plateforme de personnel événementiel qui opère en Argentine : les offres qu'elle envoie concernent des événements là-bas."
+    a: "Le fonctionnement d'une caisse est semblable presque partout, donc l'essentiel de ce guide vaut ailleurs. LABURO est une plateforme de personnel événementiel qui fonctionne en Argentine : les recherches publiées par les organisateurs concernent des événements là-bas."
 ---
 
-Dans beaucoup d'événements, l'argent ne passe ni par le bar ni par le stand de nourriture : il passe par la caisse. Le public achète des jetons ou des tickets, puis les échange contre une boisson ou un burger. C'est là que travaille le caissier ou la caissière, et c'est de cette caisse que dépend la fluidité de la file, le rythme du bar et le fait que les comptes tombent juste en fin de soirée.
+## Que fait un caissier dans un événement ?
 
-Ce guide s'adresse à ceux qui veulent travailler comme caissier dans l'événementiel : ce que l'on fait, ce qu'on vous demandera et ce qu'il faut demander avant d'accepter.
+Il encaisse le public, en espèces, par carte ou par QR, et remet en échange des jetons ou des tickets pour le bar et la nourriture, du merchandising ou des billets d'entrée. Il ouvre avec un fond de caisse compté devant le responsable et, à la fin, fait le comptage avec lui.
 
-## Où trouve-t-on une caisse dans un événement
+Dans beaucoup d'événements, l'argent ne passe ni par le bar ni par le stand de nourriture : le public achète des jetons à la caisse, puis les échange contre une boisson ou un burger. Si la caisse avance lentement, la file du bar s'allonge aussi, et c'est elle qui permet de faire les comptes en fin de soirée. Ce guide explique ce que fait le caissier pendant le service, ce qu'on vous demandera et ce qu'il faut demander avant d'accepter.
+
+## Où trouve-t-on une caisse dans un événement ?
 
 Tous les événements n'en ont pas. Dans un mariage ou une soirée d'entreprise, le bar est souvent déjà payé et personne n'encaisse. Là où il y a une caisse :
 
@@ -35,25 +37,25 @@ Tous les événements n'en ont pas. Dans un mariage ou une soirée d'entreprise,
 - **Vente de merchandising** dans les concerts et les événements sportifs.
 - **Billetterie à l'entrée**, quand on vend des billets le jour même.
 
-Chacun a son rythme. Dans un concert, la file se forme d'un coup à l'ouverture des portes et entre deux groupes. Dans un salon, les ventes sont plus étalées, mais la journée est longue.
+Le rythme change selon le format. Dans un concert, la file se forme d'un coup à l'ouverture des portes et entre deux groupes. Dans un salon, les ventes sont plus étalées, mais la journée est longue.
 
-## Ce que vous faites pendant le service
+## Comment se passe le service ?
 
-**Avant l'ouverture.** On vous remet un fond de caisse, que vous comptez avec le responsable, billet par billet, et vous le notez tous les deux. Vous testez le TPE et le paiement par QR, vérifiez qu'il y a du papier si des tickets sont imprimés et repérez la liste des prix. Si quelque chose ne marche pas, signalez-le tout de suite, pas quand vingt personnes attendent déjà.
+**Avant l'ouverture.** On vous remet un fond de caisse, que vous comptez avec le responsable, billet par billet, et vous le notez tous les deux. Vous testez le TPE et le paiement par QR, vérifiez qu'il y a du papier si des tickets sont imprimés et repérez la liste des prix. Si quelque chose ne marche pas, signalez-le tout de suite, avant que la file se forme.
 
-**Pendant l'événement.** Vous encaissez, rendez la monnaie et remettez les jetons ou le ticket. Cela paraît simple, mais avec une longue file, de la musique forte et peu de lumière, ça se complique. Ce qui aide, c'est une routine fixe : annoncer le total à voix haute, compter la monnaie devant la personne et ne ranger le billet qu'après avoir rendu la monnaie. Si vous vous trompez, notez-le immédiatement et prévenez le responsable.
+**Pendant l'événement.** Vous encaissez, rendez la monnaie et remettez les jetons ou le ticket. Avec une longue file, de la musique forte et peu de lumière, il est facile de se tromper, et une routine fixe aide beaucoup : annoncer le total à voix haute, compter la monnaie devant la personne et ne ranger le billet qu'après avoir rendu la monnaie. Si vous vous trompez, notez-le immédiatement et prévenez le responsable.
 
 **À la fermeture.** On fait le comptage : on compte les espèces, on clôture le TPE et on compare avec les ventes. L'idéal est de le faire en présence du responsable, comme à l'ouverture.
 
-## Ce qu'on vous demandera le plus
+## Qu'attend-on d'un caissier ?
 
-- **De la rigueur avec l'argent.** Billets rangés par valeur, rien qui traîne sur le comptoir et la caisse toujours en vue.
-- **De la rapidité sans précipitation.** La file met la pression, mais une erreur de monnaie coûte plus cher que dix secondes d'attente.
-- **Savoir utiliser TPE et QR.** On paie de moins en moins en espèces, et si le TPE tombe en panne, il faut savoir quoi faire (et qui prévenir).
-- **Du calme avec le public.** Quelqu'un qui dit avoir payé avec un plus gros billet, quelqu'un qui a perdu ses jetons, quelqu'un qui veut être remboursé. On ne règle rien en discutant : on appelle le responsable.
-- **Ne jamais laisser la caisse seule.** Pour une pause ou un repas, demandez un relais et fermez la caisse. Ne la confiez jamais à « quelqu'un qui passait par là ».
+On attend de la rigueur avec l'argent : les billets rangés par valeur, rien qui traîne sur le comptoir et la caisse toujours sous vos yeux. La file met la pression, mais une erreur de monnaie pose plus de problèmes que dix secondes d'attente, donc il vaut mieux garder votre rythme.
 
-## Ce qu'il faut demander avant d'accepter
+On paie de moins en moins en espèces, et il faut savoir utiliser le TPE et le paiement par QR, et savoir qui prévenir si le TPE tombe en panne. Avec le public, gardez votre calme quand quelqu'un dit avoir payé avec un plus gros billet, a perdu ses jetons ou veut être remboursé : on ne règle pas ces cas en discutant à la caisse, on appelle le responsable.
+
+Enfin, la caisse ne reste jamais seule. Pour une pause ou un repas, demandez un relais et fermez-la, et ne la confiez pas à une personne de passage.
+
+## Que demander avant d'accepter ?
 
 Avant de dire oui, demandez :
 
@@ -65,17 +67,17 @@ Avant de dire oui, demandez :
 
 Pour en savoir plus sur la rémunération et les horaires en général, voyez [travailler dans l'événementiel et être payé](/fr/blog/travailler-dans-evenementiel-remuneration).
 
-## Comment vous protéger
+## Comment vous protéger en cas d'écart ?
 
-La caisse est le seul poste d'un événement où une erreur se traduit en chiffre. D'où l'intérêt de tout garder par écrit : le fond compté à l'ouverture, les annulations notées sur le moment, le comptage final fait avec quelqu'un à côté. C'est ce qui permet de comprendre pourquoi, s'il manque de l'argent ou s'il y en a trop.
+À la caisse, une erreur se voit tout de suite dans les comptes, et c'est pourquoi il faut tout garder par écrit : le fond compté à l'ouverture, les annulations notées sur le moment, le comptage final fait avec quelqu'un à côté. C'est ce qui permet de comprendre pourquoi, s'il manque de l'argent ou s'il y en a trop.
 
-Et pensez au retour. Beaucoup de caisses ferment tard, une fois l'événement terminé. Si c'est en pleine nuit, prévoyez votre trajet à l'avance : [rentrer chez soi après un événement de nuit](/fr/blog/rentrer-chez-soi-apres-evenement-nuit) donne des idées concrètes.
+Pensez aussi au retour. Beaucoup de caisses ferment tard, une fois l'événement terminé. Si c'est en pleine nuit, prévoyez votre trajet à l'avance : [rentrer chez soi après un événement de nuit](/fr/blog/rentrer-chez-soi-apres-evenement-nuit) donne des idées concrètes.
 
-## Caisse, bar ou merchandising
+## Vers quels autres postes peut-on aller ?
 
-Beaucoup de caissiers font aussi du bar, de la vente de merchandising ou de l'accueil sur un stand. Si vous aimez le contact avec le public et le rythme de la nuit, le bar est l'étape naturelle : voyez [travailler comme barman dans l'événementiel](/fr/blog/barman-evenementiel-travailler). Si vous préférez un poste plus calme, la vente de merchandising en concert a des rushs plus courts et moins d'argent par transaction.
+Beaucoup de caissiers font aussi du bar, de la vente de merchandising ou de l'accueil sur un stand. Si vous aimez le contact avec le public et le rythme de la nuit, le bar est le poste le plus proche : voyez [travailler comme barman dans l'événementiel](/fr/blog/barman-evenementiel-travailler). Si vous préférez un poste plus calme, la vente de merchandising en concert a des rushs plus courts et moins d'argent par transaction.
 
-## Comment remplir votre profil LABURO
+## Que mettre dans votre profil LABURO ?
 
 1. **Téléversez votre CV.** Une bonne partie du formulaire se remplit seule ; ensuite, vous vérifiez et corrigez ce qui est mal sorti.
 2. **Cochez caissier.** Si vous faites aussi de la vente de merchandising, du bar ou de l'accueil, ajoutez ces métiers : on peut en cocher plusieurs.
@@ -84,7 +86,7 @@ Beaucoup de caissiers font aussi du bar, de la vente de merchandising ou de l'ac
 
 Plus de détails dans [le profil pour travailler dans l'événementiel](/fr/blog/profil-pour-travailler-evenementiel).
 
-Quand un organisateur publie une recherche pour un caissier dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec le rôle, les dates, les horaires et la rémunération avant d'accepter, et vous répondez depuis votre téléphone. Vous êtes dans un vivier de plus de 1 100 candidats : ce qui vous distingue, c'est un profil complet et clair.
+Quand un organisateur publie une recherche pour un caissier dans votre zone, vous postulez et, s'il vous choisit, vous recevez une offre avec le rôle, les dates, les horaires et la rémunération avant d'accepter, et vous répondez depuis votre téléphone. Le vivier compte plus de 1 200 candidats, et un profil complet aide l'organisateur à comprendre ce que vous savez faire quand il lit votre candidature.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 

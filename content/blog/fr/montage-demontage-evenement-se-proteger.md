@@ -19,43 +19,47 @@ faqs:
   - q: "Qui fournit les équipements de protection individuelle sur un montage ?"
     a: "Selon la Surintendance argentine des risques du travail, les équipements de protection individuelle doivent être fournis par l'employeur, et le travailleur signe un reçu. La loi 19.587 oblige aussi le travailleur à respecter les règles de sécurité et à prendre soin de l'équipement qu'on lui remet."
   - q: "Comment trouver du travail de montage sur LABURO ?"
-    a: "Vous créez gratuitement votre profil et cochez les postes que vous savez tenir, comme montage et démontage, chargement et déchargement, machiniste ou rigger. Vous indiquez votre province, si vous avez un véhicule et le délai dont vous avez besoin pour accepter une mission. Ensuite, vous recevez des offres et vous pouvez aussi postuler aux missions disponibles."
+    a: "Vous créez gratuitement votre profil et cochez les postes que vous savez tenir, comme montage et démontage, chargement et déchargement, machiniste ou rigger. Vous indiquez votre province, si vous avez un véhicule et le délai dont vous avez besoin pour accepter une mission. Quand une entreprise publie une recherche pour ces postes dans votre zone, vous postulez, et c'est elle qui choisit qui engager ; si elle vous choisit, vous recevez l'offre avec la rémunération et les horaires."
 ---
 
-Le montage est la partie de l'événement que personne ne voit : des camions qu'on décharge au petit matin, des estrades qu'on monte, des kilomètres de câbles, et tout cela à nouveau dans l'autre sens quand la dernière lumière s'éteint. C'est l'une des portes d'entrée les plus courantes dans l'événementiel, et aussi celle qui demande le plus au corps. Ce guide explique ce qu'exige le métier et comment se protéger, avec ce que disent les normes argentines. À la fin, une partie s'adresse à ceux qui recrutent.
+## Comment se protéger quand on travaille au montage et au démontage d'un événement ?
 
-## Ce qu'exige le métier
+En portant les charges près du corps et à deux quand elles sont lourdes ou instables, en utilisant chariots et diables, en portant des chaussures fermées et les équipements de protection fournis, et en surveillant les heures accumulées quand montage, événement et démontage s'enchaînent. En Argentine, la résolution 295/2003 fixe les limites du port manuel de charges, et la loi sur le contrat de travail encadre le travail de nuit et le repos entre deux journées.
+
+Le montage consiste à décharger les camions, monter les estrades et tirer les câbles avant l'arrivée du public, puis à tout défaire quand il est parti. C'est l'un des postes par lesquels on entre le plus souvent dans l'événementiel, et l'un des plus durs physiquement. Ce guide explique ce qu'exige le métier et ce que disent les normes argentines, avec à la fin une partie pour ceux qui recrutent.
+
+## Qu'exige le travail de montage ?
 
 **Des horaires décalés.** Le montage se fait avant l'arrivée du public, et souvent l'espace n'est libre que la veille au soir ou au petit matin. Le démontage commence quand le public part. Cela veut dire des vacations qui commencent ou finissent à des heures inhabituelles et, sur les événements de plusieurs jours, des journées enchaînées.
 
-**Des charges.** Caisses de matériel, estrades, panneaux, mobilier, rouleaux de câbles. Une grande partie de ce qu'on déplace sur un montage se soulève à la main, au plancher d'un camion, dans un escalier ou dans un couloir étroit.
+**Des charges.** On déplace des caisses de matériel, des estrades, des panneaux, du mobilier et des rouleaux de câbles, et une grande partie de ce qu'on déplace sur un montage se soulève à la main, au plancher d'un camion, dans un escalier ou dans un couloir étroit.
 
-**Un rythme imposé.** L'événement a une heure d'ouverture qui ne bouge pas. Au montage, l'urgence arrive à la fin ; au démontage, au début, parce qu'il faut rendre l'espace.
+**Un rythme imposé.** L'heure d'ouverture ne change pas, si bien qu'au montage on presse le pas vers la fin, et qu'au démontage on le presse dès le début parce qu'il faut rendre l'espace.
 
 **La hauteur.** Certaines tâches en hauteur (accrocher lumières, son ou structures) relèvent de postes spécialisés, comme le rigger. Si votre poste est le montage ou le chargement, ne montez pas faire le travail d'un autre poste, même si on vous le demande dans l'urgence.
 
-## Porter des charges : ce que dit la résolution argentine 295/2003
+## Combien de poids peut-on porter ?
 
-La **résolution 295/2003** du ministère du Travail argentin comporte une annexe sur le port manuel de charges. Ce qu'il faut comprendre :
+En Argentine, la réponse se trouve dans la **résolution 295/2003** du ministère du Travail, qui comporte une annexe sur le port manuel de charges. Voici ce qu'elle dit :
 
 - **Il n'y a pas un poids maximum unique.** Les valeurs limites viennent de tableaux et dépendent du nombre d'heures par jour que dure la tâche, du nombre de levées par heure, de la hauteur de départ et de la distance entre la charge et le corps.
 - **Soulever loin ou haut est pire.** La norme dit que les tâches de routine ne devraient pas commencer à plus de 30 cm au-dessus de l'épaule ni à plus de 180 cm du sol.
-- **Certaines situations abaissent la limite.** Entre autres : journées de plus de 8 heures, rotation du tronc en soulevant, levée à une main, chaleur et humidité, objets instables, mauvaise prise et pieds mal posés. Sur un montage, c'est presque tout le temps le cas.
+- **Certaines situations abaissent la limite.** Entre autres : journées de plus de 8 heures, rotation du tronc en soulevant, levée à une main, chaleur et humidité, objets instables, mauvaise prise et pieds mal posés. Sur un montage, plusieurs de ces situations se présentent presque toujours.
 - **Pour certaines combinaisons, il n'y a pas de limite sûre.** Dans certains cas de levées répétées, la norme dit directement qu'aucune limite sûre n'est connue.
 - **Si les valeurs sont dépassées, il faut agir.** La résolution demande d'appliquer des mesures de contrôle quand les limites sont dépassées.
 
-Au quotidien : **rapprochez la charge du corps, ne pivotez pas avec le poids, utilisez des chariots et des diables quand il y en a, et ce qui est lourd ou instable se porte à deux.** Demander de l'aide n'est pas mal vu : c'est ce que la norme considère comme sûr. Hors d'Argentine, les seuils dépendent de la réglementation de votre pays.
+Au quotidien : **rapprochez la charge du corps, ne pivotez pas avec le poids, utilisez des chariots et des diables quand il y en a, et ce qui est lourd ou instable se porte à deux.** Demander de l'aide pour porter fait partie du travail normal et va dans le sens de la norme. Hors d'Argentine, les seuils dépendent de la réglementation de votre pays.
 
-## Travail de nuit et repos
+## Combien d'heures peut durer une vacation de nuit ?
 
 La **loi argentine sur le contrat de travail** contient deux règles à connaître si vous êtes salarié :
 
 - **Article 200 :** la journée entièrement de nuit ne peut dépasser sept heures, et la nuit va de 21 h à 6 h.
 - **Article 197 :** entre la fin d'une journée et le début de la suivante, il doit y avoir une pause d'au moins douze heures.
 
-Au-delà du texte, c'est la fatigue accumulée qui blesse : fatigué, on évalue mal un poids, on pose mal le pied sur la rampe du camion et on lâche une caisse trop tôt. Si on vous propose le démontage après avoir travaillé le montage et l'événement, regardez bien combien d'heures vous aurez dans les jambes. Pour organiser vacations et relèves sur les événements longs, il y a [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
+Au-delà du texte, la fatigue accumulée est une cause fréquente de blessure : fatigué, on évalue mal un poids, on pose mal le pied sur la rampe du camion et on lâche une caisse trop tôt. Si on vous propose le démontage après avoir travaillé le montage et l'événement, regardez bien combien d'heures vous aurez dans les jambes. Pour organiser vacations et relèves sur les événements longs, il y a [le planning des équipes sur un événement long](/fr/blog/planning-equipes-evenement-long).
 
-## Ce qui vous revient et ce qui revient au recruteur
+## Qui doit fournir quoi ?
 
 En Argentine, la **loi 19.587 sur l'hygiène et la sécurité au travail** répartit les obligations :
 
@@ -64,28 +68,28 @@ En Argentine, la **loi 19.587 sur l'hygiène et la sécurité au travail** répa
 
 Concernant l'équipement, la Surintendance des risques du travail indique que **les équipements de protection individuelle doivent être fournis par l'employeur**, et que le travailleur signe un reçu.
 
-## Comment arriver entier à la fin du démontage
+## Quelles précautions prendre pendant la vacation ?
 
 - **Des chaussures fermées et solides** et des vêtements qui ne s'accrochent pas. Si on vous fournit des équipements de protection, portez-les.
 - **Mangez et buvez de l'eau** même si personne ne fait de pause. Ayez quelque chose sur vous.
 - **Demandez avant de déplacer** quelque chose que vous ne connaissez pas : son poids, sa destination, s'il se démonte.
-- **Regardez le sol** : câbles, rampes, estrades à moitié montées et peu de lumière, c'est la combinaison classique.
-- **Signalez si quelque chose fait mal** ou si vous ne vous sentez pas bien. Continuer ainsi, c'est comme ça qu'une gêne devient une blessure.
+- **Regardez le sol,** surtout quand il y a des câbles, des rampes et des estrades à moitié montées dans un endroit peu éclairé.
+- **Signalez si quelque chose fait mal** ou si vous ne vous sentez pas bien. Si vous continuez avec une douleur, une petite gêne peut devenir une blessure.
 
 Si c'est votre première date, [votre premier jour sur un événement](/fr/blog/premier-jour-travail-evenement) dit quoi apporter et comment vous présenter.
 
 ## Si vous recrutez pour un montage
 
 - **Écrivez l'horaire réel**, démontage compris, et n'enchaînez pas montage, événement et démontage sur les mêmes personnes sans repos.
-- **Calculez l'effectif selon les charges**, pas seulement selon le temps : ce qui est lourd se porte à deux.
+- **Calculez l'effectif selon les charges** autant que selon le temps, parce que ce qui est lourd se porte à deux.
 - **Prévoyez chariots, diables et échelles** en bon état, et définissez qui fait les tâches en hauteur.
 - **Nommez un référent du montage** qui décide de l'ordre et arrête quand quelque chose n'est pas sûr.
 
 Pour les documents d'un recrutement à l'événement, il y a [les documents à vérifier pour recruter du personnel extra](/fr/blog/documents-recruter-personnel-extra).
 
-## Comment on le couvre sur LABURO
+## Quels postes de montage existent sur LABURO ?
 
-Sur LABURO, **montage et démontage** et **chargement et déchargement** sont des postes du catalogue, avec machiniste et rigger. Quand une entreprise publie une recherche pour ces postes, vous postulez depuis votre profil et, si elle vous retient, vous recevez l'offre avec la rémunération et les horaires et vous l'acceptez depuis votre téléphone. Ceux qui travaillent peuvent aussi postuler aux missions disponibles.
+Sur LABURO, **montage et démontage** et **chargement et déchargement** sont des postes du catalogue, avec machiniste et rigger. Quand une entreprise publie une recherche pour ces postes, vous postulez depuis votre profil et, si elle vous choisit, vous recevez l'offre avec la rémunération et les horaires et vous l'acceptez depuis votre téléphone.
 
 ## Sources
 

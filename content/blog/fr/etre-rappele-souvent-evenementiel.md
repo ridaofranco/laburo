@@ -11,88 +11,66 @@ order: 18
 lang: fr
 faqs:
   - q: "Comment être rappelé souvent pour travailler dans l'événementiel ?"
-    a: "En étant la personne à qui le producteur n'a pas besoin de réfléchir deux fois. Cela se construit avec cinq comportements concrets : répondre vite aux offres (même pour refuser), arriver à l'heure de convocation et non quelques minutes après, pointer l'arrivée et le départ, prévenir tôt par WhatsApp si vous ne pouvez pas venir, et bien faire un travail qui coûterait à quelqu'un d'autre. Les personnes fiables sont celles qu'on rappelle ; il n'y a pas d'autre raccourci."
+    a: "En tenant ses engagements sur chaque événement, parce que c'est ce que le producteur regarde quand il choisit parmi les personnes qui postulent à sa recherche suivante. Concrètement : répondre vite aux offres, même pour refuser, arriver à l'heure de convocation, pointer l'arrivée et le départ, prévenir tôt par WhatsApp si vous ne pouvez pas venir et garder votre profil à jour."
   - q: "Refuser une offre me pénalise-t-il ?"
-    a: "Non. Refuser vite est une information utile pour le producteur : cela libère le poste et lui laisse le temps de chercher quelqu'un d'autre. Ce qui joue contre vous, c'est de ne pas répondre et de laisser l'offre expirer : rien n'est libéré à temps et le producteur se retrouve avec une place ouverte qu'il croyait couverte. Si vous ne pouvez pas, refusez. C'est mieux pour les deux."
+    a: "Non. Refuser vite est utile au producteur, parce que cela libère le poste et lui laisse le temps de choisir quelqu'un d'autre. Ce qu'il retient, c'est une offre laissée sans réponse jusqu'à son expiration, parce qu'il se retrouve avec une place ouverte qu'il croyait couverte. Si vous ne pouvez pas, refusez."
   - q: "Le producteur voit-il comment j'ai travaillé sur les événements précédents ?"
-    a: "Oui. Côté producteur, chaque personne avec qui il a travaillé peut être marquée comme favorite et avoir une note privée sur sa prestation, ainsi qu'une évaluation de 1 à 5 par événement. Ces notes et évaluations sont internes au producteur : vous ne les voyez pas. Il voit aussi votre historique d'événements et vos heures pointées. C'est pourquoi le deuxième événement se décide pendant le premier."
+    a: "Oui. Côté producteur, chaque personne avec qui il a travaillé peut être marquée comme favorite et avoir une note privée sur sa prestation, ainsi qu'une évaluation de 1 à 5 par événement. Ces notes et évaluations sont internes au producteur : vous ne les voyez pas. Il voit aussi votre historique d'événements et vos heures pointées, et il s'en sert quand vous postulez à sa recherche suivante."
   - q: "Accepter des missions signifie-t-il intégrer une équipe fixe ?"
-    a: "Non. C'est un travail ponctuel : chaque convocation porte sur un événement, avec des dates et des horaires définis, et en acceptant vous êtes confirmé pour cet événement. Être dans le vivier ne garantit pas d'être convoqué. En pratique, les personnes qui ont répondu vite, sont arrivées à l'heure et ont tenu leurs engagements sont celles qu'on recontacte en premier quand un événement similaire se présente."
+    a: "Non. C'est un travail ponctuel : chaque offre porte sur un événement, avec des dates et des horaires définis, et en acceptant vous êtes confirmé pour cet événement. Être dans le vivier ne garantit pas d'être choisi. En pratique, les personnes qui ont répondu vite, sont arrivées à l'heure et ont tenu leurs engagements sont celles qu'on recontacte en premier quand un événement similaire se présente."
 ---
 
-Travailler ponctuellement, c'est accepter ce qui se présente. Être rappelé souvent, c'est autre chose : c'est que lorsqu'un producteur doit pourvoir un poste, il pense à vous avant d'ouvrir la recherche.
+## Comment être rappelé souvent pour travailler dans l'événementiel ?
 
-Ce n'est pas une question de charisme. C'est une question de ce qui se passe de l'autre côté de l'écran, et de cinq ou six comportements très concrets.
+Il faut que le producteur vous retienne parmi les personnes qui postulent à ses recherches, et cela dépend de quelques comportements concrets : répondre vite aux offres, même pour refuser, arriver à l'heure de convocation, prévenir tôt quand vous ne pouvez pas venir, pointer l'arrivée et le départ et garder votre profil à jour. Le producteur garde une trace de chaque événement où vous avez travaillé, et c'est ce qu'il regarde quand il doit choisir la fois suivante.
 
-## Ce qui se passe de l'autre côté
+Ce guide explique ce que voit le producteur de son côté et chacun de ces comportements.
 
-Quand un producteur ouvre le vivier et cherche, par exemple, quatre personnes pour le bar un samedi, il ne part pas de zéro. Il commence par les gens qu'il connaît déjà.
+## Que voit le producteur de son côté ?
 
-Côté producteur, il existe trois choses que vous ne voyez pas :
+Quand un producteur publie une recherche, par exemple quatre personnes pour le bar un samedi, et regarde qui a postulé, il commence souvent par les personnes avec qui il a déjà travaillé. Sur LABURO, il dispose de trois outils que vous ne voyez pas :
 
-- Il peut vous marquer comme **favori**, et il a sa propre liste où il vous trouve sans chercher.
+- Il peut vous marquer comme **favori**, ce qui vous place dans une liste où il vous retrouve sans chercher.
 - Il peut laisser une **note privée** sur votre travail.
 - Il peut vous donner une **évaluation de 1 à 5** après chaque événement.
 
-Il voit aussi votre historique : sur quels événements vous avez travaillé et combien d'heures vous avez pointées sur chacun.
+Il voit aussi votre historique, c'est-à-dire les événements sur lesquels vous avez travaillé et le nombre d'heures pointées sur chacun. Ces notes et évaluations restent internes au producteur, et vous ne pouvez ni les voir ni les contester. Ce que vous pouvez faire, c'est bien travailler sur chaque événement, parce que c'est là que se décide le suivant.
 
-Tout cela est interne au producteur. Vous ne le voyez pas et ne pouvez pas le contester. La seule chose que vous pouvez faire, c'est ce qui le détermine : **le deuxième événement se décide pendant le premier**.
+## Faut-il répondre même pour refuser ?
 
-## 1. Répondez vite. Refuser, c'est aussi répondre
+Oui. Quand le producteur vous choisit, l'offre vous arrive par e-mail avec un lien personnel qui expire, et pendant ce temps, de son côté, le poste apparaît comme en attente. Si vous acceptez, la place est couverte ; si vous refusez, elle redevient ouverte et le producteur peut choisir quelqu'un d'autre à temps.
 
-L'offre arrive par e-mail avec un lien personnel, et ce lien **expire**. Pendant ce temps, de l'autre côté, le poste apparaît comme en attente : ni couvert ni ouvert.
+Si vous ne répondez pas, l'offre expire et le producteur découvre qu'il lui manque quelqu'un au moment où il a le moins de marge. Refuser ne vous pénalise pas, alors que laisser expirer une offre est ce qu'il retient. Si vous êtes sur le point de la laisser expirer sans le vouloir, vous recevez un rappel avant : utilisez-le, même pour dire non.
 
-Si vous acceptez, la place est couverte. Si vous refusez, elle redevient ouverte et le producteur peut chercher quelqu'un d'autre à temps. Les deux réponses sont utiles.
+## Pourquoi l'heure de convocation compte autant ?
 
-Celle qui ne sert à rien, c'est de ne pas répondre. Une offre expirée laisse au producteur un poste qu'il croyait presque pourvu et qui tombe juste au moment où il n'y a plus de marge. **Refuser ne vous pénalise pas. Disparaître, si.**
+L'heure de convocation est presque toujours plus tôt que l'ouverture de l'événement, pour que tout soit prêt quand le public arrive. Arriver à cette heure, et pas cinq minutes après, est ce qui pèse le plus pour être rappelé, et c'est aussi ce qui dépend le plus de vous. La veille de votre vacation, vous recevez un rappel avec le lieu et l'heure.
 
-Et si vous êtes sur le point de laisser expirer une offre sans le vouloir, vous recevrez un rappel avant : utilisez-le, même pour dire non.
+## Que faire quand vous ne pouvez pas venir ?
 
-## 2. Arrivez à l'heure de convocation
+Cela peut arriver à tout le monde : une maladie, un imprévu, un problème de transport. Ce qui change tout pour le producteur, c'est le nombre d'heures de préavis, parce qu'une absence signalée la veille peut être remplacée alors qu'une absence découverte à l'ouverture des portes ne peut plus l'être. Le rappel de vacation vous demande justement de prévenir tout de suite par WhatsApp si vous ne pouvez pas venir. Les producteurs gardent un bon souvenir de ceux qui ont prévenu à temps et retiennent ceux qui ne sont pas venus sans répondre.
 
-La convocation n'est presque jamais l'heure d'ouverture de l'événement. On convoque avant justement pour que tout soit prêt quand le public arrive.
+## Pourquoi pointer l'arrivée et le départ ?
 
-Arriver à l'heure de convocation (pas cinq minutes après) est le comportement qui pèse le plus pour être rappelé, et c'est aussi le plus facile. La veille de votre vacation, vous recevez un rappel avec le lieu et l'heure : pas d'excuse du type « j'avais oublié ».
+Le pointage enregistre vos heures réelles sur l'événement. Vous n'avez donc pas à les réclamer de mémoire, et le producteur n'a pas à payer en se fiant à des captures d'écran. Avec le temps, vos événements travaillés et vos heures pointées forment un historique que le producteur peut consulter quand vous postulez.
 
-## 3. Prévenez tôt quand vous ne pouvez pas
+## Quels postes aident à se faire remarquer ?
 
-Ça arrivera. Vous tombez malade, un imprévu survient, vous n'arrivez pas.
+À moyen terme, ce sont les postes qui demandent une responsabilité, une certification, un outil personnel ou de l'autonomie, parce qu'il est plus difficile de trouver quelqu'un pour les tenir. À court terme, les vacations de montage, de démontage ou du petit matin attirent moins de candidats, et le producteur vous y voit travailler de près.
 
-La différence entre un problème et une catastrophe, ce sont les heures de préavis. **Une absence signalée à temps se remplace ; la même absence découverte portes ouvertes, non.** Le rappel de vacation vous demande exactement cela : prévenir tout de suite par WhatsApp si vous ne pouvez pas venir.
+## Faut-il tenir son profil à jour ?
 
-Personne ne garde un mauvais souvenir de celui qui a prévenu à temps. Tout le monde se souvient de celui qui n'est pas venu et n'a pas répondu.
+Oui. Si vous avez déménagé, ajouté un métier, acheté un véhicule ou si vous pouvez maintenant voyager, mettez votre profil à jour. Quand vous postulez à une recherche, l'entreprise regarde exactement ces données : la zone, la disponibilité le week-end, la mobilité, le véhicule personnel et le délai dont vous avez besoin pour accepter une mission. Avec un profil ancien, elle peut vous écarter sans avoir vu ce que vous savez faire. Si vous ne l'avez jamais bien rempli, [voici comment faire](/fr/blog/profil-pour-travailler-evenementiel).
 
-## 4. Pointez l'arrivée et le départ
+## Combien de métiers cocher ?
 
-Cela ressemble à une formalité, et c'est votre garantie. Le pointage enregistre vos heures réelles sur l'événement, ce qui ne se discute pas ensuite : vous n'avez pas à réclamer de mémoire et le producteur n'a pas à payer sur la base de captures d'écran.
+Ajoutez les métiers voisins de ceux que vous faites déjà, comme passer de commis de bar à barman, de chargement et déchargement à machiniste ou d'hôte d'accréditation à opérateur de scan. Évitez en revanche de cocher des métiers que vous ne savez pas faire : vous postuleriez à des recherches que vous ne pouvez pas tenir, et la note que laisse le producteur après l'événement vous suivrait. Cochez ce que vous savez faire, ajoutez ce que vous êtes en train d'apprendre et précisez-le dans le détail de votre expérience.
 
-Cela vous construit aussi un historique. Avec le temps, vos événements travaillés et vos heures pointées sont la preuve concrète que vous prenez ce travail au sérieux.
+## Être dans le vivier garantit-il du travail ?
 
-## 5. Faites bien un travail qui coûterait à un autre
+Non. Être dans le vivier ne garantit pas d'être choisi, et accepter un événement ne vous fait pas entrer dans une équipe permanente : vous êtes confirmé pour cet événement, avec des dates et des horaires définis. Le travail dans l'événementiel est ponctuel. Dans ce cadre, les absences sans préavis font partie des problèmes que les producteurs redoutent le plus, et une personne qui tient ses engagements est celle qu'on recontacte en premier.
 
-C'est ce qui rapporte le plus à moyen terme. Les postes qui vous rendent difficile à remplacer sont ceux qui ajoutent responsabilité, certification, outil personnel ou autonomie.
-
-Mais avant cela, il y a plus simple et plus rapide : **prenez les vacations dont personne ne veut.** Montage, démontage, petit matin. Il y a plus de place, moins de concurrence, et c'est là qu'on vous voit vraiment travailler. La moitié des gens qui coordonnent ensuite une équipe ont commencé en déchargeant des camions.
-
-## 6. Gardez votre profil à jour
-
-Si vous avez déménagé, ajouté un métier, si vous avez maintenant un véhicule ou pouvez voyager, mettez-le à jour. Les données que regarde une entreprise quand vous postulez à sa recherche sont littérales : zone, disponibilité le week-end, mobilité, véhicule personnel et délai nécessaire pour accepter une mission.
-
-Un profil pas à jour ne vous écarte pas à cause de votre travail : il vous écarte avant que quelqu'un le voie. Si vous ne l'avez jamais bien rempli, [voici comment faire](/fr/blog/profil-pour-travailler-evenementiel).
-
-## 7. Élargissez poste par poste, honnêtement
-
-Ajouter des métiers voisins fonctionne : de commis de bar à barman, de chargement et déchargement à machiniste, d'hôte d'accréditation à opérateur de scan. Ajouter vingt métiers que vous ne savez pas faire, non : vous recevez des offres que vous ne pouvez pas honorer, et la note qui reste de l'autre côté est pire que si vous n'étiez pas apparu.
-
-Cochez ce que vous savez faire, ajoutez ce que vous êtes en train d'apprendre et précisez-le dans le détail de votre expérience.
-
-## Ce que nous ne vous promettrons pas
-
-Être dans le vivier ne garantit pas d'être convoqué, et accepter un événement ne vous fait pas entrer dans une équipe permanente : **vous êtes confirmé pour cet événement**, avec des dates et des horaires définis. Le travail dans l'événementiel est ponctuel et fonctionne ainsi.
-
-Ce qui est vrai, c'est que dans un milieu où le problème numéro un est le personnel qui ne se présente pas, être prévisible est votre meilleur atout. Et c'est gratuit.
-
-Précisons d'où vient ce critère : c'est celui qu'utilise [SOMOS DER](https://somosder.com/fr/) pour décider qui reconvoquer. C'est une agence de production, pas une bourse à l'emploi : ce qu'elle regarde est ce que regardera n'importe qui vous recrutant pour un événement.
+Ces critères sont ceux que [SOMOS DER](https://somosder.com/fr/), l'agence de production d'événements qui a créé LABURO, regarde pour décider qui rappeler, et ce sont aussi ceux que regarde n'importe quelle entreprise qui recrute du personnel pour un événement.
 
 ## Vous cherchez du travail dans l'événementiel en Argentine ?
 
