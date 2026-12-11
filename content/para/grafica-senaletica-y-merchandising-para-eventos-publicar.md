@@ -25,16 +25,11 @@ faqs:
 
 Si tenés una imprenta, hacés señalética, ploteo, banners, credenciales, corpóreos o productos con logo para eventos, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail, y abajo está cómo se hace.
 
-## Un rubro que todo evento necesita
+## La gráfica en LABURO
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. Casi no hay evento sin gráfica: la señalética que ordena el ingreso, el banner de prensa, las credenciales, el branding del stand, el regalo para los invitados.
 
-Quien arma el evento, sea una productora, una agencia o una empresa con su lanzamiento, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo.
-
-- **Publicar es gratis.**
-- **Las consultas te llegan a tu mail.** El trato lo arreglás directo con quien te consulta.
-- **Quien te consulta no necesita crear cuenta.**
-- **Editás o sacás tu ficha cuando quieras** desde tu panel.
+Quien arma el evento, sea una productora, una agencia o una empresa con su lanzamiento, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo. Publicar es gratis, las consultas te llegan a tu mail y el trato lo arreglás vos con quien te escribió, que no necesita crear cuenta. La ficha la editás o la sacás cuando quieras desde tu panel.
 
 ## Qué rubro elegir
 
@@ -54,7 +49,7 @@ Un solo formulario, en tres partes:
 2. **Dónde estás:** provincia y ciudad, web e Instagram.
 3. **Qué ofrecés:** por cada servicio, rubro, título, detalle, precio desde opcional, unidad (por evento, por jornada, por hora o por persona) y **las provincias donde trabajás**.
 
-Lo que más se olvida: **si no marcás ninguna provincia, no aparecés en las búsquedas**. En gráfica pesa doble: si entregás en otras provincias, marcalas; si solo entregás o instalás en tu ciudad, no marques de más.
+Lo que más se olvida: **si no marcás ninguna provincia, no aparecés en las búsquedas**. En gráfica conviene marcar las provincias donde entregás de verdad, y si solo entregás o instalás en tu ciudad, dejar solo esa.
 
 ## Cómo describir tu servicio para que te pidan precio
 
@@ -63,10 +58,10 @@ Quien te consulta tiene una fecha encima y quiere saber rápido si llegás. Lo q
 - **Qué piezas hacés, con nombre.** «Banners roll up, backing de prensa, señalética de ingreso y credenciales» dice más que «soluciones gráficas integrales».
 - **Plazos de producción.** Cuántos días necesitás desde que te aprueban el diseño. En eventos es lo primero que se pregunta.
 - **Si diseñás o solo imprimís.** Muchos clientes llegan con el arte listo y otros no tienen nada. Aclará si cobrás diseño aparte y en qué formato necesitás los archivos.
-- **Si instalás.** Que la pieza llegue al lugar y quede colgada es otro servicio. Si lo hacés, decilo; si no, también.
+- **Si instalás.** Que la pieza llegue al lugar y quede colgada es otro servicio. Aclará si lo hacés o no, porque el cliente lo necesita saber para organizar el armado.
 - **Cantidades mínimas.** En merchandising sobre todo: desde cuántas unidades trabajás. Ahorra consultas que no van a cerrar.
 - **Materiales y terminaciones.** Lona, vinilo, PVC, tela, interior o exterior. Ayuda a que el cliente compare con el mismo criterio.
-- **Instagram o web con trabajos reales.** La ficha no tiene galería: lo que mostrás está ahí.
+- **Instagram o web con trabajos reales.** Como la ficha no tiene galería, quien te consulta va a mirar ahí las terminaciones.
 
 Para el detalle general de una buena ficha, mirá [la ficha de proveedor que hace que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio).
 

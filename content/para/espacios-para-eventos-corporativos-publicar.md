@@ -46,17 +46,17 @@ En [/salones](/salones) se busca por cuántos son, por provincia y por palabra. 
 | ¿Dónde queda exactamente? | Provincia (obligatoria), ciudad y dirección |
 | ¿Para qué se usa? | «Para qué se alquila»: evento corporativo, capacitación, lanzamiento de producto, congreso o convención |
 
-## La capacidad: un número para la búsqueda, el detalle en la descripción
+## La capacidad por formato
 
 Tu ficha tiene un solo máximo de personas, y con ese número te encuentran: si alguien busca para 120, aparecen los espacios donde 120 entra. Por eso conviene cargar ahí el formato en el que más gente entra de verdad, que casi siempre es de pie.
 
-El resto va en la descripción, formato por formato. Por ejemplo: «Auditorio: 80 sentados. Aula con mesas: 40. Cóctel: 150». Una empresa que arma una capacitación necesita el número sentado; la que arma un after office, el de pie. Si solo ve uno, va a adivinar.
+El resto va en la descripción, formato por formato. Por ejemplo: «Auditorio: 80 sentados. Aula con mesas: 40. Cóctel: 150». Una empresa que arma una capacitación necesita saber cuántos entran sentados, y la que arma un after office, cuántos de pie, así que conviene que encuentre los dos números.
 
 Si tenés un mínimo, cargalo. Una terraza que no alquila para menos de 50 se ahorra las consultas de reuniones de directorio de 8 personas. Y si querés el detalle de cómo cambia la capacidad según el formato, mirá [cómo elegir un salón según la cantidad de personas](/blog/como-elegir-salon-para-un-evento-por-capacidad): es lo que lee quien te busca.
 
-## Lo técnico, sin vueltas
+## Lo técnico
 
-En «Qué tiene» marcás pantalla o proyector, sonido, iluminación y WiFi. Eso dice que existe; la descripción dice cómo es. Lo que más le sirve a una empresa:
+En «Qué tiene» marcás pantalla o proyector, sonido, iluminación y WiFi, y en la descripción contás cómo es cada cosa. Lo que más le sirve a una empresa:
 
 - **Pantalla:** si es proyector o pantalla LED, y con qué se conecta una computadora.
 - **Sonido:** si hay micrófonos y cuántos, y si alguien del espacio lo opera.
@@ -64,7 +64,7 @@ En «Qué tiene» marcás pantalla o proyector, sonido, iluminación y WiFi. Eso
 - **Escenario o tarima**, si tenés.
 - **Horarios de armado**: si se puede entrar antes para probar la presentación.
 
-No pongas lo que no tenés. Si la empresa llega y el proyector no conecta, el problema es tuyo aunque lo haya dicho tu ficha.
+Cargá solo lo que tenés funcionando, porque si la empresa llega y el proyector no conecta, el reclamo te lo hace a vos.
 
 ## Catering, factura y accesibilidad
 
@@ -74,7 +74,7 @@ No pongas lo que no tenés. Si la empresa llega y el proyector no conecta, el pr
 
 **Accesibilidad.** Marcá las dos opciones si corresponden. Si hay ascensor, rampa o algún escalón, contalo en la descripción: una empresa no puede dejar afuera a nadie de su equipo.
 
-## Tu formulario de consulta, a medida
+## Tu formulario de consulta
 
 Cuando te publicás te llega por mail el link a tu panel. Ahí está «Cómo quiero que me consulten»: un formulario que ya viene armado y pregunta tipo de evento, fecha, horario, cantidad de personas, cómo se imagina el evento y presupuesto aproximado. Si no tocás nada, funciona igual.
 

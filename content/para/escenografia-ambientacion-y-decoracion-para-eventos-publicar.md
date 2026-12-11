@@ -18,23 +18,18 @@ faqs:
   - q: "¿Cómo pongo precio si cada evento es distinto?"
     a: "El precio es opcional y orientativo. Podés cargar un precio desde por persona, por jornada, por evento o por hora, o dejarlo vacío y aclarar en el detalle cómo cotizás. El presupuesto final lo armás con cada cliente."
   - q: "¿Puedo mostrar mis trabajos anteriores?"
-    a: "La ficha no tiene galería de fotos: tu Instagram es tu portfolio. Cargá tu Instagram y tu web, que es donde quien te consulta va a ver ambientaciones y montajes reales, así que conviene que estén al día."
+    a: "La ficha no tiene galería de fotos, así que lo que muestra tu trabajo es tu Instagram. Cargá tu Instagram y tu web, que es donde quien te consulta va a ver ambientaciones y montajes reales, así que conviene que estén al día."
   - q: "¿Qué pasa si una productora me invita a cotizar?"
     a: "Te llega un link por mail. Lo abrís sin cuenta, cargás tu precio, qué incluye, qué no y hasta cuándo vale. Si el pedido viene en ítems, cotizás cada uno y marcás los que no hacés. Tu precio lo ve solo quien te invitó."
 ---
 
 Si armás escenografías, ambientás salones, hacés arreglos florales o decorás casamientos, fiestas de 15, eventos corporativos o stands, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail, y abajo está cómo se hace.
 
-## Lo que hace que un evento se vea como se soñó
+## La ambientación en LABURO
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. La ambientación es lo primero que ve un invitado al entrar: el living del casamiento, la escenografía de la fiesta de 15, el escenario del lanzamiento, el stand que tiene que destacar en una feria.
 
-Quien arma el evento, sea una productora, una agencia, una empresa o una familia organizando su fiesta, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo.
-
-- **Publicar es gratis.**
-- **Las consultas te llegan a tu mail.** El trato lo arreglás directo con quien te consulta.
-- **Quien te consulta no necesita crear cuenta.**
-- **Editás o sacás tu ficha cuando quieras** desde tu panel.
+Quien arma el evento, sea una productora, una agencia, una empresa o una familia organizando su fiesta, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo. Publicar es gratis, las consultas te llegan a tu mail y el trato lo arreglás vos con quien te escribió, que no necesita crear cuenta. La ficha la editás o la sacás cuando quieras desde tu panel.
 
 ## Qué rubro elegir y qué quiere saber el organizador
 
@@ -68,7 +63,7 @@ Quien te consulta quiere saber rápido si lo tuyo encaja con su evento. Lo que m
 - **Tiempo de montaje.** Cuántas horas necesitás en el salón antes del evento y cuándo retirás. El salón y el resto de los proveedores se organizan con ese dato.
 - **Flete y depósito.** Si el traslado está incluido o se cotiza aparte.
 - **Tipos de evento.** Casamientos, fiestas de 15, corporativos, stands: decí en cuáles trabajás.
-- **Instagram o web con trabajos reales.** La ficha no tiene galería: tu Instagram es tu portfolio.
+- **Instagram o web con trabajos reales.** Como la ficha no tiene galería, quien te consulta va a mirar ahí tus ambientaciones y montajes.
 
 Para el detalle general de una buena ficha, mirá [la ficha de proveedor que hace que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio).
 

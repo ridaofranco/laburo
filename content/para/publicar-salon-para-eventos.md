@@ -29,13 +29,7 @@ Si tenés un salón, una quinta, un espacio para eventos o un lugar que se alqui
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. Quien está organizando un evento entra a [/salones](/salones), dice cuántos son y dónde es, y ve los salones donde su evento entra. Después consulta la fecha directo.
 
-Para vos funciona así:
-
-- **Publicar es gratis.**
-- **Tu salón aparece en el directorio apenas lo publicás.**
-- **Las consultas te llegan a tu mail** y arreglás directo con esa persona.
-- **Quien consulta no necesita crear cuenta**, así que no se pierde gente en el camino.
-- **Podés editarlo o sacarlo cuando quieras** desde el link que te llega por mail.
+Para vos, publicar es gratis y el salón aparece en el directorio apenas lo cargás. Las consultas te llegan a tu mail y arreglás directo con quien te escribió, que no necesita crear cuenta para consultarte. El salón lo podés editar o sacar cuando quieras desde el link que te llega por mail.
 
 ## Qué cargás
 
@@ -69,11 +63,11 @@ Después, desde tu panel, **subís fotos**: hasta 8, de hasta 5 MB cada una.
 
 ## Lo que más pesa para que te consulten
 
-**La capacidad, bien cargada.** Es lo primero que pregunta cualquiera que organiza un evento y es con lo que te buscan. Si alguien pone que son 180, le mostramos los salones donde 180 entra. Cargá el máximo real, no el de la habilitación ideal ni el de "apretados". Si después no entran, la consulta no cierra y perdiste tiempo los dos.
+**La capacidad, bien cargada.** Es lo primero que pregunta cualquiera que organiza un evento y es con lo que te buscan. Si alguien pone que son 180, le mostramos los salones donde 180 entra. Conviene cargar el máximo con el que el salón funciona cómodo, porque si después la gente no entra, la consulta no avanza y los dos perdieron tiempo.
 
 **El mínimo, si lo tenés.** Si no alquilás para menos de 80 personas, ponelo. Así no te llegan consultas de reuniones de 20.
 
-**La zona y la dirección.** La mitad de la decisión es a qué distancia queda de donde vive la gente que va a ir. Una dirección clara ahorra preguntas.
+**La zona y la dirección.** Buena parte de la decisión depende de a qué distancia queda de donde vive la gente que va a ir. Una dirección clara ahorra preguntas.
 
 **Los tipos de evento.** Marcá los que van de verdad. También sirven para que te encuentren por palabra: alguien que busca "casamiento" te va a ver si lo marcaste.
 

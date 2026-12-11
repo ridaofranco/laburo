@@ -23,11 +23,11 @@ faqs:
     a: "Al pool se llega publicando una búsqueda: la ve la gente que hace ese trabajo, se postula quien puede y vos elegís mirando la experiencia de cada perfil. Después del evento podés marcar como favoritos a quienes rindieron, para tenerlos a mano la próxima vez."
 ---
 
-En eventos, casi ninguna productora hace todo sola. Una agencia de Buenos Aires gana un evento en Córdoba, en Mendoza o en Salta, y necesita a alguien en esa ciudad que conozca los salones, los proveedores, los permisos y la gente. Esa parte la subcontrata a una productora local. Si sos esa productora, esta página te cuenta cómo publicarte gratis en LABURO para que te encuentren.
+Una productora que quiere que otras le subcontraten la parte local de sus eventos se puede publicar gratis en LABURO en el rubro Producción de eventos, y los pedidos de presupuesto le llegan por mail. Es el caso típico de una agencia de Buenos Aires que gana un evento en Córdoba, en Mendoza o en Salta y necesita a alguien en esa ciudad que conozca los salones, los proveedores, los permisos y la gente.
 
 ## Así trabaja el rubro
 
-La subcontratación entre productoras es lo normal, no la excepción. Hay agencias que venden la idea y la marca, y productoras que la bajan a tierra en cada lugar. Hay productoras que se especializan en una parte (técnica, montaje, acreditación) y la hacen para otras. Y hay productoras chicas que, cuando les entra un evento grande, suman a otra para la operación.
+Entre productoras se subcontrata muy seguido. Hay agencias que venden la idea y la marca, y productoras que la bajan a tierra en cada lugar. Hay productoras que se especializan en una parte (técnica, montaje, acreditación) y la hacen para otras. Y hay productoras chicas que, cuando les entra un evento grande, suman a otra para la operación.
 
 Por eso en LABURO existe el rubro **Producción de eventos**: para que una productora se publique como proveedora de otras, igual que un sonido o un catering.
 
@@ -39,7 +39,7 @@ Publicarte es gratis. El paso a paso general está en [publicar tu servicio para
 
 ## Qué busca la agencia que subcontrata
 
-Quien te va a contratar no está buscando creatividad: eso ya lo tiene. Busca a alguien que resuelva en el lugar. Antes de pedirte precio quiere saber:
+La agencia que subcontrata ya tiene la idea y el cliente, y lo que necesita es alguien que resuelva en el lugar. Antes de pedirte precio quiere saber:
 
 | Duda | Cómo contestarla en tu ficha |
 |---|---|

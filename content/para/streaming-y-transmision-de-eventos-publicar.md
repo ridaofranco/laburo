@@ -18,23 +18,18 @@ faqs:
   - q: "¿Cómo pongo precio si cada transmisión es distinta?"
     a: "El precio es opcional y orientativo. Podés cargar un precio desde por persona, por jornada, por evento o por hora, o dejarlo vacío y aclarar en el detalle cómo cotizás. El presupuesto final lo armás con cada cliente."
   - q: "¿Puedo mostrar transmisiones anteriores?"
-    a: "La ficha no tiene galería: tu Instagram es tu portfolio. Cargá tu Instagram y tu web, con fragmentos de transmisiones y videos reales, que es lo primero que va a mirar quien te consulta."
+    a: "La ficha no tiene galería, así que quien te consulta va a mirar tu Instagram y tu web. Cargalos con fragmentos de transmisiones y videos reales."
   - q: "¿Qué pasa si una productora me invita a cotizar?"
     a: "Te llega un link por mail. Lo abrís sin cuenta, cargás tu precio, qué incluye, qué no y hasta cuándo vale. Si el pedido viene en ítems, cotizás cada uno y marcás los que no hacés. Tu precio lo ve solo quien te invitó."
 ---
 
 Si transmitís congresos híbridos, lanzamientos, recitales o casamientos para la familia que mira desde lejos, o si sos técnico de streaming y producción audiovisual, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail, y abajo está cómo se hace.
 
-## Que el evento llegue a los que no están
+## El streaming en LABURO
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. Cada vez más eventos tienen público del otro lado de la pantalla: el congreso con asistentes remotos, el lanzamiento que se ve en redes, el recital en vivo, la abuela que sigue el casamiento desde otra provincia.
 
-Quien arma el evento, sea una productora, una agencia, una empresa o una familia, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo.
-
-- **Publicar es gratis.**
-- **Las consultas te llegan a tu mail.** El trato lo arreglás directo con quien te consulta.
-- **Quien te consulta no necesita crear cuenta.**
-- **Editás o sacás tu ficha cuando quieras** desde tu panel.
+Quien arma el evento, sea una productora, una agencia, una empresa o una familia, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo. Publicar es gratis, las consultas te llegan a tu mail y el trato lo arreglás vos con quien te escribió, que no necesita crear cuenta. La ficha la editás o la sacás cuando quieras desde tu panel.
 
 ## Qué rubro elegir y qué quiere saber el organizador
 
@@ -61,13 +56,13 @@ Además, desde tu panel armás **«Cómo quiero que me consulten»**: hasta 12 p
 
 Quien te consulta quiere saber rápido si lo tuyo encaja con su evento. Lo que más ayuda:
 
-- **Internet, sin vueltas.** Si llevás tu propia conexión o de respaldo, decilo. Si depende del lugar, aclará qué necesitás que te den. Es lo primero que pregunta una productora.
+- **Internet.** Si llevás tu propia conexión o de respaldo, decilo. Si depende del lugar, aclará qué necesitás que te den. Es lo primero que pregunta una productora.
 - **Cámaras y operadores.** Cuántas cámaras usás y cuántas personas van. «Tres cámaras, un operador de switch y un técnico de sonido» dice más que «cobertura completa».
 - **Plataformas.** A dónde sale: plataforma de video, redes, plataforma de reuniones o un link privado para la familia.
 - **Grabación.** Si entregás el archivo completo, si editás un resumen y cuándo llega.
 - **Oradores remotos.** Si podés sumar a alguien que habla desde otro lugar y verlo en la pantalla del salón.
 - **Tiempo de prueba.** Cuántas horas antes necesitás entrar para probar señal y sonido.
-- **Instagram o web con trabajos reales.** La ficha no tiene galería: tu Instagram es tu portfolio.
+- **Instagram o web con trabajos reales.** Como la ficha no tiene galería, quien te consulta va a mirar ahí fragmentos de tus transmisiones.
 
 Para el detalle general de una buena ficha, mirá [la ficha de proveedor que hace que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio).
 

@@ -30,12 +30,7 @@ Si tenés una empresa de sonido, un catering, un servicio de seguridad, estructu
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. Quien organiza un evento, sea una productora, una empresa o una persona armando su fiesta, entra a [/servicios](/servicios), busca por rubro y por zona, y le pide presupuesto directo a cada proveedor.
 
-Para vos funciona así:
-
-- **Publicar es gratis.**
-- **Las consultas te llegan a tu mail.** No hay intermediario en la conversación: contestás vos y arreglás directo.
-- **Quien te consulta no necesita crear cuenta**, así que no se pierde gente en el camino.
-- **Podés editar o sacar tu ficha cuando quieras.**
+Para vos, publicar es gratis y las consultas te llegan a tu mail, así que contestás vos y arreglás directo con quien te escribió, sin nadie en el medio. Quien te consulta no necesita crear cuenta, y tu ficha la podés editar o sacar cuando quieras.
 
 ## Qué cargás
 

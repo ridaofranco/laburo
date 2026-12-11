@@ -23,11 +23,11 @@ faqs:
     a: "Nada. Publicar es gratis y no hace falta crear una cuenta. Las consultas te llegan a tu mail y arreglás directo con quien te escribe."
 ---
 
-Si tenés una estancia, una bodega, una galería, una casa antigua, un galpón o cualquier lugar que no es un salón pero se alquila para casamientos, rodajes o eventos de marca, esta página es para vos. Lo que te hace distinto es también lo que más preguntas genera. Te contamos qué conviene aclarar en tu ficha de LABURO para que te consulten los que ya saben cómo es.
+Una estancia, una bodega, una galería, una casa antigua o un galpón que se alquila para casamientos, rodajes o eventos de marca se puede publicar gratis en el directorio de salones de LABURO, y las consultas te llegan a tu mail. Lo importante en estos lugares es aclarar en la ficha qué hay y qué tiene que traer quien alquila, para que te escriban los que ya saben cómo es el espacio.
 
-## Lo que te diferencia es lo que más preguntan
+## Qué hay y qué hay que traer
 
-En un salón de fiestas, quien organiza da por hecho que hay baños, luz, mesas y una cocina. En un espacio no tradicional no da nada por hecho, y está bien que así sea. La pregunta de fondo es siempre la misma: **¿qué hay y qué tengo que traer?**
+En un salón de fiestas, quien organiza da por hecho que hay baños, luz, mesas y una cocina. En un espacio no tradicional no da nada por hecho. La pregunta de fondo es siempre la misma: **¿qué hay y qué tengo que traer?**
 
 Si tu ficha no lo contesta, pasan dos cosas: te escriben para preguntar lo básico, o directamente no te escriben porque no saben si se van a meter en un problema. Una ficha clara hace que las consultas que llegan sean de gente que ya entendió el espacio.
 
@@ -48,11 +48,11 @@ Si tu ficha no lo contesta, pasan dos cosas: te escriben para preguntar lo bási
 
 ## Si hay que traer todo, decilo primero
 
-Muchos espacios distintos se alquilan vacíos, y eso no es un defecto: hay productoras que prefieren armar desde cero. El problema es que lo descubran tarde.
+Muchos espacios distintos se alquilan vacíos, y hay productoras que lo prefieren porque arman todo desde cero. Lo que conviene evitar es que se enteren recién cuando ya están consultando la fecha.
 
 En «Qué tiene» marcá solo lo que hay. Y en la descripción hacé una lista corta de lo que tiene que traer quien alquila. Por ejemplo: «Se alquila el espacio vacío. Hay que traer mobiliario, vajilla, baños químicos y grupo electrógeno». Si trabajás con proveedores que ya conocen el lugar, decilo también: le ahorra a quien organiza buscar a ciegas.
 
-## Energía, baños y acceso: lo que traba un evento
+## Energía, baños y acceso
 
 **Energía.** Si hay red eléctrica, contá para qué alcanza: no es lo mismo cargar celulares que alimentar sonido, luces y una cocina. Si tenés generador propio, marcalo en «Qué tiene» y aclará en la descripción si está incluido o se cobra aparte. Si hay que traerlo, decilo.
 
@@ -62,7 +62,7 @@ En «Qué tiene» marcá solo lo que hay. Y en la descripción hacé una lista c
 
 ## Horario límite y vecinos
 
-Si hay un horario en el que la música tiene que bajar o el evento tiene que terminar, ponelo en la descripción y en «Algo que quieras aclarar antes», el texto que quien consulta lee antes de mandarte la fecha. Es mejor perder una consulta de alguien que quería fiesta hasta las 7 que cerrar una reserva que termina en problema.
+Si hay un horario en el que la música tiene que bajar o el evento tiene que terminar, ponelo en la descripción y en «Algo que quieras aclarar antes», el texto que quien consulta lee antes de mandarte la fecha. Así no te consulta quien quería fiesta hasta las 7 y no tenés que discutirlo el día del evento.
 
 El formulario de consulta que viene armado ya pregunta el horario del evento. Desde tu panel, en «Cómo quiero que me consulten», podés sumar las preguntas que te importan: si van a traer generador, cuántos vehículos de montaje entran o si necesitan alojamiento.
 
@@ -74,7 +74,7 @@ Si tu espacio queda lejos de la ciudad, la gente se va a preguntar cómo vuelve.
 
 En el directorio se busca por cantidad de personas, provincia y palabra. El cuadro «Qué buscás» lee tu nombre, tu línea de presentación, la descripción, la ciudad, los tipos de evento y lo que marcaste en «Qué tiene». Escribí en la descripción las palabras con las que te buscarían: viñedo, casona, galpón, galería, parque.
 
-Desde tu panel subís hasta 8 fotos de hasta 5 MB cada una. En un espacio distinto, la foto es lo que vende. Sumá también las que responden preguntas: el camino de acceso, los baños, el tablero de luz, dónde estacionan los camiones. Para el resto de la ficha, mirá [cómo describir tu salón para que te encuentren](/blog/como-describir-tu-salon-para-que-te-encuentren); si tenés parque o pileta, [quinta o salón con pileta en verano](/blog/quinta-o-salon-con-pileta-para-eventos-en-verano). Y si hay que montar carpa, quien organiza la va a buscar como en [carpas y estructuras para eventos](/blog/carpas-y-estructuras-para-eventos-que-te-pidan-precio).
+Desde tu panel subís hasta 8 fotos de hasta 5 MB cada una. En un espacio distinto las fotos pesan mucho en la decisión. Sumá también las que responden preguntas: el camino de acceso, los baños, el tablero de luz, dónde estacionan los camiones. Para el resto de la ficha, mirá [cómo describir tu salón para que te encuentren](/blog/como-describir-tu-salon-para-que-te-encuentren); si tenés parque o pileta, [quinta o salón con pileta en verano](/blog/quinta-o-salon-con-pileta-para-eventos-en-verano). Y si hay que montar carpa, quien organiza la va a buscar como en [carpas y estructuras para eventos](/blog/carpas-y-estructuras-para-eventos-que-te-pidan-precio).
 
 ## Publicá tu espacio
 

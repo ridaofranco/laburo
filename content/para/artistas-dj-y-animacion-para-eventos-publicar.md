@@ -25,16 +25,11 @@ faqs:
 
 Si sos DJ, tocás en una banda, hacés un show en vivo o trabajás de animador en fiestas, podés publicarte gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail. Abajo está en qué rubro conviene cargarte y cómo llegan los pedidos.
 
-## Por qué existe un lugar para lo artístico
+## Los rubros artísticos en LABURO
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. En los presupuestos reales de eventos, la parte artística (el DJ, el show, la animación) aparece casi siempre, y por eso el directorio tiene rubros propios para eso.
 
-Quien organiza un evento, sea una productora, una empresa armando su fiesta de fin de año o una familia con un cumpleaños de 15, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo.
-
-- **Publicar es gratis.**
-- **Las consultas te llegan a tu mail.** Contestás vos y arreglás directo.
-- **Quien te consulta no necesita crear cuenta.**
-- **Editás o sacás tu ficha cuando quieras** desde tu panel.
+Quien organiza un evento, sea una productora, una empresa armando su fiesta de fin de año o una familia con un cumpleaños de 15, entra a [/servicios](/servicios), filtra por rubro y por provincia, y te pide presupuesto directo. Publicar es gratis, las consultas te llegan a tu mail y arreglás vos con quien te escribió, que no necesita crear cuenta. La ficha la editás o la sacás cuando quieras desde tu panel.
 
 ## Qué rubro elegir
 
@@ -69,7 +64,7 @@ Del otro lado hay alguien que no te conoce y tiene que imaginarse su evento con 
 - **Qué incluye.** Si llevás equipo, luces, micrófonos, cotillón, conducción. Es lo primero que te van a preguntar y lo que hace comparable tu precio.
 - **Qué necesitás del lugar.** Toma de corriente, espacio mínimo, camarín, horario de prueba de sonido. Evita sorpresas el día del evento.
 - **Estilo o repertorio.** Géneros, si tomás pedidos, si adaptás la música al público.
-- **Instagram o web con material real.** La ficha no tiene galería: tu Instagram es tu demo. Que tenga videos de shows recientes.
+- **Instagram o web con material real.** Como la ficha no tiene galería, quien te consulta va a mirar tu Instagram para saber cómo suena y cómo se ve tu show, así que conviene que tenga videos recientes.
 
 Para el detalle general de cómo armar una buena ficha, mirá [la ficha de proveedor que hace que te pidan precio](/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio).
 

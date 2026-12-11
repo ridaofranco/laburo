@@ -23,9 +23,9 @@ faqs:
     a: "No es obligatorio. Si te sirve, podés cargar un precio desde, por persona, por jornada, por evento o por hora. Es orientativo: el número final lo arreglás con cada cliente."
 ---
 
-Hay una parte del evento que nadie ve cuando sale bien: la seguridad, la ambulancia, la limpieza, los baños, las vallas, la energía, el aire y el camión que llega a horario. Si das alguno de esos servicios, esta página te cuenta cómo publicarte gratis en el directorio de LABURO y qué conviene mostrar para que quien organiza te pida precio a vos.
+Si hacés seguridad, servicio médico, limpieza, baños químicos, vallado, energía, climatización o logística para eventos, podés publicar tu servicio gratis en el directorio de proveedores de LABURO y recibir los pedidos de presupuesto en tu mail. Abajo está en qué rubro cargarte y qué conviene aclarar en la ficha para que quien organiza te pida precio.
 
-## Qué es LABURO y por qué te sirve
+## Qué es LABURO
 
 LABURO es la plataforma de [SOMOS DER](https://www.somosder.ar), productora de eventos de Buenos Aires, para armar eventos en un solo lugar: staff, proveedores y salones. Quien organiza entra a [/servicios](/servicios), filtra por rubro y por provincia, y te manda un pedido de presupuesto desde tu ficha, sin crear cuenta. El pedido te llega por mail y lo contestás directo.
 
@@ -75,7 +75,7 @@ Más ideas para la ficha en [cómo armar una ficha de proveedor que te pidan pre
 
 Desde tu panel, en "Cómo quiero que me consulten", podés armar el formulario que completa quien te pide precio, con hasta 12 preguntas. Si no lo armás, se usa uno base con tipo de evento, fecha, lugar, cantidad de personas, qué necesita y presupuesto aproximado.
 
-En operación conviene sumar las dos o tres preguntas sin las que no podés cotizar: si es al aire libre o techado, cuántas horas dura con montaje incluido, si hay energía en el lugar, si hay acceso para vehículos. Pocas y precisas: cada pregunta de más es gente que no termina el pedido.
+En operación conviene sumar las dos o tres preguntas sin las que no podés cotizar: si es al aire libre o techado, cuántas horas dura con montaje incluido, si hay energía en el lugar, si hay acceso para vehículos. Conviene que sean pocas, porque con un formulario largo hay gente que deja el pedido por la mitad.
 
 ## Cuando te llega un pedido
 
