@@ -22,11 +22,13 @@ faqs:
     a: "Creás la cuenta gratis como productora o empresa y cargás el evento con el rol Valet parking, la zona y los horarios de llegada y salida. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
-El valet parking es lo primero que ve un invitado al llegar y lo último cuando se va. Si funciona, nadie lo nota. Si falla, la fila de autos en la calle, la llave que no aparece o el auto con un raspón son lo que el invitado se lleva del evento. Esta nota es para productoras, empresas y organizadores que van a sumar valet a un casamiento, una gala, un lanzamiento o un evento corporativo: qué hace, cuántas personas poner, cómo cuidar las llaves y qué papeles pedir.
+## ¿Qué hay que pedirle a un servicio de valet parking y cuántas personas poner?
+
+El equipo se calcula por cuántos autos llegan juntos en la franja más cargada y cuánto tarda un viaje completo, y además hace falta un registro de llaves con ticket numerado, licencia clase B vigente para cada valet, cero alcohol en el turno y el lugar de estacionamiento visto antes. El valet es lo primero que ve un invitado al llegar y lo último cuando se va, así que una fila de autos en la calle o una llave que no aparece se notan mucho. Esta nota es para productoras, empresas y organizadores.
 
 ## Qué hace el valet
 
-Cuatro tareas, en este orden:
+Son cuatro tareas, en este orden:
 
 - **Recibir.** El invitado frena en la puerta, el valet le abre, le saluda, recorre el auto con la vista y le entrega el comprobante.
 - **Estacionar.** Lleva el auto al lugar acordado (playa del salón, estacionamiento cercano, sector reservado) y vuelve a la puerta.
@@ -39,19 +41,19 @@ En LABURO el rol se llama **Valet parking**. Si el evento traslada invitados (de
 
 ## Cuántas personas poner
 
-No alcanza con la cantidad total de autos: lo que manda es **cuántos llegan juntos**. En un casamiento o una gala, casi todos llegan en la misma media hora y se van en la misma media hora. Necesitás tres datos:
+Más que la cantidad total de autos, lo que cuenta es **cuántos llegan juntos**. En un casamiento o una gala, casi todos llegan en la misma media hora y se van en la misma media hora. Necesitás tres datos:
 
 1. **Cuántos autos esperás.** Sale de la lista de invitados y de cuántos vienen en auto propio (preguntalo en la confirmación).
 2. **La franja de llegada más cargada.** Qué parte de esos autos llega en la primera hora, y lo mismo para la salida.
-3. **El tiempo de un viaje completo.** Recibir, manejar hasta el lugar, estacionar, dejar la llave y volver caminando a la puerta. Depende de la distancia: no es lo mismo una playa dentro del predio que un estacionamiento a dos cuadras.
+3. **El tiempo de un viaje completo.** Recibir, manejar hasta el lugar, estacionar, dejar la llave y volver caminando a la puerta. Depende de la distancia, porque una playa dentro del predio y un estacionamiento a dos cuadras cambian mucho el tiempo.
 
-**Ejemplo con números supuestos** (solo para mostrar la cuenta, no son datos reales): esperás 80 autos y calculás que 56 llegan en la primera hora. Si un viaje completo lleva 8 minutos, un valet mueve unos 7 autos por hora. Para 56 autos en esa hora necesitás 8 valets manejando, más una persona fija en el puesto de llaves que no maneja. Si a la salida se van casi todos juntos, el equipo tiene que estar completo otra vez en ese momento, no a media máquina.
+**Ejemplo con números supuestos** (inventados, solo para mostrar la cuenta): esperás 80 autos y calculás que 56 llegan en la primera hora. Si un viaje completo lleva 8 minutos, un valet mueve unos 7 autos por hora. Para 56 autos en esa hora necesitás 8 valets manejando, más una persona fija en el puesto de llaves que no maneja. Si a la salida se van casi todos juntos, el equipo tiene que estar completo otra vez en ese momento, no a media máquina.
 
-Las horas del medio suelen ser tranquilas. Ahí se organizan los descansos, pero nadie se va antes del final: el pico de salida es el que más se nota. Cómo armar esa grilla está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo), y la lógica general en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
+Las horas del medio suelen ser tranquilas. Ahí se organizan los descansos, y el equipo completo tiene que estar para el pico de salida. Cómo armar esa grilla está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo), y la lógica general en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 ## El registro de llaves
 
-Es el punto donde más se juega la confianza del invitado. Un sistema simple que funciona:
+Es lo que más cuida el invitado. Un sistema simple que funciona:
 
 | Paso | Qué se hace |
 |---|---|
@@ -62,7 +64,7 @@ Es el punto donde más se juega la confianza del invitado. Un sistema simple que
 | Una sola persona | Solo quien está en el puesto de llaves las entrega |
 | Salida | Se tacha el número en la planilla cuando el auto se devuelve |
 
-Dos reglas más: el auto se entrega solo contra el comprobante, y si alguien lo perdió, se resuelve con la persona del puesto de llaves y la coordinación, nunca en la vereda y a las apuradas.
+Dos reglas más: el auto se entrega solo contra el comprobante, y si alguien lo perdió, se resuelve con la persona del puesto de llaves y la coordinación, fuera de la vereda y sin apuro.
 
 ## La licencia de conducir
 
@@ -87,14 +89,14 @@ Si el evento es en un hotel, el hotel puede tener su propio servicio: aclaralo a
 
 ## Errores comunes
 
-- **Calcular por el total de autos** y no por la franja de llegada.
+- **Calcular por el total de autos** en lugar de por la franja de llegada.
 - **Equipo a media máquina en la salida**, cuando todos se van juntos.
 - **Llaves sin número** o entregadas por cualquiera del equipo.
 - **No anotar el estado del auto** al recibirlo.
 - **No pedir la licencia** hasta el día del evento.
 - **Lugar de estacionamiento sin visitar**, que resulta más lejos o más chico de lo que parecía.
 
-## Armá el equipo
+## Cómo se hace en LABURO
 
 Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Valet parking, la zona y los horarios de llegada y salida y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
 

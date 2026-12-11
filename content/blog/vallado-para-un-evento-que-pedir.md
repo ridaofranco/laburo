@@ -22,11 +22,13 @@ faqs:
     a: "Creás la cuenta gratis como productora o empresa en /registrar-productora y cargás el evento con el rol Control de accesos, la zona y los horarios. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona que elegís acepta la oferta desde el teléfono. Al proveedor de vallado lo encontrás en /servicios y le pedís precio por formulario."
 ---
 
-Una fila mal armada se nota antes de que empiece el evento: gente amontonada en la vereda, colados, un ingreso que no avanza y nadie que sepa dónde termina la cola. El vallado es lo que le da forma a ese momento. Esta nota es para productoras, empresas y organizadores que van a armar un recital, un festival, una feria o un evento con entrada: qué tipos de vallas hay, cómo planear la fila, cuánto pedir y quién hace qué.
+## ¿Qué hay que pedirle al proveedor de vallado para un evento?
+
+Hay que decirle qué tiene que hacer cada tramo (ordenar filas, controlar ingresos o separar sectores), qué público esperás y pasarle un plano con los ingresos, las salidas de emergencia y los puntos de control. Con eso el proveedor recomienda el tipo de valla para cada lugar y la cantidad. Esta nota es para productoras, empresas y organizadores.
 
 ## Para qué sirve el vallado
 
-Tres trabajos, que conviene separar porque piden vallas distintas:
+Hace tres trabajos, que conviene separar porque piden vallas distintas:
 
 - **Ordenar filas.** Marcar por dónde espera la gente y hacia dónde avanza.
 - **Controlar ingresos.** Llevar a todos a un punto donde se revisa la entrada, la acreditación o el bolso.
@@ -44,7 +46,7 @@ El proveedor sabe qué modelos tiene y cuánto aguanta cada uno. Tu trabajo es d
 
 ## Cómo planear el recorrido de la fila
 
-Empezá por el plano, no por las vallas:
+Empezá por el plano:
 
 1. **Marcá los ingresos y las salidas.** Las salidas de emergencia se marcan primero y quedan libres siempre.
 2. **Ubicá los puntos de control.** Dónde se escanea la entrada, dónde se revisa el bolso, dónde está acreditación. Cada punto es un embudo: la fila tiene que llegar ahí de a una o de a dos personas.
@@ -53,11 +55,11 @@ Empezá por el plano, no por las vallas:
 5. **Dejá una vía libre.** Para personas con movilidad reducida, para emergencias y para que el staff circule sin cruzar la fila.
 6. **Pensá la salida.** Que la gente que sale no se cruce con la que entra.
 
-Para dimensionar cuántos puntos de control poner, el dato que manda es **cuánta gente llega junta** y **cuánto tarda cada control**. Con esas dos cosas sabés cuántas personas pasa cada puesto por hora y cuántos puestos abrir en el pico. La lógica es la misma que en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
+Para dimensionar cuántos puntos de control poner, lo que cuenta es **cuánta gente llega junta** y **cuánto tarda cada control**. Con esas dos cosas sabés cuántas personas pasa cada puesto por hora y cuántos puestos abrir en el pico. La lógica es la misma que en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 
 ## Cuánto vallado pedir
 
-No hay un número fijo por invitado. Sale del plano:
+La cantidad sale del plano:
 
 - **Medí cada tramo.** En la visita técnica o sobre un plano a escala: perímetros, frentes, separaciones de sector.
 - **En la fila, contá los dos lados.** Un pasillo de fila lleva vallas a ambos costados, y cada vuelta del zigzag suma tramos.
@@ -81,7 +83,7 @@ Antes de abrir puertas, alguien de coordinación recorre el armado con el plano 
 
 ## Quién controla la fila
 
-La valla no ordena sola. El **personal de control de accesos** es el que hace que la fila funcione: indica a la gente en qué fila va, revisa entradas o acreditaciones, abre y cierra puestos según el ritmo y avisa a coordinación si la cola se va de lo previsto. Para eventos con mucho público suele sumarse **seguridad**, que es otro rol con otras habilitaciones; lo cuenta la nota sobre [seguridad privada en eventos en CABA](/blog/seguridad-privada-en-eventos-caba).
+La fila funciona con el **personal de control de accesos**, que indica a la gente en qué fila va, revisa entradas o acreditaciones, abre y cierra puestos según el ritmo y avisa a coordinación si la cola se va de lo previsto. Para eventos con mucho público suele sumarse **seguridad**, que es otro rol con otras habilitaciones; lo cuenta la nota sobre [seguridad privada en eventos en CABA](/blog/seguridad-privada-en-eventos-caba).
 
 Cómo es ese rol y qué pedirle al equipo está en la página de [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion). Si el evento es un show, mirá [staff para un recital o show en vivo](/blog/staff-para-un-recital-o-show-en-vivo), y si es al aire libre, [staff para un festival al aire libre](/blog/staff-para-un-festival-al-aire-libre).
 
@@ -103,6 +105,6 @@ Las exigencias concretas (cantidad y ancho de salidas, planes de evacuación, ha
 - **Vallas tapando una salida** porque "era solo un rato".
 - **Nadie a cargo de la fila**, solo las vallas.
 
-## Armá el equipo
+## Cómo se hace en LABURO
 
 Si sos productora, empresa u organizador, [registrate gratis](/registrar-productora), cargá tu evento con el rol Control de accesos, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Al proveedor de vallado lo encontrás en [servicios](/servicios) y le pedís precio por formulario.
