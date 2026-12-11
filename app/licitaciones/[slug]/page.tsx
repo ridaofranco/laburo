@@ -31,12 +31,19 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const l = await traer(slug);
-  if (!l) return { title: "LABURO. | Licitación" };
+  if (!l) return { title: "Pedido de presupuesto cerrado | LABURO", robots: { index: false, follow: true } };
+  const cierra = l.cierra_at
+    ? new Date(String(l.cierra_at)).toLocaleDateString("es-AR", {
+        day: "numeric",
+        month: "long",
+        timeZone: "America/Argentina/Buenos_Aires",
+      })
+    : null;
   return {
     title: `${l.quien} pide presupuesto: ${l.titulo} | LABURO`,
     description:
       (l.descripcion as string | null)?.slice(0, 160) ??
-      `Presupuestá este pedido en LABURO. Cierra el ${l.cierra_at}.`,
+      `${l.quien} pide presupuesto para ${l.titulo}. Podés mandar el tuyo en LABURO sin crear una cuenta${cierra ? `; se reciben hasta el ${cierra}` : ""}.`,
     alternates: { canonical: `/licitaciones/${slug}` },
   };
 }
