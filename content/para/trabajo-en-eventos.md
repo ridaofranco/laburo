@@ -21,7 +21,7 @@ faqs:
   - q: "¿El trabajo en eventos es fijo?"
     a: "No. Es trabajo eventual: se contrata por evento, con fechas y horarios definidos. Hay semanas con varios eventos y semanas sin ninguno. Mucha gente lo usa para complementar otro ingreso o un estudio."
   - q: "¿En qué ciudades hay trabajo en eventos?"
-    a: "La mayor parte de los eventos y del pool de LABURO está en Buenos Aires y el AMBA. Hay páginas por ciudad con los números de cada pool para La Plata, Mar del Plata, Bahía Blanca, Rosario, Córdoba, Posadas, Resistencia y Corrientes, Formosa, Catamarca y Bariloche."
+    a: "La mayor parte de los eventos y del pool de LABURO está en Buenos Aires y el AMBA. Hay páginas por ciudad con los números de cada pool para La Plata, Mar del Plata, Bahía Blanca, Rosario, Córdoba, Mendoza, Posadas, Resistencia y Corrientes, Formosa, Catamarca y Bariloche."
 ---
 
 Para conseguir trabajo en eventos cargás tu perfil gratis en LABURO y te postulás a las búsquedas abiertas de la [bolsa de trabajo](/empleos), donde productoras y empresas publican puestos de barra, salón, puerta, recepción, montaje y técnica para fiestas, congresos, recitales, ferias, casamientos y eventos de empresa. Es trabajo por evento, de unas horas o unos días, y postularte es gratis.
@@ -53,6 +53,7 @@ El funcionamiento es el mismo en todo el país. Cada ciudad tiene su página, co
 - [Trabajo en eventos en Bahía Blanca](/para/trabajo-en-eventos-en-bahia-blanca)
 - [Trabajo en eventos en Rosario y Santa Fe](/para/trabajo-en-eventos-en-rosario)
 - [Trabajo en eventos en Córdoba](/para/trabajo-en-eventos-en-cordoba)
+- [Trabajo en eventos en Mendoza](/para/trabajo-en-eventos-en-mendoza)
 - [Trabajo en eventos en Posadas y Misiones](/para/trabajo-en-eventos-en-posadas-y-misiones)
 - [Trabajo en eventos en Resistencia y Corrientes](/para/trabajo-en-eventos-en-resistencia-y-corrientes)
 - [Trabajo en eventos en Formosa](/para/trabajo-en-eventos-en-formosa)
