@@ -390,14 +390,14 @@ export default async function LandingPage() {
                * cambia de tamaño ni de lugar: sus clases pasaron al <span>. */}
               <h1>
                 <span className="label-tech text-[11px] tracking-[0.3em] text-[#0047ff] block">
-                  Personal para eventos y trabajo en eventos // por SOMOS DER
+                  Staff y trabajo en eventos en toda Argentina // por SOMOS DER
                 </span>
                 <span className="block font-[family-name:var(--font-syne)] font-extrabold uppercase tracking-tighter leading-[0.88] text-[clamp(40px,8vw,116px)] mt-6">
-                  <span className="block whitespace-normal md:whitespace-nowrap">
-                    Tu evento.
+                  <span className="block whitespace-normal lg:whitespace-nowrap">
+                    Personal para
                   </span>
-                  <span className="block whitespace-normal md:whitespace-nowrap text-transparent [-webkit-text-stroke:1.5px_#f5f5f5]">
-                    Entero.
+                  <span className="block whitespace-normal lg:whitespace-nowrap text-transparent [-webkit-text-stroke:1.5px_#f5f5f5]">
+                    eventos.
                   </span>
                 </span>
               </h1>
@@ -425,9 +425,11 @@ export default async function LandingPage() {
                 className="md:col-span-6 lg:col-start-7 lg:col-span-6"
               >
                 <p className="text-[18px] md:text-[21px] leading-[1.6] text-[#8a8a8a] max-w-[560px]">
-                  El staff, los proveedores y el salón, en un solo lugar. El equipo
-                  te lo armamos con gente real del pool, y a proveedores y
-                  salones les escribís directo. Sin planillas eternas ni cadenas de WhatsApp.
+                  Publicás una búsqueda por cada puesto que te falta, se postula
+                  la gente del pool, que tiene su perfil y su CV cargados, y vos
+                  elegís. A los proveedores y salones del directorio les escribís
+                  directo. Si buscás trabajo en eventos, te sumás y te avisamos
+                  cuando aparece una búsqueda que te sirve.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 mt-10">
                   <Link
