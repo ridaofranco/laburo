@@ -20,37 +20,37 @@ faqs:
     a: "En LABURO, el pago se coordina con SOMOS DER dentro de los 10 días hábiles de realizado el trabajo. El monto ya estaba escrito en la propuesta que aceptaste, así que no se define ni se ajusta después del evento."
 ---
 
-Aceptaste tu primera propuesta. Ahora viene la parte que nadie te cuenta: cómo es el día, a qué hora se llega de verdad, qué llevar y cómo queda registrado tu horario.
+## ¿Cómo es el primer día trabajando en un evento?
 
-Esta guía es eso, en orden cronológico.
+Se llega al horario de convocatoria que dice la propuesta, que es antes de que abra el evento, con el documento, el celular cargado para fichar la entrada y la salida, y lo que pidan las condiciones. Ahí te presentás con quien coordina, hacés el briefing y trabajás hasta el horario de salida, que también se ficha. Abajo va todo en orden, desde la noche anterior hasta que volvés a tu casa.
 
 ## Antes: releé la propuesta
 
 La propuesta que aceptaste ya tiene casi todo lo que necesitás saber: **el rol, el evento, cuándo, dónde, el pago y las condiciones**.
 
-Ese último campo, condiciones, es el que más se saltea y el que más problemas evita. Es donde el productor aclara lo particular de ese evento: vestimenta, si hay que llevar algo, cualquier detalle que no entra en las otras filas. Leelo la noche anterior, no en el colectivo.
+El campo de condiciones es el que más se saltea y el que más problemas evita. Es donde el productor aclara lo particular de ese evento: vestimenta, si hay que llevar algo, cualquier detalle que no entra en las otras filas. Leelo la noche anterior, no en el colectivo.
 
-Si algo no está claro ahí, preguntá antes. Preguntar el día anterior es normal; preguntar en la puerta, con el evento arrancando, es tarde para todos.
+Si algo no está claro ahí, preguntá antes. Preguntar el día anterior es normal, y en la puerta, con el evento arrancando, ya es tarde.
 
-## El recordatorio: tu red de seguridad
+## El recordatorio
 
 El día antes o el mismo día del evento te llega un **recordatorio de tu turno** por mail, con el rol, el evento y el horario.
 
 Ese mail dice algo importante: si pasó algo y no vas a llegar, avisá ahora mismo por WhatsApp.
 
-Tomátelo en serio, porque es la diferencia entre un problema y un desastre. **Un aviso con horas de anticipación se cubre.** El mismo faltante descubierto con la puerta abierta deja un puesto vacío y arruina el evento de otro. Nadie te va a castigar por avisar; lo que sí te deja afuera de futuras convocatorias es desaparecer.
+Conviene hacerle caso, porque **un aviso con horas de anticipación se puede cubrir**. Si el faltante se descubre con la puerta abierta, queda un puesto vacío en pleno evento. Avisar no te perjudica, y no avisar sí hace que la productora no te vuelva a elegir.
 
-## Los horarios: convocatoria no es apertura
+## Los horarios
 
 El horario que figura en tu propuesta es el de **convocatoria**, y casi nunca coincide con la hora en que abre el evento. Se convoca antes a propósito: para el briefing, para armar, para que todo esté funcionando cuando llega el público.
 
 Tres cosas que conviene tener claras si es tu primer evento:
 
-- **Llegá al horario, no unos minutos después.** En eventos no hay margen: si la puerta abre a las 20, a las 20 tiene que haber alguien.
+- **Llegá al horario.** En eventos no hay margen: si la puerta abre a las 20, a las 20 tiene que haber alguien.
 - **Los turnos pueden ser largos** y en gran parte de los roles se está de pie todo el tiempo.
 - **El montaje y el desmontaje existen.** Si tu rol es de montaje o desmontaje, tu trabajo pasa antes de que llegue el público o después de que se va, muchas veces de madrugada.
 
-Una recomendación que se repite en el rubro: **resolvé la vuelta antes de ir.** Un desmontaje que termina a las 5 de la mañana en una zona sin transporte es un problema si lo pensás recién a las 5 de la mañana.
+Una recomendación que se repite en el rubro: **resolvé la vuelta antes de ir.** Si el desmontaje termina a las 5 de la mañana en una zona sin transporte, conviene saber de antemano cómo vas a volver.
 
 ## Qué llevar
 
@@ -58,7 +58,7 @@ Una recomendación que se repite en el rubro: **resolvé la vuelta antes de ir.*
 - **El celular cargado.** El fichaje se hace desde el teléfono. Un cargador o una batería portátil no sobran en un turno largo.
 - **La propuesta a mano**, con el horario y la dirección.
 - **Lo que digan las condiciones** de tu propuesta: vestimenta, calzado, herramientas.
-- **Calzado cómodo**, si nadie especificó otra cosa. Vas a estar parado más de lo que creés.
+- **Calzado cómodo**, si nadie especificó otra cosa. Vas a estar parado muchas horas.
 
 ## Cómo llegar
 
@@ -68,7 +68,7 @@ Si es un lugar que no conocés, miralo la noche anterior. Los predios de eventos
 
 ## El fichaje: entrada y salida
 
-En los eventos donde está habilitado, tu horario no depende de la memoria de nadie: lo registrás vos.
+En los eventos donde está habilitado, tu horario lo registrás vos.
 
 Funciona así: entrás a tu panel de staff desde el celular, y **al llegar tocás entrada**. En ese momento se toma tu ubicación para dejar constancia de que estabas ahí, así que **necesitás darle permiso de ubicación al navegador: sin eso el fichaje no se puede completar**. Si estás lejos del predio igual podés fichar, pero queda registrada la distancia.
 
@@ -86,31 +86,27 @@ Ese registro es lo que respalda tu pago. Si alguna vez hay una diferencia, se pl
 Apenas llegás, resolvé estas tres y el día se te hace mucho más fácil:
 
 1. **¿Quién es mi referente?** A quién le preguntás y a quién le avisás si pasa algo.
-2. **¿Cuál es exactamente mi puesto?** Dónde estás parado y qué hacés. "Personal de apoyo" no es un rol: pedí que te lo definan.
+2. **¿Cuál es exactamente mi puesto?** Dónde estás parado y qué hacés. Si te dicen solo "personal de apoyo", pedí que te lo definan.
 3. **¿Cómo funcionan los descansos y las comidas?** Cuándo y con quién te relevás.
 
-Y una regla general para un primer evento: si no sabés algo, preguntá temprano. En un evento, un error que se corrige a las 19 no existe; el mismo error a las 23, con la barra llena, sí.
+Y una regla general para un primer evento: si no sabés algo, preguntá temprano. Un error que se corrige a las 19 se arregla sin problema, y el mismo error a las 23, con la barra llena, cuesta mucho más.
 
 ## Después: cuándo cobrás
-
-La pregunta directa, con la respuesta directa:
 
 > **El pago se coordina con SOMOS DER dentro de los 10 días hábiles de realizado el trabajo.**
 
 El monto ya estaba escrito en la propuesta que aceptaste, antes de que dijeras que sí. No se define después del evento ni se ajusta sobre la marcha.
 
-## Lo que hace que haya un segundo evento
+## Cómo conseguir el segundo evento
 
 Aceptar una propuesta significa que **quedás confirmado para ese evento**. No es un empleo fijo y no hay una cantidad de eventos asegurada.
 
-Pero lo que sí controlás es todo lo que hace que te vuelvan a llamar, y es más simple de lo que parece: **llegar a horario, hacer bien tu trabajo, fichar entrada y salida, y avisar apenas sabés que no vas a poder ir.**
+Lo que hace que una productora te vuelva a elegir o te convoque directo es **llegar a horario, hacer bien tu trabajo, fichar entrada y salida, y avisar apenas sabés que no vas a poder ir.**
 
-En un rubro donde la mayoría de los problemas son de gente que no aparece, ser confiable es la mejor carta que tenés.
-
-Todo esto pasa en cualquier productora seria. Lo escribimos desde [SOMOS DER](https://somosder.ar), que produce eventos y contrata staff eventual todas las semanas, así que es lo que vas a encontrar del otro lado el día que te toque.
+En este rubro la mayoría de los problemas son de gente que no aparece, así que eso pesa mucho. Lo escribimos desde [SOMOS DER](https://somosder.ar), que produce eventos y contrata staff eventual.
 
 Si tu primer trabajo va a ser en una activación de marca, leé también [trabajar de promotora o azafata](/para/trabajar-de-promotora-o-azafata).
 
-## Sumate al pool
+## Para empezar
 
-Cargá tu perfil, subí tu CV, elegí tus puestos y tu disponibilidad. Es gratis y toma unos minutos: [sumate a LABURO](/sumate).
+Cargá tu perfil, subí tu CV, elegí tus puestos y tu disponibilidad. Es gratis, y después te postulás a las búsquedas que publican las productoras: [sumate a LABURO](/sumate).
