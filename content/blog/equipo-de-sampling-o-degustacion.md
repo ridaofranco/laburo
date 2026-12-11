@@ -13,7 +13,7 @@ faqs:
   - q: "¿Qué hace un equipo de sampling o degustación?"
     a: "Ofrece el producto a la gente que pasa, cuenta en pocas palabras el mensaje que eligió la marca y registra cuántas unidades entregó. Además mantiene el puesto ordenado, repone a tiempo y avisa cuando el stock se acerca al final. Al cierre del día entrega un reporte con cantidades y observaciones."
   - q: "¿Cuántas personas necesito para una acción de sampling?"
-    a: "Se calcula por ritmo, no por intuición: cuántas entregas por hora hace una persona con tu producto, cuánta gente pasa por el punto en la hora de más movimiento y cuántas horas dura la acción. Con eso sabés cuántas personas por punto, y después sumás los relevos para que nadie trabaje el turno entero sin descanso."
+    a: "Se calcula por ritmo: cuántas entregas por hora hace una persona con tu producto, cuánta gente pasa por el punto en la hora de más movimiento y cuántas horas dura la acción. Con eso sabés cuántas personas por punto, y después sumás los relevos para que nadie trabaje el turno entero sin descanso."
   - q: "¿El equipo de degustación necesita carnet de manipulador de alimentos?"
     a: "Si reparte comida o bebida, lo más probable es que sí. El artículo 21 del Código Alimentario Argentino alcanza a toda persona que esté o pueda estar en contacto con alimentos donde se comercializan. Pedilo como requisito al convocar y revisá la fecha de vencimiento."
   - q: "¿Qué cambia si la degustación es de bebidas con alcohol?"
@@ -22,24 +22,26 @@ faqs:
     a: "Creás la cuenta gratis como productora o marca y cargás la acción con el rol Sampling / degustación (o Promotor/a y Brand ambassador, según el caso). Publicás la búsqueda, se postula la gente del pool de tu zona y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios, la acepta desde el teléfono y queda confirmada para esa fecha."
 ---
 
-Una acción de sampling parece simple: alguien con una bandeja y una sonrisa. En la práctica es una operación con stock, ritmo, mensaje y reporte. Si el equipo está bien armado, la marca sabe al final del día cuántas unidades salieron, dónde y qué dijo la gente. Si está mal armado, sobran cajas en un punto, faltan en otro y nadie sabe qué pasó. Esta nota es para agencias y marcas que tienen que armar ese equipo.
+## ¿Qué hace un equipo de sampling o degustación?
+
+Un equipo de sampling ofrece el producto a la gente que pasa, cuenta el mensaje que eligió la marca, registra cuántas unidades entregó y al cierre del día entrega un reporte. Para armarlo hay que calcular cuántas personas van por punto según el ritmo de entrega, pedir el perfil adecuado y, si hay comida o alcohol, revisar el carnet de manipulador y la regla de edad. Esta nota es para agencias y marcas.
 
 ## Qué hace el equipo
 
-Tres tareas, en este orden de importancia:
+Tiene tres tareas, en este orden de importancia:
 
-- **Ofrecer el producto.** Acercarse, invitar a probar, entregar la muestra en la medida que definió la marca. No perseguir a nadie y no regalar de más.
+- **Ofrecer el producto.** Acercarse, invitar a probar, entregar la muestra en la medida que definió la marca. Sin perseguir a nadie ni regalar de más.
 - **Contar el mensaje.** Una o dos frases que la marca eligió (qué es, qué tiene de distinto, dónde se consigue). El equipo no improvisa beneficios ni promete cosas que no están en el brief.
-- **Registrar lo entregado.** Unidades al inicio, reposiciones, unidades al cierre y mermas. Es el dato que la marca va a usar para medir la acción, y si no se anota en el momento, después se inventa.
+- **Registrar lo entregado.** Unidades al inicio, reposiciones, unidades al cierre y mermas. Es el dato que la marca usa para medir la acción, y si no se anota en el momento después no hay forma de reconstruirlo bien.
 
 Alrededor de eso: mantener el puesto limpio, cuidar la cadena de frío si el producto la necesita, reponer antes de quedarse en cero y avisar a coordinación cuando algo se sale del plan.
 
 ## Cuántas personas poner
 
-La cuenta sale del ritmo, no del pico imaginado. Necesitás tres datos por punto:
+La cuenta sale del ritmo de entrega. Necesitás tres datos por punto:
 
 1. **Cuánta gente pasa** en la hora de más movimiento (lo da el lugar, una visita previa o la experiencia de acciones anteriores en ese punto).
-2. **Cuántas entregas por hora hace una persona** con tu producto. No es lo mismo dar un sobre que servir una medida, explicar y limpiar.
+2. **Cuántas entregas por hora hace una persona** con tu producto. Dar un sobre lleva mucho menos tiempo que servir una medida, explicar y limpiar.
 3. **Cuántas horas dura la acción**, para prever relevos y descansos.
 
 **Ejemplo con números supuestos** (solo para mostrar la cuenta, no son datos reales): un punto en un supermercado donde, en la mejor hora, querés entregar 120 muestras, y una persona sirviendo y explicando hace unas 60 por hora. Eso da 2 personas en el punto en esa hora. Si la acción dura 8 horas, sumás al menos una persona de relevo para cubrir los descansos sin cerrar el puesto. Con 3 puntos así, más una persona que coordina y repone entre puntos, el equipo queda en 10. Midiendo el ritmo real el primer día, ajustás el resto de las fechas.
@@ -58,7 +60,7 @@ En LABURO el rol se llama **Sampling / degustación**. Según la acción, tambi�
 
 ## Manipulación de alimentos
 
-Si el equipo reparte comida o bebida, mirá el carnet de manipulador. El artículo 21 del Código Alimentario Argentino alcanza a toda persona que esté o pueda estar en contacto con alimentos en lugares donde se elaboran, almacenan o comercializan, y una degustación suele entrar ahí. Qué dice la norma, cómo se saca y cuánto dura está en la nota sobre el [carnet de manipulador de alimentos para eventos](/blog/carnet-de-manipulador-de-alimentos-para-eventos). Pedilo al convocar, no el día de la acción.
+Si el equipo reparte comida o bebida, mirá el carnet de manipulador. El artículo 21 del Código Alimentario Argentino alcanza a toda persona que esté o pueda estar en contacto con alimentos en lugares donde se elaboran, almacenan o comercializan, y una degustación suele entrar ahí. Qué dice la norma, cómo se saca y cuánto dura está en la nota sobre el [carnet de manipulador de alimentos para eventos](/blog/carnet-de-manipulador-de-alimentos-para-eventos). Pedilo al convocar, con tiempo para reemplazar a quien no lo tenga.
 
 ## Si hay alcohol
 
@@ -88,15 +90,15 @@ Cómo armar el brief que alimenta todo esto está en la nota sobre [el brief par
 
 ## Errores comunes
 
-- **Calcular el equipo por el pico sin mirar el ritmo.** Terminás con gente parada la mitad del día o con filas en la hora fuerte.
-- **No prever relevos.** El puesto se cierra en el almuerzo, justo cuando más gente pasa.
-- **Mensaje largo o abierto.** Cada persona cuenta algo distinto y la marca pierde control de lo que se dice.
-- **Registrar al final, de memoria.** Los números no cierran y el reporte no sirve para medir.
+- **Calcular el equipo sin mirar el ritmo de entrega**, con gente parada la mitad del día o filas en la hora fuerte.
+- **No prever relevos**, con el puesto cerrado en el almuerzo, que suele ser cuando más gente pasa.
+- **Un mensaje largo o abierto**, que cada persona termina contando distinto.
+- **Registrar al final y de memoria**, con números que después no cierran.
 - **Regla de edad hablada y no escrita**, en acciones con alcohol.
-- **Pedir el carnet el mismo día.** Si alguien no lo tiene, ya es tarde para reemplazarlo.
-- **No tener a quién llamar.** Cada punto necesita saber quién coordina y cómo ubicarlo.
+- **Pedir el carnet el mismo día**, cuando ya no hay tiempo de reemplazar a quien no lo tiene.
+- **No saber a quién llamar**, cuando cada punto tendría que conocer a quien coordina y cómo ubicarlo.
 
-## Armá el equipo
+## Cómo se consigue staff en LABURO
 
 Si sos agencia, productora o marca, [registrate gratis](/registrar-productora), cargá tu evento con el rol Sampling / degustación y la zona y publicá la búsqueda: se postula la gente del pool y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y confirma desde el teléfono.
 

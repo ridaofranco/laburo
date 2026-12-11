@@ -15,20 +15,22 @@ faqs:
   - q: "¿Cómo encuentro staff en otra provincia?"
     a: "En LABURO cargás el evento con los roles y publicás la búsqueda: se postula la gente del pool que vive en esa provincia y ciudad y vos elegís a quién contratar. Cada persona que elegís recibe la oferta y la acepta desde el teléfono. Conviene empezar con tiempo, porque en ciudades chicas el pool es más corto que en una capital, y dejar armada una lista de suplentes."
   - q: "¿Qué tengo que aclarar sobre viáticos y alojamiento?"
-    a: "Todo, y antes de que la persona acepte: quién paga el traslado, quién reserva el alojamiento, si las comidas están cubiertas o se pagan aparte y si el viaje cuenta como horas de trabajo. Lo que no está escrito en la oferta se discute en la ruta, y nadie trabaja bien así."
+    a: "Todo, y antes de que la persona acepte: quién paga el traslado, quién reserva el alojamiento, si las comidas están cubiertas o se pagan aparte y si el viaje cuenta como horas de trabajo. Si no está escrito en la oferta, la discusión aparece en el viaje."
   - q: "¿Cómo coordino a distancia a un equipo que no conozco?"
     a: "Con un brief escrito que se entienda sin vos al lado, un único referente en el lugar que conozca el plan, y un grupo de mensajes con horarios, dirección exacta y a quién llamar. El día anterior confirmás uno por uno, y si alguien no responde activás un suplente."
   - q: "¿Qué hago el día anterior a un evento en otra provincia?"
     a: "Confirmás la asistencia de cada persona, recorrés el lugar con el referente local si ya estás ahí, revisás que el material haya llegado y repasás horarios de ingreso y de cierre. También dejás claro cómo vuelve cada uno a su casa o al alojamiento."
 ---
 
-Producir un evento lejos de tu base tiene una pregunta que en tu ciudad no aparece: ¿llevás a tu gente o armás el equipo allá? Esta nota ayuda a decidir puesto por puesto, explica cómo buscar staff por provincia y ciudad, qué dejar claro sobre viáticos y alojamiento, y cómo coordinar a un equipo que no conocés en persona.
+## ¿Conviene llevar mi equipo o contratar staff en la otra provincia?
+
+Para un evento en otra provincia suele convenir que viajen la coordinación y los referentes de área, y que los puestos de atención, barra, armado y accesos se cubran con gente de la ciudad. Así viaja poca gente, la que conoce tu forma de trabajar, y el resto conoce el lugar. Abajo contamos cómo buscar staff por provincia y ciudad, qué dejar claro sobre viáticos y alojamiento y cómo coordinar a distancia.
 
 ## Equipo local o gente que viaja
 
-No es una decisión de todo o nada. Lo que suele funcionar es **partir el equipo en dos**:
+Lo que suele funcionar es **partir el equipo en dos**:
 
-- **Lo que viaja.** Coordinación general, referentes de área y los puestos que necesitan conocer tu forma de trabajar o la marca a fondo. Son pocas personas y cargan con el método.
+- **Lo que viaja.** Coordinación general, referentes de área y los puestos que necesitan conocer tu forma de trabajar o la marca a fondo. Son pocas personas y son las que conocen cómo trabajás.
 - **Lo que se contrata allá.** Atención al público, promotoras, barra, mozos, accesos, armado y desarmado. Son puestos que se aprenden con un buen brief y donde conocer la ciudad suma: cómo se llega, dónde se estaciona, cómo se vuelve de madrugada.
 
 Llevar a todo el equipo tiene ventajas (ya se conocen, ya saben cómo trabajás), pero multiplica traslados, alojamiento y comidas, y suma horas de viaje antes de la primera tarea. Contratar todo allá ahorra eso, pero te deja sin nadie que conozca el plan. El punto medio es mandar a quien dirige y armar con gente local a quien ejecuta.
@@ -53,7 +55,7 @@ Para la gente que viaja, la oferta tiene que responder todo antes de que acepte.
 - **Traslado.** Quién lo paga, en qué medio y en qué horario. Si es reintegro, contra qué comprobante.
 - **Alojamiento.** Quién lo reserva, dónde, si es habitación compartida o no, y cuántas noches.
 - **Comidas.** Si están cubiertas en el evento, si hay un monto por día o si corren por cuenta de cada uno.
-- **Horas de viaje.** Si el viaje se paga como jornada, como parte de la jornada o no se paga. Las tres son posibles, lo que no se puede es no decirlo.
+- **Horas de viaje.** Si el viaje se paga como jornada, como parte de la jornada o no se paga. Cualquiera de las tres sirve, siempre que esté escrita.
 - **Cuándo se cobra.** El pago del trabajo y el de los viáticos, por separado si van por caminos distintos.
 
 Para la gente local también hay que aclarar algo: si el lugar queda lejos del centro, cómo llega y cómo vuelve. Lo que conviene prever para la salida está en [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada). Y para ordenar los pagos de todos, [cómo organizar los pagos del staff de un evento](/blog/como-organizar-los-pagos-del-staff-de-un-evento).
@@ -79,9 +81,9 @@ Es el día que más importa cuando el evento queda lejos:
 ## Errores comunes
 
 - **Llevar a todo el equipo por costumbre** cuando la mitad de los puestos se cubrían allá.
-- **Viáticos dichos de palabra.** El reclamo aparece en el viaje de vuelta.
+- **Acordar los viáticos de palabra**, que termina en reclamos en el viaje de vuelta.
 - **Buscar staff local con el mismo tiempo que en tu ciudad.**
-- **Sin suplentes.** A distancia, una baja sin reemplazo es un puesto vacío.
+- **No tener suplentes**, cuando a distancia una baja sin reemplazo deja el puesto vacío.
 
 ## Cómo se cubre en LABURO
 
@@ -91,6 +93,6 @@ Es el día que más importa cuando el evento queda lejos:
 
 Si sos productora o agencia y trabajás en varias provincias, mirá [staff para eventos: productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si vas a producir lejos de tu base, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento con los roles y publicás la búsqueda, se postula la gente del pool que vive en el destino y vos elegís a quién contratar, con el pago y el horario en cada oferta.

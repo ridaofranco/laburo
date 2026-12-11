@@ -11,9 +11,9 @@ order: 66
 lang: es
 faqs:
   - q: "¿Conviene contratar staff local o llevar gente para un evento en la costa?"
-    a: "Depende del puesto. La gente local conoce la ciudad, no necesita alojamiento y resuelve rápido un reemplazo, pero en temporada suele estar ocupada. La gente que viaja te da roles que no encontrás en el lugar o personas de confianza, a cambio de resolver alojamiento, traslado y comidas. Muchas veces la mejor respuesta es una mezcla."
+    a: "Depende del puesto. La gente local conoce la ciudad, no necesita alojamiento y resuelve rápido un reemplazo, pero en temporada suele estar ocupada. La gente que viaja te da roles que no encontrás en el lugar o personas de confianza, a cambio de resolver alojamiento, traslado y comidas. Muchas veces conviene combinar las dos."
   - q: "¿Qué hay que aclarar al convocar staff que viaja?"
-    a: "Todo lo que no es el pago del turno: si hay alojamiento y dónde, cómo es el traslado de ida y vuelta, si hay viáticos y para qué, quién paga las comidas y qué días incluye. Tiene que estar escrito en la oferta antes de que la persona acepte, no conversado después."
+    a: "Todo lo que no es el pago del turno: si hay alojamiento y dónde, cómo es el traslado de ida y vuelta, si hay viáticos y para qué, quién paga las comidas y qué días incluye. Tiene que estar escrito en la oferta antes de que la persona acepte."
   - q: "¿Cómo organizar los turnos del staff con calor?"
     a: "Rotando los puestos más expuestos al sol con otros a la sombra, con agua para el equipo durante toda la jornada y pausas planificadas. El Ministerio de Salud recomienda evitar la exposición directa al sol entre las 10 y las 16 y usar ropa holgada, liviana y de colores claros."
   - q: "¿Con cuánta anticipación reservar staff para un evento de verano?"
@@ -22,15 +22,17 @@ faqs:
     a: "Creás tu cuenta de productora gratis y cargás el evento con los roles. Publicás la búsqueda y se postula la gente que ya está en la costa y también la que marcó que puede viajar, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago, los horarios y lo que incluye, y la acepta desde el teléfono."
 ---
 
-Un evento de verano en la costa tiene todo lo que tiene cualquier evento, más tres complicaciones: la ciudad está llena, la gente que sabe trabajar ya tiene la temporada comprometida y el clima decide más que en cualquier salón. Esta nota es para quien contrata: cómo armar el equipo, qué resolver si la gente viaja y qué dejar decidido antes. Si sos staff y querés trabajar en la costa, la nota para vos es [trabajar en eventos en verano en la costa](/blog/trabajar-en-eventos-en-verano-en-la-costa).
+## ¿Cómo armo el staff para un evento de verano en la costa?
 
-## Una ciudad de temporada no es tu ciudad
+Para un evento de verano en la costa conviene confirmar con tiempo los roles clave y la gente que viaja, y completar el equipo con gente que ya está en la zona, dejando por escrito alojamiento, traslados y viáticos. En temporada la ciudad está llena, la gente con experiencia ya tiene compromisos y el clima pesa más que en un salón, así que también hay que planificar los turnos con calor y un plan de lluvia. Esta nota es para quien contrata. Si sos staff y querés trabajar en la costa, la nota para vos es [trabajar en eventos en verano en la costa](/blog/trabajar-en-eventos-en-verano-en-la-costa).
 
-Lo primero es aceptar que no vas a contratar como en una ciudad grande en un mes tranquilo:
+## Contratar en una ciudad de temporada
+
+En una ciudad de costa en enero se contrata distinto que en una ciudad grande en un mes tranquilo:
 
 - **La oferta de gente está ocupada.** Bares, paradores, hoteles y otros eventos buscan a los mismos perfiles en las mismas semanas.
 - **Todo cuesta más tiempo.** Traslados, proveedores y alojamiento se resuelven con más anticipación.
-- **Un reemplazo de último momento es más difícil.** Si alguien falla un sábado de enero, no hay una lista larga para llamar. Por eso conviene tener armado un plan, como el de [si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
+- **Un reemplazo de último momento es más difícil.** Si alguien falla un sábado de enero, hay poca gente libre para llamar. Por eso conviene tener armado un plan, como el de [si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 
 ## Gente local o gente que viaja
 
@@ -51,7 +53,7 @@ Una mezcla que suele funcionar: coordinación y roles clave que viajan, y el res
 
 ## Alojamiento, traslados y viáticos: dichos claros
 
-Lo que genera problemas en un evento con gente que viaja casi nunca es el pago del turno. Es todo lo demás. Antes de mandar la oferta, escribí:
+Con gente que viaja, los problemas casi nunca vienen por el pago del turno sino por todo lo que lo rodea. Antes de mandar la oferta, escribí:
 
 - **Alojamiento.** Si lo pone la producción, dónde es, desde qué noche hasta qué mañana y si es compartido.
 - **Traslado.** Cómo se viaja a la ciudad y cómo se vuelve, quién compra el pasaje y en qué fecha.
@@ -59,7 +61,7 @@ Lo que genera problemas en un evento con gente que viaja casi nunca es el pago d
 - **Viáticos y comidas.** Si hay, para qué son y qué días cubren. Si no hay, decilo también.
 - **Días de viaje.** Si se pagan o no.
 
-No hace falta que el monto sea el mismo para todos, pero sí que nadie se entere en la ciudad de algo que no estaba en la oferta. Para la parte de pagos, mirá [cómo organizar los pagos del staff de un evento](/blog/como-organizar-los-pagos-del-staff-de-un-evento).
+El monto puede ser distinto para cada uno, pero nadie tendría que enterarse en la ciudad de algo que no estaba en la oferta. Para la parte de pagos, mirá [cómo organizar los pagos del staff de un evento](/blog/como-organizar-los-pagos-del-staff-de-un-evento).
 
 ## Turnos con calor
 
@@ -102,9 +104,9 @@ LABURO tiene un pool de más de 1.200 fichas, y para armar el equipo de la costa
 3. **Disponible el finde** y **movilidad propia**, si el evento es de fin de semana o el predio queda lejos.
 4. **Rol**, con el catálogo de oficios.
 
-Vos cargás el evento con los roles y le pasás el pedido por el WhatsApp de soporte o la [consulta de la home](/#productores). Cada persona recibe la oferta con el pago, los horarios y lo que incluye, y la acepta desde el teléfono. Si el equipo es para una marca en la playa, mirá [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones), y si es para una productora, [staff para eventos para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
+Vos cargás el evento con los roles y publicás la búsqueda, se postula la gente del pool y elegís a quién contratar. Cada persona recibe la oferta con el pago, los horarios y lo que incluye, y la acepta desde el teléfono. Si el equipo es para una marca en la playa, mirá [promotoras y azafatas para activaciones](/para/promotoras-y-azafatas-para-activaciones), y si es para una productora, [staff para eventos para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
 
-## Empezá a armar tu equipo
+## Para empezar
 
 Si estás preparando un evento para el verano, [creá tu cuenta de productora en LABURO](/registrar-productora): es gratis, cargás el evento y publicás la búsqueda, se postula la gente del pool y vos elegís a quién contratar, con el pago y el horario en cada oferta.
 

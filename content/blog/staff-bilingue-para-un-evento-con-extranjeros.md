@@ -11,18 +11,20 @@ order: 106
 lang: es
 faqs:
   - q: "¿Todo el staff de un evento con extranjeros tiene que hablar inglés?"
-    a: "No. Hace falta en los puestos donde el invitado pregunta algo y espera una respuesta: acreditación, recepción, guardarropa, informes, la persona que acompaña a los oradores y la coordinación. En la barra, el salón o el armado alcanza con que haya alguien bilingüe por sector a quien derivar las consultas. Pedir idioma en todos los puestos achica mucho la búsqueda y casi nunca hace falta."
+    a: "Hace falta solo en los puestos donde el invitado pregunta algo y espera una respuesta: acreditación, recepción, guardarropa, informes, la persona que acompaña a los oradores y la coordinación. En la barra, el salón o el armado alcanza con que haya alguien bilingüe por sector a quien derivar las consultas. Pedir idioma en todos los puestos achica mucho la búsqueda y casi nunca hace falta."
   - q: "¿Cómo pido el nivel de idioma en una búsqueda de staff?"
-    a: "Decí qué tiene que poder hacer la persona en ese idioma, no solo «inglés avanzado». No es lo mismo saludar y orientar a alguien hacia una sala que resolver un problema con una acreditación o acompañar a un orador durante todo el día. Si lo describís así, quien se postula sabe si le da el nivel y vos te ahorrás entrevistas."
+    a: "Describí qué tiene que poder hacer la persona en ese idioma, porque «inglés avanzado» dice poco. Saludar y orientar a alguien hacia una sala pide mucho menos que resolver un problema con una acreditación o acompañar a un orador durante todo el día. Si lo describís así, quien se postula sabe si le da el nivel y vos te ahorrás entrevistas."
   - q: "¿Cómo compruebo que alguien habla de verdad el idioma que dice?"
     a: "Con una charla corta en ese idioma antes de confirmarlo, por llamada o por audio de WhatsApp, sobre situaciones del evento: cómo le explicaría a un invitado dónde retirar su credencial o qué le diría si su nombre no aparece en la lista. En cinco minutos se nota si la persona se maneja o si se traba."
   - q: "¿El staff bilingüe reemplaza a un intérprete?"
-    a: "No. El staff bilingüe atiende, orienta y resuelve cosas del momento; la interpretación de una charla, una negociación o una conferencia la hace un intérprete profesional. Si en el evento hay charlas en otro idioma que el público tiene que entender, eso se resuelve aparte, con intérpretes y equipos de traducción simultánea."
+    a: "No lo reemplaza. El staff bilingüe atiende, orienta y resuelve cosas del momento, y la interpretación de una charla, una negociación o una conferencia la hace un intérprete profesional. Si en el evento hay charlas en otro idioma que el público tiene que entender, eso se resuelve aparte, con intérpretes y equipos de traducción simultánea."
   - q: "¿Cómo armo staff bilingüe con LABURO?"
     a: "Creás tu cuenta gratis en /registrar-productora, cargás el evento y publicás una búsqueda por cada rol. En el campo «Otros requisitos» escribís el idioma y qué tiene que poder hacer la persona en ese idioma, así quien se postula lo sabe desde el principio. Después elegís a quién contratar entre quienes se postularon."
 ---
 
-Cuando a un evento vienen invitados de otros países, la primera pregunta que se hace quien produce es si el staff tiene que hablar inglés. La respuesta corta es que algunos puestos sí y la mayoría no, y que lo que más importa es pedir el idioma donde hace falta y con el nivel que el puesto realmente necesita. Esta nota es para productoras, agencias y empresas que arman el equipo de un congreso, una convención, una feria, un viaje de incentivo o un evento de marca con público de afuera.
+## ¿Todo el staff tiene que hablar inglés?
+
+Cuando a un evento vienen invitados de otros países, la primera pregunta de quien produce es si el staff tiene que hablar inglés. Hace falta en los puestos donde el invitado pregunta y espera una respuesta, como acreditación, recepción, informes y la persona que acompaña a los oradores, y en el resto alcanza con alguien bilingüe por sector. Lo que más importa es pedir el idioma donde hace falta y con el nivel que el puesto necesita. Esta nota es para productoras, agencias y empresas que arman el equipo de un congreso, una convención, una feria, un viaje de incentivo o un evento de marca con público de afuera.
 
 ## En qué puestos hace falta el idioma
 
@@ -40,7 +42,7 @@ Con el nivel pasa algo parecido. «Inglés avanzado» dice poco, porque cada uno
 
 ## Cómo probar el idioma antes de confirmar
 
-Lo que alguien pone en su perfil o en su CV es un punto de partida, no una garantía. La forma más simple de comprobarlo es una charla corta en ese idioma antes de confirmar a la persona, por llamada o por un audio de WhatsApp.
+Lo que alguien pone en su perfil o en su CV conviene comprobarlo, y la forma más simple de comprobarlo es una charla corta en ese idioma antes de confirmar a la persona, por llamada o por un audio de WhatsApp.
 
 No hace falta un examen. Alcanza con plantear dos o tres situaciones del evento: cómo le explicaría a un invitado dónde retirar su credencial, qué le diría si su nombre no figura en la lista, cómo le indicaría el camino al salón donde empieza la charla. En cinco minutos se nota si la persona se maneja con soltura o si se traba en lo básico.
 
@@ -52,10 +54,10 @@ Sirve armarle una hoja con las frases y los datos que más se van a repetir: el 
 
 ## Staff bilingüe no es lo mismo que un intérprete
 
-El staff bilingüe atiende, orienta y resuelve las cosas del momento. Si en el evento hay charlas, paneles o reuniones en otro idioma que el público necesita entender, eso no lo cubre una recepcionista que habla inglés: hace falta un intérprete profesional, y en general cabinas y equipos de traducción simultánea. Son dos contrataciones distintas, con perfiles y tiempos de preparación distintos. Qué hace cada uno y cuándo hace falta está en [traductores e intérpretes en un congreso](/blog/traductores-e-interpretes-en-un-congreso).
+El staff bilingüe atiende, orienta y resuelve las cosas del momento. Si en el evento hay charlas, paneles o reuniones en otro idioma que el público necesita entender, una recepcionista que habla inglés no alcanza y hace falta un intérprete profesional, y en general cabinas y equipos de traducción simultánea. Son dos contrataciones distintas, con perfiles y tiempos de preparación distintos. Qué hace cada uno y cuándo hace falta está en [traductores e intérpretes en un congreso](/blog/traductores-e-interpretes-en-un-congreso).
 
 ## Armar el equipo con LABURO
 
-[Registrate gratis](/registrar-productora) como productora o empresa, cargá el evento y publicá una búsqueda por cada rol, con la zona, los horarios, el pago y la vestimenta. En el campo «Otros requisitos» de cada búsqueda escribí el idioma y qué tiene que poder hacer la persona en ese idioma, así quien se postula lo sabe desde el principio. Se postula la gente del pool, que tiene más de 1.100 postulantes, y vos elegís a quién contratar. Para la recepción y la acreditación, mirá qué perfiles pedir en [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion), y para el resto del equipo, en [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
+[Registrate gratis](/registrar-productora) como productora o empresa, cargá el evento y publicá una búsqueda por cada rol, con la zona, los horarios, el pago y la vestimenta. En el campo «Otros requisitos» de cada búsqueda escribí el idioma y qué tiene que poder hacer la persona en ese idioma, así quien se postula lo sabe desde el principio. Se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Para la recepción y la acreditación, mirá qué perfiles pedir en [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion), y para el resto del equipo, en [staff para eventos corporativos](/para/staff-para-eventos-corporativos).
 
 Si trabajás en eventos y hablás otro idioma, contalo en tu perfil y decí qué podés hacer en ese idioma: [sumate gratis](/sumate) y te llegan las búsquedas de tu rol en tu zona.
