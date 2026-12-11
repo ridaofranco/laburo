@@ -11,46 +11,48 @@ order: 42
 lang: pt
 faqs:
   - q: "De que funções de equipe um festival ao ar livre precisa?"
-    a: "As que quase nunca faltam são controle de acesso e credenciamento, bares, limpeza, runners e montagem e desmontagem. A isso somam-se, conforme o festival, chapelaria, pontos de informação e assistência de produção. A lista sai do mapa do local: cada porta, cada bar e cada setor é uma posição a cobrir."
+    a: "As que quase nunca faltam são controle de acesso e credenciamento, bares, limpeza, runners e montagem e desmontagem. A isso somam-se, conforme o festival, chapelaria, pontos de informação e assistência de produção. A lista sai do mapa do local, porque cada porta, cada bar e cada setor é uma posição que alguém precisa cobrir."
   - q: "Como se organizam os turnos num festival de muitas horas?"
-    a: "Monta-se uma escala por posição, não por pessoa, e cobre-se cada posição com turnos que se sobrepõem na rendição para que nenhum posto fique vazio. Ninguém deveria fazer o dia completo sem pausa. O horário de cada turno precisa ir escrito na proposta que a pessoa aceita."
+    a: "Monta-se uma escala por posição, definindo primeiro os postos e depois as pessoas, e cobre-se cada posição com turnos que se sobrepõem na rendição para que nenhum posto fique vazio. Ninguém deveria fazer o dia completo sem pausa. O horário de cada turno precisa ir escrito na proposta que a pessoa aceita."
   - q: "O que é preciso prever para o calor num festival de dia?"
     a: "Água para a equipe ao longo de toda a jornada, sombra em cada posto fixo, pausas e rodízio dos postos mais expostos ao sol. O Ministério da Saúde da Argentina recomenda não se expor ao sol direto entre as 10 e as 16 e usar roupa folgada, leve e de cores claras. Quem coordena precisa conhecer os sintomas de alerta da insolação."
   - q: "O que se faz com a equipe se chover num festival ao ar livre?"
-    a: "Decide-se antes, não na hora: que postos se reforçam, quais se cobrem ou se movem e onde a equipe se abriga. Vale avisar na convocação que o evento é ao ar livre para que cada pessoa venha preparada. E a limpeza e os acessos costumam precisar de mais mãos depois de uma chuva."
+    a: "Decide-se antes do evento que postos se reforçam, quais se cobrem ou se movem e onde a equipe se abriga. Vale avisar na convocação que o evento é ao ar livre para que cada pessoa venha preparada. A limpeza e os acessos costumam precisar de mais mãos depois de uma chuva."
   - q: "Como convoco equipe para um festival no LABURO?"
     a: "Você cria a conta de produtora grátis e cadastra o evento com a equipe por função. A busca é publicada, as pessoas da base, que tem mais de 1.200 fichas, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do evento, a equipe confirmada pode marcar entrada e saída pelo celular."
 ---
 
-A equipe de um festival ao ar livre precisa cobrir acessos, bares, limpeza, sanitários, orientação do público e produção, distribuída em pontos que não se veem entre si, com turnos para muitas horas e um plano para sol e chuva. Abaixo estão as funções que quase sempre são necessárias, como montar os turnos e o que prever para que a equipe aguente até o fim.
+## Que equipe um festival ao ar livre precisa?
 
-## As funções que quase nunca faltam
+Um festival ao ar livre precisa de equipe para os acessos e o credenciamento, os bares, a limpeza e os sanitários, os runners, a montagem e a desmontagem e a orientação do público, distribuída em pontos afastados entre si. Como as jornadas são longas e o clima pesa, é preciso montar turnos com rendição e ter um plano para o calor e para a chuva. Abaixo estão as funções, como montar os turnos e o que prever para a equipe.
+
+## As funções
 
 A lista sai do mapa do local. Cada porta, cada bar e cada setor é uma posição que alguém precisa cobrir durante todas as horas em que está aberta.
 
-- **Controle de acesso e credenciamento.** Leitura de ingressos, pulseiras, credenciamento de imprensa, artistas e fornecedores. É o primeiro contato do público e o pico de entrada é o momento mais tenso. Se além disso há pessoal de admissão e permanência, na Argentina vale a lei nacional que explicamos em [a Lei 26.370 para o pessoal de porta](/pt/blog/lei-26370-controle-de-acesso-argentina).
-- **Bares.** Bartenders e auxiliares de bar, com reposição constante de gelo, copos e bebida. Numa área grande, a reposição é o que define se o bar vende ou espera.
-- **Limpeza.** Antes, durante e depois. Num festival o durante é o que mais pesa: lixeiras que enchem, banheiros, áreas de comida. O detalhe está em [equipe de limpeza num evento](/pt/blog/equipe-de-limpeza-em-evento).
-- **Runners.** Levam e trazem o que falta entre setores: insumos, rádios, troco, um cabo. Numa área extensa são eles que evitam que alguém abandone o posto para ir buscar algo. Veja [o que faz um runner num evento](/pt/blog/o-que-faz-um-runner-em-evento).
+- **Controle de acesso e credenciamento.** Inclui a leitura de ingressos, as pulseiras e o credenciamento de imprensa, artistas e fornecedores. O pico de entrada costuma ser o momento de mais pressão para essa equipe. Se além disso há pessoal de admissão e permanência, na Argentina vale a lei nacional que explicamos em [a Lei 26.370 para o pessoal de porta](/pt/blog/lei-26370-controle-de-acesso-argentina).
+- **Bares.** Bartenders e auxiliares de bar, com reposição constante de gelo, copos e bebida. Numa área grande, se a reposição atrasa, o bar fica parado esperando.
+- **Limpeza.** Antes, durante e depois do evento. Num festival o trabalho mais pesado é durante as horas abertas, com as lixeiras que enchem, os banheiros e as áreas de comida. O detalhe está em [equipe de limpeza num evento](/pt/blog/equipe-de-limpeza-em-evento).
+- **Runners.** Levam e trazem entre os setores o que falta, como insumos, rádios, troco ou um cabo. Numa área extensa são eles que evitam que alguém abandone o posto para ir buscar algo. Veja [o que faz um runner num evento](/pt/blog/o-que-faz-um-runner-em-evento).
 - **Montagem e desmontagem.** Começa dias ou horas antes de abrir e termina quando sai o último caminhão. É trabalho físico e ao ar livre. Como se cuidar está em [montagem e desmontagem de eventos](/pt/blog/montagem-e-desmontagem-de-eventos).
 
-## Turnos longos: a escala por posição
+## Turnos longos
 
-Um festival pode ter doze horas de portas abertas mais a montagem e a desmontagem. Ninguém rende igual na hora onze e na primeira, e um posto que fica vazio na rendição é um posto que falha.
+Um festival pode ter doze horas de portas abertas, mais a montagem e a desmontagem. Ninguém rende igual na décima primeira hora e na primeira, e se um posto fica vazio na rendição, o público sente.
 
-1. **Monte a escala por posição, não por pessoa.** Primeiro quantas posições há abertas em cada faixa; depois quem as cobre.
-2. **Sobreponha as rendições.** Quem entra chega antes de sair quem está, para receber o que aconteceu.
-3. **Separe a convocação da abertura.** A equipe precisa estar no posto antes de o público entrar, não quando as portas abrem.
+1. **Monte a escala por posição.** Primeiro defina quantas posições há abertas em cada faixa horária e depois quem as cobre.
+2. **Sobreponha as rendições.** Quem entra chega antes de sair quem está, para saber o que aconteceu no turno.
+3. **Convoque antes da abertura.** A equipe precisa estar no posto antes de o público entrar.
 4. **Que ninguém fique dobrando** sem que isso esteja pensado e combinado.
 
 Tudo isso está desenvolvido em [como organizar os turnos e horários da equipe num evento longo](/pt/blog/turnos-da-equipe-em-evento-longo).
 
 ## Calor: hidratação, sombra e pausas
 
-Num festival de dia, o sol é um risco para a equipe, não só para o público. O que se resolve antes:
+Num festival de dia, o sol também é um risco para a equipe, e convém resolver antes o seguinte:
 
-- **Água para a equipe** durante toda a jornada, num ponto próprio, separado dos bares do público. Que ninguém precise comprar água para trabalhar.
-- **Sombra em cada posto fixo.** Acessos e bares costumam ficar no sol: um gazebo ou uma tela de sombreamento mudam o dia.
+- **Água para a equipe** durante toda a jornada, num ponto próprio, separado dos bares do público, para que ninguém precise comprar água para trabalhar.
+- **Sombra em cada posto fixo.** Acessos e bares costumam ficar no sol, e um gazebo ou uma tela de sombreamento ajudam muito.
 - **Pausas e rodízio.** Os postos mais expostos se alternam com outros mais protegidos.
 - **Roupa e proteção.** Se a camiseta é da organização, que seja leve e clara. Avise na convocação que tragam boné e protetor solar.
 
@@ -58,27 +60,27 @@ O Ministério da Saúde da Argentina recomenda não se expor ao sol direto entre
 
 ## Chuva: decidir antes
 
-Se chover, o festival nem sempre é suspenso, mas o trabalho muda. Defina antes, por escrito:
+Se chover, o festival nem sempre é suspenso, mas o trabalho da equipe muda. Defina antes, por escrito:
 
 - **Que postos se cobrem ou se movem** e onde se protegem as coisas que não podem molhar (equipamentos de credenciamento, caixas, celulares).
 - **Onde a equipe se abriga** nas pausas.
 - **O que se reforça depois.** A lama e a água multiplicam a limpeza, e os acessos ficam mais lentos.
-- **O que trazer.** Se o evento é ao ar livre, que a convocação diga: capa de chuva, calçado fechado, uma troca de roupa.
+- **O que trazer.** Se o evento é ao ar livre, a convocação precisa pedir capa de chuva, calçado fechado e uma troca de roupa.
 
 ## Ponto de encontro e comunicação
 
 Numa área grande as pessoas se perdem, os celulares ficam sem bateria e o sinal satura quando o público entra.
 
-- **Um ponto de encontro da equipe** fixo, marcado no mapa e fácil de explicar. Ali se marca o ponto, se descansa, se bebe água e se volta se algo falhar.
+- **Um ponto de encontro da equipe** fixo, marcado no mapa e fácil de explicar, onde se marca o ponto, se descansa e se bebe água, e aonde se volta se algo falhar.
 - **Um responsável por setor**, com nome e telefone, que todos conheçam antes de começar.
-- **Um canal que não dependa só do celular.** Se há rádios, quem fica com eles; se não, um horário fixo de passagem pelo ponto de encontro.
-- **Um plano se alguém faltar.** Que posição fica descoberta e quem a cobre. Para isso, [o que fazer se alguém da equipe falta no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento).
+- **Um canal que não dependa só do celular.** Se há rádios, defina quem fica com eles, e se não há, combine um horário fixo de passagem pelo ponto de encontro.
+- **Um plano se alguém faltar**, que diga que posição fica descoberta e quem a cobre. Para isso, veja [o que fazer se alguém da equipe falta no dia do evento](/pt/blog/falta-de-staff-no-dia-do-evento).
 
 ## Como se monta no LABURO
 
 1. **Você cria a conta de produtora grátis** e cadastra o festival com a equipe por função: acessos, bartenders, auxiliares de bar, limpeza, runners, montagem.
 2. **Você publica a busca** a partir do evento: as pessoas da base da sua região se candidatam e você escolhe com quem montar a escala.
-3. **Cada pessoa recebe a oferta com pagamento e horários.** Se é ao ar livre e é preciso trazer algo, que fique escrito na oferta.
+3. **Cada pessoa escolhida recebe a oferta com pagamento e horários.** Se é ao ar livre e é preciso trazer algo, isso também vai escrito na oferta.
 4. **A pessoa aceita pelo telefone** e fica confirmada.
 5. **No dia do evento, a equipe confirmada marca entrada e saída** pelo celular, e você vê quem já chegou.
 
