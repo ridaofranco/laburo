@@ -75,7 +75,7 @@ La puerta es un puesto crítico: una ausencia se nota en segundos, porque la fil
 
 ## Cómo armar tu perfil
 
-La regla es la misma que para cualquier oficio: **concreto le gana a genérico**.
+Como en cualquier oficio, conviene contar lo que hiciste con datos concretos en lugar de usar adjetivos generales.
 
 Genérico: "Responsable, puntual, buena atención."
 

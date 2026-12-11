@@ -1,6 +1,6 @@
 ---
 title: "Catering para eventos: cómo aparecer y que te pidan precio"
-description: "Para empresas de catering: cómo presentar tus formatos, el menú tipo, qué incluye tu servicio, las cantidades mínimas y cómo contestar cada pedido de precio."
+description: "Para empresas de catering: cómo presentar tus formatos, el menú tipo, qué incluye tu servicio, los mínimos y cómo contestar cada pedido de precio."
 metaTitle: "Catering para Eventos: Que te Pidan Precio | LABURO"
 slug: "catering-para-eventos-como-aparecer-y-que-te-pidan-precio"
 canonical: "https://laburo.somosder.ar/blog/catering-para-eventos-como-aparecer-y-que-te-pidan-precio"

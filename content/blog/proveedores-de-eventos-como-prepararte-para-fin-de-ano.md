@@ -1,6 +1,6 @@
 ---
 title: "Proveedores de eventos: cómo prepararte para fin de año"
-description: "Guía para proveedores de sonido, catering, estructuras y foto antes de noviembre y diciembre: agenda, equipo de refuerzo, condiciones escritas y ficha al día."
+description: "Para proveedores de sonido, catering, estructuras y foto antes de noviembre y diciembre: agenda, equipo de refuerzo, condiciones escritas y ficha al día."
 metaTitle: "Proveedores de Eventos: Prepararte para Fin de Año | LABURO"
 slug: "proveedores-de-eventos-como-prepararte-para-fin-de-ano"
 canonical: "https://laburo.somosder.ar/blog/proveedores-de-eventos-como-prepararte-para-fin-de-ano"
@@ -26,7 +26,7 @@ Noviembre y diciembre son los meses en que más se nota la diferencia entre un p
 
 ## La agenda: una sola y con estados claros
 
-El problema típico de fin de año no es la falta de trabajo: es prometer la misma fecha dos veces. Para evitarlo:
+El problema típico de fin de año es prometer la misma fecha dos veces. Para evitarlo:
 
 - **Una sola agenda,** compartida con quien también toma pedidos (socio, encargado, quien atiende el teléfono). Dos agendas son dos versiones de la verdad.
 - **Tres estados:** *consultado* (te pidieron precio), *reservado* (se cumplió lo que pedís para tomar la fecha, por ejemplo una seña) y *confirmado* (todo cerrado). Solo los dos últimos bloquean.
@@ -36,7 +36,7 @@ El problema típico de fin de año no es la falta de trabajo: es prometer la mis
 
 ## El equipo de refuerzo, antes de necesitarlo
 
-En temporada alta, el que falla no es el equipo técnico: es la gente. Alguien se enferma, alguien consiguió otra fecha, alguien no llega.
+En temporada alta lo que más falla es la gente, más que el equipo técnico. Alguien se enferma, alguien consiguió otra fecha, alguien no llega.
 
 - **Armá la lista de refuerzos en octubre,** con nombre, rol, zona y disponibilidad de cada uno para las fechas fuertes.
 - **Confirmá por escrito** cada jornada con horario de llegada, de cierre y pago acordado.

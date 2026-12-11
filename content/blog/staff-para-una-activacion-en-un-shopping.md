@@ -1,6 +1,6 @@
 ---
 title: "Staff para una activación en un shopping: equipo, horarios y reglas del centro"
-description: "Cómo armar el staff de una activación en un shopping: promotoras, sampling, armado del stand fuera de hora, reglas del centro por escrito y turnos con relevos."
+description: "Cómo armar el staff de una activación en un shopping: promotoras, sampling, armado fuera de hora, reglas del centro por escrito y turnos con relevos."
 metaTitle: "Staff para una Activación en un Shopping | LABURO"
 slug: "staff-para-una-activacion-en-un-shopping"
 canonical: "https://laburo.somosder.ar/blog/staff-para-una-activacion-en-un-shopping"

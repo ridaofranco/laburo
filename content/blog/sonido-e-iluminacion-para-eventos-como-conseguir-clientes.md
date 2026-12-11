@@ -1,6 +1,6 @@
 ---
 title: "Sonido e iluminación para eventos: cómo conseguir clientes"
-description: "Para empresas de sonido y luces: qué mostrar en tu ficha, qué preguntar antes de cotizar (lugar, gente, horarios, energía) y cómo dejar las condiciones claras."
+description: "Para empresas de sonido y luces: qué mostrar en tu ficha, qué preguntar antes de cotizar (lugar, gente, horarios, energía) y cómo dejar las condiciones."
 metaTitle: "Sonido e Iluminación: Cómo Conseguir Clientes | LABURO"
 slug: "sonido-e-iluminacion-para-eventos-como-conseguir-clientes"
 canonical: "https://laburo.somosder.ar/blog/sonido-e-iluminacion-para-eventos-como-conseguir-clientes"

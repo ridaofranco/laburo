@@ -1,6 +1,6 @@
 ---
 title: "Quinta o salón con pileta para eventos en verano: qué preparar antes de la temporada"
-description: "Para dueños de quintas y salones con parque: cómo mostrar el exterior, plan de lluvia y sombra, horarios por el calor, reglas de pileta por escrito y vecinos."
+description: "Para dueños de quintas y salones con parque: cómo mostrar el exterior, plan de lluvia y sombra, horarios por el calor y reglas de pileta por escrito."
 metaTitle: "Quinta con Pileta para Eventos en Verano | LABURO"
 slug: "quinta-o-salon-con-pileta-para-eventos-en-verano"
 canonical: "https://laburo.somosder.ar/blog/quinta-o-salon-con-pileta-para-eventos-en-verano"

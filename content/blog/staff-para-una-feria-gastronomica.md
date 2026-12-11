@@ -51,7 +51,7 @@ Si la feria es libre y gratuita, quizás alcance con orientación en los ingreso
 
 ## Limpieza y residuos
 
-En una feria de comida, la limpieza no es un detalle: es lo que la gente ve en las mesas. Lo que hay que cubrir:
+En una feria de comida la gente ve la limpieza en las mesas todo el tiempo. Lo que hay que cubrir:
 
 - **Mesas y espacios comunes** durante toda la jornada, no solo al cierre.
 - **Cestos**: vaciarlos antes de que desborden. En el pico de almuerzo o de la noche se llenan mucho más rápido.

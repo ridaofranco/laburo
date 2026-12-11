@@ -1,6 +1,6 @@
 ---
 title: "Trabajo en eventos en Bariloche: temporada, puestos y cómo te llegan las ofertas"
-description: "Cómo trabajar en eventos en Bariloche: invierno, turismo, egresados, congresos y casamientos. Qué puestos se piden y cómo cargar tu perfil gratis en LABURO."
+description: "Cómo trabajar en eventos en Bariloche: invierno, turismo, egresados, congresos y casamientos. Qué puestos se piden y cómo cargar tu perfil en LABURO."
 metaTitle: "Trabajo en Eventos en Bariloche | LABURO"
 slug: "trabajo-en-eventos-en-bariloche"
 canonical: "https://laburo.somosder.ar/para/trabajo-en-eventos-en-bariloche"

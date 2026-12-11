@@ -1,6 +1,6 @@
 ---
 title: "Staff para un evento infantil: roles, retiro de cada chico y quién cuida qué"
-description: "Animación, recepción que controla quién retira a cada chico, baños, comida y espacio seguro: cómo armar el staff de un evento infantil grande o para familias."
+description: "Animación, recepción que controla quién retira a cada chico, baños, comida y espacio seguro: cómo armar el staff de un evento infantil o para familias."
 metaTitle: "Staff para un Evento Infantil: Cómo Armarlo | LABURO"
 slug: "staff-para-un-evento-infantil"
 canonical: "https://laburo.somosder.ar/blog/staff-para-un-evento-infantil"

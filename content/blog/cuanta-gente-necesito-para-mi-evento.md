@@ -82,7 +82,7 @@ A eso sumale los **relevos** para comidas y descansos. Si no los contás, se los
 
 ## Paso 5: el margen
 
-Alguien no va a aparecer. Es un dato del rubro, no un accidente.
+En casi todos los eventos falta alguien, así que la dotación tiene que contemplarlo.
 
 El margen lo definís vos, pero con un criterio claro: **los roles críticos no van con dotación justa.** Puerta, caja y barra son los tres lugares donde un faltante se ve en treinta segundos. En limpieza o en atención general tenés más aire.
 

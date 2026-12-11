@@ -32,7 +32,7 @@ Suena obvio y falla todo el tiempo: tenés que tener **quién es cada persona**,
 - Fecha de nacimiento, que es lo que te permite verificar la mayoría de edad antes de asignar a alguien a un puesto.
 - País y ciudad de residencia.
 
-En LABURO estos campos se cargan en el registro y el productor los ve en el perfil del candidato antes de mandarle nada. No es burocracia: es la diferencia entre saber a quién estás poniendo en la puerta y suponerlo.
+En LABURO estos campos se cargan en el registro y el productor los ve en el perfil del candidato antes de mandarle nada. Con esos datos sabés a quién estás poniendo en la puerta.
 
 ## 2. La situación de la persona para trabajar
 
@@ -88,7 +88,7 @@ Estas tres no te las contesta ningún software, y conviene tenerlas resueltas an
 
 Si de alguien no podés abrir esa carpeta, esa persona no debería estar en tu grilla.
 
-Esta es la carpeta que arma [SOMOS DER](https://somosder.ar) antes de cada evento. No es un consejo teórico: es lo que hay que poder mostrar si aparece una inspección o si alguien se lastima trabajando.
+Esta es la carpeta que arma [SOMOS DER](https://somosder.ar) antes de cada evento. Es lo que hay que poder mostrar si aparece una inspección o si alguien se lastima trabajando.
 
 Para el recorrido completo de cómo se convoca y se confirma a cada persona, mirá [staff para eventos para productoras y agencias](/para/staff-para-eventos-productoras-y-agencias).
 

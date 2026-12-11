@@ -1,6 +1,6 @@
 ---
 title: "Trabajar en montaje, técnica y producción de eventos: puestos, cómo se entra y cómo crecer"
-description: "Qué hacen montaje, stagehand, rigger, sonido, luces y asistente de producción en un evento, cómo se arranca sin experiencia y cómo cargar tu perfil en LABURO."
+description: "Qué hacen montaje, stagehand, rigger, sonido, luces y asistente de producción en un evento, cómo se arranca sin experiencia y cómo cargar tu perfil."
 metaTitle: "Trabajar en Montaje y Técnica de Eventos | LABURO"
 slug: "trabajar-en-montaje-tecnica-y-produccion-de-eventos"
 canonical: "https://laburo.somosder.ar/para/trabajar-en-montaje-tecnica-y-produccion-de-eventos"

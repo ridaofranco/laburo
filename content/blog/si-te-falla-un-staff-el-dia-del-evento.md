@@ -20,13 +20,11 @@ faqs:
     a: "Conviene tener margen en los roles críticos (puerta, caja, barra) y una lista corta de gente que ya trabajó con vos y sabe que puede ser llamada. Es mucho más rápido y más seguro recurrir a alguien cuyo trabajo ya conocés que salir a buscar un perfil nuevo con el evento empezado."
 ---
 
-Te falta uno. Faltan dos horas. La barra abre igual.
-
-Esta es la situación real, y tiene dos respuestas distintas: qué hacer **ahora**, y qué tendrías que haber tenido armado **antes** para que ahora no fuera un problema. Las dos importan, pero la segunda es la que hace la diferencia.
+Si a dos horas de abrir te falta una persona, hay dos cosas para pensar: qué hacés **ahora** y qué conviene tener armado **antes** para el próximo evento. Esta nota cuenta las dos, y la segunda es la que más te ahorra.
 
 ## Ahora: los cuatro movimientos, en orden
 
-**1. Definí exactamente qué se cayó.** No es "me falta uno": es "me falta un ayudante de barra en la barra 2 desde las 21". Un puesto vacío en el desmontaje y uno en la puerta no tienen ni la misma urgencia ni la misma solución.
+**1. Definí exactamente qué se cayó.** Decí "me falta un ayudante de barra en la barra 2 desde las 21" en lugar de "me falta uno". Un puesto vacío en el desmontaje y uno en la puerta no tienen ni la misma urgencia ni la misma solución.
 
 **2. Recolocá con lo que ya está en el lugar.** El reemplazo más rápido siempre es alguien que ya está adentro. Si te falta en un rol crítico y te sobra margen en uno que no lo es, moviste el problema a donde duele menos y ganaste tiempo.
 
@@ -42,13 +40,13 @@ Un detalle que ahorra llamados perdidos: no le ofrezcas a alguien que ya está a
 
 ### 1. Que "confirmado" signifique confirmado
 
-El agujero número uno no es que la gente falle: es que **nunca estuvo tan confirmada como creías**.
+Muchas veces la persona que falló **nunca estuvo tan confirmada como creías**.
 
 Un "dale" en un grupo de WhatsApp, un visto, un mensaje sin responder. Todo eso se anota mentalmente como "está", y no está.
 
 Una confirmación es una aceptación explícita sobre condiciones escritas: rol, fecha, horario, lugar, cuánto se paga y cuándo se paga. En LABURO cada persona recibe esa propuesta con todo adentro y la acepta o la rechaza desde el link; el productor ve el estado real de cada una: **enviada, vista, aceptada, rechazada o vencida**.
 
-Y las propuestas **vencen**. Una propuesta vencida no es un "sí" pendiente: es un lugar abierto. Para que eso no se descubra tarde, a quien tiene una propuesta cerca de vencer le llega un recordatorio automático antes del vencimiento. El objetivo no es apurar a nadie: es que el silencio se convierta en un dato antes del día del evento.
+Y las propuestas **vencen**. Una propuesta vencida cuenta como lugar abierto. Para que eso no se descubra tarde, a quien tiene una propuesta cerca de vencer le llega un recordatorio automático antes del vencimiento. Así sabés quién no contestó antes del día del evento.
 
 ### 2. Que la cobertura sea un número, no una sensación
 
@@ -82,7 +80,7 @@ Eso sirve para dos cosas: para que la liquidación no se arme de memoria, y para
 - ¿La convocatoria es antes de la hora en que realmente los necesito?
 - ¿La gente sabe a quién y cómo avisar si no llega?
 
-El plan B de arriba es el que usa [SOMOS DER](https://somosder.ar) cuando pasa, que pasa. La diferencia entre un reemplazo en dos horas y un puesto vacío toda la noche casi nunca es la suerte: es tener a quién llamar antes de necesitarlo.
+El plan B de arriba es el que usa [SOMOS DER](https://somosder.ar) cuando pasa, que pasa. Para conseguir un reemplazo en dos horas hace falta tener a quién llamar antes de necesitarlo.
 
 Si las bajas te agarran porque las confirmaciones están en un grupo de WhatsApp, mirá [planilla y WhatsApp o LABURO](/para/planilla-y-whatsapp-o-laburo-para-convocar-staff).
 

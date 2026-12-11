@@ -1,6 +1,6 @@
 ---
 title: "Cómo contestar una consulta de salón para que la reserva avance"
-description: "Qué contestar primero cuando te consultan el salón: la fecha, la capacidad para ese formato y qué incluye. Qué repreguntar, la visita, la seña y el seguimiento."
+description: "Qué contestar primero cuando te consultan el salón: la fecha, la capacidad para ese formato y qué incluye. Después, la visita, la seña y el seguimiento."
 metaTitle: "Cómo Contestar una Consulta de Salón | LABURO"
 slug: "como-contestar-una-consulta-de-salon"
 canonical: "https://laburo.somosder.ar/blog/como-contestar-una-consulta-de-salon"

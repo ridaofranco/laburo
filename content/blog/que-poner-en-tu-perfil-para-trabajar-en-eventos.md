@@ -52,7 +52,7 @@ Otro detalle: el primer oficio que marcás es el que aparece como oficio princip
 
 Cuando te abren el perfil, se ve tu experiencia en detalle, tu disponibilidad, tu situación, tus links y tu CV. El campo que más pesa es el texto libre de experiencia: eventos, roles y marcas con las que trabajaste.
 
-La regla es una sola: **concreto le gana a genérico, siempre.**
+Conviene contar lo que hiciste con datos concretos en lugar de usar adjetivos generales.
 
 Genérico: "Tengo experiencia en gastronomía y buen trato con el público."
 

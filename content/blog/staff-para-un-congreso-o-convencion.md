@@ -1,6 +1,6 @@
 ---
 title: "Staff para un congreso o convención: qué puestos hacen falta y cómo se organizan"
-description: "Qué staff necesita un congreso o convención: acreditación, salas, plenario, traducción, coffee break y runners. Cómo repartir el equipo por momento y por sala."
+description: "Qué staff necesita un congreso o convención: acreditación, salas, plenario, traducción, coffee break y runners, repartidos por momento y por sala."
 metaTitle: "Staff para un Congreso o Convención | LABURO"
 slug: "staff-para-un-congreso-o-convencion"
 canonical: "https://laburo.somosder.ar/blog/staff-para-un-congreso-o-convencion"

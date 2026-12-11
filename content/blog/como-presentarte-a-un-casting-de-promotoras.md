@@ -1,6 +1,6 @@
 ---
 title: "Cómo presentarte a un casting de promotoras: qué se evalúa y qué preguntar"
-description: "Qué miran en un casting de promotoras, qué llevar, cómo prepararte, qué preguntar sobre pago y horarios antes de aceptar y qué señales indican que no conviene."
+description: "Qué miran en un casting de promotoras, qué llevar, cómo prepararte, qué preguntar sobre pago y horarios y qué señales indican que no conviene."
 metaTitle: "Cómo Presentarte a un Casting de Promotoras | LABURO"
 slug: "como-presentarte-a-un-casting-de-promotoras"
 canonical: "https://laburo.somosder.ar/blog/como-presentarte-a-un-casting-de-promotoras"
@@ -28,7 +28,7 @@ Un casting de promotoras dura poco, pero en esos minutos quien contrata decide s
 
 Cada marca y cada agencia tiene su forma, pero en general se mira esto:
 
-- **Presencia.** No se trata de un tipo de cuerpo: se trata de llegar puntual, prolija, con buena postura y con ganas. La primera impresión en el casting es la que va a tener el público en la activación.
+- **Presencia.** Lo que se mira es que llegues puntual, prolija, con buena postura y con ganas, y no un tipo de cuerpo. La primera impresión en el casting es la que va a tener el público en la activación.
 - **Comunicación.** Cómo saludás, cómo te presentás, si mirás a los ojos, si sabés escuchar. En una activación vas a hablar con cientos de personas que no te conocen.
 - **Manejo del producto.** Te pueden dar un producto o una consigna y pedirte que la expliques en pocas palabras. No buscan que lo sepas todo: buscan que aprendas rápido y lo transmitas con claridad.
 - **Actitud ante lo inesperado.** Una pregunta que no esperabas, alguien que no quiere frenar, una consigna que cambia. Mantener la calma vale tanto como el discurso.

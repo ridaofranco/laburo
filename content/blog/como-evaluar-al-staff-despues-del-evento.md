@@ -1,6 +1,6 @@
 ---
 title: "Cómo evaluar al staff después del evento y armar tu lista de confianza"
-description: "Qué mirar del staff (puntualidad, presencia, iniciativa), cómo anotarlo apenas termina el evento, cómo armar tu lista para la próxima fecha y dar devolución."
+description: "Qué mirar del staff (puntualidad, presencia, iniciativa), cómo anotarlo apenas termina el evento y cómo armar tu lista para la próxima fecha."
 metaTitle: "Cómo Evaluar al Staff Después del Evento | LABURO"
 slug: "como-evaluar-al-staff-despues-del-evento"
 canonical: "https://laburo.somosder.ar/blog/como-evaluar-al-staff-despues-del-evento"
@@ -32,7 +32,7 @@ Si el equipo es grande, apoyate en quien lo coordinó en el lugar. El coordinado
 
 ## Qué mirar: tres cosas que se ven
 
-Evaluar no es poner una opinión. Es registrar lo que se puede observar y que sirve para decidir si volvés a convocar a alguien.
+Evaluar al staff es anotar lo que se vio en el evento y que te sirve para decidir si volvés a convocar a alguien.
 
 - **Puntualidad.** Si llegó al horario de citación, no al de apertura de puertas. Si avisó con tiempo cuando tuvo un problema. Si se quedó hasta el final del turno o se fue antes.
 - **Presencia.** Si estuvo con la vestimenta pedida, atento al público y en su puesto. Si se lo veía disponible o mirando el teléfono. En roles de cara al público (recepción, promotoras, barra) esto pesa más.
@@ -69,7 +69,7 @@ Si hoy convocás por WhatsApp y llevás todo en una planilla, en [planilla y Wha
 Con las notas al día, la lista de confianza se arma sola. Algunas ideas para que sirva de verdad:
 
 - **Ordená por puesto, no solo por persona.** Alguien excelente en recepción puede no rendir igual en barra. La nota del favorito es el lugar para dejar eso claro.
-- **Tené reemplazos.** Una lista de confianza con una sola persona por puesto no es una lista: es un riesgo. Cuando alguien falla a último momento, lo que salva el evento es tener a quién llamar. Lo contamos en [si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
+- **Tené reemplazos.** Si en tu lista de confianza hay una sola persona por puesto, cuando esa persona falla a último momento no tenés a quién llamar. Lo contamos en [si te falla un staff el día del evento](/blog/si-te-falla-un-staff-el-dia-del-evento).
 - **Revisala cada tanto.** La gente cambia de disponibilidad, se muda o deja de trabajar en eventos. Sacá de favoritas a quien ya no corresponde y sumá a quien trabajó bien en el último evento.
 - **Convocá primero a tu lista.** Para la próxima fecha, mandá las propuestas a tus favoritas antes de abrir la búsqueda a gente nueva. Así el núcleo del equipo ya conoce cómo trabajás.
 

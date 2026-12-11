@@ -1,6 +1,6 @@
 ---
 title: "Carpas y estructuras para eventos: cómo lograr que te pidan precio"
-description: "Para quien alquila carpas, escenarios y tarimas: medidas dichas con honestidad, visita técnica, montaje y desmontaje, y el viento y la lluvia como condición."
+description: "Para quien alquila carpas, escenarios y tarimas: medidas reales, visita técnica, montaje y desmontaje, y cómo dejar escrito qué pasa con viento y lluvia."
 metaTitle: "Carpas y Estructuras: Que Te Pidan Precio | LABURO"
 slug: "carpas-y-estructuras-para-eventos-que-te-pidan-precio"
 canonical: "https://laburo.somosder.ar/blog/carpas-y-estructuras-para-eventos-que-te-pidan-precio"

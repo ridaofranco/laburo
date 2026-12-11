@@ -1,6 +1,6 @@
 ---
 title: "Staff para un evento de gaming o esports: qué puestos cubrir"
-description: "Cómo armar el staff de un evento de gaming o esports: acreditación, accesos con público joven y menores, puestos de juego, técnica, runners y turnos largos."
+description: "Cómo armar el staff de un evento de gaming o esports: acreditación, accesos con público joven y menores, puestos de juego, técnica y turnos largos."
 metaTitle: "Staff para Evento de Gaming o Esports | LABURO"
 slug: "staff-para-un-evento-de-gaming-o-esports"
 canonical: "https://laburo.somosder.ar/blog/staff-para-un-evento-de-gaming-o-esports"

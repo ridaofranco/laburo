@@ -1,6 +1,6 @@
 ---
 title: "Food trucks en un evento: cuándo convienen, cuántos poner y qué pedirles"
-description: "Cuándo conviene sumar food trucks a un evento, cuántos poner según invitados y franja, qué papeles pedir, qué necesitan del lugar y qué preguntar al cotizar."
+description: "Cuándo conviene sumar food trucks a un evento, cuántos poner según invitados y franja, qué papeles pedir y qué necesitan del lugar."
 metaTitle: "Food Trucks en un Evento: Cómo Contratarlos | LABURO"
 slug: "food-trucks-en-un-evento-como-contratarlos"
 canonical: "https://laburo.somosder.ar/blog/food-trucks-en-un-evento-como-contratarlos"

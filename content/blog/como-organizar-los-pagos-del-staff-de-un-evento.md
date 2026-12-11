@@ -1,6 +1,6 @@
 ---
 title: "Cómo organizar los pagos del staff de un evento sin discusiones"
-description: "Para quien contrata: qué dejar por escrito antes del evento, cómo medir la jornada, cuándo pagar, cómo manejar horas extra y bajas, y la planilla de cierre."
+description: "Para quien contrata: qué dejar escrito antes del evento, cómo medir la jornada, cuándo pagar, cómo manejar horas extra y bajas, y la planilla de cierre."
 metaTitle: "Cómo Organizar los Pagos del Staff de un Evento | LABURO"
 slug: "como-organizar-los-pagos-del-staff-de-un-evento"
 canonical: "https://laburo.somosder.ar/blog/como-organizar-los-pagos-del-staff-de-un-evento"
@@ -93,7 +93,7 @@ Mandale a cada persona su fila antes de pagar. Si alguien ve un error, se corrig
 
 ## 6. Pagá cuando dijiste
 
-Lo que más pesa para que el mismo equipo quiera volver a trabajar con vos no es el monto: es pagar en la fecha que prometiste. Si algo se atrasa, avisá antes de la fecha, no después. Un equipo que confía en que cobra es un equipo que no se baja.
+Para que el mismo equipo quiera volver a trabajar con vos, lo que más pesa es pagar en la fecha que prometiste. Si algo se atrasa, avisá antes de la fecha, no después. Un equipo que confía en que cobra es un equipo que no se baja.
 
 Y al cerrar, aprovechá para anotar quién funcionó: lo explica [cómo evaluar al staff después del evento](/blog/como-evaluar-al-staff-despues-del-evento).
 

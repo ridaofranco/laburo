@@ -1,6 +1,6 @@
 ---
 title: "Staff para casamientos y fiestas: cómo armar el equipo momento por momento"
-description: "Mozos, barra, recepción, guardarropa, coordinación y montaje para casamientos, fiestas de 15 y eventos sociales: dotación por momento, brief y confirmación."
+description: "Mozos, barra, recepción, guardarropa, coordinación y montaje para casamientos, fiestas de 15 y eventos sociales, con la dotación pensada por momento."
 metaTitle: "Staff para Casamientos y Fiestas de 15 | LABURO"
 slug: "staff-para-casamientos-y-fiestas"
 canonical: "https://laburo.somosder.ar/para/staff-para-casamientos-y-fiestas"

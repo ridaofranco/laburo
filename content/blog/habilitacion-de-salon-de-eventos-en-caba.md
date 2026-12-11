@@ -1,6 +1,6 @@
 ---
 title: "Habilitación de un salón de eventos en CABA: qué es y qué preguntar"
-description: "Qué es la habilitación de un salón en la Ciudad de Buenos Aires, las herramientas oficiales de la AGC para consultarla y qué pedirle al salón antes de reservar."
+description: "Qué es la habilitación de un salón en la Ciudad de Buenos Aires, cómo consultarla en las herramientas de la AGC y qué pedirle al salón antes de reservar."
 metaTitle: "Habilitación de Salón de Eventos en CABA | LABURO"
 slug: "habilitacion-de-salon-de-eventos-en-caba"
 canonical: "https://laburo.somosder.ar/blog/habilitacion-de-salon-de-eventos-en-caba"

@@ -1,6 +1,6 @@
 ---
 title: "Trabajo en eventos en Resistencia y Corrientes: cómo entrar al pool de LABURO y que te lleguen ofertas"
-description: "Estamos armando el pool de staff de eventos en Resistencia, Corrientes y el resto de Chaco y Corrientes. Cargá tu perfil gratis y quedá en el pool de tu zona."
+description: "Estamos armando el pool de staff de eventos en Resistencia, Corrientes y el resto de Chaco y Corrientes. Cargá tu perfil gratis y quedá en el pool."
 metaTitle: "Trabajo en Eventos en Resistencia y Corrientes | LABURO"
 slug: "trabajo-en-eventos-en-resistencia-y-corrientes"
 canonical: "https://laburo.somosder.ar/para/trabajo-en-eventos-en-resistencia-y-corrientes"

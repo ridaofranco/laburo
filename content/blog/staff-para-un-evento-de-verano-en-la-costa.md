@@ -1,6 +1,6 @@
 ---
 title: "Staff para un evento de verano en la costa: cómo armar el equipo en temporada"
-description: "Cómo armar el staff de un evento de verano en la costa: gente local o que viaja, alojamiento y viáticos claros, turnos con calor, plan de lluvia y reservas."
+description: "Cómo armar el staff de un evento de verano en la costa: gente local o que viaja, alojamiento y viáticos claros, turnos con calor y plan de lluvia."
 metaTitle: "Staff para un Evento de Verano en la Costa | LABURO"
 slug: "staff-para-un-evento-de-verano-en-la-costa"
 canonical: "https://laburo.somosder.ar/blog/staff-para-un-evento-de-verano-en-la-costa"
@@ -34,7 +34,7 @@ Lo primero es aceptar que no vas a contratar como en una ciudad grande en un mes
 
 ## Gente local o gente que viaja
 
-No es una cosa o la otra. Lo útil es decidirlo puesto por puesto.
+Conviene decidirlo puesto por puesto.
 
 **Gente local**
 - Conoce la ciudad, los accesos y los horarios del lugar.

@@ -22,7 +22,7 @@ faqs:
     a: "Decilo antes de aceptar, no el día del evento. A veces se puede resolver (la productora te presta una prenda o acepta una alternativa parecida) y a veces no. Lo que no conviene es aceptar y llegar con otra cosa: es de los motivos más evitables para que no te vuelvan a llamar."
 ---
 
-En un evento, la ropa del staff no es un detalle. Es lo que le dice al invitado a quién preguntarle, lo que hace que la técnica no se vea en el escenario y lo que la marca paga cuando arma una activación. Por eso casi toda propuesta trae algo sobre vestimenta, y por eso es una de las cosas que más conviene aclarar antes de decir que sí.
+En un evento, la ropa del staff es lo que le dice al invitado a quién preguntarle, lo que hace que la técnica no se vea en el escenario y lo que la marca paga cuando arma una activación. Por eso casi toda propuesta trae algo sobre vestimenta, y por eso es una de las cosas que más conviene aclarar antes de decir que sí.
 
 Esta nota repasa lo que te pueden pedir, qué tener listo y qué preguntar.
 
@@ -80,7 +80,7 @@ Además de la ropa, quien contrata se fija en cómo llegás:
 - **Accesorios mínimos.** Si el puesto es de técnica o montaje, nada que se enganche.
 - **Credencial o identificación** visible si te la dan.
 
-Presencia no es belleza: es prolijidad. Lo que importa es que se note que llegaste preparado para trabajar.
+Cuando piden presencia, lo que miran es la prolijidad: que se note que llegaste preparado para trabajar.
 
 ## Qué preguntar antes de aceptar
 

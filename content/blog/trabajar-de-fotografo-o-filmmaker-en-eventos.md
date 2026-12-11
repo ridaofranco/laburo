@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de fotógrafo o filmmaker en eventos: qué acordar y cómo mostrarte"
-description: "Cómo trabajar de fotógrafo o filmmaker en eventos sociales y corporativos: qué acordar antes, entrega y derechos de uso, y cómo mostrar tu trabajo en LABURO."
+description: "Cómo trabajar de fotógrafo o filmmaker en eventos sociales y corporativos: qué acordar antes, entrega, derechos de uso y cómo mostrar tu trabajo."
 metaTitle: "Trabajar de Fotógrafo o Filmmaker en Eventos | LABURO"
 slug: "trabajar-de-fotografo-o-filmmaker-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-fotografo-o-filmmaker-en-eventos"

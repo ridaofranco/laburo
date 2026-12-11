@@ -1,6 +1,6 @@
 ---
 title: "Personal para eventos: qué puestos se piden y cómo conseguirlos"
-description: "Mozos, bartenders, promotoras, azafatas, acreditadores, control de accesos, montaje y técnica: qué personal lleva un evento y cómo pedirlo gratis en LABURO."
+description: "Mozos, bartenders, promotoras, azafatas, acreditadores, accesos, montaje y técnica: qué personal lleva un evento y cómo pedirlo gratis en LABURO."
 metaTitle: "Personal para Eventos: Staff por Puesto y Ciudad | LABURO"
 slug: "personal-para-eventos"
 canonical: "https://laburo.somosder.ar/para/personal-para-eventos"

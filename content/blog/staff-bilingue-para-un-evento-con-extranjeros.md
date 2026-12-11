@@ -1,6 +1,6 @@
 ---
 title: "Staff bilingüe para un evento con extranjeros: qué puestos y cómo pedirlo"
-description: "Qué puestos del staff tienen que hablar otro idioma cuando vienen invitados de afuera, cómo pedir el nivel justo, cómo probarlo antes y cómo armar el equipo."
+description: "Qué puestos del staff tienen que hablar otro idioma cuando vienen invitados de afuera, cómo pedir el nivel justo y cómo probarlo antes del evento."
 metaTitle: "Staff Bilingüe para un Evento con Extranjeros | LABURO"
 slug: "staff-bilingue-para-un-evento-con-extranjeros"
 canonical: "https://laburo.somosder.ar/blog/staff-bilingue-para-un-evento-con-extranjeros"

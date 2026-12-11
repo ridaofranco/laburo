@@ -67,7 +67,7 @@ Para estos puestos el pool de LABURO tiene base: más de 300 fichas marcaron con
 
 ## Hidratación y orientadores en el circuito
 
-En el recorrido el cálculo no es por ritmo sino por **puntos**.
+En el recorrido la cuenta se hace por **puntos**: cada lugar del circuito que necesita a alguien.
 
 - **Orientadores.** Contá en el plano cada cruce, curva cerrada, retorno o desvío donde alguien pueda equivocarse de camino. Al menos una persona por punto, más gente móvil para cubrir. Cada orientador tiene que saber dónde está, a quién avisar y qué hacer si un corredor se descompone.
 - **Puestos de hidratación.** Mesas armadas y vasos o botellas listos antes de que pase el primer corredor, que pasa mucho antes que el grueso. Después, reposición constante y limpieza del tramo cuando pasa el último.

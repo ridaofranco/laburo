@@ -1,6 +1,6 @@
 ---
 title: "Briefing del staff antes del evento: qué decir y cómo darlo"
-description: "Qué tiene que decir el briefing del staff antes de abrir puertas: cuándo darlo, cuánto dura, qué temas no pueden faltar y cómo hacer que el equipo lo recuerde."
+description: "Qué tiene que decir el briefing del staff antes de abrir puertas: cuándo darlo, cuánto dura, qué temas no pueden faltar y cómo hacer que se recuerde."
 metaTitle: "Briefing del Staff Antes del Evento: Qué Decir | LABURO"
 slug: "briefing-del-staff-antes-del-evento"
 canonical: "https://laburo.somosder.ar/blog/briefing-del-staff-antes-del-evento"

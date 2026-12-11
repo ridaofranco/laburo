@@ -1,6 +1,6 @@
 ---
 title: "Trabajo en eventos en Mar del Plata: cómo entrar al pool de LABURO y que te lleguen ofertas"
-description: "Estamos armando el pool de staff de eventos en Mar del Plata, para la temporada y para el resto del año. Cargá tu perfil gratis y quedá en el pool desde ahora."
+description: "Estamos armando el pool de staff de eventos en Mar del Plata, para la temporada y para el resto del año. Cargá tu perfil gratis y quedá en el pool."
 metaTitle: "Trabajo en Eventos en Mar del Plata | LABURO"
 slug: "trabajo-en-eventos-en-mar-del-plata"
 canonical: "https://laburo.somosder.ar/para/trabajo-en-eventos-en-mar-del-plata"

@@ -71,7 +71,7 @@ Por eso el sistema manda un recordatorio automático al equipo confirmado antes 
 
 ## Séptimo: que nadie quede doblado
 
-En temporada alta el error más caro no es que falte gente: es confirmar a la misma persona en dos eventos que se solapan y enterarte el día del evento.
+En temporada alta el error más caro es confirmar a la misma persona en dos eventos que se solapan y enterarte el día del evento.
 
 Eso no se resuelve con memoria. Se resuelve teniendo todo en un solo lugar:
 
@@ -83,7 +83,7 @@ Eso no se resuelve con memoria. Se resuelve teniendo todo en un solo lugar:
 
 Al final del evento tenés que poder decir, sin discutir, quién estuvo y en qué horario. En LABURO el staff ficha entrada y salida desde el celular el día del evento, y las horas quedan registradas. Si cargaste la dirección del predio, el sistema además guarda a qué distancia del lugar se fichó: no bloquea nada, te lo marca para que vos decidas.
 
-Esa es la diferencia entre liquidar con datos y liquidar de memoria.
+Así liquidás con datos y no de memoria.
 
 ## El checklist de la grilla
 

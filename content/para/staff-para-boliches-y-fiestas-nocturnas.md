@@ -1,6 +1,6 @@
 ---
 title: "Staff para boliches y fiestas nocturnas: barra, puerta, guardarropa y refuerzos de fin de semana"
-description: "Qué staff necesita un boliche, un bar con pista o una fiesta temática: barra y caja, puerta, guardarropa, runners, limpieza y refuerzos para las fechas fuertes."
+description: "Qué staff necesita un boliche, un bar con pista o una fiesta temática: barra y caja, puerta, guardarropa, runners, limpieza y refuerzos de fin de semana."
 metaTitle: "Staff para Boliches y Fiestas Nocturnas | LABURO"
 slug: "staff-para-boliches-y-fiestas-nocturnas"
 canonical: "https://laburo.somosder.ar/para/staff-para-boliches-y-fiestas-nocturnas"

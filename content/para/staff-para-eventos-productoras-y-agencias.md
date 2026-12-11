@@ -1,6 +1,6 @@
 ---
 title: "Staff para eventos: cómo lo arman las productoras y agencias sin perder el control"
-description: "Cómo dimensionar, elegir, confirmar y coordinar staff eventual cuando producís varios eventos a la vez, y cómo se hace en LABURO con dotación por rol y ofertas."
+description: "Cómo dimensionar, elegir, confirmar y coordinar staff eventual cuando producís varios eventos a la vez, y cómo se hace en LABURO con búsquedas por puesto."
 metaTitle: "Staff para Eventos para Productoras y Agencias | LABURO"
 slug: "staff-para-eventos-productoras-y-agencias"
 canonical: "https://laburo.somosder.ar/para/staff-para-eventos-productoras-y-agencias"

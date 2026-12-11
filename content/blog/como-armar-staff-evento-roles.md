@@ -17,7 +17,7 @@ faqs:
   - q: "¿Qué roles se olvidan siempre al presupuestar el staff?"
     a: "Los cuatro clásicos: el desmontaje (se presupuesta el montaje y no la salida, que suele ser de madrugada y con menos gente disponible), los relevos para comidas y descansos, alguien que coordine al staff eventual el día del evento, y el personal de limpieza y mantenimiento durante el evento, no solo después."
   - q: "¿Conviene contratar staff por evento o tener equipo fijo?"
-    a: "La mayoría de las productoras trabaja con un núcleo chico y estable de coordinación y suma personal eventual por evento, porque la demanda de un evento es un pico: necesitás mucha gente unas pocas horas. Lo que hace que ese modelo funcione no es conseguir gente rápido, es tener a quién volver a llamar: perfiles que ya conocés, con experiencia verificable y confirmación por escrito."
+    a: "La mayoría de las productoras trabaja con un núcleo chico y estable de coordinación y suma personal eventual por evento, porque la demanda de un evento es un pico: necesitás mucha gente unas pocas horas. Ese modelo funciona cuando tenés a quién volver a llamar: perfiles que ya conocés, con experiencia verificable y confirmación por escrito."
 ---
 
 "Necesito staff para un evento" es una frase que no se puede cotizar. Antes hay que responder tres cosas: **qué roles**, **cuántos de cada uno** y **en qué franja horaria**. Esta guía es el orden en el que conviene pensarlo.
@@ -68,7 +68,7 @@ No existe un ratio universal de "una persona cada X asistentes". Lo que sí exis
 
 ## Pensalo por momentos, no como un bloque
 
-El staff de un evento no es un número: son curvas distintas que se pisan.
+Cada momento del evento necesita gente distinta, y esos momentos a veces se pisan.
 
 - **Montaje.** Carga y descarga, montaje, técnica, pañol. Suele ser el día anterior o de madrugada.
 - **Previa y apertura de puertas.** El pico de accesos: acreditación, escáner, seguridad de puerta, guardarropa, recepción.
@@ -88,7 +88,7 @@ Cada momento tiene su propia dotación y sus propios horarios de convocatoria. U
 
 La demanda de staff de un evento es un pico: necesitás mucha gente unas pocas horas, y después no. Por eso casi todas las productoras trabajan con un núcleo chico y estable de coordinación y suman personal eventual por evento.
 
-Lo que hace que ese modelo funcione no es la velocidad para conseguir gente. Es **tener a quién volver a llamar**: perfiles que ya conocés, con experiencia verificable, y una confirmación por escrito de que cada persona va a estar. Es exactamente el problema que resuelve LABURO.
+Ese modelo funciona cuando tenés **a quién volver a llamar**: perfiles que ya conocés, con experiencia verificable, y una confirmación por escrito de que cada persona va a estar. Es exactamente el problema que resuelve LABURO.
 
 Este reparto de roles no sale de un manual. Es cómo arma el staff [SOMOS DER](https://somosder.ar), la productora que construyó LABURO y que la usa para sus propios eventos. La familia de accesos y acreditación, que es la que más suele quedarse corta, la resolvemos con [PASE](https://pase.somosder.ar).
 

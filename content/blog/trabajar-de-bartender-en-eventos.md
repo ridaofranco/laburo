@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de bartender en eventos: qué te piden y cómo conseguir fechas"
-description: "Qué cambia entre la barra de un evento y la de un bar, qué te piden (rapidez, mise en place, caja, trato), carnet, alcohol a menores y cómo cargar tu perfil."
+description: "Qué cambia entre la barra de un evento y la de un bar, qué te piden (rapidez, mise en place, caja, trato), alcohol a menores y cómo cargar tu perfil."
 metaTitle: "Trabajar de Bartender en Eventos | LABURO"
 slug: "trabajar-de-bartender-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-bartender-en-eventos"
@@ -44,7 +44,7 @@ En un bar conocés la barra de memoria: dónde está cada botella, cuánto hielo
 
 **Cierre de caja, si aplica.** No en todas las barras se cobra: en muchos eventos corporativos la barra es libre. Si cobra, te pueden pedir que cuentes el efectivo, controles los tickets o cierres lo cobrado con tarjeta al final. Si es así, tiene que estar en la oferta, y conviene que el conteo se haga con tu responsable presente.
 
-**Trato.** El público de un evento no es tu cliente de siempre: es el invitado de una marca o de una empresa. Paciencia con la fila, una respuesta amable cuando algo no hay, y nada de discutir. Si alguien se pone pesado, avisás a tu responsable o a seguridad.
+**Trato.** El público de un evento es el invitado de una marca o de una empresa. Paciencia con la fila, una respuesta amable cuando algo no hay, y nada de discutir. Si alguien se pone pesado, avisás a tu responsable o a seguridad.
 
 **Orden con el equipo.** Si trabajás con ayudantes de barra, ellos reponen y vos preparás. Coordinar eso es lo que hace que una barra rinda.
 

@@ -49,7 +49,7 @@ No hay una cantidad de personas a partir de la cual sea obligatorio. Lo que sí 
 5. **El evento es largo.** Más horas significan descansos, comidas y cansancio que alguien tiene que administrar. La lógica está en [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo).
 6. **El último evento te pasó esto:** puestos vacíos sin que nadie se diera cuenta, gente que salió a comer toda junta, consultas que te llegaban de a diez.
 
-Si te reconocés en dos o tres, el coordinador no es un costo extra: es lo que evita que pagues a un equipo que trabaja a medias.
+Si te reconocés en dos o tres, el coordinador te evita pagarle a un equipo que trabaja a medias.
 
 ## Cómo se arma la cadena de mando
 

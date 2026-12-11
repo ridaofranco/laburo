@@ -61,13 +61,13 @@ Ahí el cálculo se invierte: menos oportunidades, más peso en cada una. Y una 
 Esto sí es estable, y sirve para cualquier rubro y cualquier evento:
 
 1. **Responsabilidad sobre plata o sobre seguridad.** Caja, accesos, salud, rigging. Si un error tuyo cuesta plata o pone en riesgo a alguien, el puesto pesa más.
-2. **Certificación o licencia.** Un electricista, un chofer con la licencia que corresponde, un socorrista. El papel no es un trámite: es lo que permite que te asignen.
+2. **Certificación o licencia.** Un electricista, un chofer con la licencia que corresponde, un socorrista. Sin ese papel no te pueden asignar al puesto.
 3. **Herramienta propia.** Equipo, vehículo, instrumental. Cambia lo que aportás.
 4. **Escasez.** Cuántas personas en tu zona pueden hacer exactamente eso, ese día, en esa franja.
 5. **Autonomía.** Que te puedan mandar solo y no haya que explicarte nada. Es lo que más rápido se nota y lo que más rápido se paga.
 6. **La franja horaria.** Desmontaje de madrugada, feriados, eventos fuera de tu ciudad. Los turnos que a nadie le gustan son, casi siempre, los que menos competencia tienen.
 
-Los seis se pueden trabajar. Ninguno es suerte.
+Los seis puntos dependen de vos y se pueden mejorar con el tiempo.
 
 ## Cómo moverte hacia arriba sin inventar experiencia
 

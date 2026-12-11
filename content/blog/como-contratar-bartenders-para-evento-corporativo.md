@@ -1,6 +1,6 @@
 ---
 title: "Cómo contratar bartenders para un evento corporativo: perfil, cantidad y qué acordar antes"
-description: "Qué perfil de bartender pedir para un evento de empresa, cómo calcular barras y posiciones por ritmo de servicio, qué preguntar antes y qué pone cada parte."
+description: "Qué perfil de bartender pedir para un evento de empresa, cómo calcular barras y posiciones por ritmo de servicio y qué preguntar antes de confirmar."
 metaTitle: "Cómo Contratar Bartenders para un Evento | LABURO"
 slug: "como-contratar-bartenders-para-evento-corporativo"
 canonical: "https://laburo.somosder.ar/blog/como-contratar-bartenders-para-evento-corporativo"

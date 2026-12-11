@@ -1,6 +1,6 @@
 ---
 title: "Calor en un evento al aire libre: cómo cuidar al staff"
-description: "Cómo organizar al staff de un evento al aire libre en verano: agua, sombra, turnos, ropa, señales de golpe de calor según el Ministerio de Salud y qué hacer."
+description: "Cómo organizar al staff de un evento al aire libre en verano: agua, sombra, turnos, ropa y las señales de golpe de calor según el Ministerio de Salud."
 metaTitle: "Calor en un Evento al Aire Libre: Cuidar al Staff | LABURO"
 slug: "calor-en-un-evento-al-aire-libre-como-cuidar-al-staff"
 canonical: "https://laburo.somosder.ar/blog/calor-en-un-evento-al-aire-libre-como-cuidar-al-staff"
@@ -26,7 +26,7 @@ En un evento al aire libre en verano, el calor es un riesgo de trabajo para el s
 
 ## Por qué el calor es un tema de organización
 
-El Ministerio de Salud incluye a las personas expuestas al calor en su ambiente laboral entre los grupos que tienen que tomar precauciones cuando hay alerta por calor. En un evento eso es casi todo el staff de exterior. El problema no es que alguien no se cuide: es que no tiene dónde tomar agua, no tiene sombra cerca o nadie lo releva.
+El Ministerio de Salud incluye a las personas expuestas al calor en su ambiente laboral entre los grupos que tienen que tomar precauciones cuando hay alerta por calor. En un evento eso es casi todo el staff de exterior. Lo que suele fallar es que la persona no tiene dónde tomar agua ni sombra cerca, o que nadie la releva.
 
 Por eso el calor se resuelve en la planificación, igual que la lluvia. Si ya armaste un [plan B de lluvia para el staff](/blog/plan-b-de-lluvia-para-el-staff-de-un-evento-al-aire-libre), el de calor se parece mucho: mirar el pronóstico, prever recursos y decidir quién avisa qué.
 

@@ -1,6 +1,6 @@
 ---
 title: "Cómo pedir presupuesto a proveedores de eventos y poder compararlos"
-description: "Qué datos darle a sonido, catering o estructuras para que te coticen lo mismo, qué preguntar antes de elegir y cómo comparar presupuestos sin mezclar monedas."
+description: "Qué datos darle a sonido, catering o estructuras para que te coticen lo mismo, qué preguntar antes de elegir y cómo comparar presupuestos."
 metaTitle: "Cómo Pedir Presupuesto a Proveedores de Eventos | LABURO"
 slug: "como-pedir-presupuesto-a-proveedores-de-eventos"
 canonical: "https://laburo.somosder.ar/blog/como-pedir-presupuesto-a-proveedores-de-eventos"

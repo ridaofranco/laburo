@@ -1,6 +1,6 @@
 ---
 title: "Cómo armar el brief para promotoras de una activación de marca"
-description: "Qué tiene que tener el brief de promotoras para una activación: mensaje, objetivo, horarios, vestuario, producto, qué decir, incidentes y cierre. Con modelo."
+description: "Qué tiene que tener el brief de promotoras para una activación: mensaje, objetivo, horarios, vestuario, producto, incidentes y cierre, con un modelo."
 metaTitle: "Brief para Promotoras de una Activación | LABURO"
 slug: "como-armar-el-brief-para-promotoras-de-una-activacion"
 canonical: "https://laburo.somosder.ar/blog/como-armar-el-brief-para-promotoras-de-una-activacion"

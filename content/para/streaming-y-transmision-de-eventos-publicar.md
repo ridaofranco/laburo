@@ -1,6 +1,6 @@
 ---
 title: "Streaming y transmisión de eventos: publicá tu servicio gratis y recibí pedidos"
-description: "Si hacés streaming, transmisión en vivo o producción audiovisual para eventos, publicá tu servicio gratis en LABURO y recibí pedidos de presupuesto en tu mail."
+description: "Si hacés streaming, transmisión en vivo o producción audiovisual para eventos, publicá tu servicio gratis en LABURO y recibí pedidos de presupuesto."
 metaTitle: "Publicar Streaming y Audiovisual | LABURO"
 slug: "streaming-y-transmision-de-eventos-publicar"
 canonical: "https://laburo.somosder.ar/para/streaming-y-transmision-de-eventos-publicar"

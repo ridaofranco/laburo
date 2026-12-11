@@ -1,6 +1,6 @@
 ---
 title: "Staff para una fiesta de 15: qué roles hacen falta y cómo cuidar a los menores"
-description: "Recepción con lista, mozos, barra sin alcohol para menores, guardarropa y salida ordenada: cómo armar el staff de una fiesta de 15 con el salón y la familia."
+description: "Recepción con lista, mozos, barra sin alcohol para menores, guardarropa y salida ordenada: cómo armar el staff de una fiesta de 15 con el salón."
 metaTitle: "Staff para una Fiesta de 15: Roles y Cuidados | LABURO"
 slug: "staff-para-una-fiesta-de-15"
 canonical: "https://laburo.somosder.ar/blog/staff-para-una-fiesta-de-15"
@@ -77,7 +77,7 @@ Si estás dudando si te hace falta, en [cuándo hace falta un coordinador de sta
 
 ## Horarios y salida de menores
 
-El momento más delicado de un 15 no es la entrada, es el final.
+El momento más delicado de un 15 es el final.
 
 - **Acordá la hora de cierre y la de retiro** con la familia, y que figure en la invitación si es posible.
 - **Definí por qué puerta se retira** y que la recepción esté ahí, con la misma lista de la entrada.

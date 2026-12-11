@@ -22,7 +22,7 @@ faqs:
 
 Trabajar suelto es aceptar lo que aparece. Que te llamen seguido es otra cosa: es que cuando un productor tiene que cubrir un puesto, se acuerde de vos antes de abrir la búsqueda.
 
-Esto no es sobre carisma. Es sobre lo que pasa del otro lado de la pantalla, y sobre cinco o seis conductas muy concretas.
+Tiene que ver con lo que ve la productora del otro lado de la pantalla y con cinco o seis conductas concretas.
 
 ## Lo que pasa del otro lado
 
@@ -56,9 +56,7 @@ Llegar al horario de convocatoria (no cinco minutos después) es la conducta que
 
 ## 3. Avisá temprano cuando no podés
 
-Va a pasar. Te enfermás, se te cruza algo, no llegás.
-
-La diferencia entre un problema y un desastre son las horas de aviso. **Un faltante avisado con tiempo se cubre; el mismo faltante detectado con la puerta abierta, no.** El recordatorio de turno te pide exactamente eso: avisar enseguida por WhatsApp si no vas a poder llegar.
+Alguna vez te vas a enfermar o se te va a cruzar algo y no vas a poder ir. Lo que cuenta en ese caso son las horas de aviso: **un faltante avisado con tiempo se cubre, y uno que se descubre con la puerta abierta casi nunca.** El recordatorio de turno te pide exactamente eso: avisar enseguida por WhatsApp si no vas a poder llegar.
 
 Nadie recuerda mal a la persona que avisó a tiempo. Todo el mundo recuerda a la que no apareció y no contestó.
 

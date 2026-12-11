@@ -1,6 +1,6 @@
 ---
 title: "Trabajar en eventos en diciembre: cómo sumar fechas en la temporada alta"
-description: "Cómo prepararte para trabajar en eventos en diciembre: perfil y disponibilidad al día, tu propio calendario, condiciones por escrito y cómo aguantar el mes."
+description: "Cómo prepararte para trabajar en eventos en diciembre: perfil y disponibilidad al día, tu propio calendario, condiciones por escrito y descanso."
 metaTitle: "Trabajar en Eventos en Diciembre | LABURO"
 slug: "trabajar-en-eventos-en-diciembre-temporada-alta"
 canonical: "https://laburo.somosder.ar/blog/trabajar-en-eventos-en-diciembre-temporada-alta"
@@ -48,7 +48,7 @@ Qué escribir y qué no, con ejemplos, está en [qué poner en tu perfil para tr
 
 ## Llevá tu propio calendario
 
-En diciembre el error más común no es quedarse sin fechas: es aceptar de más. Antes de decir que sí:
+En diciembre el error más común es aceptar de más. Antes de decir que sí:
 
 - **Anotá cada fecha aceptada** con horario de llegada, horario de salida y dirección.
 - **Mirá cuánto tardás** de un lugar al otro si tenés dos cosas el mismo día.

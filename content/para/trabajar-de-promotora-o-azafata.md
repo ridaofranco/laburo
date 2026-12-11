@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de promotora o azafata en eventos: qué se hace, qué te piden y cómo conseguir más fechas"
-description: "Qué hace una promotora, una azafata o un host en un evento, qué mira quien contrata, cómo armar tu perfil y cómo te llegan ofertas con pago y horario en LABURO."
+description: "Qué hace una promotora, una azafata o un host en un evento, qué mira quien contrata, cómo armar tu perfil y cómo postularte en LABURO."
 metaTitle: "Trabajar de Promotora o Azafata en Eventos | LABURO"
 slug: "trabajar-de-promotora-o-azafata"
 canonical: "https://laburo.somosder.ar/para/trabajar-de-promotora-o-azafata"
@@ -66,7 +66,7 @@ Del lado de quien contrata, funciona igual que en cualquier otro puesto: carga e
 
 ## Cómo escribir tu experiencia
 
-La regla es una sola: **concreto le gana a genérico**.
+Conviene contar lo que hiciste con datos concretos en lugar de usar adjetivos generales.
 
 Genérico: "Tengo buena presencia y facilidad para hablar con la gente."
 

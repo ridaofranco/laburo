@@ -71,7 +71,7 @@ Empezá por tus **Favoritos**: la gente que ya trabajó bien con vos es la que c
 
 **Cuándo convocar:** en cuanto un evento tiene fecha, lugar y dotación. No hay una cantidad de semanas que sirva para todos; lo que sí vale siempre es que en temporada alta llegar primero con una oferta clara pesa más que en cualquier otro momento del año.
 
-**Qué cuenta como confirmado:** solo la oferta aceptada. En LABURO cada oferta lleva el rol, el evento, la fecha, el pago y las condiciones, y la persona la acepta o la rechaza desde el link. Ves el estado de cada una: enviada, vista, aceptada, rechazada o vencida. Las ofertas vencen, y a quien tiene una por vencer le llega un recordatorio. Una vencida no es un sí pendiente: es un lugar abierto.
+**Qué cuenta como confirmado:** solo la oferta aceptada. En LABURO cada oferta lleva el rol, el evento, la fecha, el pago y las condiciones, y la persona la acepta o la rechaza desde el link. Ves el estado de cada una: enviada, vista, aceptada, rechazada o vencida. Las ofertas vencen, y a quien tiene una por vencer le llega un recordatorio. Una oferta vencida cuenta como lugar abierto.
 
 **Para no cruzar a nadie:** al buscar, activá la opción de ocultar a quienes ya están asignados a un evento tuyo. Te ahorra mandarle una segunda oferta a alguien que esa noche ya trabaja con vos.
 

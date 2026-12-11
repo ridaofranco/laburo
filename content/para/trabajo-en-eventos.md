@@ -1,6 +1,6 @@
 ---
 title: "Trabajo en eventos: qué puestos hay, en qué ciudades y cómo postularte"
-description: "Qué trabajos hay en eventos (mozo, bartender, promotora, acreditación, montaje, técnica), en qué ciudades y cómo postularte gratis a las búsquedas abiertas."
+description: "Qué trabajos hay en eventos (mozo, bartender, promotora, acreditación, montaje, técnica), en qué ciudades y cómo postularte gratis a las búsquedas."
 metaTitle: "Trabajo en Eventos: Puestos, Ciudades y Búsquedas | LABURO"
 slug: "trabajo-en-eventos"
 canonical: "https://laburo.somosder.ar/para/trabajo-en-eventos"

@@ -67,7 +67,7 @@ Si querés más contexto sobre cómo se arreglan los pagos y los horarios en gen
 
 ## Cómo te cuidás vos
 
-La caja es el único puesto del evento donde un error se ve en un número. Por eso conviene que todo quede registrado: el fondo contado al abrir, las anulaciones anotadas en el momento, el arqueo hecho con alguien al lado. No es desconfianza: es lo que hace que, si falta o sobra algo, se sepa por qué.
+La caja es el único puesto del evento donde un error se ve en un número. Por eso conviene que todo quede registrado: el fondo contado al abrir, las anulaciones anotadas en el momento, el arqueo hecho con alguien al lado. Así, si falta o sobra algo, se sabe por qué.
 
 Y pensá en la vuelta. Muchas cajas cierran tarde, cuando el evento ya terminó. Si es de madrugada, mirá antes cómo volvés: en [volver a casa después de un evento de madrugada](/blog/volver-a-casa-despues-de-un-evento-de-madrugada) hay ideas concretas.
 

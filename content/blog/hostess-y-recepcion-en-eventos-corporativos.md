@@ -1,6 +1,6 @@
 ---
 title: "Hostess y recepción en eventos corporativos: qué hace y qué perfil se pide"
-description: "Qué hace una hostess o recepcionista en un evento corporativo o congreso, en qué se diferencia de promotora y acreditador, qué perfil se pide y cómo prepararse."
+description: "Qué hace una hostess o recepcionista en un evento corporativo o congreso, en qué se diferencia de promotora y acreditador y qué perfil se pide."
 metaTitle: "Hostess y Recepción en Eventos Corporativos | LABURO"
 slug: "hostess-y-recepcion-en-eventos-corporativos"
 canonical: "https://laburo.somosder.ar/blog/hostess-y-recepcion-en-eventos-corporativos"

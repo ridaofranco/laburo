@@ -1,6 +1,6 @@
 ---
 title: "Ficha de proveedor de eventos: qué cargar para que te pidan precio"
-description: "Cómo armar tu ficha de proveedor en LABURO para que te encuentren y te pidan cotización: rubro, un servicio por cosa, provincias, precio desde y tus preguntas."
+description: "Cómo armar tu ficha de proveedor en LABURO para que te encuentren y te pidan cotización: rubro, un servicio por cosa, provincias y tus preguntas."
 metaTitle: "Ficha de Proveedor de Eventos que Vende | LABURO"
 slug: "ficha-de-proveedor-de-eventos-que-te-pidan-precio"
 canonical: "https://laburo.somosder.ar/blog/ficha-de-proveedor-de-eventos-que-te-pidan-precio"

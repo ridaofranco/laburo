@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de cocinero o ayudante de cocina en eventos: qué te piden"
-description: "Cómo es la cocina de un evento: producción para cientos de platos, cocina de campaña, roles de cocinero, ayudante y bachero, carnet de manipulador y tu perfil."
+description: "Cómo es la cocina de un evento: producción para cientos de platos, cocina de campaña, roles de cocinero, ayudante y bachero, y carnet de manipulador."
 metaTitle: "Trabajar de Cocinero en Eventos | LABURO"
 slug: "trabajar-de-cocinero-o-ayudante-de-cocina-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-cocinero-o-ayudante-de-cocina-en-eventos"

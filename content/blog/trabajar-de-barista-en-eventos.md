@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de barista en eventos: qué cambia y qué te piden"
-description: "Cómo es trabajar de barista en eventos: estación móvil, picos de coffee break, café parejo sin cortar la fila, carnet de manipulador y cómo cargar tu perfil."
+description: "Cómo es trabajar de barista en eventos: estación móvil, picos de coffee break, café parejo sin cortar la fila, carnet de manipulador y tu perfil."
 metaTitle: "Trabajar de Barista en Eventos | LABURO"
 slug: "trabajar-de-barista-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-barista-en-eventos"

@@ -1,6 +1,6 @@
 ---
 title: "App para trabajar en eventos: qué mirar antes de cargar tus datos"
-description: "Antes de cargar tu DNI y tu teléfono en una app o un grupo para trabajar en eventos, hacete estas preguntas: quién está detrás, qué pide, si cobra y cómo salís."
+description: "Antes de cargar tu DNI y tu teléfono en una app o un grupo para trabajar en eventos, fijate quién está detrás, qué te pide, si cobra y cómo salís."
 metaTitle: "App para Trabajar en Eventos: Qué Mirar | LABURO"
 slug: "app-para-trabajar-en-eventos-que-mirar"
 canonical: "https://laburo.somosder.ar/blog/app-para-trabajar-en-eventos-que-mirar"

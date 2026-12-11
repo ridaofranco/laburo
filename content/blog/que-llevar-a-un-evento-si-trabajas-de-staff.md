@@ -24,7 +24,7 @@ faqs:
 
 La mitad de los problemas de un turno no tienen que ver con el trabajo: el celular que se apaga a mitad de la noche, el calzado que lastima a la tercera hora, el frío de la madrugada cuando sacaste la campera para la foto. Esta nota es la lista de lo que conviene tener armado antes de salir, lo básico para cualquier rol y lo que suma según el puesto.
 
-No es una lista para llevar todo: es para que elijas qué meter en la mochila según el evento.
+La idea es que elijas qué meter en la mochila según el evento, sin llevar todo.
 
 ## Primero: releé la propuesta
 

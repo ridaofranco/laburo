@@ -61,7 +61,7 @@ Con dos o tres presupuestos en la mano, preguntá lo que no suele venir escrito:
 
 ## Accesos y seguridad arriba del escenario
 
-Lo que más se olvida no es el escenario: es cómo se sube y se baja.
+Lo que más se olvida es cómo se sube y se baja del escenario.
 
 - **Escalera firme y con baranda**, en un lugar donde no choque con el público ni con los cables.
 - **Rampa** si tiene que subir alguien en silla de ruedas o si se suben equipos pesados con carro.

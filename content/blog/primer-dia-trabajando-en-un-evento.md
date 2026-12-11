@@ -50,7 +50,7 @@ Tres cosas que conviene tener claras si es tu primer evento:
 - **Los turnos pueden ser largos** y en gran parte de los roles se está de pie todo el tiempo.
 - **El montaje y el desmontaje existen.** Si tu rol es de montaje o desmontaje, tu trabajo pasa antes de que llegue el público o después de que se va, muchas veces de madrugada.
 
-Y una recomendación práctica que no es de LABURO, es del rubro: **resolvé la vuelta antes de ir.** Un desmontaje que termina a las 5 de la mañana en una zona sin transporte es un problema si lo pensás recién a las 5 de la mañana.
+Una recomendación que se repite en el rubro: **resolvé la vuelta antes de ir.** Un desmontaje que termina a las 5 de la mañana en una zona sin transporte es un problema si lo pensás recién a las 5 de la mañana.
 
 ## Qué llevar
 

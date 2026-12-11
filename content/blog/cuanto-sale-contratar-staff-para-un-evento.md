@@ -17,7 +17,7 @@ faqs:
   - q: "¿Cómo calculo el margen de un evento sobre el costo del staff?"
     a: "Margen es lo que le cobrás al cliente menos lo que te cuesta el staff confirmado. La trampa está en calcularlo sobre las propuestas que mandaste en vez de sobre las que fueron aceptadas: solo lo aceptado es plata comprometida. En LABURO cargás el ingreso del cliente al crear el evento y el panel de Rentabilidad calcula el margen contra el monto de las ofertas aceptadas, no contra las enviadas."
   - q: "¿Conviene cotizar el staff por hora o por evento?"
-    a: "Lo que sea, siempre que las dos partes sepan qué horas cubre. El problema no es la unidad, es la ambigüedad: si cotizás por jornada y no está escrito a qué hora empieza y a qué hora termina, la discusión aparece en el desmontaje. Cerrá siempre con rol, fecha, horario de convocatoria, horario estimado de salida y monto, y que la persona lo acepte con eso a la vista."
+    a: "Lo que sea, siempre que las dos partes sepan qué horas cubre. La discusión aparece cuando no está claro qué cubre: si cotizás por jornada y no está escrito a qué hora empieza y a qué hora termina, la discusión aparece en el desmontaje. Cerrá siempre con rol, fecha, horario de convocatoria, horario estimado de salida y monto, y que la persona lo acepte con eso a la vista."
 ---
 
 "¿Cuánto me sale el staff?" es la pregunta que llega primero, y la única respuesta honesta es que depende de cinco cosas que todavía no me contaste.
@@ -66,7 +66,7 @@ Y que se pagan igual, casi siempre de tu margen:
 2. **Los relevos.** Comidas y descansos. Si no los contás, se los sacás al mismo equipo y quedan puestos vacíos en el pico.
 3. **Viáticos y traslados.** Un evento que termina cuando no hay transporte público tiene un costo de vuelta, lo pongas en la planilla o no.
 4. **La comida del staff.** Existe. Siempre.
-5. **La coordinación.** Alguien tiene que manejar al staff eventual el día del evento. Si ese alguien sos vos, no es gratis: es la hora que no estás produciendo.
+5. **La coordinación.** Alguien tiene que manejar al staff eventual el día del evento. Si ese alguien sos vos, son horas que no estás dedicando a producir.
 
 ## Qué estás pagando, en realidad
 
@@ -77,7 +77,7 @@ Cuando comparás dos presupuestos de staff, no estás comparando gente. Estás c
 - Que puedas ver, antes del día del evento, cuántos puestos están cubiertos de verdad y cuántos están abiertos.
 - Que quede registro de quién estuvo y en qué horario, para que la liquidación no se arme de memoria.
 
-Un presupuesto más barato que te deja sin ninguna de las cuatro no es más barato: es el mismo precio, con el riesgo del lado tuyo.
+Un presupuesto más barato que no incluye ninguna de las cuatro te deja a vos con el riesgo de que algo falle.
 
 ## El margen: la cuenta que casi nadie hace bien
 

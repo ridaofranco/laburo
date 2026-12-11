@@ -1,6 +1,6 @@
 ---
 title: "Cómo preparar la visita a tu salón para que termine en reserva"
-description: "Para dueños de salones: cuándo ofrecer la visita, qué mostrar en qué orden, qué tener a mano, qué te van a preguntar, qué preguntar vos y cómo seguir después."
+description: "Para dueños de salones: cuándo ofrecer la visita, qué mostrar y en qué orden, qué te van a preguntar, qué preguntar vos y cómo seguir después."
 metaTitle: "Cómo Preparar la Visita a tu Salón | LABURO"
 slug: "como-preparar-la-visita-a-tu-salon"
 canonical: "https://laburo.somosder.ar/blog/como-preparar-la-visita-a-tu-salon"

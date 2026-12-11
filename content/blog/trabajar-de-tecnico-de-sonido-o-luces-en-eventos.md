@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de técnico de sonido o luces en eventos: qué hacés y cómo se entra"
-description: "Qué hace un técnico de sonido o de luces en un evento, del armado al desarme, cómo se entra al oficio como asistente y cómo cargar tus roles técnicos en LABURO."
+description: "Qué hace un técnico de sonido o de luces en un evento, del armado al desarme, cómo se entra al oficio como asistente y cómo cargar tus roles técnicos."
 metaTitle: "Trabajar de Técnico de Sonido o Luces en Eventos | LABURO"
 slug: "trabajar-de-tecnico-de-sonido-o-luces-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-tecnico-de-sonido-o-luces-en-eventos"

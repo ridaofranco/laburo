@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de animador en eventos infantiles: qué te piden y cómo es la jornada"
-description: "Qué le piden a un animador en un evento infantil, cómo es la jornada de punta a punta, qué reglas no se discuten y qué cargar en tu perfil para que te llamen."
+description: "Qué le piden a un animador en un evento infantil, cómo es la jornada completa, qué reglas hay que respetar y qué cargar en tu perfil."
 metaTitle: "Trabajar de Animador en Eventos Infantiles | LABURO"
 slug: "trabajar-de-animador-en-eventos-infantiles"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-animador-en-eventos-infantiles"

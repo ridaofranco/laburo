@@ -1,6 +1,6 @@
 ---
 title: "Staff para la inauguración de un local: roles, lista y cómo aguantar el pico"
-description: "Recepción con lista, promotoras, barra y catering, prensa y orden en la vereda: cómo armar el staff para abrir un local o showroom en pocas horas y con picos."
+description: "Recepción con lista, promotoras, barra y catering, prensa y orden en la vereda: cómo armar el staff para abrir un local o showroom en pocas horas."
 metaTitle: "Staff para Inaugurar un Local: Cómo Armarlo | LABURO"
 slug: "staff-para-la-inauguracion-de-un-local"
 canonical: "https://laburo.somosder.ar/blog/staff-para-la-inauguracion-de-un-local"

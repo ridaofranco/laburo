@@ -1,6 +1,6 @@
 ---
 title: "Plan B de lluvia para el staff de un evento al aire libre"
-description: "Qué cambia para el equipo si llueve en un evento al aire libre: quién decide, turnos, ropa, tareas que aparecen y cómo avisar al staff antes y durante el día."
+description: "Qué cambia para el equipo si llueve en un evento al aire libre: quién decide, turnos, ropa, tareas nuevas y cómo avisar al staff antes y durante el día."
 metaTitle: "Plan B de Lluvia para el Staff | LABURO"
 slug: "plan-b-de-lluvia-para-el-staff-de-un-evento-al-aire-libre"
 canonical: "https://laburo.somosder.ar/blog/plan-b-de-lluvia-para-el-staff-de-un-evento-al-aire-libre"
@@ -22,7 +22,7 @@ faqs:
     a: "Creás la cuenta gratis como productora o agencia y cargás el evento con los roles, la zona y los horarios, aclarando que es a la intemperie y qué pasa si llueve. Publicás la búsqueda, se postula la gente del pool, que tiene más de 1.200 postulantes, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono."
 ---
 
-En un evento al aire libre la lluvia no es una sorpresa: es una de las dos cosas que pueden pasar. Lo que la vuelve un problema es que el equipo se entere en el momento de qué tiene que hacer, qué se le paga y dónde refugiarse. Esta nota es para quien contrata: qué cambia para el staff si llueve y qué dejar decidido antes para que el día no se caiga.
+En un evento al aire libre la lluvia es una de las dos cosas que pueden pasar. Se vuelve un problema es que el equipo se entere en el momento de qué tiene que hacer, qué se le paga y dónde refugiarse. Esta nota es para quien contrata: qué cambia para el staff si llueve y qué dejar decidido antes para que el día no se caiga.
 
 ## Quién decide, y cuándo
 

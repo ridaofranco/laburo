@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de recepcionista o host en eventos: qué hacés y qué te piden"
-description: "Qué hace un recepcionista o host en un evento: recibir, manejar la lista, orientar y atender VIP. En qué se diferencia de hostess y acreditador y qué te piden."
+description: "Qué hace un recepcionista o host en un evento: recibir, manejar la lista, orientar y atender VIP, y en qué se diferencia de hostess y acreditador."
 metaTitle: "Trabajar de Recepcionista o Host en Eventos | LABURO"
 slug: "trabajar-de-recepcionista-o-host-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-recepcionista-o-host-en-eventos"
@@ -22,7 +22,7 @@ faqs:
     a: "En el registro de /sumate elegís los puestos dentro de la familia Atención y experiencia, donde están Recepcionista y Host / Anfitrión. El primero que marcás es el que aparece como oficio principal. Después completás tu ciudad, tu disponibilidad y el texto de experiencia, que es lo que más pesa cuando te abren el perfil."
 ---
 
-En la mayoría de los eventos, la primera cara que ve un invitado no es la de quien organiza: es la de la recepción. Esa persona tiene la lista en la mano, sabe quién tiene que entrar por dónde y es la que avisa cuando llega alguien que no puede esperar. Esta nota explica qué hace un recepcionista o host en un evento, en qué se diferencia de otros puestos parecidos, qué te piden y cómo cargarlo en tu perfil.
+En la mayoría de los eventos, la primera cara que ve un invitado es la de la recepción. Esa persona tiene la lista en la mano, sabe quién tiene que entrar por dónde y es la que avisa cuando llega alguien que no puede esperar. Esta nota explica qué hace un recepcionista o host en un evento, en qué se diferencia de otros puestos parecidos, qué te piden y cómo cargarlo en tu perfil.
 
 ## Qué hace un recepcionista o host
 

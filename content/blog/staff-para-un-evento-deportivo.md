@@ -1,6 +1,6 @@
 ---
 title: "Cómo calcular el staff de una maratón, carrera o torneo: kits, hidratación y circuito"
-description: "Qué puestos necesita una maratón, una carrera o un torneo: kits, acreditación, hidratación, largada, llegada, recorrido y guardarropa, calculados por ritmo."
+description: "Qué puestos necesita una maratón, una carrera o un torneo: kits, acreditación, hidratación, largada, llegada, recorrido y guardarropa."
 metaTitle: "Staff para una Maratón o Carrera: el Cálculo | LABURO"
 slug: "staff-para-un-evento-deportivo"
 canonical: "https://laburo.somosder.ar/blog/staff-para-un-evento-deportivo"
@@ -48,7 +48,7 @@ La pregunta no es «cuántos participantes tengo» sino **cuántos llegan a cada
 3. **Dividí.** Personas en el pico por minuto, divididas por las que atiende un puesto por minuto: eso da cuántos puestos tienen que estar abiertos a la vez para que la fila no crezca.
 4. **Sumá reposición y relevo.** Un puesto que atiende necesita a alguien que le acerque material, y los turnos largos necesitan relevos. En [turnos y horarios del staff en un evento largo](/blog/turnos-y-horarios-del-staff-en-un-evento-largo) está cómo armarlos.
 
-En el recorrido el cálculo es otro: no es por ritmo sino por puntos. Contás cruces, desvíos y puestos de hidratación en el plano y asignás gente a cada uno, más alguien móvil para cubrir.
+En el recorrido la cuenta se hace por puntos. Contás cruces, desvíos y puestos de hidratación en el plano y asignás gente a cada uno, más alguien móvil para cubrir.
 
 ## El guardarropa de una carrera
 

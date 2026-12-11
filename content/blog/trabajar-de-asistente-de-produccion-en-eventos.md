@@ -1,6 +1,6 @@
 ---
 title: "Trabajar de asistente de producción en eventos: qué hacés y qué te piden"
-description: "Cómo es trabajar de asistente de producción en eventos: qué hacés antes, durante y después, qué te piden, cómo se arranca y cómo cargar tu perfil en LABURO."
+description: "Cómo es trabajar de asistente de producción en eventos: qué hacés antes, durante y después, qué te piden, cómo se arranca y cómo cargar tu perfil."
 metaTitle: "Trabajar de Asistente de Producción en Eventos | LABURO"
 slug: "trabajar-de-asistente-de-produccion-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/trabajar-de-asistente-de-produccion-en-eventos"

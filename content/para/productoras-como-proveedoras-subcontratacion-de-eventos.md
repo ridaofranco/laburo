@@ -1,6 +1,6 @@
 ---
 title: "Productoras como proveedoras: cómo publicarte para que otras productoras te subcontraten"
-description: "Si sos productora de eventos, publicate gratis en LABURO en el rubro Producción de eventos y que agencias de otras provincias te subcontraten la parte local."
+description: "Si sos productora de eventos, publicate gratis en LABURO como Producción de eventos y que agencias de otras provincias te subcontraten la parte local."
 metaTitle: "Productoras que Subcontratan Eventos | LABURO"
 slug: "productoras-como-proveedoras-subcontratacion-de-eventos"
 canonical: "https://laburo.somosder.ar/para/productoras-como-proveedoras-subcontratacion-de-eventos"

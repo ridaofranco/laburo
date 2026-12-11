@@ -1,6 +1,6 @@
 ---
 title: "Traductores e intérpretes en un congreso: qué perfil y cuántos necesitás"
-description: "Traducción escrita, interpretación simultánea, consecutiva o acompañamiento bilingüe: qué perfil pide tu congreso, cuántos intérpretes y qué pedirles antes."
+description: "Traducción escrita, interpretación simultánea, consecutiva o acompañamiento bilingüe: qué perfil pide tu congreso y cuántos intérpretes hacen falta."
 metaTitle: "Traductores e Intérpretes en un Congreso | LABURO"
 slug: "traductores-e-interpretes-en-un-congreso"
 canonical: "https://laburo.somosder.ar/blog/traductores-e-interpretes-en-un-congreso"

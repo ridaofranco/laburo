@@ -1,6 +1,6 @@
 ---
 title: "Staff para un evento en otra provincia: armar equipo local o llevar gente"
-description: "Cómo armar el staff de un evento en otra provincia: equipo local o gente que viaja, buscar por provincia y ciudad, viáticos claros y coordinación a distancia."
+description: "Cómo armar el staff de un evento en otra provincia: equipo local o gente que viaja, búsqueda por ciudad, viáticos claros y coordinación a distancia."
 metaTitle: "Staff para un Evento en Otra Provincia | LABURO"
 slug: "staff-para-un-evento-en-otra-provincia"
 canonical: "https://laburo.somosder.ar/blog/staff-para-un-evento-en-otra-provincia"
@@ -60,7 +60,7 @@ Para la gente local también hay que aclarar algo: si el lugar queda lejos del c
 
 ## Coordinación a distancia
 
-Con un equipo que no conocés en persona, lo que no está escrito no existe.
+Con un equipo que no conocés en persona, todo lo que importa tiene que estar escrito.
 
 - **Brief que se entienda sin vos.** Horarios, dirección exacta, acceso de personal, vestimenta, qué hace cada puesto y a quién responde. El modelo de [brief para promotoras](/blog/como-armar-el-brief-para-promotoras-de-una-activacion) sirve para cualquier rol.
 - **Un solo referente en el lugar.** La persona a la que todos llaman. Si viajás vos, sos vos; si no, alguien con poder para decidir.

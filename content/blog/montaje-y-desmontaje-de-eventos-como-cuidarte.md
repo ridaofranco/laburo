@@ -46,7 +46,7 @@ La **Resolución 295/2003** del Ministerio de Trabajo, Empleo y Seguridad Social
 - **Para algunas combinaciones no hay límite seguro.** En ciertos casos de levantamientos repetidos, la norma directamente dice que no se conoce un límite seguro.
 - **Si se superan los valores, hay que actuar.** La resolución pide aplicar medidas de control cuando se exceden los límites.
 
-Traducido al día a día: **acercá la carga al cuerpo, no gires con el peso encima, usá carros y zorras cuando los haya, y lo pesado o inestable se levanta entre dos.** Pedir ayuda no es quedar mal: es lo que la norma considera seguro.
+Traducido al día a día: **acercá la carga al cuerpo, no gires con el peso encima, usá carros y zorras cuando los haya, y lo pesado o inestable se levanta entre dos.** Pedir ayuda es lo que la norma considera seguro, y nadie lo toma a mal.
 
 ## Trabajo nocturno y descanso
 

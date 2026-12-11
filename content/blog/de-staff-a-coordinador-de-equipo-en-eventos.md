@@ -1,6 +1,6 @@
 ---
 title: "Cómo pasar de staff a coordinador o coordinadora de equipo en eventos"
-description: "Qué hace un coordinador de staff en un evento, qué habilidades lo distinguen, cómo saber si estás listo y cómo dar el salto sin errores en tu primera fecha."
+description: "Qué hace un coordinador de staff en un evento, qué habilidades se le piden, cómo saber si estás listo y cómo encarar tu primera fecha."
 metaTitle: "De Staff a Coordinador de Equipo en Eventos | LABURO"
 slug: "de-staff-a-coordinador-de-equipo-en-eventos"
 canonical: "https://laburo.somosder.ar/blog/de-staff-a-coordinador-de-equipo-en-eventos"

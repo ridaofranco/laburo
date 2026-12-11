@@ -1,6 +1,6 @@
 ---
 title: "Staff para eventos en Buenos Aires: cómo armar el equipo en CABA y el conurbano"
-description: "Staff para eventos en Buenos Aires, CABA y el AMBA: qué gente hay en el pool de LABURO, cómo pensar zonas, traslados, convocatoria temprana y vuelta de madrugada."
+description: "Staff para eventos en Buenos Aires, CABA y el AMBA: qué gente hay en el pool de LABURO por oficio, cómo pensar zonas, traslados y vuelta de madrugada."
 metaTitle: "Staff para Eventos en Buenos Aires y AMBA | LABURO"
 slug: "staff-para-eventos-en-buenos-aires"
 canonical: "https://laburo.somosder.ar/para/staff-para-eventos-en-buenos-aires"

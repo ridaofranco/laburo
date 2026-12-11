@@ -45,7 +45,7 @@ Los oficios que más se repiten en Formosa, según lo que marcó cada persona:
 
 Una misma persona puede marcar más de un oficio, por eso los números no suman el total. Son de octubre de 2026 y cambian a medida que se suma gente.
 
-## Un pool chico, dicho de frente
+## Cuánta gente hay en Formosa
 
 Formosa no es Buenos Aires y no vamos a decir lo contrario. Con este pool podés cubrir con gente de la ciudad la puerta, la acreditación y parte de la producción de un evento chico o mediano. No alcanza, por sí solo, para una dotación grande ni para un evento con muchas posiciones de barra o de servicio de mesa.
 
