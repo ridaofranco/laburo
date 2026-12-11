@@ -981,7 +981,6 @@ const HOME_SCHEMA = [
     operatingSystem: "Web",
     description:
       "Staff, proveedores y salones para eventos en un solo lugar. Publicás la búsqueda de tu evento, se postula la gente del pool y cada persona recibe la oferta con pago y horarios y la acepta desde el teléfono.",
-    offers: { "@type": "Offer", price: "0", priceCurrency: "ARS" },
     publisher: { "@id": "https://laburo.somosder.ar/#organization" },
   },
 ];

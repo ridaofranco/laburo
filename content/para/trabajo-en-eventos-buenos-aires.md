@@ -25,7 +25,7 @@ faqs:
 
 Para conseguir trabajo en eventos en Buenos Aires podés cargar tu perfil gratis en [LABURO](/sumate) y postularte a las búsquedas abiertas de la Ciudad y el conurbano en la [bolsa de trabajo](/empleos). Las productoras buscan sobre todo gente para la barra y el salón, la puerta y la acreditación, la atención al público y el montaje, para fiestas, congresos, recitales, lanzamientos, ferias, casamientos y eventos de empresa.
 
-Más abajo está cómo es el trabajo, qué puestos hay, qué hace que te elijan y qué papeles conviene tener en orden.
+Más abajo está cómo es el trabajo, qué puestos hay, qué hace que te elijan y qué papeles conviene tener en orden. Si vivís en otra provincia, la guía general de [trabajo en eventos](/para/trabajo-en-eventos) tiene las páginas de cada ciudad.
 
 ## Cómo es el trabajo
 

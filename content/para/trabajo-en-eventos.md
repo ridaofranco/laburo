@@ -24,7 +24,9 @@ faqs:
     a: "La mayor parte de los eventos y del pool de LABURO está en Buenos Aires y el AMBA. Hay páginas por ciudad con los números de cada pool para La Plata, Mar del Plata, Bahía Blanca, Rosario, Córdoba, Posadas, Resistencia y Corrientes, Formosa, Catamarca y Bariloche."
 ---
 
-Trabajo en eventos hay todas las semanas: fiestas, congresos, recitales, ferias, casamientos y eventos de empresa necesitan gente por unas horas o unos días. Esta página junta qué puestos hay, en qué ciudades y las dos formas de conseguir fechas en LABURO: cargar tu perfil y postularte a las búsquedas abiertas. Las dos son gratis.
+Para conseguir trabajo en eventos cargás tu perfil gratis en LABURO y te postulás a las búsquedas abiertas de la [bolsa de trabajo](/empleos), donde productoras y empresas publican puestos de barra, salón, puerta, recepción, montaje y técnica para fiestas, congresos, recitales, ferias, casamientos y eventos de empresa. Es trabajo por evento, de unas horas o unos días, y postularte es gratis.
+
+Más abajo están los puestos que hay, las páginas de cada ciudad y cómo es el trabajo.
 
 ## Qué trabajos hay en un evento
 
@@ -59,11 +61,11 @@ El funcionamiento es el mismo en todo el país. Cada ciudad tiene su página, co
 
 ## Cómo conseguir fechas en LABURO
 
-**Con tu perfil.** Lo cargás una vez en [sumate](/sumate): los puestos que sabés hacer, tu zona, tu disponibilidad y tu experiencia. Podés subir tu CV para completarlo más rápido. Cuando un evento pide tu rol en tu zona, te llega una oferta con el pago, la fecha y los horarios escritos, y la aceptás o la rechazás desde el teléfono.
+**Con tu perfil.** Lo cargás una vez en [sumate](/sumate): los puestos que sabés hacer, tu zona, tu disponibilidad y tu experiencia. Podés subir tu CV para completarlo más rápido. Si una productora que ya te conoce arma un evento, también te puede mandar la oferta directo, con el pago, la fecha y los horarios escritos, y la aceptás o la rechazás desde el teléfono.
 
 **Con la bolsa de trabajo.** En [la bolsa de trabajo](/empleos) están las búsquedas abiertas que publican productoras y empresas, cada una con el puesto, la fecha, el lugar, el pago y las condiciones. Para postularte necesitás tu perfil. La empresa ve tu perfil y te contesta por LABURO.
 
-Estar en el pool no garantiza que te convoquen ni una cantidad de eventos por mes. Depende de que haya eventos que pidan tu puesto, en tu zona y en tus horarios.
+Estar en el pool no garantiza que te convoquen ni una cantidad de eventos por mes. Depende de que se publiquen búsquedas de tu puesto, en tu zona y en tus horarios.
 
 ## Cómo es el trabajo
 
