@@ -1,7 +1,7 @@
 ---
 title: "Como passar de staff a coordenador ou coordenadora de equipe em eventos"
 seoTitle: "De Staff a Coordenador de Equipe em Eventos | LABURO"
-description: "O que faz um coordenador de equipe num evento, que habilidades pesam, como saber se você está pronto e como evitar os erros da sua primeira data no comando."
+description: "O que faz um coordenador de equipe num evento, que habilidades pesam, como saber se você está pronto."
 slug: "de-staff-a-coordenador-de-eventos"
 traduccionDe: "de-staff-a-coordinador-de-equipo-en-eventos"
 kicker: "Guia"
@@ -97,4 +97,4 @@ Se você está começando na produção ou ainda não tem experiência, veja [tr
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe os seus postos e a sua região, e as ofertas chegam com o pagamento e o horário antes de você decidir. Se quer dar o salto para coordenar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20passar%20de%20staff%20a%20coordenador%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe os seus postos e a sua região, e as ofertas chegam com o pagamento e o horário antes de você decidir. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20passar%20de%20staff%20a%20coordenador%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

@@ -1,7 +1,7 @@
 ---
 title: "Perfil de fornecedor de eventos: o que preencher para receber pedidos de orçamento"
 seoTitle: "Perfil de Fornecedor de Eventos: o que Preencher | LABURO"
-description: "Como montar o seu perfil de fornecedor no LABURO para ser encontrado e receber pedidos de orçamento: categoria, um serviço por coisa, províncias, preço inicial."
+description: "Como montar o seu perfil de fornecedor no LABURO para ser encontrado e receber pedidos de orçamento: categoria, um serviço por coisa, províncias."
 slug: "perfil-de-fornecedor-de-eventos"
 traduccionDe: "ficha-de-proveedor-de-eventos-que-te-pidan-precio"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "O perfil de fornecedor não tem galeria de fotos: as fotos são do perfil de salões. Para mostrar trabalhos, cadastre o seu Instagram ou o seu site com trabalhos reais e descreva no detalhe de cada serviço o que inclui e para que escala serve."
 ---
 
-Um perfil de fornecedor não se lê: se escaneia. Do outro lado há alguém com uma lista de pendências para o seu evento, comparando três ou quatro opções da mesma categoria em dois minutos. Este guia é para que, nesses dois minutos, você tenha o que é preciso para que peçam orçamento a você.
+Para receber pedidos de orçamento como fornecedor de eventos, o perfil precisa mostrar em poucos segundos o que você faz, onde trabalha, o que o serviço inclui e como pedir orçamento, porque quem contrata compara três ou quatro opções rapidamente.
+
+Um perfil de fornecedor não se lê: se escaneia. Do outro lado há alguém com uma lista de pendências para o seu evento, comparando três ou quatro opções da mesma categoria em dois minutos.
 
 ## Como encontram você
 
@@ -94,4 +96,4 @@ Revise o seu perfil com esta lista: um serviço por categoria, províncias marca
 
 ## Tem um serviço (ou um salão) para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Publicar o seu serviço é grátis. Se você quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20perfil%20de%20fornecedor%20de%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Publicar o seu serviço é grátis. O cadastro está em espanhol: entre em [publicar meus serviços no LABURO](/registrar-proveedor) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20perfil%20de%20fornecedor%20de%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um evento em outra província: montar equipe local ou levar gente"
 seoTitle: "Equipe para Evento em Outra Cidade: Local ou Levar | LABURO"
-description: "Como montar a equipe de um evento em outra província ou cidade: equipe local ou gente que viaja, busca por região, diárias claras e coordenação a distância."
+description: "Como montar a equipe de um evento em outra província ou cidade: equipe local ou gente que viaja, busca por região, diárias claras."
 slug: "equipe-para-evento-em-outra-cidade"
 traduccionDe: "staff-para-un-evento-en-otra-provincia"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você confirma a presença de cada pessoa, percorre o local com o responsável local se já estiver lá, confere se o material chegou e revisa os horários de entrada e de encerramento. Também deixa claro como cada um volta para casa ou para a hospedagem."
 ---
 
-Produzir um evento longe da sua base traz uma pergunta que na sua cidade não aparece: você leva a sua gente ou monta a equipe lá? Este texto ajuda a decidir posto por posto, explica como buscar equipe por província e cidade (no LABURO, que opera na Argentina, a busca é por província e cidade), o que deixar claro sobre diárias e hospedagem, e como coordenar uma equipe que você não conhece pessoalmente.
+Num evento em outra cidade, decida posto por posto se leva sua gente ou contrata lá: quem coordena e as funções de confiança costumam viajar, e o resto se busca na cidade do evento. No LABURO, que opera na Argentina, a busca de equipe é por província e cidade. Abaixo está como decidir cada posto, como buscar equipe local, o que deixar claro sobre diárias e hospedagem e como coordenar uma equipe que você não conhece pessoalmente.
 
 ## Equipe local ou gente que viaja
 
@@ -91,4 +91,4 @@ Com uma equipe que você não conhece pessoalmente, o que não está escrito nã
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você vai produzir longe da sua base, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20evento%20em%20outra%20cidade%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você vai produzir longe da sua base, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20evento%20em%20outra%20cidade%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

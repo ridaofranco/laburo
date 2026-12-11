@@ -1,7 +1,7 @@
 ---
 title: "Grades para um evento: o que pedir e como montar a fila"
 seoTitle: "Grades de Contenção para Evento | LABURO"
-description: "Que tipos de grades servem para filas e entradas, como planejar o trajeto e os pontos de controle, como calcular quantas grades pedir e quem controla a fila."
+description: "Que tipos de grades servem para filas e entradas, como planejar o trajeto e os pontos de controle, como calcular quantas grades pedir."
 slug: "grades-de-contencao-para-evento"
 traduccionDe: "vallado-para-un-evento-que-pedir"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Controle de acesso, a região e os horários. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida aceita a proposta pelo celular. O fornecedor de grades você encontra no diretório de serviços e pede orçamento pelo formulário."
 ---
 
-Uma fila mal montada aparece antes de o evento começar: gente amontoada na calçada, furões, uma entrada que não anda e ninguém que saiba onde a fila termina. As grades são o que dá forma a esse momento. Este guia é para produtoras, empresas e organizadores que vão montar um show, um festival, uma feira ou um evento com ingresso: que tipos de grades existem, como planejar a fila, quanto pedir e quem faz o quê.
+Para usar grades de contenção num evento, planeje a fila antes (por onde entra, onde termina, quantas filas em paralelo), escolha o tipo de grade e calcule os metros conforme o público no pico, e defina quem monta e quem cuida da fila. Uma fila mal montada aparece antes de o evento começar, com gente amontoada na calçada e uma entrada que não anda. Abaixo estão os tipos de grades, como planejar a fila, quanto pedir e quem faz o quê, para shows, festivais, feiras e eventos com ingresso.
 
 ## Para que servem as grades
 
@@ -105,4 +105,4 @@ As exigências concretas (quantidade e largura de saídas, planos de evacuação
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Lá você publica a busca de controle de acesso, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e cada pessoa escolhida recebe a proposta com o pagamento e os horários; o fornecedor de grades você encontra no diretório de serviços. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20grades%20de%20conten%C3%A7%C3%A3o%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Lá você publica a busca de controle de acesso, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e cada pessoa escolhida recebe a proposta com o pagamento e os horários; o fornecedor de grades você encontra no diretório de serviços. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20grades%20de%20conten%C3%A7%C3%A3o%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

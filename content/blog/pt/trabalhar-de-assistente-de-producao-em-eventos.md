@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar de assistente de produção em eventos: o que você faz e o que pedem"
 seoTitle: "Assistente de Produção em Eventos | LABURO"
-description: "Como é trabalhar de assistente de produção em eventos: o que você faz antes, durante e depois, o que pedem, como se começa e como montar seu perfil no LABURO."
+description: "Como é trabalhar de assistente de produção em eventos: o que você faz antes, durante e depois, o que pedem, como se começa."
 slug: "trabalhar-de-assistente-de-producao-em-eventos"
 traduccionDe: "trabajar-de-asistente-de-produccion-en-eventos"
 kicker: "Guia"
@@ -78,4 +78,4 @@ Quando um evento pede assistente de produção na sua região, você recebe uma 
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela [SOMOS DER](https://somosder.com/pt/) em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você mora lá e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20assistente%20de%20produ%C3%A7%C3%A3o%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela [SOMOS DER](https://somosder.com/pt/) em Buenos Aires, opera na Argentina, e entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20assistente%20de%20produ%C3%A7%C3%A3o%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

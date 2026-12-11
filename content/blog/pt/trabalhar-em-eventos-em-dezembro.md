@@ -88,4 +88,4 @@ As datas que você fizer bem em dezembro são as que fazem você ser chamado de 
 
 ## Procura trabalho em eventos na Argentina neste dezembro?
 
-O LABURO é a plataforma de staff para eventos criada pela [SOMOS DER](https://somosder.com/pt/) em Buenos Aires, e entrar no pool é gratuito. Se você mora na Argentina e quer saber como se cadastrar, [escreva para nós no WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20trabalhar%20em%20eventos%20em%20dezembro%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de staff para eventos criada pela [SOMOS DER](https://somosder.com/pt/) em Buenos Aires, e entrar no pool é gratuito. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol); quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [escreva para nós no WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20trabalhar%20em%20eventos%20em%20dezembro%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

@@ -1,7 +1,7 @@
 ---
 title: "Equipe para uma festa infantil: funções, retirada de cada criança e quem cuida do quê"
 seoTitle: "Equipe para Festa Infantil: Funções e Retirada | LABURO"
-description: "Animação, recepção que controla quem retira cada criança, banheiros, comida e espaço seguro: como montar a equipe de um evento infantil grande ou para famílias."
+description: "Animação, recepção que controla quem retira cada criança, banheiros, comida e espaço seguro."
 slug: "equipe-para-festa-infantil"
 traduccionDe: "staff-para-un-evento-infantil"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o evento com as funções (Animador(a), Recepcionista, Host / Anfitrião, Equipe de limpeza). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
-Um evento infantil grande (um aniversário com muito público, uma jornada de marca para famílias, uma festa de fim de ano de escola ou de clube) tem uma regra que organiza todo o resto: **cada criança que entra precisa sair com a pessoa certa.** A animação, a comida e a decoração importam, mas a equipe se monta em torno dessa regra. Este texto repassa as funções, o que vale decidir antes e como escolher as pessoas.
+Num evento infantil grande (um aniversário com muito público, uma jornada de marca para famílias, a festa de fim de ano de uma escola ou de um clube), a equipe se monta em torno de uma regra: **cada criança que entra precisa sair com a pessoa certa.** Por isso, além da animação e da comida, são necessárias pessoas no controle de entrada e saída com lista, cuidado de cada setor e alguém que coordene. Abaixo estão as funções, o que decidir antes e como escolher as pessoas.
 
 Se o evento é uma festa de 15 anos, os convidados são adolescentes e a montagem é outra: está em [equipe para uma festa de 15 anos](/pt/blog/equipe-para-festa-de-15-anos).
 
@@ -105,4 +105,4 @@ Para a conta por função e por ritmo, a lógica completa está em [quantas pess
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você organiza eventos para famílias, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20uma%20festa%20infantil%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você organiza eventos para famílias, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20uma%20festa%20infantil%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

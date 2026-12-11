@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar em eventos sendo estudante: como conciliar com a faculdade"
 seoTitle: "Trabalhar em Eventos Sendo Estudante | LABURO"
-description: "Como conciliar eventos com a faculdade: fins de semana, temporadas e provas, como marcar sua disponibilidade real no perfil e que funções costumam valer a pena."
+description: "Como conciliar eventos com a faculdade: fins de semana, temporadas e provas, como marcar sua disponibilidade real no perfil."
 slug: "trabalhar-em-eventos-sendo-estudante"
 traduccionDe: "trabajar-en-eventos-siendo-estudiante"
 kicker: "Guia"
@@ -103,4 +103,4 @@ Na Argentina, a Lei 26.390 proíbe o trabalho de pessoas menores de 16 anos. Ent
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você estuda lá e quer trabalhar em eventos nas datas que ficam livres, marque sua disponibilidade real e escolha as funções que interessam a você; as propostas chegam com o pagamento e o horário, e você decide quais pegar. Para saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20em%20eventos%20sendo%20estudante%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você estuda lá e quer trabalhar em eventos nas datas que ficam livres, marque sua disponibilidade real e escolha as funções que interessam a você; as propostas chegam com o pagamento e o horário, e você decide quais pegar. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20em%20eventos%20sendo%20estudante%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

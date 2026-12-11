@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um evento de games ou esports: que funções cobrir"
 seoTitle: "Equipe para Evento de Games e Esports | LABURO"
-description: "Como montar a equipe de um evento de games ou esports: credenciamento, acessos com público jovem e menores, estações de jogo, técnica, runners e turnos longos."
+description: "Como montar a equipe de um evento de games ou esports: credenciamento, acessos com público jovem e menores, estações de jogo, técnica, runners."
 slug: "equipe-para-evento-de-games-e-esports"
 traduccionDe: "staff-para-un-evento-de-gaming-o-esports"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções de que precisa, por exemplo Credenciador(a), Controle de acesso, Runner e Técnico(a) de vídeo / LED. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo telefone."
 ---
 
-Um evento de games ou esports se parece com uma feira, um show e um estúdio de televisão ao mesmo tempo. Há público que chega em ondas, estações de jogo que não podem falhar, uma transmissão ao vivo e, muitas vezes, crianças e adolescentes com suas famílias. Este texto é para produtoras, agências e marcas que precisam montar essa equipe: que funções cobrir, como pensar o acesso com público jovem e como sustentar jornadas longas.
+A equipe de um evento de games ou esports precisa cobrir o acesso (muitas vezes com crianças e adolescentes e suas famílias), as estações de jogo, a parte técnica da transmissão ao vivo e o atendimento ao público, com turnos para jornadas longas. Esse tipo de evento mistura feira, show e estúdio de televisão, com público que chega em ondas e equipamentos que não podem falhar. Abaixo estão as funções, como pensar o acesso com público jovem e como sustentar a equipe ao longo do dia.
 
 ## As funções que não podem faltar
 
@@ -88,4 +88,4 @@ Como montar a escala está no texto sobre [turnos e horários da equipe num even
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20evento%20de%20games%20e%20esports%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20evento%20de%20games%20e%20esports%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

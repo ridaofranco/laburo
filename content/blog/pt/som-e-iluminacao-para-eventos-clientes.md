@@ -1,7 +1,7 @@
 ---
 title: "Som e iluminação para eventos: como conseguir clientes"
 seoTitle: "Som e Iluminação para Eventos: Como Ter Clientes | LABURO"
-description: "Para empresas de som e luz: o que mostrar na sua ficha, o que perguntar antes de orçar (local, público, horários, energia) e como deixar as condições claras."
+description: "Para empresas de som e luz: o que mostrar na sua ficha, o que perguntar antes de orçar (local, público, horários, energia)."
 slug: "som-e-iluminacao-para-eventos-clientes"
 traduccionDe: "sonido-e-iluminacion-para-eventos-como-conseguir-clientes"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "Não, publicar o seu serviço é grátis. Você se cadastra como fornecedor, cadastra seus serviços com categoria, províncias e detalhe, e monta o seu formulário de consulta. Os pedidos de orçamento chegam por e-mail."
 ---
 
-Uma empresa de som ou iluminação vive de ser chamada antes de outra. E quem organiza um evento, quando procura som, não está procurando um equipamento: está procurando que tudo se ouça bem sem ter que entender de equipamento. Este texto é para que a sua ficha e o seu jeito de orçar resolvam isso.
+Para uma empresa de som ou iluminação conseguir clientes de eventos, o perfil e o orçamento precisam explicar para que tipo e tamanho de evento cada pacote serve e o que inclui (equipamento, técnico, montagem, horas), em vez de listar só os equipamentos.
+
+Uma empresa de som ou iluminação vive de ser chamada antes de outra. E quem organiza um evento, quando procura som, não está procurando um equipamento: está procurando que tudo se ouça bem sem ter que entender de equipamento.
 
 ## O que mostrar: para que você serve, não só o que você tem
 
@@ -69,4 +71,4 @@ Se na alta temporada falta gente para montar ou operar, no LABURO também há pe
 
 ## Tem um serviço para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Revise a sua ficha com esta lista: um serviço por categoria, províncias marcadas, detalhe com escala e tipo de evento, se vai com técnico, e um formulário com local, público, horários e energia. Publicar é grátis. Se quiser saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20som%20e%20ilumina%C3%A7%C3%A3o%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se ainda não publicou, entre em [publicar meus serviços no LABURO](/registrar-proveedor) (o cadastro está em espanhol). Revise a sua ficha com esta lista: um serviço por categoria, províncias marcadas, detalhe com escala e tipo de evento, se vai com técnico, e um formulário com local, público, horários e energia. Publicar é grátis. Se quiser saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20som%20e%20ilumina%C3%A7%C3%A3o%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

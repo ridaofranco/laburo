@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com as funções de que precisa (por exemplo, limpeza ou eletricista); a busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e os horários e aceita pelo celular. Os fornecedores (banheiros químicos, geradores) você encontra no diretório de serviços e pede orçamento por formulário."
 ---
 
-Um gerador que desliga no meio do show deixa o palco no escuro, corta o som e para os bares ao mesmo tempo. Quase nunca é culpa do equipamento: é um cálculo de potência feito no olho, um tanque que não dava ou um benjamim a mais no quadro. Este guia é para produtoras, empresas e organizadores que vão alugar um gerador: quando é necessário, como passar ao fornecedor o que você precisa, onde colocá-lo e quem cuida dele durante o evento.
+Para alugar um gerador para um evento, passe ao fornecedor a lista de tudo o que vai ligado com a potência de cada equipamento, combine o combustível para as horas de evento, defina onde ele fica e quem o opera durante o evento. Quando um gerador desliga no meio do show, quase sempre é por um cálculo de potência feito no olho, um tanque pequeno demais ou um benjamim a mais no quadro. Abaixo está quando é necessário, o que pedir ao fornecedor, onde colocá-lo e quem cuida dele.
 
 ## Quando é necessário
 
@@ -109,4 +109,4 @@ Peça tudo por escrito e compare sobre a mesma lista de consumos. Como montar es
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Funções como eletricista ou limpeza saem de uma base de mais de 1.200 candidatos, e cada pessoa aceita a oferta pelo celular. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20gerador%20de%20energia%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Funções como eletricista ou limpeza saem de uma base de mais de 1.200 candidatos, e cada pessoa aceita a oferta pelo celular. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20gerador%20de%20energia%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

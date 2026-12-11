@@ -1,7 +1,7 @@
 ---
 title: "Reservar a equipe para dezembro: como se antecipar à alta temporada"
 seoTitle: "Reservar Equipe para Dezembro: Alta Temporada | LABURO"
-description: "Como se antecipar à temporada de fim de ano se você tem vários eventos: mapa de datas, pessoas-chave primeiro, quando convocar, como confirmar e substitutos."
+description: "Como se antecipar à temporada de fim de ano se você tem vários eventos: mapa de datas, pessoas-chave primeiro, quando convocar, como confirmar."
 slug: "reservar-equipe-para-dezembro"
 traduccionDe: "reservar-staff-para-diciembre-temporada-alta"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "No LABURO cada evento tem seu painel com quem confirmou, e no Calendário você vê todos os seus eventos do mês com quantos confirmados cada um tem."
 ---
 
-Se você tem um único evento em dezembro, o desafio é chegar a tempo. Se tem cinco, oito ou doze, o desafio é outro: que eles não se atropelem, que as pessoas-chave não fiquem distribuídas ao acaso e que cada desistência tenha um substituto pensado. Este texto é para produtoras e agências que encaram a temporada de fim de ano com várias datas (o calendário abaixo é o da Argentina, onde o LABURO opera). Se o seu caso é uma única festa de empresa, o passo a passo está em [festa de fim de ano da empresa: como montar a equipe](/pt/blog/festa-de-fim-de-ano-da-empresa-equipe).
+Para reservar equipe para vários eventos em dezembro, monte um calendário único com todas as datas, reserve primeiro as pessoas-chave e as funções com menos gente (bar, cozinha, técnica), confirme cada uma por escrito e tenha substitutos pensados.
+
+Se você tem um único evento em dezembro, o desafio é chegar a tempo. Se tem cinco, oito ou doze, o desafio é outro: que eles não se atropelem, que as pessoas-chave não fiquem distribuídas ao acaso e que cada desistência tenha um substituto pensado. Se o seu caso é uma única festa de empresa, o passo a passo está em [festa de fim de ano da empresa: como montar a equipe](/pt/blog/festa-de-fim-de-ano-da-empresa-equipe).
 
 ## Por que a temporada se planeja inteira, não evento por evento
 
@@ -95,4 +97,4 @@ Em muitos lugares a temporada não termina no dia 31: continua com o verão. Se 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20reservar%20a%20equipe%20para%20dezembro%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20reservar%20a%20equipe%20para%20dezembro%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

@@ -1,7 +1,7 @@
 ---
 title: "O que faz um runner em um evento e por que é a melhor porta de entrada"
 seoTitle: "O que Faz um Runner em um Evento | LABURO"
-description: "O que faz um runner em um evento, o que se espera de você, como é um dia típico antes, durante e depois, e a que funções de produção esse trabalho pode levar."
+description: "O que faz um runner em um evento, o que se espera de você, como é um dia típico antes, durante e depois."
 slug: "o-que-faz-um-runner-em-evento"
 traduccionDe: "que-hace-un-runner-en-un-evento"
 kicker: "Guia"
@@ -21,6 +21,8 @@ faqs:
   - q: "Como entro como runner no LABURO?"
     a: "Você cria seu perfil grátis no LABURO e marca Runner entre suas funções (no catálogo, aparece dentro de Bar e gastronomia). Se você se interessa pelo lado da produção, marque também Assistente de produção ou Montagem e desmontagem. As ofertas chegam com o pagamento e o horário antes de você decidir."
 ---
+
+O runner é quem resolve os deslocamentos de um evento: busca o que falta no depósito, leva água ao camarim, leva um cabo ao palco e acompanha palestrantes, sem posto fixo. É uma das melhores portas de entrada para quem quer trabalhar em produção.
 
 Em quase todo evento existe alguém que não tem um posto fixo e, mesmo assim, está em todo lugar: busca a caixa que ficou no depósito, leva água para o camarim, leva um cabo até o palco, acompanha um palestrante até a sala. Essa pessoa é o runner. Não é a função mais visível, mas é das que mais ensinam, e por isso é uma das melhores formas de entrar no ramo.
 
@@ -82,4 +84,4 @@ Na experiência, conte de forma concreta o que você fez: que tipo de evento, de
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você quer começar como runner ou usar essa função para chegar à produção, entrar na base é grátis, você escolhe suas funções e sua região, e as ofertas chegam com o pagamento e o horário antes de decidir. [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20trabalho%20de%20runner%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você quer começar como runner ou usar essa função para chegar à produção, entrar na base é grátis, você escolhe suas funções e sua região, e as ofertas chegam com o pagamento e o horário antes de decidir. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol); quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar.  [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20trabalho%20de%20runner%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

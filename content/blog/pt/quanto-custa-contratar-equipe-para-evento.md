@@ -20,6 +20,8 @@ faqs:
     a: "Tanto faz, desde que as duas partes saibam que horas estão cobertas. O problema não é a unidade, é a ambiguidade: se você cota por diária e não está escrito a que horas começa e a que horas termina, a discussão aparece na desmontagem. Feche sempre com função, data, horário de convocação, horário estimado de saída e valor, e que a pessoa aceite com isso à vista."
 ---
 
+O custo da equipe de um evento depende de cinco coisas: as funções, a quantidade de pessoas de cada uma, as horas, a cidade e a data. No LABURO o pagamento de cada pessoa é definido por quem contrata e fica escrito na proposta.
+
 "Quanto vai me custar a equipe?" é a pergunta que chega primeiro, e a única resposta honesta é que depende de cinco coisas que você ainda não me contou.
 
 Aqui você não vai encontrar uma tabela de preços. Vai encontrar a estrutura do custo: o que o compõe, o que sempre é esquecido e como saber se o número que te passaram é caro ou barato para o que você está pedindo.
@@ -103,4 +105,4 @@ Se o evento é de uma empresa, as funções que se repetem e como montar o pedid
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quanto%20custa%20contratar%20equipe%20para%20um%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quanto%20custa%20contratar%20equipe%20para%20um%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

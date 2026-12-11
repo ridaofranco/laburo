@@ -1,7 +1,7 @@
 ---
 title: "Tendas e estruturas para eventos: como receber pedidos de orçamento"
 seoTitle: "Tendas e Estruturas para Eventos: Orçamentos | LABURO"
-description: "Para quem aluga tendas, palcos e tablados: medidas ditas com honestidade, visita técnica, montagem e desmontagem, e o vento e a chuva como condição escrita."
+description: "Para quem aluga tendas, palcos e tablados: medidas ditas com honestidade, visita técnica, montagem e desmontagem, e o vento."
 slug: "tendas-e-estruturas-para-eventos-orcamentos"
 traduccionDe: "carpas-y-estructuras-para-eventos-que-te-pidan-precio"
 kicker: "Guia"
@@ -21,6 +21,8 @@ faqs:
   - q: "Em que categoria me publico se alugo tendas e palcos?"
     a: "No LABURO há uma categoria Tendas e outra Palco e estruturas. Se você faz as duas coisas, cadastre um serviço em cada categoria, porque quem filtra por uma não vê o que você cadastrou na outra. Publicar é grátis."
 ---
+
+Para receber pedidos de orçamento de tendas e estruturas, o perfil precisa responder quantas pessoas cabem em cada modelo, que terreno e acesso a montagem exige e o que acontece com chuva e vento.
 
 Uma tenda ou um palco não se escolhem pela foto. Quem organiza um evento quer saber se cabe o público, se dá para montar no seu local e o que acontece se chover. Se o seu perfil e o seu orçamento respondem essas três coisas antes que perguntem, o pedido de orçamento vem para você.
 
@@ -78,4 +80,4 @@ Quando chega um pedido, responda primeiro com as perguntas que faltam e com as c
 
 ## Tem um serviço para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar seu serviço é grátis. Se você aluga tendas, palcos ou estruturas na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20tendas%20e%20estruturas%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar seu serviço é grátis. O cadastro está em espanhol: entre em [publicar meus serviços no LABURO](/registrar-proveedor) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20tendas%20e%20estruturas%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

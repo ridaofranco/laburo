@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento. Os food trucks e o buffet você encontra no diretório de serviços e pede orçamento por formulário. Para a equipe (runners, limpeza, controle de acesso) você publica a busca e se candidatam as pessoas da base, que tem mais de 1.200 candidatos."
 ---
 
-Um food truck resolve a comida de um evento sem montar uma cozinha, dá movimento ao espaço e costuma agradar. Mas traz coisas que um buffet não traz: um veículo que precisa entrar, energia, água, resíduos e uma fila que se forma sozinha se a conta estiver errada. Este guia é para produtoras, empresas e organizadores que estão pensando em ter um ou vários: quando vale a pena, quantos colocar, que documentos pedir, o que combinar com o local e como cotar.
+Para contratar food trucks para um evento, calcule quantos colocar pelo público no pico e pela velocidade de serviço de cada um, peça a documentação (habilitação, carteira de manipulador, seguro) e combine com o local o acesso do veículo, a energia, a água e os resíduos. O food truck resolve a comida sem montar cozinha, mas traz necessidades que um buffet não tem e uma fila que cresce rápido se a conta estiver errada. Abaixo está quando vale a pena, quantos colocar, que documentos pedir, o que combinar com o local e como pedir orçamento.
 
 ## Quando vale a pena e quando não
 
@@ -121,4 +121,4 @@ Como montar esse pedido para receber respostas rápidas e comparáveis está em 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. A equipe de que você precisa em volta dos food trucks (runners, limpeza, controle de acesso) sai de uma base de mais de 1.200 candidatos, e cada pessoa confirma pelo celular. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20food%20trucks%20em%20eventos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. A equipe de que você precisa em volta dos food trucks (runners, limpeza, controle de acesso) sai de uma base de mais de 1.200 candidatos, e cada pessoa confirma pelo celular. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20food%20trucks%20em%20eventos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

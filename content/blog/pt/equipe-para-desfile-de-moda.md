@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta grátis como produtora, agência ou marca e cadastra o evento com as funções de que precisa (por exemplo Credenciador(a), Chapelaria, Recepcionista de eventos, Runner ou Assistente de produção). A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo telefone."
 ---
 
-Um desfile dura vinte minutos de passarela e doze horas de trabalho. O que o público vê é a saída dos looks na hora, uma entrada sem filas e um lugar organizado. O que não vê é a gente que sustenta isso desde a manhã: no backstage, na porta e entre os convidados. Este texto é para produtoras, agências e marcas que precisam montar a equipe operacional de um desfile ou de um evento de moda.
+A equipe operacional de um desfile de moda se divide em três frentes: o backstage (camarins, troca de looks, saída na hora certa), a porta (credenciamento e lista) e a sala (recepção e lugares dos convidados). A passarela dura uns vinte minutos, mas o trabalho começa de manhã, e o público só percebe o resultado: os looks saindo no horário, uma entrada sem fila e cada convidado no seu lugar. Abaixo está cada função, para produtoras, agências e marcas que montam um desfile ou um evento de moda.
 
 ## Dois mundos: backstage e frente
 
@@ -94,4 +94,4 @@ Para a recepção, o perfil está desenvolvido em [hostess e recepção em event
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você é produtora, agência ou marca e vai fazer um desfile, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20desfile%20de%20moda%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você é produtora, agência ou marca e vai fazer um desfile, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20desfile%20de%20moda%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

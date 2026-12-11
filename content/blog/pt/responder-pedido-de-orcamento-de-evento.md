@@ -1,7 +1,7 @@
 ---
 title: "Como responder um pedido de orçamento de evento e ser escolhido"
 seoTitle: "Como Responder um Pedido de Orçamento de Evento | LABURO"
-description: "Para fornecedores: quando responder um pedido de orçamento de evento, o que incluir para que dê para comparar, o que perguntar antes de orçar e o que evitar."
+description: "Para fornecedores: quando responder um pedido de orçamento de evento, o que incluir para que dê para comparar, o que perguntar antes de orçar."
 slug: "responder-pedido-de-orcamento-de-evento"
 traduccionDe: "como-responder-un-pedido-de-presupuesto-de-evento"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "As que mudam seu preço e não estão no pedido: horário de montagem e desmontagem, acesso para carga e descarga, energia disponível, se há cozinha no local, quanta gente e em que formato. Pergunte tudo junto numa mensagem só, não uma de cada vez."
 ---
 
-Do lado de quem organiza, já escrevemos [como pedir orçamento a fornecedores de eventos](/pt/blog/pedir-orcamento-a-fornecedores-de-eventos): dados completos, o mesmo pedido para todos, preço detalhado e data de encerramento. Este guia é a outra metade, para quem recebe esse pedido: como responder para que dê para comparar e para que, se o seu preço e o seu serviço fecharem, escolham você.
+Ao responder um pedido de orçamento de evento, confirme primeiro se tem a data, mande o preço detalhado item por item com o que inclui e o que não, cole suas condições (sinal, validade, cancelamento) e pergunte na mesma mensagem o que faltar.
+
+Do lado de quem organiza, já escrevemos [como pedir orçamento a fornecedores de eventos](/pt/blog/pedir-orcamento-a-fornecedores-de-eventos): dados completos, o mesmo pedido para todos, preço detalhado e data de encerramento.
 
 ## Primeiro, leia o pedido inteiro
 
@@ -97,4 +99,4 @@ Para as consultas chegarem, primeiro precisam encontrar você. Em [perfil de for
 
 ## Tem um serviço (ou um salão) para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar é grátis. Se você oferece um serviço ou tem um salão na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20responder%20um%20pedido%20de%20or%C3%A7amento%20de%20evento%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar é grátis. O cadastro está em espanhol: entre em [publicar meus serviços no LABURO](/registrar-proveedor) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20responder%20um%20pedido%20de%20or%C3%A7amento%20de%20evento%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

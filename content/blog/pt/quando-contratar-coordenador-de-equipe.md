@@ -22,7 +22,9 @@ faqs:
     a: "Sim. No catálogo de funções estão Coordenador/a de logística, Coordenador/a de convidados e Coordenador/a de voluntários, além de Produtor/a de campo e Stage manager. Você inclui essas funções na equipe do seu evento e publica a busca para que se candidatem as pessoas da base que fazem esse trabalho. Cada pessoa recebe a proposta com o pagamento, o horário e as condições, como em qualquer outra função."
 ---
 
-Chega um momento em que o evento não cabe mais na sua cabeça. Você está com o cliente, chamam do palco, falta gelo num bar e alguém da porta pergunta se pode sair para comer. Se tudo isso passa por você, a equipe fica sem ninguém no comando justo quando mais precisa. Para isso existe o coordenador ou coordenadora de equipe. Este guia explica o que essa pessoa faz, os sinais de que o seu evento precisa dela e como montar a cadeia de comando para funcionar.
+Contrate um coordenador de equipe quando a equipe passar de umas poucas pessoas, quando houver vários setores ao mesmo tempo ou quando você, como produtor, precisar estar com o cliente e não puder resolver cada dúvida da equipe.
+
+Chega um momento em que o evento não cabe mais na sua cabeça. Você está com o cliente, chamam do palco, falta gelo num bar e alguém da porta pergunta se pode sair para comer. Se tudo isso passa por você, a equipe fica sem ninguém no comando justo quando mais precisa. Para isso existe o coordenador ou coordenadora de equipe.
 
 ## O que faz um coordenador de equipe
 
@@ -92,4 +94,4 @@ Se você avaliou bem alguém da sua equipe várias vezes e tem essa pessoa nos F
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, com uma base de mais de 1.200 perfis, e criar a conta de produtora é grátis. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quando%20contratar%20um%20coordenador%20de%20equipe%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, com uma base de mais de 1.200 perfis, e criar a conta de produtora é grátis. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quando%20contratar%20um%20coordenador%20de%20equipe%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

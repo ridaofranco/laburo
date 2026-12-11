@@ -1,7 +1,7 @@
 ---
 title: "Equipe para a inauguração de uma loja: funções, lista e como aguentar o pico"
 seoTitle: "Equipe para Inauguração de Loja: Funções e Pico | LABURO"
-description: "Recepção com lista, promotoras, bar e buffet, imprensa e ordem na calçada: como montar a equipe para abrir uma loja ou showroom em poucas horas e com picos."
+description: "Recepção com lista, promotoras, bar e buffet, imprensa e ordem na calçada: como montar a equipe para abrir uma loja ou showroom em poucas horas."
 slug: "equipe-para-inauguracao-de-loja"
 traduccionDe: "staff-para-la-inauguracion-de-un-local"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra a inauguração com as funções que faltam (Recepcionista, Promotor(a), Bartender, Host / Anfitrião). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
-A inauguração de uma loja ou de um showroom é um evento curto: duas, três, quatro horas. Isso parece simplificar tudo, mas faz o contrário. **Não há tempo para corrigir no meio do caminho**: se a fila da calçada se forma na primeira meia hora, essa já é a foto do evento. Este texto repassa as funções, como pensar o pico e o que deixar combinado com a marca e com o local.
+A equipe de uma inauguração de loja ou de showroom costuma ter recepção e controle de lista na porta, promotoras ou atendimento dentro da loja, garçons ou bar se há coquetel, e alguém que coordene com a marca e com o local. Como o evento dura duas a quatro horas, **não há tempo para corrigir no meio do caminho**, e a equipe se calcula pelo pico da primeira meia hora, quando a fila na calçada se forma. Abaixo estão as funções, como pensar o pico e o que deixar combinado antes.
 
 Se o que você está lançando não é uma loja, mas um produto (com imprensa especializada, ensaio e apresentação), a montagem se parece mais com [equipe para um lançamento de produto](/pt/blog/equipe-para-lancamento-de-produto).
 
@@ -105,4 +105,4 @@ Num evento de três horas quase não há rendições: a equipe inteira trabalha 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você organiza inaugurações de lojas ou showrooms, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20a%20inaugura%C3%A7%C3%A3o%20de%20uma%20loja%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você organiza inaugurações de lojas ou showrooms, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20a%20inaugura%C3%A7%C3%A3o%20de%20uma%20loja%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

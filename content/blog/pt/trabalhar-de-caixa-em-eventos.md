@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar de caixa em eventos: o que você faz e o que pedem"
 seoTitle: "Trabalhar de Caixa em Eventos | LABURO"
-description: "Como é trabalhar de caixa em eventos: venda de fichas ou tickets, troco, maquininha e QR, conferência do caixa na abertura e no fechamento, filas e seu perfil."
+description: "Como é trabalhar de caixa em eventos: venda de fichas ou tickets, troco, maquininha e QR, conferência do caixa na abertura e no fechamento, filas."
 slug: "trabalhar-de-caixa-em-eventos"
 traduccionDe: "trabajar-de-cajero-en-eventos"
 kicker: "Guia"
@@ -88,4 +88,4 @@ Quando um evento pede caixa na sua região, chega uma proposta com a função, a
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você mora lá e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20caixa%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20caixa%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

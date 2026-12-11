@@ -22,7 +22,9 @@ faqs:
     a: "O ARCA indica que a recategorização é semestral e é feita em fevereiro e agosto de cada ano. Se a sua receita subiu ou caiu, a categoria pode mudar e, com ela, a cota mensal."
 ---
 
-Se você trabalha em eventos na Argentina, cedo ou tarde uma produtora vai dizer: «me manda a factura». Este guia explica o que é o monotributo, quando pedem, como se fatura uma diária e o que olhar na inscrição. É uma guia de como funciona lá, útil para quem trabalha ou produz eventos na Argentina. Não substitui um contador: para o seu caso concreto (se você tem outro trabalho, se é empregado registrado, se mora numa província ou em outra), consulte um.
+Na Argentina, quem trabalha em eventos e emite nota fiscal costuma estar inscrito no monotributo, o regime simplificado da ARCA, e é ele que permite emitir a «factura» que a produtora pede por cada diária.
+
+Se você trabalha em eventos na Argentina, cedo ou tarde uma produtora vai dizer: «me manda a factura». É uma guia de como funciona lá, útil para quem trabalha ou produz eventos na Argentina. Não substitui um contador: para o seu caso concreto (se você tem outro trabalho, se é empregado registrado, se mora numa província ou em outra), consulte um.
 
 ## O que é o monotributo
 
@@ -107,4 +109,4 @@ Se você está começando do zero, [trabalhar em eventos sem experiência](/pt/b
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe as suas funções e a sua região, e as ofertas chegam com o pagamento e o horário à vista. Para saber como, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20monotributo%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe as suas funções e a sua região, e as ofertas chegam com o pagamento e o horário à vista. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20monotributo%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

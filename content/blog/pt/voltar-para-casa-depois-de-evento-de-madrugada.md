@@ -1,7 +1,7 @@
 ---
 title: "Voltar para casa depois de um evento de madrugada: o que perguntar e como se organizar"
 seoTitle: "Voltar para Casa Depois de Evento de Madrugada | LABURO"
-description: "Se você trabalha em eventos que terminam tarde: o que perguntar antes de aceitar, como combinar a volta com colegas, para quem avisar e o que levar carregado."
+description: "Se você trabalha em eventos que terminam tarde: o que perguntar antes de aceitar, como combinar a volta com colegas, para quem avisar."
 slug: "voltar-para-casa-depois-de-evento-de-madrugada"
 traduccionDe: "volver-a-casa-despues-de-un-evento-de-madrugada"
 kicker: "Guia"
@@ -90,4 +90,4 @@ O LABURO não resolve o transporte, mas deixa você ver o que precisa para decid
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis: tudo se faz pelo celular. Se você mora lá e quer começar a receber propostas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20voltar%20para%20casa%20depois%20de%20um%20evento%20de%20madrugada%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis: tudo se faz pelo celular. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20voltar%20para%20casa%20depois%20de%20um%20evento%20de%20madrugada%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar em eventos no verão no litoral: como se preparar para conseguir datas"
 seoTitle: "Trabalhar em Eventos no Verão no Litoral | LABURO"
-description: "Como se preparar para a temporada de verão em eventos: perfil, disponibilidade, documentos, carteira de manipulador para gastronomia e onde você vai dormir."
+description: "Como se preparar para a temporada de verão em eventos: perfil, disponibilidade, documentos, carteira de manipulador para gastronomia."
 slug: "trabalhar-em-eventos-no-verao-no-litoral"
 traduccionDe: "trabajar-en-eventos-en-verano-en-la-costa"
 kicker: "Guia"
@@ -96,4 +96,4 @@ A temporada se prepara na primavera: chegue a dezembro com tudo pronto.
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você quer trabalhar na temporada de verão lá e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20em%20eventos%20no%20ver%C3%A3o%20no%20litoral%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20em%20eventos%20no%20ver%C3%A3o%20no%20litoral%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

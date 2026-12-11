@@ -22,7 +22,9 @@ faqs:
     a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Manobrista, a região e os horários de chegada e saída. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a proposta com o pagamento e os horários e aceita pelo celular."
 ---
 
-O manobrista é a primeira coisa que um convidado vê ao chegar e a última quando vai embora. Se funciona, ninguém percebe. Se falha, a fila de carros na rua, a chave que não aparece ou o carro com um arranhão são o que o convidado leva do evento. Este guia é para produtoras, empresas e organizadores que vão incluir manobristas num casamento, numa gala, num lançamento ou num evento corporativo: o que faz, quantas pessoas colocar, como cuidar das chaves e que documentos pedir.
+Para ter manobristas num evento, defina onde os carros vão ficar e a que distância, calcule quantas pessoas pelo pico de chegada e de saída, organize a guarda das chaves com ticket e combine por escrito quem responde por danos.
+
+O manobrista é a primeira coisa que um convidado vê ao chegar e a última quando vai embora. Se funciona, ninguém percebe. Se falha, a fila de carros na rua, a chave que não aparece ou o carro com um arranhão são o que o convidado leva do evento.
 
 ## O que faz o manobrista
 
@@ -100,4 +102,4 @@ Se o evento é num hotel, o hotel pode ter seu próprio serviço: esclareça ant
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você é produtora, empresa ou organizador e precisa de manobristas lá, você publica a busca, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e cada pessoa escolhida recebe a proposta com o pagamento e os horários. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20manobristas%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você é produtora, empresa ou organizador e precisa de manobristas lá, você publica a busca, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e cada pessoa escolhida recebe a proposta com o pagamento e os horários. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20manobristas%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

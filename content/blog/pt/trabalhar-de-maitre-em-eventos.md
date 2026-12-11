@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar de maître ou chefe de salão em eventos: o que coordena e como chegar lá"
 seoTitle: "Trabalhar de Maître em Eventos | LABURO"
-description: "O que faz um maître num casamento ou num jantar de gala, como se chega lá vindo de garçom, o que pedem no dia do evento e como marcar a função Maître no LABURO."
+description: "O que faz um maître num casamento ou num jantar de gala, como se chega lá vindo de garçom, o que pedem no dia do evento."
 slug: "trabalhar-de-maitre-em-eventos"
 traduccionDe: "trabajar-de-maitre-o-jefe-de-salon-en-eventos"
 kicker: "Guia"
@@ -91,4 +91,4 @@ Quando uma produtora publica uma busca de um maître na sua região, você se ca
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você mora lá e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20ma%C3%AEtre%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20ma%C3%AEtre%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

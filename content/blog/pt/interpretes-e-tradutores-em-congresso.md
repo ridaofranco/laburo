@@ -22,7 +22,9 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o congresso com a função Tradutor e intérprete. Você publica a busca, os intérpretes da base se candidatam e você escolhe; a pessoa recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
 ---
 
-Um congresso com convidados de fora precisa resolver o idioma em vários lugares ao mesmo tempo: o palco, os materiais impressos, a mesa de credenciamento e a delegação que chega ao aeroporto. Cada um pede um perfil diferente, e o erro mais comum é contratar «um tradutor» para cobrir tudo. Este guia é para quem organiza: que perfil pedir, quantos são necessários e o que você precisa preparar para que o trabalho saia bem.
+Num congresso com convidados de fora, a interpretação do palco pede intérpretes profissionais (em geral simultâneos, com cabine e equipamento), os materiais pedem tradutores, e o credenciamento e a recepção da delegação pedem equipe bilíngue. São perfis diferentes, contratados com tempos de preparação diferentes.
+
+Um congresso com convidados de fora precisa resolver o idioma em vários lugares ao mesmo tempo: o palco, os materiais impressos, a mesa de credenciamento e a delegação que chega ao aeroporto. Cada um pede um perfil diferente, e o erro mais comum é contratar «um tradutor» para cobrir tudo.
 
 ## Quatro trabalhos que se confundem
 
@@ -101,4 +103,4 @@ No LABURO, Tradutor e intérprete é uma das funções do catálogo, dentro de o
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você está organizando um congresso lá e precisa de intérpretes, tradutores ou o resto da equipe, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20int%C3%A9rpretes%20e%20tradutores%20em%20congresso%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você está organizando um congresso lá e precisa de intérpretes, tradutores ou o resto da equipe, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20int%C3%A9rpretes%20e%20tradutores%20em%20congresso%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

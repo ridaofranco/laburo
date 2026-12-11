@@ -20,6 +20,8 @@ faqs:
     a: "No LABURO, o pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho. O valor já estava escrito na proposta que você aceitou, então ele não é definido nem ajustado depois do evento."
 ---
 
+No primeiro dia trabalhando num evento, chegue no horário de convocação (antes da abertura), leve documento, celular carregado e a roupa pedida, apresente-se a quem coordena e registre a entrada e a saída como a proposta indicar.
+
 Você aceitou a sua primeira proposta. Agora vem a parte que ninguém conta: como é o dia, a que horas se chega de verdade, o que levar e como o seu horário fica registrado.
 
 Este guia é isso, em ordem cronológica.
@@ -113,4 +115,4 @@ Se o seu primeiro trabalho vai ser numa ativação de marca, leia também [traba
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis e leva poucos minutos: você sobe o seu currículo e escolhe as suas funções e a sua disponibilidade. Para saber como, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20primeiro%20dia%20trabalhando%20em%20um%20evento%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis e leva poucos minutos: você sobe o seu currículo e escolhe as suas funções e a sua disponibilidade. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20primeiro%20dia%20trabalhando%20em%20um%20evento%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

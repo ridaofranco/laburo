@@ -88,4 +88,4 @@ Se disserem não, pergunte por quê numa linha só: preço, data, capacidade ou 
 
 ## Tem um salão para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar o seu salão é grátis. Se você tem um salão na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20responder%20uma%20consulta%20de%20sal%C3%A3o%20de%20festas%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar o seu salão é grátis. O cadastro está em espanhol: entre em [publicar o salão no LABURO](/registrar-salon) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20responder%20uma%20consulta%20de%20sal%C3%A3o%20de%20festas%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

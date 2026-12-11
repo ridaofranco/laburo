@@ -1,7 +1,7 @@
 ---
 title: "Palco ou tablado para evento: o que pedir ao fornecedor"
 seoTitle: "Palco para Evento: O Que Pedir ao Fornecedor | LABURO"
-description: "Que dados passar ao fornecedor de palco ou tablado: medidas, altura, acessos, guarda-corpo, cobertura, piso e montagem. Como pedir orçamento e comparar bem."
+description: "Que dados passar ao fornecedor de palco ou tablado: medidas, altura, acessos, guarda-corpo, cobertura, piso e montagem. Como pedir orçamento."
 slug: "palco-para-evento-o-que-pedir"
 traduccionDe: "escenario-o-tarima-para-un-evento-que-pedir"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "As perguntas que se fazem a um fornecedor de palco são parecidas em quase todo lugar, então boa parte deste guia serve. Licenças e documentação dependem de cada país e cidade. O LABURO opera na Argentina, então o diretório de fornecedores e a equipe são para eventos lá."
 ---
 
-Num evento com palco, todo mundo olha para o mesmo lugar. Se o tablado balança, se o palestrante não é visto do fundo ou se a cobertura não fica pronta antes da chuva, isso aparece na hora. Este guia é para produtoras, empresas e organizadores que precisam contratar um palco ou um tablado: o que pedir, que dados passar e o que perguntar antes de escolher o fornecedor.
+Ao alugar um palco para um evento, passe ao fornecedor as medidas e a altura de que precisa, o que vai em cima (pessoas, instrumentos, telão), se precisa de cobertura, escada e rampa, e peça por escrito a montagem, a carga que o palco suporta e quem é o responsável técnico.
+
+Num evento com palco, todo mundo olha para o mesmo lugar. Se o tablado balança, se o palestrante não é visto do fundo ou se a cobertura não fica pronta antes da chuva, isso aparece na hora.
 
 ## Tablado ou palco: do que você precisa de verdade
 
@@ -91,4 +93,4 @@ Se em cima do palco vai um telão, some o que conta o guia de [telão de LED par
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de palco e estruturas e pede orçamento a cada um. Para o time do evento você publica a busca e se candidatam as pessoas da base, que tem mais de 1.100 candidatos. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20palco%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de palco e estruturas e pede orçamento a cada um. Para o time do evento você publica a busca e se candidatam as pessoas da base, que tem mais de 1.100 candidatos.  Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20palco%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).

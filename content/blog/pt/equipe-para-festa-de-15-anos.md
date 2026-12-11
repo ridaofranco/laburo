@@ -1,7 +1,7 @@
 ---
 title: "Equipe para uma festa de 15 anos: que funções fazem falta e como cuidar dos menores"
 seoTitle: "Equipe para Festa de 15 Anos | LABURO"
-description: "Recepção com lista, garçons, bar sem álcool para menores, chapelaria e saída organizada: como montar a equipe de uma festa de 15 anos com o salão e a família."
+description: "Recepção com lista, garçons, bar sem álcool para menores, chapelaria e saída organizada: como montar a equipe de uma festa de 15 anos com o salão."
 slug: "equipe-para-festa-de-15-anos"
 traduccionDe: "staff-para-una-fiesta-de-15"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra a festa com as funções que faltam. A busca é publicada, as pessoas da base da sua região se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe uma proposta com o pagamento, o horário e as condições. Ela aceita com um clique pelo celular e fica confirmada. No dia do evento, a equipe registra entrada e saída pelo celular."
 ---
 
-Uma festa de 15 anos se parece com um casamento na montagem, mas tem uma diferença que muda quase tudo: a maioria dos convidados é menor de idade. Isso define como se controla a porta, o que o bar serve e, sobretudo, como eles vão embora no final. Este guia passa por cada função e pelo que vale deixar combinado com o salão e com a família antes da data.
+A equipe de uma festa de 15 anos parece a de um casamento (recepção, garçons, bar, chapelaria, coordenação), mas como a maioria dos convidados é menor de idade, três coisas mudam: o controle da porta, o que o bar serve e como os convidados vão embora no final. Abaixo está cada função e o que vale combinar com o salão e com a família antes da data.
 
 ## Primeiro: o que o salão traz e o que a família leva
 
@@ -105,4 +105,4 @@ No LABURO você cadastra a festa com as funções (Recepcionista, Garçom, Barte
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você está montando a equipe de uma festa de 15 anos lá, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20equipe%20para%20festa%20de%2015%20anos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você está montando a equipe de uma festa de 15 anos lá, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20equipe%20para%20festa%20de%2015%20anos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

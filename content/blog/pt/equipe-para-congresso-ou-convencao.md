@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um congresso ou convenção: que funções são necessárias e como se organizam"
 seoTitle: "Equipe para Congresso ou Convenção: Funções | LABURO"
-description: "De que equipe um congresso ou convenção precisa: credenciamento, salas, plenária, tradução, coffee break e runners. Como dividir a equipe por momento e sala."
+description: "De que equipe um congresso ou convenção precisa: credenciamento, salas, plenária, tradução, coffee break e runners. Como dividir a equipe por momento."
 slug: "equipe-para-congresso-ou-convencao"
 traduccionDe: "staff-para-un-congreso-o-convencion"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e declara a equipe por função do evento: Credenciador(a), Recepcionista, Orientador(a), Runner, Tradutor(a) / intérprete, técnica e gastronomia estão no catálogo. A busca é publicada, as pessoas da base se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e o horário, e no painel você vê quantos lugares estão cobertos."
 ---
 
-Um congresso ou uma convenção não é um evento grande: são vários eventos pequenos acontecendo ao mesmo tempo, em salas diferentes, com o mesmo público se movendo entre eles a cada quarenta minutos. Por isso a equipe não se monta como a de uma festa. Este texto repassa as funções necessárias, como elas se distribuem por momento e por sala, e que erros se repetem.
+A equipe de um congresso ou de uma convenção se monta por momento e por sala: credenciamento para o pico da manhã, recepção e orientação nos corredores, apoio em cada sala e uma coordenação que acompanha a programação. Na prática são várias sessões acontecendo ao mesmo tempo, em salas diferentes, com o mesmo público trocando de sala a cada quarenta minutos, e por isso a conta é diferente da de uma festa. Abaixo estão as funções, como distribuí-las ao longo do dia e os erros que mais se repetem.
 
 ## Os momentos do dia, não o total de participantes
 
@@ -99,4 +99,4 @@ No LABURO você declara a equipe por função do congresso e publica a busca, e 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20congresso%20ou%20conven%C3%A7%C3%A3o%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20congresso%20ou%20conven%C3%A7%C3%A3o%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

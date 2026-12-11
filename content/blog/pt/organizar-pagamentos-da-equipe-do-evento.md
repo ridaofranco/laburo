@@ -22,7 +22,9 @@ faqs:
     a: "Não. No LABURO você manda propostas com o valor e as condições, e a pessoa aceita pelo celular. O pagamento é feito por você, pelo meio combinado. O LABURO ajuda a deixar tudo por escrito, a medir a jornada com o registro de ponto e a ver na tela de Pagamentos o valor comprometido com cada pessoa confirmada."
 ---
 
-Quase todas as discussões com a equipe depois de um evento são por dinheiro, e quase nenhuma é por má-fé. São por coisas que não foram ditas: se a refeição estava incluída, se a desmontagem era paga à parte, a partir de que hora contava a hora extra. Este guia é para quem contrata e quer fechar o evento com uma conta clara, não com um grupo de WhatsApp irritado.
+Para organizar os pagamentos da equipe de um evento, deixe escrito em cada proposta o valor, o que ele inclui (refeição, desmontagem, horas extras), o meio e a data de pagamento, e registre as horas reais de cada pessoa.
+
+Quase todas as discussões com a equipe depois de um evento são por dinheiro, e quase nenhuma é por má-fé. São por coisas que não foram ditas: se a refeição estava incluída, se a desmontagem era paga à parte, a partir de que hora contava a hora extra.
 
 Não vamos dar valores: dependem da função, da região e do evento. Para ter uma referência, veja [quanto custa contratar equipe para um evento](/pt/blog/quanto-custa-contratar-equipe-para-evento). Aqui vai o método.
 
@@ -99,4 +101,4 @@ E, ao fechar, aproveite para anotar quem funcionou: é o que explica [como avali
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e criar a conta de produtora é grátis. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20organizar%20os%20pagamentos%20da%20equipe%20do%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e criar a conta de produtora é grátis. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20organizar%20os%20pagamentos%20da%20equipe%20do%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

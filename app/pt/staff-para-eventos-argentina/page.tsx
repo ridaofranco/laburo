@@ -30,7 +30,7 @@ const WA = "Olá! Preciso de staff para um evento na Argentina. Evento: ___ Cida
 const FAQS = [
   {
     q: "Como funciona a contratação de staff para eventos na Argentina pelo LABURO?",
-    a: "O LABURO é a plataforma de staff para eventos da SOMOS DER, produtora de eventos de Buenos Aires. O aplicativo está só em espanhol, então quem organiza do Brasil escreve pelo WhatsApp ou por e-mail com a cidade, as datas e a quantidade de pessoas por função. A equipe do LABURO publica as vagas para as pessoas daquela região, cada uma recebe a oferta com pagamento, horário e condições, e aceita pelo celular.",
+    a: "O LABURO é a plataforma de staff para eventos da SOMOS DER, produtora de eventos de Buenos Aires. Quem contrata cria uma conta de produtora, que é grátis, e publica a busca com a cidade, as datas, as funções e o pagamento; as pessoas daquela região se candidatam e a produtora escolhe quem contratar. Cada pessoa escolhida recebe a oferta com pagamento, horário e condições e aceita pelo celular. Como o aplicativo está só em espanhol, se você organiza do Brasil pode escrever pelo WhatsApp ou por e-mail e ajudamos em português a publicar a busca.",
   },
   {
     q: "Dá para ter recepcionistas que falam português numa feira em Buenos Aires?",
@@ -207,7 +207,8 @@ export default function StaffParaEventosArgentina() {
             <ol className="list-decimal pl-6 mt-6 space-y-3 text-[17px] leading-[1.75] text-[#c8c8c8]">
               <li>Mande a cidade, o local se já tiver, as datas e a quantidade de pessoas por função.</li>
               <li>Diga o que cada função precisa: idiomas, roupa, horário, refeições e como e quando se paga.</li>
-              <li>Publicamos cada vaga para as pessoas daquela região e você vê quem se candidata.</li>
+              <li>Você publica a busca com a sua conta de produtora (ajudamos em português, porque o app está em espanhol) e vê quem se candidata na região.</li>
+              <li>Você escolhe quem contratar entre as pessoas que se candidataram.</li>
               <li>Cada pessoa escolhida recebe a oferta com pagamento e horário e aceita pelo celular.</li>
             </ol>
             <p className={p}>

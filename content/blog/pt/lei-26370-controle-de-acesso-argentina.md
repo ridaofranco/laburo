@@ -1,7 +1,7 @@
 ---
 title: "Lei 26.370 da Argentina: o que exige do pessoal de controle de admissão e permanência em eventos"
 seoTitle: "Lei 26.370: Controle de Acesso em Eventos | LABURO"
-description: "O que dizem a Lei 26.370 e o Decreto 1824/2009 da Argentina sobre o pessoal de porta: requisitos, credencial, quantos controladores e o que exigir ao contratar."
+description: "O que dizem a Lei 26.370 e o Decreto 1824/2009 da Argentina sobre o pessoal de porta: requisitos, credencial, quantos controladores."
 slug: "lei-26370-controle-de-acesso-argentina"
 traduccionDe: "ley-26370-admision-y-permanencia-personal-de-puerta"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "Sim, mas só pelos casos objetivos do artigo 11: atitudes violentas, evidente consumo ou embriaguez que incomode ou ponha outros em perigo, armas ou fogos de artifício, símbolos racistas ou xenófobos, condutas que atrapalhem o espetáculo, lotação esgotada, horário de fechamento cumprido e menores de 18 quando a lei exige. Nunca de forma discriminatória ou arbitrária."
 ---
 
-Se você trabalha na porta de um evento na Argentina, ou se é quem monta a equipe de acessos lá, existe uma lei nacional que fala de você: a **Lei 26.370**, regulamentada pelo **Decreto 1824/2009**. Este guia resume o que as duas dizem, sem acrescentar nada que não esteja no texto oficial.
+Na Argentina, a Lei 26.370 e o Decreto 1824/2009 regulam quem faz controle de admissão e permanência em eventos e locais de entretenimento: exigem capacitação e registro de quem trabalha na porta e fixam o que essa pessoa pode e não pode fazer.
+
+Se você trabalha na porta de um evento na Argentina, ou se é quem monta a equipe de acessos lá, existe uma lei nacional que fala de você: a **Lei 26.370**, regulamentada pelo **Decreto 1824/2009**.
 
 > **Esclarecimento:** isto é informação geral para orientar você. Não é assessoria jurídica. Antes de habilitar pessoal ou abrir um local, consulte a norma vigente na sua jurisdição e, se for preciso, um profissional.
 
@@ -110,4 +112,4 @@ Tenha a carteira em dia com você, a credencial visível no peito e aplique as m
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis. Se você trabalha no controle de acesso e quer ser chamado para eventos, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20a%20Lei%2026.370%20de%20controle%20de%20acesso%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20a%20Lei%2026.370%20de%20controle%20de%20acesso%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

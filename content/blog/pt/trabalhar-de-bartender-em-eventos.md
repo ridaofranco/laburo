@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar de bartender em eventos: o que pedem e como conseguir datas"
 seoTitle: "Trabalhar de Bartender em Eventos | LABURO"
-description: "O que muda entre o bar de um evento e o de um bar fixo, o que pedem (rapidez, mise en place, caixa, trato), carteira, álcool a menores e como montar seu perfil."
+description: "O que muda entre o bar de um evento e o de um bar fixo, o que pedem (rapidez, mise en place, caixa, trato), carteira, álcool a menores."
 slug: "trabalhar-de-bartender-em-eventos"
 traduccionDe: "trabajar-de-bartender-en-eventos"
 kicker: "Guia"
@@ -87,4 +87,4 @@ Quando há um evento que pede bartenders na sua região, chega uma proposta com 
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Se você mora lá e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20bartender%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, opera na Argentina, e entrar na base é grátis. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20trabalhar%20de%20bartender%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

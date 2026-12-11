@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um evento em hotel: o que o hotel fornece e o que você traz"
 seoTitle: "Equipe para Evento em Hotel: Quem Faz o Quê | LABURO"
-description: "Equipe para um evento em hotel: o que a casa costuma cobrir, o que a produtora traz, como coordenar com a área de eventos, montagem noturna e acesso de serviço."
+description: "Equipe para um evento em hotel: o que a casa costuma cobrir, o que a produtora traz, como coordenar com a área de eventos, montagem noturna."
 slug: "equipe-para-evento-em-hotel"
 traduccionDe: "staff-para-un-evento-en-un-hotel"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o evento com as funções. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe uma oferta com o pagamento e os horários, incluindo o de entrada pelo serviço, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
-Um evento em hotel tem uma vantagem e uma armadilha. A vantagem: há cozinha, salões, banheiros, pessoal próprio e alguém que conhece o prédio. A armadilha: o hotel é uma casa com suas regras e seus hóspedes, e se não está claro quem faz o quê, no dia do evento aparecem buracos (ninguém no credenciamento) ou choques (os seus garçons e os do hotel no mesmo salão). Este texto organiza o que o hotel costuma fornecer, o que a produtora costuma trazer e como coordenar para que não haja surpresas.
+Num evento em hotel, o hotel costuma fornecer salões, cozinha, banheiros e parte do pessoal (garçons, limpeza, técnica da casa), e a produtora costuma trazer credenciamento, recepção e a coordenação do evento; o que evita problemas é ter por escrito quem faz o quê. O hotel tem suas regras e seus hóspedes, e quando isso não está claro aparecem buracos (ninguém no credenciamento) ou choques (os seus garçons e os do hotel no mesmo salão). Abaixo está o que costuma vir de cada lado e como coordenar com o hotel.
 
 ## O que o hotel costuma fornecer
 
@@ -95,4 +95,4 @@ Se é um congresso num hotel, em [equipe para um congresso ou convenção](/pt/b
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20evento%20em%20hotel%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20evento%20em%20hotel%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

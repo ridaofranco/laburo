@@ -22,7 +22,9 @@ faqs:
     a: "Você cria a conta grátis como produtora ou agência e cadastra o evento com as funções, a região e os horários, esclarecendo que é a céu aberto e o que acontece se chover. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa recebe a oferta com o pagamento e os horários e aceita pelo celular."
 ---
 
-Num evento ao ar livre a chuva não é surpresa: é uma das duas coisas que podem acontecer. O que a transforma em problema é a equipe descobrir na hora o que precisa fazer, o que vai receber e onde se abrigar. Este guia é para quem contrata: o que muda para a equipe se chover e o que deixar decidido antes para que o dia não desabe.
+O plano B de chuva de um evento ao ar livre define antes quem decide e até que hora, para onde a equipe leva o que está montado, onde ela se abriga e como fica o pagamento se o evento for suspenso.
+
+Num evento ao ar livre a chuva não é surpresa: é uma das duas coisas que podem acontecer. O que a transforma em problema é a equipe descobrir na hora o que precisa fazer, o que vai receber e onde se abrigar.
 
 ## Quem decide, e quando
 
@@ -96,4 +98,4 @@ Tudo o que é preciso para o resto do evento (calor, postos, hidratação) desen
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Conte a data, o local e as funções de que você precisa (e se o evento é a céu aberto) e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20plano%20B%20de%20chuva%20para%20evento%20ao%20ar%20livre%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Com uma conta de produtora você publica a busca, as pessoas da base se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Conte a data, o local e as funções de que você precisa (e se o evento é a céu aberto) e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20plano%20B%20de%20chuva%20para%20evento%20ao%20ar%20livre%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

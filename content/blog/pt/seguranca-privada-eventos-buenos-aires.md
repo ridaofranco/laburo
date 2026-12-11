@@ -22,7 +22,9 @@ faqs:
     a: "Sim. Uma disposição de fevereiro de 2024 da Dirección General de Seguridad Privada estabelece que os prestadores que contratem vigilantes sem armas para eventos de massa e casas noturnas precisam fazê-los cursar antes o Curso para Vigilador Privado Especialización Locales Bailables y Eventos Masivos, do Instituto Superior de Seguridad Pública."
 ---
 
-Se você está montando um evento na Cidade de Buenos Aires (CABA) e vai colocar segurança, não basta pôr alguém na porta. A segurança privada é uma atividade regulada pela Cidade, com empresas habilitadas, pessoal registrado e obrigações também para quem contrata. Este texto resume o que diz a norma portenha, com base no texto oficial, para você saber o que pedir. É um guia de como funciona na Argentina, útil para quem produz eventos lá.
+Na Cidade de Buenos Aires, a segurança de um evento só pode ser feita por empresas de segurança privada habilitadas, com pessoal registrado, e quem contrata também tem obrigações.
+
+Se você está montando um evento na Cidade de Buenos Aires (CABA) e vai colocar segurança, não basta pôr alguém na porta. A segurança privada é uma atividade regulada pela Cidade, com empresas habilitadas, pessoal registrado e obrigações também para quem contrata. É um guia de como funciona na Argentina, útil para quem produz eventos lá.
 
 **Esclarecimento:** isto é informação geral para orientar você, não assessoria jurídica. Para o seu caso concreto, consulte a autoridade ou um profissional.
 
@@ -112,4 +114,4 @@ Se você é uma empresa de segurança habilitada e quer ser encontrada, pode pub
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20seguran%C3%A7a%20privada%20em%20eventos%20em%20Buenos%20Aires%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20seguran%C3%A7a%20privada%20em%20eventos%20em%20Buenos%20Aires%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

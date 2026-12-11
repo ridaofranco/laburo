@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis, cadastra o show com a equipe por função e publica a busca do que falta: as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do show, a equipe confirmada marca entrada e saída pelo celular."
 ---
 
-Um show ao vivo concentra muita coisa em poucas horas: o público chega quase junto, a banda tem um horário que não se mexe e a técnica precisa de espaço para carregar e descarregar sem que ninguém se cruze. Este texto repassa as funções que quase sempre são necessárias, como calculá-las pelo ritmo medido e como se organiza a comunicação para que a equipe não se perca na casa. Se o seu evento é de dia e ao ar livre, também serve [equipe para um festival ao ar livre](/pt/blog/equipe-para-festival-ao-ar-livre).
+A equipe de um show ao vivo cobre acesso e controle de ingressos, segurança, bares, chapelaria se houver, limpeza e a produção técnica de carga, palco e backstage, e cada função se calcula pelo ritmo medido no pico de entrada. O público chega quase junto, a banda tem um horário que não muda e a técnica precisa carregar e descarregar sem se cruzar com ninguém. Abaixo estão as funções, a conta e como organizar a comunicação para que a equipe não se perca na casa. Se o seu evento é de dia e ao ar livre, também serve [equipe para um festival ao ar livre](/pt/blog/equipe-para-festival-ao-ar-livre).
 
 ## As funções de um show
 
@@ -79,4 +79,4 @@ A venda e o controle de ingressos podem ser resolvidos com o [ENTRÁ](https://ww
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você está montando a equipe do seu próximo show, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20show%20ao%20vivo%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você está montando a equipe do seu próximo show, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20show%20ao%20vivo%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

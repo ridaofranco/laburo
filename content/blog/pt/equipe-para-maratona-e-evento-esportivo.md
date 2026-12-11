@@ -1,7 +1,7 @@
 ---
 title: "Como calcular a equipe de uma maratona, corrida ou torneio: kits, hidratação e percurso"
 seoTitle: "Equipe para Maratona e Evento Esportivo | LABURO"
-description: "Que funções uma maratona, uma corrida ou torneio precisa: kits, credenciamento, hidratação, largada, chegada, percurso e guarda-volumes, calculados pelo ritmo."
+description: "Que funções uma maratona, uma corrida ou torneio precisa: kits, credenciamento, hidratação, largada, chegada, percurso e guarda-volumes."
 slug: "equipe-para-maratona-e-evento-esportivo"
 traduccionDe: "staff-para-un-evento-deportivo"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra a corrida ou o torneio com as funções. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe a oferta com o pagamento e os horários, aceita pelo telefone e fica confirmada para aquela data."
 ---
 
-Uma maratona, uma corrida de rua ou um torneio têm algo que uma festa não tem: o evento acontece em vários lugares ao mesmo tempo e cada lugar tem seu próprio horário de pressão. A entrega de kits explode na véspera, o guarda-volumes uma hora antes da largada, a chegada quando entra o grosso dos corredores. Este texto organiza as funções, como calculá-las e o que decidir antes de convocar.
+A equipe de uma maratona, corrida de rua ou torneio se calcula por ponto e por horário de pressão: a entrega de kits na véspera, o guarda-volumes perto da largada, os postos de hidratação no percurso e a chegada quando entra o grosso dos corredores. O evento acontece em vários lugares ao mesmo tempo, cada um com seu pico. Abaixo estão as funções, como calcular cada uma e o que decidir antes de convocar.
 
 ## Os blocos da equipe
 
@@ -84,4 +84,4 @@ Se o evento é ao ar livre e longo, muitas coisas se parecem com as de [equipe p
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você organiza uma corrida, uma maratona ou um torneio, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20maratonas%20e%20eventos%20esportivos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você organiza uma corrida, uma maratona ou um torneio, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20maratonas%20e%20eventos%20esportivos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

@@ -1,7 +1,7 @@
 ---
 title: "Como pedir orçamento a fornecedores de eventos e conseguir comparar"
 seoTitle: "Como Pedir Orçamento a Fornecedores de Eventos | LABURO"
-description: "Que dados passar ao som, ao buffet ou à estrutura para orçarem a mesma coisa, o que perguntar antes de escolher e como comparar orçamentos sem misturar moedas."
+description: "Que dados passar ao som, ao buffet ou à estrutura para orçarem a mesma coisa, o que perguntar antes de escolher."
 slug: "pedir-orcamento-a-fornecedores-de-eventos"
 traduccionDe: "como-pedir-presupuesto-a-proveedores-de-eventos"
 kicker: "Guia"
@@ -21,6 +21,8 @@ faqs:
   - q: "Como peço preço a fornecedores no LABURO?"
     a: "Pela sua conta você monta um pedido de preço: conta o que precisa, soma as perguntas do detalhamento e, se quiser, os itens que se orçam separadamente. Cola os e-mails dos fornecedores, cada um recebe um link para orçar, e os orçamentos ficam numa tabela para comparar e escolher."
 ---
+
+Para pedir orçamento a fornecedores de eventos, mande a todos o mesmo pedido com a data, o local, a quantidade de pessoas, o horário e o que você precisa, peça preço detalhado item por item e dê uma data para responderem.
 
 Pedir orçamento parece a parte fácil da montagem de um evento. Você manda uma mensagem, espera e escolhe o mais barato. Na prática, metade das respostas que chegam não são preços: são perguntas. «Para quantas pessoas?», «a que horas dá para entrar para montar?», «o palco é por conta de vocês?». E quando finalmente você tem três números, eles não podem ser comparados, porque cada fornecedor orçou uma coisa diferente.
 
@@ -103,4 +105,4 @@ Se você é fornecedor e quer ser encontrado, veja [perfil de fornecedor: o que 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20pedir%20or%C3%A7amento%20a%20fornecedores%20de%20eventos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20pedir%20or%C3%A7amento%20a%20fornecedores%20de%20eventos%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

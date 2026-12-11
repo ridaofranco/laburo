@@ -1,7 +1,7 @@
 ---
 title: "Como montar a equipe de um evento e quais funções são necessárias"
 seoTitle: "Funções da Equipe de um Evento: Lista Completa | LABURO"
-description: "As famílias de funções de que um evento precisa, como calcular pessoas por ponto de atendimento e por turno, e os cargos que sempre ficam fora do orçamento."
+description: "As famílias de funções de que um evento precisa, como calcular pessoas por ponto de atendimento e por turno."
 slug: "funcoes-da-equipe-de-um-evento"
 traduccionDe: "como-armar-staff-evento-roles"
 kicker: "Guia"
@@ -20,7 +20,7 @@ faqs:
     a: "A maioria das produtoras trabalha com um núcleo pequeno e estável de coordenação e soma equipe temporária por evento, porque a demanda de um evento é um pico: você precisa de muita gente por poucas horas. O que faz esse modelo funcionar não é conseguir gente rápido, é ter a quem chamar de novo: perfis que você já conhece, com experiência verificável e confirmação por escrito."
 ---
 
-"Preciso de equipe para um evento" é uma frase que ninguém consegue orçar. Antes é preciso responder três coisas: **quais funções**, **quantas pessoas de cada** e **em qual horário**. Este guia é a ordem em que vale a pena pensar.
+Para definir a equipe de um evento é preciso responder três coisas: **quais funções**, **quantas pessoas de cada** e **em qual horário**. Sem isso, um pedido como "preciso de equipe para um evento" não tem como ser orçado. Abaixo estão as funções agrupadas por área e a ordem em que vale a pena pensar cada uma.
 
 ## Comece pelo percurso, não pela lista
 
@@ -96,4 +96,4 @@ Essa divisão de funções não saiu de um manual. É como a [SOMOS DER](https:/
 
 ## Vai organizar um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20as%20fun%C3%A7%C3%B5es%20da%20equipe%20de%20um%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20as%20fun%C3%A7%C3%B5es%20da%20equipe%20de%20um%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

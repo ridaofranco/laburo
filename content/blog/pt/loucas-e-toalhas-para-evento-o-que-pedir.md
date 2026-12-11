@@ -1,7 +1,7 @@
 ---
 title: "Louças e toalhas para evento: o que pedir ao fornecedor"
 seoTitle: "Louças e Toalhas para Evento: O Que Pedir | LABURO"
-description: "O que passar ao fornecedor de louças, taças e toalhas: cardápio, quantidade, reposição, lavagem, quebras, entrega e retirada. Como pedir e comparar orçamentos."
+description: "O que passar ao fornecedor de louças, taças e toalhas: cardápio, quantidade, reposição, lavagem, quebras, entrega e retirada. Como pedir."
 slug: "loucas-e-toalhas-para-evento-o-que-pedir"
 traduccionDe: "vajilla-y-manteleria-para-un-evento-que-pedir"
 kicker: "Guia"
@@ -73,4 +73,4 @@ Se algo do pedido é importante para você, como toalhas de uma cor específica 
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de louças e toalhas e pede orçamento a cada um. Para o time do evento, com garçons e ajudantes de cozinha, você publica a busca e se candidatam as pessoas da base, que tem mais de 1.100 candidatos. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20lou%C3%A7as%20e%20toalhas%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires. No diretório você filtra fornecedores pela categoria de louças e toalhas e pede orçamento a cada um. Para o time do evento, com garçons e ajudantes de cozinha, você publica a busca e se candidatam as pessoas da base, que tem mais de 1.100 candidatos.  Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Conte a data, o local e o que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20lou%C3%A7as%20e%20toalhas%20para%20evento%20e%20quero%20falar%20sobre%20o%20meu%20evento.).

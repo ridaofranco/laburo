@@ -1,7 +1,7 @@
 ---
 title: "O que é um stage manager num evento e como chegar a ser um"
 seoTitle: "O que Faz um Stage Manager num Evento | LABURO"
-description: "O que faz um stage manager antes, durante e depois de um show ou congresso, como se diferencia do produtor, que habilidades se pedem e como se chega à função."
+description: "O que faz um stage manager antes, durante e depois de um show ou congresso, como se diferencia do produtor, que habilidades se pedem."
 slug: "o-que-faz-um-stage-manager"
 traduccionDe: "que-es-un-stage-manager-en-un-evento"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "Você cria o seu perfil grátis, marca Stage manager entre os seus postos (fica em Produção e logística) junto com os que já faz, e detalha em que eventos trabalhou e em que função. Se tem roteiros ou um portfólio, coloque o link: é o que olha quem procura esse perfil."
 ---
 
-Num congresso, numa gala ou num show, o público vê um palestrante que entra justo quando o vídeo termina, uma banda que começa quando as luzes baixam e um encerramento que chega no horário. Por trás há uma pessoa na lateral do palco, com rádio e roteiro, que disse «agora» em cada momento. Essa pessoa é o stage manager. Este guia explica o que ele faz, como se diferencia de outros postos de produção e como se chega a ser um.
+O stage manager é a pessoa que dirige o que acontece no palco durante o evento: segue o roteiro, dá a entrada a cada palestrante, vídeo ou banda e mantém os horários, comunicando-se por rádio com técnica e produção.
+
+Num congresso, numa gala ou num show, o público vê um palestrante que entra justo quando o vídeo termina, uma banda que começa quando as luzes baixam e um encerramento que chega no horário. Por trás há uma pessoa na lateral do palco, com rádio e roteiro, que disse «agora» em cada momento. Essa pessoa é o stage manager.
 
 ## O que faz um stage manager
 
@@ -106,4 +108,4 @@ O guia completo, campo por campo, está em [o que colocar no seu perfil para tra
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe os seus postos e a sua região, e as ofertas chegam com o pagamento e o horário antes de você decidir. Se quer trabalhar de stage manager ou começar pelos postos que levam até lá, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20que%20faz%20um%20stage%20manager%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe os seus postos e a sua região, e as ofertas chegam com o pagamento e o horário antes de você decidir. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20o%20que%20faz%20um%20stage%20manager%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

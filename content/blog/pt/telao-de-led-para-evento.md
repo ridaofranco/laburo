@@ -1,7 +1,7 @@
 ---
 title: "Telão de LED para evento: o que pedir e que dados passar"
 seoTitle: "Telão de LED para Evento: o que Pedir | LABURO"
-description: "Quando vale um telão de LED ou um projetor, que dados passar ao fornecedor, como se monta e se alimenta, como preparar o conteúdo e quem opera durante o evento."
+description: "Quando vale um telão de LED ou um projetor, que dados passar ao fornecedor, como se monta e se alimenta, como preparar o conteúdo."
 slug: "telao-de-led-para-evento"
 traduccionDe: "pantallas-led-para-un-evento-que-pedir"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "Você cria a conta grátis como produtora ou empresa e cadastra o evento com a função Técnico de vídeo/LED, a região e os horários. A busca é publicada, as pessoas da base, que tem mais de 1.200 candidatos, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida aceita a oferta pelo celular. Os fornecedores de telões você encontra no diretório de serviços e pede orçamento por formulário."
 ---
 
-O telão é o que todo o público olha ao mesmo tempo. Se a imagem fica lavada pelo sol, se o vídeo chega cortado ou se a apresentação do palestrante não aparece quando ele sobe ao palco, todo mundo vê o erro. Este guia é para produtoras, empresas e organizadores que vão colocar telões num show, num congresso, num lançamento ou num festival: quando vale o LED, que dados passar ao fornecedor, como se monta, de onde sai a energia e quem opera.
+Para alugar um telão de LED, defina o tamanho pela distância do público, peça brilho suficiente se for ao ar livre, combine com antecedência os formatos de vídeo e apresentação e confirme quem opera o telão durante o evento.
+
+O telão é o que todo o público olha ao mesmo tempo. Se a imagem fica lavada pelo sol, se o vídeo chega cortado ou se a apresentação do palestrante não aparece quando ele sobe ao palco, todo mundo vê o erro.
 
 ## LED ou projetor
 
@@ -95,4 +97,4 @@ O que essa função faz em detalhe está no guia sobre [trabalhar de técnico de
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Funções como técnico de vídeo/LED saem de uma base de mais de 1.200 candidatos, e cada pessoa aceita a oferta pelo celular. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20tel%C3%A3o%20de%20LED%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Funções como técnico de vídeo/LED saem de uma base de mais de 1.200 candidatos, e cada pessoa aceita a oferta pelo celular. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20tel%C3%A3o%20de%20LED%20para%20evento%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

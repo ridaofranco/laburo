@@ -1,7 +1,7 @@
 ---
 title: "Quanto cobrar pelo aluguel do seu salão de festas: um método para montar o preço"
 seoTitle: "Quanto Cobrar pelo Aluguel de Salão de Festas | LABURO"
-description: "Como montar o preço do seu salão ou chácara: por evento, por hora ou por pessoa, o que inclui, temporada, dia da semana, horas extras, sinal e custos fixos."
+description: "Como montar o preço do seu salão ou chácara: por evento, por hora ou por pessoa, o que inclui, temporada, dia da semana, horas extras, sinal."
 slug: "quanto-cobrar-aluguel-de-salao-de-festas"
 traduccionDe: "cuanto-cobrar-el-alquiler-de-tu-salon-de-eventos"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "De quanto é o sinal, quando se paga, a partir de quando a data fica confirmada, o que acontece se o cliente cancelar conforme a antecedência, quando se paga o restante e o que se cobra à parte. Na Argentina, se você aluga para pessoas físicas, a Lei 24.240 de Defesa do Consumidor obriga a informar as condições de comercialização de forma certa, clara e detalhada."
 ---
 
-Quando alguém pergunta quanto sai o salão, a resposta não pode ser um número inventado na hora. Se você cobra de menos, o evento custa dinheiro a você; se cobra de mais sem explicar o que inclui, a consulta vai para o próximo salão. Este guia é para donos de salões, chácaras e espaços para eventos: um método para montar o preço, o que incluir, como variar por data, o que deixar por escrito e como responder quando pedem preço. Não há preços de mercado aqui: os números você coloca com os seus custos.
+Para definir quanto cobrar pelo aluguel de um salão de festas, some seus custos por evento (limpeza, energia, pessoal, desgaste), olhe a demanda por data e horário e deixe claro o que o preço inclui.
+
+Quando alguém pergunta quanto sai o salão, a resposta não pode ser um número inventado na hora. Se você cobra de menos, o evento custa dinheiro a você; se cobra de mais sem explicar o que inclui, a consulta vai para o próximo salão. Não há preços de mercado aqui: os números você coloca com os seus custos.
 
 ## Comece pelos seus custos
 
@@ -129,4 +131,4 @@ Se faltar um dado para orçar (horário, quantidade, se trazem buffet), pergunte
 
 ## Tem um salão para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar o seu salão é grátis: você cadastra o máximo de pessoas, a região, para que se aluga e o que tem, e as consultas chegam no seu e-mail. Se você tem um salão na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quanto%20cobrar%20pelo%20aluguel%20de%20sal%C3%A3o%20de%20festas%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar o seu salão é grátis: você cadastra o máximo de pessoas, a região, para que se aluga e o que tem, e as consultas chegam no seu e-mail. O cadastro está em espanhol: entre em [publicar o salão no LABURO](/registrar-salon) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quanto%20cobrar%20pelo%20aluguel%20de%20sal%C3%A3o%20de%20festas%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

@@ -20,6 +20,8 @@ faqs:
     a: "Não. Marcar vinte ofícios não faz você aparecer em mais buscas úteis: faz você aparecer em buscas em que não se encaixa, e o resultado mais provável é uma proposta para algo que você não sabe fazer. Marque o que sabe fazer de verdade e, se quiser se abrir, some as funções em que estaria disposto a começar do zero e deixe isso claro no detalhe da experiência."
 ---
 
+No perfil para trabalhar em eventos, coloque as funções que você sabe fazer, a experiência com o tipo de evento e o tamanho do público, a região e a disponibilidade real; é isso que o produtor filtra e lê antes de escolher.
+
 Do outro lado não há um algoritmo misterioso. Há um produtor que precisa, por exemplo, de quatro pessoas de bar em Córdoba capital para um sábado à noite, que abre a base, filtra e olha cartões.
 
 Tudo o que vem a seguir é para que você apareça nessa tela, e para que, quando aparecer, abram o seu perfil.
@@ -92,4 +94,4 @@ Quem lê o seu perfil do outro lado é uma produtora como a [SOMOS DER](https://
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Entrar na base é grátis e leva poucos minutos: você sobe o currículo, escolhe as funções, marca sua região e sua disponibilidade, e quando houver um evento que precise da sua função na sua região, chega uma proposta por e-mail com a função, as datas, os horários e o pagamento antes de você aceitar. [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20que%20colocar%20no%20perfil%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Entrar na base é grátis e leva poucos minutos: você sobe o currículo, escolhe as funções, marca sua região e sua disponibilidade, e quando houver um evento que precise da sua função na sua região, chega uma proposta por e-mail com a função, as datas, os horários e o pagamento antes de você aceitar. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol); quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar.  [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20que%20colocar%20no%20perfil%20para%20trabalhar%20em%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

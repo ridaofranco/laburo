@@ -1,7 +1,7 @@
 ---
 title: "Habilitação de um salão de eventos em Buenos Aires (CABA): o que é e o que perguntar"
 seoTitle: "Habilitação de Salão de Eventos em Buenos Aires | LABURO"
-description: "O que é a habilitação de um salão na cidade de Buenos Aires, as ferramentas oficiais da AGC para consultá-la e o que pedir ao salão antes de reservar a data."
+description: "O que é a habilitação de um salão na cidade de Buenos Aires, as ferramentas oficiais da AGC para consultá-la."
 slug: "habilitacao-de-salao-de-eventos-buenos-aires"
 traduccionDe: "habilitacion-de-salon-de-eventos-en-caba"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Para que atividade está habilitado, se a habilitação vale para o formato do seu evento (por exemplo, com música ou dança), que capacidade consta e se pode enviar a documentação por escrito. Se o seu evento passa de mil pessoas, pergunte também quem faz o pedido de permissão de evento massivo."
 ---
 
-Quando uma empresa ou uma produtora vai fazer um evento num salão da cidade de Buenos Aires (CABA), cedo ou tarde aparece a pergunta: o lugar está habilitado para isso? Este guia explica o que é a habilitação segundo as fontes oficiais da cidade, que ferramentas existem para consultá-la e o que convém perguntar ao salão. Se você tem um salão lá, serve para saber o que vão pedir e ter tudo pronto.
+Para saber se um salão da Cidade de Buenos Aires (CABA) está habilitado para eventos, consulte as ferramentas oficiais da cidade e peça ao salão a habilitação para a atividade e a capacidade permitida. Abaixo está o que é a habilitação segundo as fontes oficiais da cidade, onde consultar e o que perguntar ao salão. Se você tem um salão lá, serve para saber o que vão pedir e ter tudo pronto.
 
 Um esclarecimento antes de seguir: **aqui você não vai encontrar requisitos técnicos nem capacidades por metro quadrado.** Eles dependem do ramo, da zona e do caso, e para o seu salão vale o que disser a Agência Governamental de Controle (AGC) ou um profissional habilitado. O que vem a seguir é o que publicam as páginas oficiais da cidade, consultadas em 30/10/2026.
 
@@ -86,4 +86,4 @@ Tenha a documentação de habilitação pronta para enviar em PDF no mesmo dia e
 
 ## Tem um serviço (ou um salão) para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Publicar o seu salão é grátis, e quem organiza filtra por quantas pessoas são e onde, e consulta direto. Se você quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20habilita%C3%A7%C3%A3o%20de%20sal%C3%A3o%20de%20eventos%20em%20Buenos%20Aires%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Publicar o seu salão é grátis, e quem organiza filtra por quantas pessoas são e onde, e consulta direto. O cadastro está em espanhol: entre em [publicar o salão no LABURO](/registrar-salon) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20habilita%C3%A7%C3%A3o%20de%20sal%C3%A3o%20de%20eventos%20em%20Buenos%20Aires%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

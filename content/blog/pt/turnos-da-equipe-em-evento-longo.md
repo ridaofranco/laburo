@@ -1,7 +1,7 @@
 ---
 title: "Como organizar os turnos e horários da equipe num evento longo"
 seoTitle: "Turnos da Equipe em Evento Longo | LABURO"
-description: "Como montar a escala de turnos de um evento longo ou de vários dias: blocos, sobreposição nos revezamentos, convocação por escrito e ninguém escalado em dobro."
+description: "Como montar a escala de turnos de um evento longo ou de vários dias: blocos, sobreposição nos revezamentos, convocação por escrito."
 slug: "turnos-da-equipe-em-evento-longo"
 traduccionDe: "turnos-y-horarios-del-staff-en-un-evento-largo"
 kicker: "Guia"
@@ -101,4 +101,4 @@ Se o evento longo tem bar ou serviço de comida, a equipe de gastronomia é mont
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Lá você declara o dimensionamento por função, manda propostas com horário e pagamento dentro e vê num painel quantos postos estão cobertos e quantos faltam, evento por evento. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20turnos%20da%20equipe%20em%20evento%20longo%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Lá você declara o dimensionamento por função, manda propostas com horário e pagamento dentro e vê num painel quantos postos estão cobertos e quantos faltam, evento por evento. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20turnos%20da%20equipe%20em%20evento%20longo%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

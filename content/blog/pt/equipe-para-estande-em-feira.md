@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um estande em feira ou exposição: quantas pessoas e que perfil"
 seoTitle: "Equipe para Estande em Feira: Quantas Pessoas | LABURO"
-description: "Que funções um estande em feira precisa, como calcular a equipe por horário, como fazer o rodízio em jornadas de vários dias e o que perguntar ao organizador."
+description: "Que funções um estande em feira precisa, como calcular a equipe por horário, como fazer o rodízio em jornadas de vários dias."
 slug: "equipe-para-estande-em-feira"
 traduccionDe: "staff-para-stand-en-feria-o-exposicion"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria sua conta grátis como produtora ou empresa e cadastra o estande com as funções (por exemplo Recepcionista de eventos, Promotor(a), Recepcionista ou Montagem e desmontagem). Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa recebe uma oferta com o pagamento, os horários e as condições, aceita com um clique pelo telefone e fica confirmada para aquele evento."
 ---
 
-Um estande numa feira é um evento pequeno dentro de um grande. Você tem pouco espaço, muitas horas de portas abertas, um público que passa caminhando e poucos segundos para que ele pare. A equipe que você coloca lá dentro é o que decide se esses segundos viram uma conversa, um contato ou nada. Este texto é para marcas e agências que expõem: que funções são necessárias, como calcular quantas pessoas e como sustentar a equipe quando a feira dura vários dias.
+A equipe de um estande em feira costuma ter recepcionistas ou promotoras que param o público, alguém da marca que conhece o produto para as conversas comerciais e, conforme o caso, sampling e montagem; o tamanho sai do movimento no corredor, das horas de portas abertas e das rendições. No estande há pouco espaço, muitas horas e poucos segundos para fazer alguém parar, e é a equipe que transforma esse momento em conversa e contato. Abaixo estão as funções, a conta de quantas pessoas e como sustentar a equipe quando a feira dura vários dias.
 
 ## As funções de um estande
 
@@ -43,7 +43,7 @@ O erro mais comum é pensar «somos um estande pequeno, com duas pessoas basta»
 1. **Conte os pontos que precisam estar cobertos ao mesmo tempo.** Balcão, demonstração, captação. Se o estande tem duas frentes abertas para o corredor, talvez você precise de recepção nas duas.
 2. **Olhe o horário real da feira.** Não o de abertura ao público: o horário em que a sua equipe precisa estar lá dentro, que começa antes e termina depois.
 3. **Divida esse horário em turnos** conforme o que cada função aguenta.
-4. **Some as rendições.** Cada pausa deixa um ponto vazio se ninguém o cobre. As rendições são parte da equipe, não um extra.
+4. **Some as rendições.** Cada pausa deixa um ponto vazio se ninguém o cobre. Conte as rendições dentro da equipe desde o começo.
 5. **Separe montagem e desmontagem** como blocos próprios, com sua própria gente e seu próprio horário.
 
 A conta completa, passo a passo, está em [quantas pessoas de equipe para um evento](/pt/blog/quantas-pessoas-de-equipe-para-um-evento).
@@ -94,4 +94,4 @@ No LABURO você cadastra o estande com as funções e publica a busca: as pessoa
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você expõe ou monta estandes para marcas, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20estande%20em%20feira%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você expõe ou monta estandes para marcas, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20estande%20em%20feira%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

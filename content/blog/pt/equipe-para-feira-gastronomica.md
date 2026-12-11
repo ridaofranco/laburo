@@ -22,7 +22,7 @@ faqs:
     a: "Você cria sua conta de produtora grátis e cadastra a feira com as funções (Runner, Controle de acesso, Equipe de limpeza, Caixa e outras do catálogo). Você publica a busca, as pessoas da base da sua província e da sua cidade se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe a proposta com o pagamento e os horários, aceita pelo celular e fica confirmada para esse evento."
 ---
 
-Uma feira gastronômica tem duas equipes trabalhando ao mesmo tempo: a de cada barraca, que cozinha e vende, e a da organização, que faz o espaço funcionar. Este guia é sobre a segunda. Se você está montando um mercado com barracas e food trucks, aqui estão as funções que quase sempre fazem falta, o que cada uma faz e o que vale deixar escrito antes de abrir.
+A equipe da organização de uma feira gastronômica cobre a entrada, a orientação do público, a limpeza das mesas e áreas comuns, a gestão de resíduos e o apoio às barracas e aos food trucks, com alguém coordenando o espaço. Cada barraca tem a própria equipe para cozinhar e vender; este texto trata da equipe que faz o espaço funcionar. Abaixo estão as funções que quase sempre fazem falta, o que cada uma faz e o que vale deixar escrito antes de abrir.
 
 ## Primeiro, separe o que cada barraca leva e o que a organização leva
 
@@ -51,7 +51,7 @@ Se a feira é aberta e gratuita, talvez baste ter orientação nas entradas. Se 
 
 ## Limpeza e resíduos
 
-Numa feira de comida, a limpeza não é detalhe: é o que as pessoas veem nas mesas. O que é preciso cobrir:
+Numa feira de comida, as pessoas comem nas mesas comuns e percebem logo se estão sujas. O que é preciso cobrir:
 
 - **Mesas e áreas comuns** durante todo o dia, não só no fechamento.
 - **Lixeiras**: esvaziar antes que transbordem. No pico do almoço ou da noite elas enchem muito mais rápido.
@@ -105,4 +105,4 @@ Se você também precisa de gente de gastronomia para uma barraca própria, gar�
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você está organizando uma feira ou um mercado gastronômico lá, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20equipe%20para%20feira%20gastron%C3%B4mica%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Se você está organizando uma feira ou um mercado gastronômico lá, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20equipe%20para%20feira%20gastron%C3%B4mica%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

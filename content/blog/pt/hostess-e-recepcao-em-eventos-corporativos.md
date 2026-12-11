@@ -22,7 +22,7 @@ faqs:
     a: "Você cadastra o seu perfil grátis no LABURO e escolhe as funções Host / Anfitrião, Recepcionista ou Recepcionista de eventos, dentro de atendimento e experiência, e a sua região. As ofertas chegam com o pagamento e os horários, e você aceita com um clique pelo celular."
 ---
 
-Num evento corporativo ou num congresso, o credenciamento resolve a entrada. O que acontece depois (chegar à sala certa, encontrar o palestrante, saber que a palestra das 15 mudou de salão) depende da recepção. Este guia explica o que faz uma hostess, host ou recepcionista de eventos, que perfil se pede e como se preparar. No final há uma parte para quem contrata.
+A hostess, host ou recepcionista de um evento corporativo recebe os convidados depois do credenciamento, orienta até a sala certa, acompanha palestrantes e convidados especiais e avisa sobre mudanças na programação. Pede-se trato cordial, boa apresentação, calma e, em eventos com público de fora, outro idioma. Abaixo está o que faz, que perfil se pede, como se preparar e, no final, uma parte para quem contrata.
 
 ## O que faz uma hostess ou recepcionista de eventos
 
@@ -88,4 +88,4 @@ No LABURO, Host / Anfitrião, Recepcionista e Recepcionista de eventos são fun�
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe a função e a região, e as ofertas chegam com o pagamento e o horário antes de você decidir. Se quer trabalhar de hostess, host ou recepcionista, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20hostess%20e%20recep%C3%A7%C3%A3o%20em%20eventos%20corporativos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você escolhe a função e a região, e as ofertas chegam com o pagamento e o horário antes de você decidir. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20hostess%20e%20recep%C3%A7%C3%A3o%20em%20eventos%20corporativos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

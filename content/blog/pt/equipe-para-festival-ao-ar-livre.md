@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um festival ao ar livre: funções, turnos, calor e chuva"
 seoTitle: "Equipe para Festival ao Ar Livre: Turnos e Clima | LABURO"
-description: "Como montar a equipe de um festival ao ar livre: acessos, bares, limpeza, runners e montagem, turnos longos, calor, chuva, hidratação e comunicação no local."
+description: "Como montar a equipe de um festival ao ar livre: acessos, bares, limpeza, runners e montagem, turnos longos, calor, chuva, hidratação."
 slug: "equipe-para-festival-ao-ar-livre"
 traduccionDe: "staff-para-un-festival-al-aire-libre"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o evento com a equipe por função. A busca é publicada, as pessoas da base, que tem mais de 1.200 fichas, se candidatam e a produtora que publicou escolhe quem contratar. Cada pessoa escolhida recebe a oferta com pagamento e horários e aceita pelo telefone. No dia do evento, a equipe confirmada pode marcar entrada e saída pelo celular."
 ---
 
-Um festival ao ar livre tem tudo o que é difícil num evento grande e soma o clima: muitas horas, uma área extensa, sol ou chuva e uma equipe distribuída em pontos que não se veem entre si. Este texto repassa as funções que quase sempre são necessárias, como montar os turnos e o que prever para que a equipe chegue inteira ao final.
+A equipe de um festival ao ar livre precisa cobrir acessos, bares, limpeza, sanitários, orientação do público e produção, distribuída em pontos que não se veem entre si, com turnos para muitas horas e um plano para sol e chuva. Abaixo estão as funções que quase sempre são necessárias, como montar os turnos e o que prever para que a equipe aguente até o fim.
 
 ## As funções que quase nunca faltam
 
@@ -88,4 +88,4 @@ Numa área grande as pessoas se perdem, os celulares ficam sem bateria e o sinal
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você está montando a equipe do seu próximo festival, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20festival%20ao%20ar%20livre%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você está montando a equipe do seu próximo festival, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20festival%20ao%20ar%20livre%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

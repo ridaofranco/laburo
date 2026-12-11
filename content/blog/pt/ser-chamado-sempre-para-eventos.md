@@ -20,6 +20,8 @@ faqs:
     a: "Não. É trabalho temporário: cada chamada é por evento, com datas e horários definidos, e ao aceitar você fica confirmada ou confirmado para aquele evento. Estar na base não garante que você seja chamado. O que acontece na prática é que quem respondeu rápido, chegou no horário e cumpriu é quem é procurado primeiro quando aparece um evento parecido."
 ---
 
+Para ser chamado sempre para eventos, responda rápido às propostas, chegue no horário, cumpra o que foi combinado, avise com tempo quando não puder ir e mantenha o perfil atualizado com o que você faz.
+
 Trabalhar avulso é aceitar o que aparece. Ser chamado sempre é outra coisa: é que, quando um produtor precisa cobrir um posto, ele lembre de você antes de abrir a busca.
 
 Isso não tem a ver com carisma. Tem a ver com o que acontece do outro lado da tela e com cinco ou seis condutas muito concretas. Este guia descreve como funciona o LABURO, que opera na Argentina, mas o critério vale para qualquer produtor.
@@ -96,4 +98,4 @@ Vale esclarecer de onde vem esse critério: é o que a [SOMOS DER](https://somos
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e entrar na base é grátis. Quando há um evento que precisa da sua função na sua região, chega uma proposta com a função, as datas, os horários e o pagamento antes de você aceitar. Se você mora na Argentina e quer saber como se cadastrar, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20ser%20chamado%20sempre%20para%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e entrar na base é grátis. Quando há um evento que precisa da sua função na sua região, chega uma proposta com a função, as datas, os horários e o pagamento antes de você aceitar. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20ser%20chamado%20sempre%20para%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

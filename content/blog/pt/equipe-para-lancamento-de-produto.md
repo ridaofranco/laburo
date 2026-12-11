@@ -1,7 +1,7 @@
 ---
 title: "Equipe para um lançamento de produto: funções, ensaio e quem fala com a imprensa"
 seoTitle: "Equipe para Lançamento de Produto: Funções | LABURO"
-description: "Credenciamento de imprensa, hostess, promotoras que conhecem o produto, runners e técnica: como montar a equipe de um lançamento, com briefing e ensaio prévio."
+description: "Credenciamento de imprensa, hostess, promotoras que conhecem o produto, runners e técnica: como montar a equipe de um lançamento, com briefing."
 slug: "equipe-para-lancamento-de-produto"
 traduccionDe: "staff-para-un-lanzamiento-de-producto"
 kicker: "Guia"
@@ -22,7 +22,7 @@ faqs:
     a: "Você cria a conta de produtora grátis e cadastra o lançamento com as funções. Você publica a busca, as pessoas da base da sua região se candidatam e você escolhe quem contratar. Cada pessoa escolhida recebe uma proposta com o pagamento, o horário e as condições, incluindo o horário do ensaio, aceita com um clique pelo telefone e fica confirmada."
 ---
 
-Um lançamento de produto dura pouco e tem muita gente olhando: imprensa, convidados da marca, às vezes criadores de conteúdo transmitindo. Não há segunda tomada. Por isso a equipe de um lançamento se monta de um jeito diferente da de uma festa: menos gente servindo e mais gente que precisa saber exatamente o que dizer, onde ficar e a quem encaminhar. Este texto repassa cada função, o briefing e o ensaio.
+A equipe de um lançamento de produto tem menos gente servindo e mais gente que precisa saber exatamente o que dizer, onde ficar e a quem encaminhar: recepção e credenciamento para imprensa e convidados, promotoras ou especialistas de produto, apoio de palco e coordenação. O evento dura pouco e tem muita gente olhando (imprensa, convidados da marca, criadores de conteúdo transmitindo), então o briefing e o ensaio pesam tanto quanto a quantidade de pessoas. Abaixo está cada função, o briefing e o ensaio.
 
 ## Credenciamento de imprensa e convidados
 
@@ -109,4 +109,4 @@ No LABURO você cadastra o lançamento com as funções (Credenciador(a), Recepc
 
 ## Vai fazer um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você está montando a equipe de um lançamento, conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20lan%C3%A7amento%20de%20produto%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Se você está montando a equipe de um lançamento, Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20a%20equipe%20para%20um%20lan%C3%A7amento%20de%20produto%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).

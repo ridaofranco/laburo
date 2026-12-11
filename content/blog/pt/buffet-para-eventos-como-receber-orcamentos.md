@@ -105,4 +105,4 @@ Se uma produtora convida você para um pedido de cotação, chega um link para v
 
 ## Tem um serviço para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar seu serviço é grátis. Se você tem um buffet na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20buffet%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar seu serviço é grátis. O cadastro está em espanhol: entre em [publicar meus serviços no LABURO](/registrar-proveedor) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20buffet%20para%20eventos%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

@@ -22,7 +22,9 @@ faqs:
     a: "Você cria o seu perfil grátis e marca os postos que sabe fazer, como Montagem e desmontagem, Carga e descarga, Stagehand ou Rigger. Indica a sua província, se tem transporte próprio e com quanta antecedência pode pegar um trabalho. Depois chegam ofertas e você também pode se candidatar aos trabalhos disponíveis."
 ---
 
-A montagem é a parte do evento que ninguém vê: caminhões descarregados de madrugada, tablados montados, quilômetros de cabo, e tudo isso de novo ao contrário quando a última luz se apaga. É uma das portas de entrada mais comuns para o trabalho em eventos, e também a que mais exige do corpo. Este guia explica o que a profissão pede e como se cuidar, com o que dizem as normas argentinas. No final há uma parte para quem contrata.
+Quem trabalha em montagem e desmontagem de eventos descarrega caminhões, monta tablados, estruturas e cabos e desmonta tudo no fim, muitas vezes de madrugada; para se cuidar, use calçado de segurança e luvas, levante peso do jeito certo e pergunte sempre o horário de término.
+
+A montagem é a parte do evento que ninguém vê: caminhões descarregados de madrugada, tablados montados, quilômetros de cabo, e tudo isso de novo ao contrário quando a última luz se apaga. É uma das portas de entrada mais comuns para o trabalho em eventos, e também a que mais exige do corpo. No final há uma parte para quem contrata.
 
 ## O que a profissão exige
 
@@ -96,4 +98,4 @@ No LABURO, **Montagem e desmontagem** e **Carga e descarga** são funções do c
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você marca os postos que sabe fazer e recebe ofertas com os horários de montagem e desmontagem escritos. Para saber como, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20montagem%20e%20desmontagem%20de%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis: você marca os postos que sabe fazer e recebe ofertas com os horários de montagem e desmontagem escritos. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20montagem%20e%20desmontagem%20de%20eventos%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

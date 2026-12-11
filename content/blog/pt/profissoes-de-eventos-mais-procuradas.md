@@ -1,7 +1,7 @@
 ---
 title: "Que profissões de eventos são mais procuradas e o que faz um posto pagar melhor"
 seoTitle: "Profissões de Eventos Mais Procuradas | LABURO"
-description: "As 11 famílias de postos que se contratam em eventos, quais aparecem em quase todos, quais são de nicho e o que faz uma função valer mais na hora do pagamento."
+description: "As 11 famílias de postos que se contratam em eventos, quais aparecem em quase todos, quais são de nicho."
 slug: "profissoes-de-eventos-mais-procuradas"
 traduccionDe: "oficios-de-eventos-con-mas-salida"
 kicker: "Guia"
@@ -19,6 +19,8 @@ faqs:
   - q: "Como sei quanto vou receber antes de aceitar um trabalho num evento?"
     a: "Porque está escrito. No LABURO a proposta chega por e-mail com um link próprio e inclui a função, a data, o local, os horários e o valor, e só então você aceita ou recusa. Nunca aceite um trabalho sem valor escrito: o número definido depois do evento é o que depois se discute. O pagamento é combinado com a SOMOS DER dentro de 10 dias úteis depois de realizado o trabalho."
 ---
+
+As funções de eventos mais pedidas costumam ser as de bar e salão (garçom, bartender), porta e credenciamento, recepção, promotoras e montagem; as que pedem formação ou experiência técnica, como som, luz e vídeo, costumam ter menos gente disponível.
 
 Se você está pensando em entrar no mundo dos eventos, ou já está dentro e quer passar para um posto melhor, esta é a foto real: que postos existem, quais são pedidos com mais frequência e o que faz um valer mais que outro.
 
@@ -94,4 +96,4 @@ Se você se interessa pelo bar e pela alimentação em eventos, veja [trabalhar 
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis e leva poucos minutos: você sobe o seu currículo, escolhe da lista os postos que sabe fazer e marca a sua região e a sua disponibilidade. Para saber como, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20as%20profiss%C3%B5es%20de%20eventos%20mais%20procuradas%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Entrar na base é grátis e leva poucos minutos: você sobe o seu currículo, escolhe da lista os postos que sabe fazer e marca a sua região e a sua disponibilidade. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol): quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar. Se tiver dúvidas, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20as%20profiss%C3%B5es%20de%20eventos%20mais%20procuradas%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

@@ -22,11 +22,11 @@ faqs:
     a: "Não. Publicar o seu serviço no diretório de fornecedores do LABURO é grátis. Você se cadastra, registra um serviço para cada coisa que faz com a sua categoria e as suas províncias, e quem procura fornecedores pode encontrar você e pedir orçamento."
 ---
 
-Novembro e dezembro são os meses em que mais se nota a diferença entre um fornecedor organizado e um que vive correndo. Juntam-se as festas de fim de ano de empresas, os encerramentos de ciclo, os eventos sociais e os compromissos que todo mundo quer fazer "antes das festas". Este guia é para quem oferece som, buffet, estruturas, foto e vídeo, ou qualquer outro serviço de eventos, e quer chegar à temporada com a agenda, a equipe e os papéis prontos. Não há números de quanto a demanda cresce porque não temos uma fonte séria para dá-los: o que vem a seguir é método.
+Para um fornecedor de eventos chegar a novembro e dezembro preparado, o essencial é ter uma agenda única com status (consultado, com sinal, confirmado), a equipe reservada antes, um texto-base de condições e prazos de resposta curtos. Nessas semanas se juntam as festas de empresas, os encerramentos de ciclo e os eventos sociais. Abaixo está o método, para quem oferece som, buffet, estruturas, foto e vídeo ou qualquer outro serviço. Não damos números de quanto a demanda cresce porque não temos uma fonte séria para eles.
 
 ## A agenda: uma só e com status claros
 
-O problema típico do fim de ano não é a falta de trabalho: é prometer a mesma data duas vezes. Para evitar:
+O problema típico do fim de ano é prometer a mesma data duas vezes. Para evitar:
 
 - **Uma única agenda,** compartilhada com quem também recebe pedidos (sócio, encarregado, quem atende o telefone). Duas agendas são duas versões da verdade.
 - **Três status:** *consultado* (pediram preço), *reservado* (cumpriu-se o que você pede para tomar a data, por exemplo um sinal) e *confirmado* (tudo fechado). Só os dois últimos bloqueiam.
@@ -83,4 +83,4 @@ Anote que datas você recusou por falta de capacidade, que reforços funcionaram
 
 ## Tem um serviço (ou um salão) para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Publicar o seu serviço é grátis, e convém fazer isso antes da temporada. Se você quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20fornecedores%20de%20eventos%20no%20fim%20de%20ano%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e opera na Argentina. Publicar o seu serviço é grátis, e convém fazer isso antes da temporada. O cadastro está em espanhol: entre em [publicar meus serviços no LABURO](/registrar-proveedor) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20fornecedores%20de%20eventos%20no%20fim%20de%20ano%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

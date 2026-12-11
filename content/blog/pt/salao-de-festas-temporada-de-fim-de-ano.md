@@ -22,7 +22,9 @@ faqs:
     a: "Diga isso na primeira linha e ofereça a data livre mais próxima ou o outro turno do mesmo dia, se tiver. Muitas festas de fim de ano podem ser mudadas alguns dias; se você responde rápido com uma alternativa concreta, a consulta continua viva."
 ---
 
-Novembro e dezembro são os meses em que mais se acumulam pedidos para um salão: festas de fim de ano de empresas, festas de formatura e confraternizações de grupos que querem fechar o ano juntos. A diferença entre uma temporada organizada e uma temporada de problemas está no que você faz antes: como monta o calendário, como administra os horários e o que deixa por escrito. Este texto não dá números de demanda (cada salão conhece a sua); dá um método.
+Para a temporada de fim de ano, o salão precisa ter o calendário organizado com turnos por data, horários de entrada e saída claros entre um evento e outro, e as condições de reserva e sinal por escrito.
+
+Novembro e dezembro são os meses em que mais se acumulam pedidos para um salão: festas de fim de ano de empresas, festas de formatura e confraternizações de grupos que querem fechar o ano juntos. A diferença entre uma temporada organizada e uma temporada de problemas está no que você faz antes: como monta o calendário, como administra os horários e o que deixa por escrito.
 
 ## Os três tipos de evento da temporada
 
@@ -85,4 +87,4 @@ A temporada de fim de ano se ganha em outubro e novembro: calendário organizado
 
 ## Tem um serviço (ou um salão) para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Publicar o seu salão é grátis e as consultas chegam ao seu e-mail. Se quiser saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20sal%C3%A3o%20de%20festas%20na%20temporada%20de%20fim%20de%20ano%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Publicar o seu salão é grátis e as consultas chegam ao seu e-mail. O cadastro está em espanhol: entre em [publicar o salão no LABURO](/registrar-salon) e complete a ficha. Se tiver alguma dúvida, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20sal%C3%A3o%20de%20festas%20na%20temporada%20de%20fim%20de%20ano%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

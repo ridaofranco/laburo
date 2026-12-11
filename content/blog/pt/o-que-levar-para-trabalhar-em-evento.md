@@ -1,7 +1,7 @@
 ---
 title: "O que levar para um evento se você trabalha na equipe: o kit que vale ter pronto"
 seoTitle: "O que Levar para Trabalhar em Evento | LABURO"
-description: "A lista do que vale levar para um evento se você trabalha na equipe: documento, carregador, calçado reserva, agasalho, água e o que soma conforme a sua função."
+description: "A lista do que vale levar para um evento se você trabalha na equipe: documento, carregador, calçado reserva, agasalho, água."
 slug: "o-que-levar-para-trabalhar-em-evento"
 traduccionDe: "que-llevar-a-un-evento-si-trabajas-de-staff"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "Na proposta que chegou para você: ela tem a função, o evento, a data, o local, o pagamento e um campo de condições em que quem contrata esclarece o particular, como a roupa ou se é preciso levar algo. Leia na noite anterior e, se algo não estiver claro, pergunte antes de sair."
 ---
 
-Metade dos problemas de um turno não tem a ver com o trabalho: o celular que desliga no meio da noite, o calçado que machuca na terceira hora, o frio da madrugada depois que você tirou a jaqueta para a foto. Este texto é a lista do que vale ter pronto antes de sair, o básico para qualquer função e o que soma conforme o posto.
+Para trabalhar num evento, leve documento, celular carregado e carregador portátil, calçado confortável já usado, um agasalho para a madrugada, água e algo para comer, além do que a função pedir.
+
+Metade dos problemas de um turno não tem a ver com o trabalho: o celular que desliga no meio da noite, o calçado que machuca na terceira hora, o frio da madrugada depois que você tirou a jaqueta para a foto.
 
 Não é uma lista para levar tudo: é para você escolher o que colocar na mochila conforme o evento.
 
@@ -91,4 +93,4 @@ Se você trabalha com frequência, vale deixar uma mochila de evento pronta: car
 
 ## Procura trabalho em eventos na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Entrar na base é grátis: chegam propostas com função, data, local e pagamento, e você aceita ou recusa pelo telefone. [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20que%20levar%20para%20trabalhar%20em%20evento%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires e opera na Argentina. Entrar na base é grátis: chegam propostas com função, data, local e pagamento, e você aceita ou recusa pelo telefone. Para entrar, cadastre-se em [trabalhar em eventos com o LABURO](/sumate) (a página está em espanhol); quando uma produtora publica uma busca para a sua função e a sua região, você se candidata e ela escolhe quem contratar.  [Fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1%21%20Li%20o%20guia%20sobre%20o%20que%20levar%20para%20trabalhar%20em%20evento%20e%20quero%20saber%20como%20entrar%20no%20LABURO.).

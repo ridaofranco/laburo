@@ -1,7 +1,7 @@
 ---
 title: "Como preparar a visita ao seu salão para terminar em reserva"
 seoTitle: "Como Preparar a Visita ao Salão de Festas | LABURO"
-description: "Para donos de salões: quando oferecer a visita, o que mostrar e em que ordem, o que ter à mão, o que vão perguntar, o que você pergunta e como seguir depois."
+description: "Para donos de salões: quando oferecer a visita, o que mostrar e em que ordem, o que ter à mão, o que vão perguntar, o que você pergunta."
 slug: "preparar-visita-ao-salao-de-festas"
 traduccionDe: "como-preparar-la-visita-a-tu-salon"
 kicker: "Guia"
@@ -22,7 +22,9 @@ faqs:
     a: "Mande um e-mail no mesmo dia ou no seguinte com o resumo do que conversaram, o preço, o que inclui e até quando você segura a data sem compromisso. Se a pessoa não responder, um único lembrete antes dessa data basta. Se no LABURO a consulta chegou pelo seu perfil, ela fica guardada no seu painel com os dados."
 ---
 
-A visita é o momento em que uma consulta vira reserva ou se perde. A pessoa já viu suas fotos, já escreveu e você já respondeu: agora ela vem confirmar que o que imaginou é real. Este guia é para donos e responsáveis por salões, chácaras e espaços para eventos, e vai em ordem: quando oferecer a visita, o que mostrar primeiro, o que ter à mão, o que vão perguntar, o que você pergunta e como seguir depois.
+Para preparar a visita de um cliente ao salão de festas, receba-o num horário parecido com o do evento, com o salão limpo e iluminado, mostre a planta, os banheiros, a cozinha, os acessos e a saída de emergência, e tenha por escrito o que inclui o aluguel e as condições de reserva.
+
+A visita é o momento em que uma consulta vira reserva ou se perde. A pessoa já viu suas fotos, já escreveu e você já respondeu: agora ela vem confirmar que o que imaginou é real.
 
 ## Quando oferecer
 
@@ -105,4 +107,4 @@ A visita começa no perfil: se as fotos e a descrição são fiéis, a pessoa ch
 
 ## Tem um salão para eventos na Argentina?
 
-O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar o seu salão é grátis. Se você tem um salão na Argentina e quer saber como aparecer, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20preparar%20a%20visita%20ao%20sal%C3%A3o%20de%20festas%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).
+O LABURO é a plataforma de equipe, fornecedores e salões para eventos criada pela SOMOS DER em Buenos Aires, e publicar o seu salão é grátis. O cadastro está em espanhol: entre em [publicar o salão no LABURO](/registrar-salon) e complete a ficha. Se tiver alguma dúvida no caminho, [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20como%20preparar%20a%20visita%20ao%20sal%C3%A3o%20de%20festas%20e%20quero%20saber%20como%20aparecer%20no%20LABURO.).

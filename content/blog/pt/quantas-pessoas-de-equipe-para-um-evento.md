@@ -20,6 +20,8 @@ faqs:
     a: "Você define conforme o quanto cada função é crítica, mas a regra é que funções críticas (entrada, caixa, bar) nunca fiquem com a quantidade exata. O que ajuda é ter a equipe necessária escrita por função e poder ver quantas dessas vagas estão de fato confirmadas, para que a conta seja um dado e não uma impressão."
 ---
 
+A quantidade de pessoas de equipe de um evento se calcula função por função, pelo pico de cada uma (a entrada para a porta, o serviço para os garçons, a saída para a chapelaria), pelo ritmo medido de cada posto e pelas rendições, e não pelo total de convidados.
+
 "Quantas pessoas de equipe preciso para um evento de 500 convidados?" é a pergunta que sempre chega, e a resposta honesta é que o número de convidados é o dado menos útil de todos.
 
 Não vamos inventar uma proporção. Vamos dar a conta que funciona, com as quatro variáveis que a compõem. Os números dos exemplos são você quem coloca: aqui o que importa é a operação, não o valor.
@@ -108,4 +110,4 @@ Se o próximo passo é definir as funções, leia [as funções da equipe de um 
 
 ## Vai organizar um evento na Argentina?
 
-O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires. Conte a data, o local e as funções de que você precisa e a gente diz como pode ajudar: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quantas%20pessoas%20de%20equipe%20um%20evento%20precisa%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
+O LABURO é a plataforma de equipe para eventos criada pela SOMOS DER em Buenos Aires. Com uma conta de produtora, que é grátis, você publica a busca, as pessoas da base da região se candidatam e você escolhe quem contratar. Em [staff para eventos na Argentina](/pt/staff-para-eventos-argentina) estão as funções e como fazer o pedido de fora do país. Se preferir, conte a data, o local e as funções de que você precisa e respondemos em português: [fale com a gente pelo WhatsApp](https://wa.me/5491171540675?text=Ol%C3%A1!%20Li%20o%20guia%20sobre%20quantas%20pessoas%20de%20equipe%20um%20evento%20precisa%20e%20quero%20falar%20sobre%20a%20equipe%20do%20meu%20evento.).
