@@ -110,4 +110,4 @@ In LABURO you create the event with the headcount by role (waiters, bartenders, 
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. If you're organising your company's end-of-year party or a client's, the sooner the offers go out, the more options you have. Tell us the date, the venue and the roles you need: [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20staffing%20a%20company%20end-of-year%20party%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. If you're organising your company's end-of-year party or a client's, the sooner the offers go out, the more options you have. Tell us the date, the venue and the roles you need [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20staffing%20a%20company%20end-of-year%20party%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

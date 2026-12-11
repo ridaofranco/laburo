@@ -103,4 +103,4 @@ How to write the brief that feeds all of this is in the guide on [the brief for 
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Load the dates, the points and how many people you need and post the search so people from the pool can apply; if you would rather go through it with us, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20building%20a%20sampling%20team%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20activation.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Load the dates, the points and how many people you need and post the search so people from the pool can apply; if you would rather go through it with us, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20building%20a%20sampling%20team%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20activation.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

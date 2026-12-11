@@ -94,4 +94,4 @@ On LABURO you enter the booth with its roles and post the search: people from a 
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the show, the dates and the roles your booth needs and we'll tell you how we can help: [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20trade%20show%20booth%20staff%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the show, the dates and the roles your booth needs [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20trade%20show%20booth%20staff%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

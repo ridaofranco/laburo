@@ -105,4 +105,4 @@ At a three-hour event there are almost no reliefs: the whole team works the whol
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need for your opening and we'll tell you how we can help: [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20staff%20for%20a%20store%20opening%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need for your opening [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20staff%20for%20a%20store%20opening%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

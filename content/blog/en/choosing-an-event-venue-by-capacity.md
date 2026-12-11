@@ -95,4 +95,4 @@ If you already have a venue and now you need people to work at the event, read [
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need and we'll tell you how we can help: [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20choosing%20an%20event%20venue%20by%20capacity%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20choosing%20an%20event%20venue%20by%20capacity%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

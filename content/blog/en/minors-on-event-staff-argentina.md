@@ -67,4 +67,4 @@ Ask for date of birth when you call people in, don't assume it. If someone is un
 
 ## Staffing an event in Argentina?
 
-LABURO is the event staffing platform built by [SOMOS DER](https://somosder.com) in Buenos Aires: you load the event with roles and real hours, and the search is posted: people from the pool apply and the company that posted it chooses who to hire. If you want to know how it works for your event, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20under-18s%20on%20event%20staff%20and%20I'd%20like%20to%20know%20how%20LABURO%20works.).
+LABURO is the event staffing platform built by [SOMOS DER](https://somosder.com) in Buenos Aires: you load the event with its roles and real hours and publish the search, people from the pool apply, and the company that published it chooses who to hire. How it works for an event is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina), and you can also [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20under-18s%20on%20event%20staff%20and%20I'd%20like%20to%20know%20how%20LABURO%20works.).

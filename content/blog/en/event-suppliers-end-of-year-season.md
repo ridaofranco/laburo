@@ -83,4 +83,4 @@ Write down which dates you turned down for lack of capacity, which backups worke
 
 ## Do you run an event supplier business in Argentina?
 
-LABURO is the event platform built by SOMOS DER in Buenos Aires, where suppliers and venues can be listed for free. If your business is in Argentina and you want to know how to get listed, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20preparing%20event%20suppliers%20for%20the%20end-of-year%20season%20and%20I'd%20like%20to%20know%20how%20to%20list%20my%20business%20on%20LABURO.).
+LABURO is the event platform built by SOMOS DER in Buenos Aires, where suppliers and venues can be listed for free. If your business is in Argentina, you can [list it on LABURO](/registrar-proveedor) (the form is in Spanish) or [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20preparing%20event%20suppliers%20for%20the%20end-of-year%20season%20and%20I'd%20like%20to%20know%20how%20to%20list%20my%20business%20on%20LABURO.) and we'll help you set it up.

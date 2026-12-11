@@ -100,4 +100,4 @@ Every offer you receive in LABURO includes the pay, date, venue, hours and a **c
 
 ## Looking for event work in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires, and joining the pool is free for people who work. Offers come with the conditions written from the start. If you live in Argentina and want to know how to sign up, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20event%20staff%20dress%20code%20and%20I'd%20like%20to%20know%20how%20to%20join%20LABURO.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires, and joining the pool is free for people who work. Offers come with the conditions written from the start. If you live in Argentina, you can [sign up with your CV](/sumate) in a couple of minutes. The form is in Spanish; if you get stuck, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20event%20staff%20dress%20code%20and%20I'd%20like%20to%20know%20how%20to%20join%20LABURO.).

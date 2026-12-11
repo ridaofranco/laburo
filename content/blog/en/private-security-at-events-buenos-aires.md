@@ -112,4 +112,4 @@ If you run a licensed security company in Argentina, you can list your service f
 
 ## Planning an event in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need (registration, access control and the rest of the team) and we'll tell you how we can help: [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20private%20security%20at%20events%20in%20Buenos%20Aires%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires. Tell us the date, the venue and the roles you need (registration, access control and the rest of the team) [on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20private%20security%20at%20events%20in%20Buenos%20Aires%20and%20I'd%20like%20to%20talk%20about%20staffing%20for%20my%20event.). How booking works, also from abroad, is explained on our page about [event staffing in Argentina](/en/event-staffing-argentina).

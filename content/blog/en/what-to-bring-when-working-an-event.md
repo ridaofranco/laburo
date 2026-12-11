@@ -91,4 +91,4 @@ If you work often, it's worth keeping an event bag ready: power bank, charger, p
 
 ## Looking for event work in Argentina?
 
-LABURO is the event staffing platform built by SOMOS DER in Buenos Aires, and joining the pool is free. Offers arrive with the role, date, place and pay, and you accept or decline them from your phone. If you live in Argentina and want to know how to sign up, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20what%20to%20bring%20when%20working%20an%20event%20and%20I'd%20like%20to%20know%20how%20to%20join%20LABURO.).
+LABURO is the event staffing platform built by SOMOS DER in Buenos Aires, and joining the pool is free. Offers arrive with the role, date, place and pay, and you accept or decline them from your phone. If you live in Argentina, you can [sign up with your CV](/sumate) in a couple of minutes. The form is in Spanish; if you get stuck, [write to us on WhatsApp](https://wa.me/5491171540675?text=Hi!%20I%20read%20your%20guide%20on%20what%20to%20bring%20when%20working%20an%20event%20and%20I'd%20like%20to%20know%20how%20to%20join%20LABURO.).
