@@ -1,7 +1,7 @@
 ---
 title: "Event catering: how to get found and get more quote requests"
 seoTitle: "Event Catering Business: Get More Quote Requests | LABURO"
-description: "For catering companies: how to present your service styles, sample menu, what your service includes, your minimum numbers and how to answer each quote request."
+description: "How to present your service styles, sample menu, what your service includes, your minimum numbers and how to answer each quote request."
 slug: "event-catering-business-get-more-quotes"
 traduccionDe: "catering-para-eventos-como-aparecer-y-que-te-pidan-precio"
 kicker: "Guide"

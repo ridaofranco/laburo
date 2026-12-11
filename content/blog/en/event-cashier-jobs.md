@@ -1,7 +1,7 @@
 ---
 title: "Working as a cashier at events: what you do and what's expected"
 seoTitle: "Event Cashier Jobs: What You Do and What to Expect | LABURO"
-description: "What working as an event cashier is like: token or ticket sales, change, card readers and QR, counting the till at open and close, long queues and your profile."
+description: "Working as an event cashier is like: token or ticket sales, change, card readers and QR, counting the till at open and close, long queues and your profile."
 slug: "event-cashier-jobs"
 traduccionDe: "trabajar-de-cajero-en-eventos"
 kicker: "Guide"

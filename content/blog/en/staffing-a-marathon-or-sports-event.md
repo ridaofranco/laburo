@@ -1,7 +1,7 @@
 ---
 title: "How to work out staffing for a marathon, race or tournament: kits, water and the course"
 seoTitle: "Staffing a Marathon or Race: How to Calculate | LABURO"
-description: "Which posts a marathon, race or tournament needs: kit pickup, registration, water stations, start, finish, course and bag drop, all calculated by real pace."
+description: "Which posts a marathon, race or tournament needs: kit pickup, registration, water stations, start, finish, course and bag drop, sized by pace."
 slug: "staffing-a-marathon-or-sports-event"
 traduccionDe: "staff-para-un-evento-deportivo"
 kicker: "Guide"

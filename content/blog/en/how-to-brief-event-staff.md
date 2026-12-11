@@ -1,7 +1,7 @@
 ---
 title: "Event staff briefing before doors open: what to say and how to run it"
 seoTitle: "How to Brief Event Staff Before Doors Open | LABURO"
-description: "What the event staff briefing has to cover before doors open: when to run it, how long it lasts, the topics you can't skip and how to make the team remember it."
+description: "What the staff briefing has to cover before doors open: when to run it, how long it lasts, the topics you can't skip and how to make it stick."
 slug: "how-to-brief-event-staff"
 traduccionDe: "briefing-del-staff-antes-del-evento"
 kicker: "Guide"

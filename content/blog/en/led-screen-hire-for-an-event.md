@@ -1,7 +1,7 @@
 ---
 title: "LED screen hire for an event: what to ask for and what details to give"
 seoTitle: "LED Screen Hire for an Event: What to Ask | LABURO"
-description: "When an LED screen beats a projector, what details to give the supplier, how it's rigged and powered, how to prepare the content and who operates it on the day."
+description: "When an LED screen beats a projector, what to tell the supplier, how it's rigged and powered, how to prepare the content and who operates it."
 slug: "led-screen-hire-for-an-event"
 traduccionDe: "pantallas-led-para-un-evento-que-pedir"
 kicker: "Guide"

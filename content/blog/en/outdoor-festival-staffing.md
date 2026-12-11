@@ -1,7 +1,7 @@
 ---
 title: "Outdoor festival staffing: positions, shifts, heat and rain"
 seoTitle: "Outdoor Festival Staffing: Shifts, Heat, Rain | LABURO"
-description: "How to staff an outdoor festival: access, bars, cleaning, runners and setup, long shifts, heat, rain, hydration for the team and communication across the site."
+description: "How to staff an outdoor festival: access, bars, cleaning, runners and setup, long shifts, heat, rain, hydration and communication across the site."
 slug: "outdoor-festival-staffing"
 traduccionDe: "staff-para-un-festival-al-aire-libre"
 kicker: "Guide"

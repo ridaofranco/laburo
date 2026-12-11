@@ -1,7 +1,7 @@
 ---
 title: "Staff for a store opening: roles, guest list and how to handle the peak"
 seoTitle: "Staff for a Store Opening: Roles and Peak | LABURO"
-description: "Reception with a guest list, promo staff, bar and catering, press and order on the pavement: how to staff a store or showroom opening that lasts a few hours."
+description: "Reception with a guest list, promo staff, bar and catering, press and order on the pavement: how to staff a store or showroom opening."
 slug: "staff-for-a-store-opening"
 traduccionDe: "staff-para-la-inauguracion-de-un-local"
 kicker: "Guide"

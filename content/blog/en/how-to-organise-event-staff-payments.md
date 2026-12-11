@@ -1,7 +1,7 @@
 ---
 title: "How to organise event staff payments without arguments"
 seoTitle: "How to Organise Event Staff Payments | LABURO"
-description: "For people hiring: what to put in writing before the event, how to measure the working day, when to pay, how to handle overtime and dropouts, the closing sheet."
+description: "What to put in writing before the event, how to measure the working day, when to pay, how to handle overtime and dropouts, the closing sheet."
 slug: "how-to-organise-event-staff-payments"
 traduccionDe: "como-organizar-los-pagos-del-staff-de-un-evento"
 kicker: "Guide"

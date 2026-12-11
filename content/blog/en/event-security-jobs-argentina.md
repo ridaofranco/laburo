@@ -1,7 +1,7 @@
 ---
 title: "Working in event security in Argentina: door admission staff, private security and what's expected"
 seoTitle: "Event Security Jobs in Argentina: What's Expected | LABURO"
-description: "Which control roles exist at events in Argentina, how they differ from private security and door admission staff, what is expected and how to use the radio."
+description: "Which control roles exist at events, how they differ from private security and door admission staff, what is expected and how to use the radio."
 slug: "event-security-jobs-argentina"
 traduccionDe: "trabajar-de-seguridad-o-control-en-eventos"
 kicker: "Guide"

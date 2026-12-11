@@ -1,7 +1,7 @@
 ---
 title: "Staff for a shopping mall activation: team, hours and the centre's rules"
 seoTitle: "Shopping Mall Activation Staff: Team and Rules | LABURO"
-description: "How to staff a shopping mall activation: promo staff, sampling, building the stand out of hours, the centre's rules in writing and shifts with proper reliefs."
+description: "How to staff a shopping mall activation: promo staff, sampling, building the stand out of hours, the centre's rules in writing and relief shifts."
 slug: "shopping-mall-activation-staff"
 traduccionDe: "staff-para-una-activacion-en-un-shopping"
 kicker: "Guide"

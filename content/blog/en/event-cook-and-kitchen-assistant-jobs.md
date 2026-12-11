@@ -1,7 +1,7 @@
 ---
 title: "Working as a cook or kitchen assistant at events: what's expected"
 seoTitle: "Event Cook and Kitchen Assistant Jobs | LABURO"
-description: "What an event kitchen is like: producing hundreds of plates, field kitchens, the cook, kitchen assistant and dishwasher roles, food handling and your profile."
+description: "What an event kitchen: producing hundreds of plates, field kitchens, the cook, kitchen assistant and dishwasher roles, food handling and your profile."
 slug: "event-cook-and-kitchen-assistant-jobs"
 traduccionDe: "trabajar-de-cocinero-o-ayudante-de-cocina-en-eventos"
 kicker: "Guide"

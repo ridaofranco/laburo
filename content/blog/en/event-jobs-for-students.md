@@ -1,7 +1,7 @@
 ---
 title: "Working at events as a student: how to fit it around university"
 seoTitle: "Event Jobs for Students: Fit Work Around Uni | LABURO"
-description: "How to fit event work around university: weekends, peak seasons and exams, how to mark your real availability on your profile and which roles tend to suit you."
+description: "How to fit event work around university: weekends, peak seasons and exams, how to mark your real availability and which roles tend to suit students."
 slug: "event-jobs-for-students"
 traduccionDe: "trabajar-en-eventos-siendo-estudiante"
 kicker: "Guide"

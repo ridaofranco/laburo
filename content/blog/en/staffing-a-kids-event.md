@@ -1,7 +1,7 @@
 ---
 title: "Staffing a kids' event: roles, collecting each child and who looks after what"
 seoTitle: "Staffing a Kids' Event: Roles and Pickup | LABURO"
-description: "Entertainment, reception that controls who collects each child, toilets, food and a safe space: how to staff a large children's or family event the right way."
+description: "Entertainment, reception that controls who collects each child, toilets, food and a safe space: how to staff a large children's or family event."
 slug: "staffing-a-kids-event"
 traduccionDe: "staff-para-un-evento-infantil"
 kicker: "Guide"

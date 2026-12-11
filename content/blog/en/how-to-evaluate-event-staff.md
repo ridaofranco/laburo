@@ -1,7 +1,7 @@
 ---
 title: "How to evaluate event staff after the event and build your trusted list"
 seoTitle: "How to Evaluate Event Staff After the Event | LABURO"
-description: "What to look at in event staff (punctuality, presence, initiative), how to note it right after the event, how to build a list for next time and give feedback."
+description: "What to look at in event staff (punctuality, presence, initiative), how to note it right after the event, how to build a list and give feedback."
 slug: "how-to-evaluate-event-staff"
 traduccionDe: "como-evaluar-al-staff-despues-del-evento"
 kicker: "Guide"

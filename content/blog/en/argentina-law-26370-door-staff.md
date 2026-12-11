@@ -1,7 +1,7 @@
 ---
 title: "Argentina's Law 26,370: what it requires of event door and admission staff"
 seoTitle: "Argentina Law 26,370 for Event Door Staff | LABURO"
-description: "What Argentina's Law 26,370 and Decree 1824/2009 say about event door staff: requirements, badge, how many controllers per crowd and what to demand when hiring."
+description: "What Argentina's Law 26,370 and Decree 1824/2009 say about event door staff: requirements, badge, controllers per crowd and what to ask when hiring."
 slug: "argentina-law-26370-door-staff"
 traduccionDe: "ley-26370-admision-y-permanencia-personal-de-puerta"
 kicker: "Guide"

@@ -1,7 +1,7 @@
 ---
 title: "Working as a valet or driver at events: what's expected and which licence you need"
 seoTitle: "Event Valet and Driver Jobs: Licence and Tips | LABURO"
-description: "What a valet, driver or shuttle driver does at events, which licence Argentina's Law 24,449 sets for each case, what to expect and how to fill in your profile."
+description: "What a valet, driver or shuttle driver does at events, which licence Argentina's Law 24,449 sets for each case, what to expect and your profile."
 slug: "event-valet-and-driver-jobs"
 traduccionDe: "trabajar-de-valet-parking-o-chofer-en-eventos"
 kicker: "Guide"

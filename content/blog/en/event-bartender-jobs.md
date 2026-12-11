@@ -1,7 +1,7 @@
 ---
 title: "Working as a bartender at events: what's expected and how to get dates"
 seoTitle: "Event Bartender Jobs: What's Expected | LABURO"
-description: "What changes between an event bar and a normal bar, what's expected (speed, mise en place, cash, manners), food handling, minors and how to set up your profile."
+description: "What changes between an event bar and a normal bar, what's expected (speed, mise en place, cash, manners), food handling, minors and your profile."
 slug: "event-bartender-jobs"
 traduccionDe: "trabajar-de-bartender-en-eventos"
 kicker: "Guide"

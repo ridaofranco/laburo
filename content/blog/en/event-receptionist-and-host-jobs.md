@@ -1,7 +1,7 @@
 ---
 title: "Working as a receptionist or host at events: what you do and what's expected"
 seoTitle: "Event Receptionist and Host Jobs | LABURO"
-description: "What an event receptionist or host does: greeting, handling the list, directing guests and looking after VIPs, and how it differs from hostess and registration."
+description: "An event receptionist or host does: greeting, handling the list, directing guests and looking after VIPs, and how it differs from hostess and registration."
 slug: "event-receptionist-and-host-jobs"
 traduccionDe: "trabajar-de-recepcionista-o-host-en-eventos"
 kicker: "Guide"

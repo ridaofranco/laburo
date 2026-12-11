@@ -1,7 +1,7 @@
 ---
 title: "Under-18s on event staff in Argentina: what the law says"
 seoTitle: "Under-18s on Event Staff in Argentina | LABURO"
-description: "Hiring or working on event staff at 16 or 17 in Argentina: parental consent, a 6-hour day, no work between 8 p.m. and 6 a.m. and the paperwork the law requires."
+description: "Hiring or working on event staff at 16 or 17: parental consent, a 6-hour day, no work between 8 p.m. and 6 a.m. and the paperwork the law requires."
 slug: "minors-on-event-staff-argentina"
 traduccionDe: "menores-de-18-en-el-staff-de-un-evento"
 kicker: "Guide"

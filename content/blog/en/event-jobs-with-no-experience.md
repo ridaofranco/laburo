@@ -1,7 +1,7 @@
 ---
 title: "How to get your first event job with no experience"
 seoTitle: "Event Jobs with No Experience: How to Start | LABURO"
-description: "Which event jobs you can get with no experience, what to put in your profile, how to build references from scratch and how to handle your first day on site."
+description: "Which event jobs you can get with no experience, what to put in your profile, how to build references from scratch and how to handle your first day."
 slug: "event-jobs-with-no-experience"
 traduccionDe: "trabajar-en-eventos-sin-experiencia"
 kicker: "Guide"

@@ -1,7 +1,7 @@
 ---
 title: "Staffing a quinceañera party: the roles you need and how to look after minors"
 seoTitle: "Quinceañera Party Staff: Roles and Minors | LABURO"
-description: "Guest list at the door, waiters, an alcohol-free bar for minors, cloakroom and an orderly exit: how to staff a quinceañera party with the venue and the family."
+description: "Guest list at the door, waiters, an alcohol-free bar for minors, cloakroom and an orderly exit: how to staff a quinceañera party."
 slug: "staffing-a-quinceanera-party"
 traduccionDe: "staff-para-una-fiesta-de-15"
 kicker: "Guide"

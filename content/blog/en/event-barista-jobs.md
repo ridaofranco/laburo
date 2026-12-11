@@ -1,7 +1,7 @@
 ---
 title: "Working as a barista at events: what changes and what's expected"
 seoTitle: "Event Barista Jobs: What Changes and What to Expect | LABURO"
-description: "What working as an event barista is like: a mobile station, coffee break rushes, consistent coffee without holding up the queue, food handling and your profile."
+description: "Working as an event barista is like: a mobile station, coffee break rushes, consistent coffee without holding up the queue, food handling and your profile."
 slug: "event-barista-jobs"
 traduccionDe: "trabajar-de-barista-en-eventos"
 kicker: "Guide"

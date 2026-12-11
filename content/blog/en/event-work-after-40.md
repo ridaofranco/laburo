@@ -1,7 +1,7 @@
 ---
 title: "Working at events after 40: the roles that value your experience"
 seoTitle: "Event Work After 40: Roles That Value Experience | LABURO"
-description: "Which event roles value experience, how to describe past jobs on your profile, how to show your real availability and how to compete without lowering your rate."
+description: "Which event roles value experience, how to describe past jobs on your profile, how to show your real availability and how to compete on reliability."
 slug: "event-work-after-40"
 traduccionDe: "trabajar-en-eventos-despues-de-los-40"
 kicker: "Guide"

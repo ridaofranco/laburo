@@ -1,7 +1,7 @@
 ---
 title: "What to bring when you work at an event: the kit worth having ready"
 seoTitle: "What to Bring When Working an Event as Staff | LABURO"
-description: "The list of what to bring when you work at an event as staff: ID, charger, spare shoes, a warm layer, water and the extras that help depending on your role."
+description: "What to bring when you work at an event as staff: ID, charger, spare shoes, a warm layer, water and the extras that help depending on your role."
 slug: "what-to-bring-when-working-an-event"
 traduccionDe: "que-llevar-a-un-evento-si-trabajas-de-staff"
 kicker: "Guide"

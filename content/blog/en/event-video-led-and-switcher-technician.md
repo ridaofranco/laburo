@@ -1,7 +1,7 @@
 ---
 title: "Working as a video, LED or switcher technician at events: what you do and how to get in"
 seoTitle: "Event Video, LED and Switcher Technician Work | LABURO"
-description: "What a video or LED technician and a switcher operator do at an event, from setup to the last signal, how to get into the trade and what to put in your profile."
+description: "A video or LED technician and a switcher operator do at an event, from setup to the last signal, how to get into the trade and what to put in your profile."
 slug: "event-video-led-and-switcher-technician"
 traduccionDe: "trabajar-de-tecnico-de-video-led-o-switcher-en-eventos"
 kicker: "Guide"

@@ -1,7 +1,7 @@
 ---
 title: "Company end-of-year parties: how to staff them in good time"
 seoTitle: "Staffing a Company End-of-Year Party | LABURO"
-description: "A backwards timeline for your company's end-of-year party: when to book venue, suppliers and staff, which roles you need and how to have a plan B for dropouts."
+description: "A backwards timeline for your company's end-of-year party: when to book venue, suppliers and staff, which roles you need and a plan B for dropouts."
 slug: "staffing-a-company-end-of-year-party"
 traduccionDe: "fiesta-de-fin-de-ano-de-empresa-como-armar-el-staff"
 kicker: "Guide"

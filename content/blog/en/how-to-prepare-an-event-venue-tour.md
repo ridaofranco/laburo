@@ -1,7 +1,7 @@
 ---
 title: "How to prepare your event venue tour so it ends in a booking"
 seoTitle: "How to Prepare an Event Venue Tour | LABURO"
-description: "For venue owners: when to offer the tour, what to show and in what order, what to have ready, what you'll be asked, what to ask yourself and how to follow up."
+description: "When to offer the tour, what to show and in what order, what to have ready, what you'll be asked, what to ask yourself and how to follow up."
 slug: "how-to-prepare-an-event-venue-tour"
 traduccionDe: "como-preparar-la-visita-a-tu-salon"
 kicker: "Guide"

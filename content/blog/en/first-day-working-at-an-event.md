@@ -1,7 +1,7 @@
 ---
 title: "Your first day working at an event: what to expect"
 seoTitle: "First Day Working at an Event: What to Expect | LABURO"
-description: "Hours, what to bring, how clocking in and out works and when you get paid. Everything worth knowing before your first event job, with no surprises on the day."
+description: "Hours, what to bring, how clocking in and out works and when you get paid. Everything worth knowing before your first event job,."
 slug: "first-day-working-at-an-event"
 traduccionDe: "primer-dia-trabajando-en-un-evento"
 kicker: "Guide"

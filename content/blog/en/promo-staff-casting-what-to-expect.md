@@ -1,7 +1,7 @@
 ---
 title: "How to do well at a promo staff casting: what they assess and what to ask"
 seoTitle: "Promo Staff Casting: What to Expect | LABURO"
-description: "What they look for at a promo staff casting, what to bring, how to prepare, what to ask about pay and hours before accepting and the signs it is not worth it."
+description: "What they look for at a promo staff casting, what to bring, how to prepare, what to ask about pay and hours and the signs it isn't worth it."
 slug: "promo-staff-casting-what-to-expect"
 traduccionDe: "como-presentarte-a-un-casting-de-promotoras"
 kicker: "Guide"

@@ -1,7 +1,7 @@
 ---
 title: "Food handler certificate for event work in Argentina: who needs it and how to get it"
 seoTitle: "Food Handler Certificate for Event Work | LABURO"
-description: "What article 21 of the Argentine Food Code says, who needs the card at an event, how to get it in Buenos Aires City, how long it lasts and where it is valid."
+description: "What article 21 of the Argentine Food Code says, who needs the card at an event, how to get it in Buenos Aires City, how long it lasts and where."
 slug: "food-handler-certificate-for-event-work"
 traduccionDe: "carnet-de-manipulador-de-alimentos-para-eventos"
 kicker: "Guide"

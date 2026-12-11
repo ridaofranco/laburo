@@ -1,7 +1,7 @@
 ---
 title: "Staffing a food festival: stalls, access, cleaning and restocking"
 seoTitle: "Food Festival Staffing: Roles and Planning | LABURO"
-description: "How to staff a food festival or food market with stalls and food trucks: exhibitor check-in, access control, cleaning, runners, cash desks and food handling."
+description: "How to staff a food festival or food market with stalls and food trucks: exhibitor check-in, access, cleaning, runners, cash desks and food handling."
 slug: "food-festival-staffing"
 traduccionDe: "staff-para-una-feria-gastronomica"
 kicker: "Guide"

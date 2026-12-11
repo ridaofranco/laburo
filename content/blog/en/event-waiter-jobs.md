@@ -1,7 +1,7 @@
 ---
 title: "Working as a waiter at events: what changes and what's expected"
 seoTitle: "Event Waiter Jobs: What Changes and What to Expect | LABURO"
-description: "What working as an event waiter is like: course-by-course service, plated service, banquets and cocktail trays, what's expected and how to set up your profile."
+description: "What working as an event waiter is like: course-by-course service, plated service, banquets and cocktail trays, what's expected and your profile."
 slug: "event-waiter-jobs"
 traduccionDe: "trabajar-de-mozo-en-eventos"
 kicker: "Guide"

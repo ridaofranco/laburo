@@ -1,7 +1,7 @@
 ---
 title: "Event venue with a pool in summer: what to prepare before the season"
 seoTitle: "Event Venue with a Pool: Summer Season Prep | LABURO"
-description: "For owners of country houses and venues with gardens: how to show the outdoors, rain and shade plans, hours for the heat, written pool rules and neighbours."
+description: "For country houses and venues with gardens: how to show the outdoors, rain and shade plans, hours for the heat, written pool rules and neighbours."
 slug: "event-venue-with-pool-summer-season"
 traduccionDe: "quinta-o-salon-con-pileta-para-eventos-en-verano"
 kicker: "Guide"

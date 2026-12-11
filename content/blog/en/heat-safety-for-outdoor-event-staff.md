@@ -1,7 +1,7 @@
 ---
 title: "Heat at an outdoor event: how to look after your staff"
 seoTitle: "Heat Safety for Outdoor Event Staff | LABURO"
-description: "How to organize staff at an outdoor summer event: water, shade, shifts, uniforms, the signs of heat stroke and what to do, based on official health guidance."
+description: "How to organize staff at an outdoor summer event: water, shade, shifts, uniforms, the signs of heat stroke and what to do (official health guidance)."
 slug: "heat-safety-for-outdoor-event-staff"
 traduccionDe: "calor-en-un-evento-al-aire-libre-como-cuidar-al-staff"
 kicker: "Guide"

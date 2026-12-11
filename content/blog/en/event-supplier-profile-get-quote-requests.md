@@ -1,7 +1,7 @@
 ---
 title: "Event supplier profile: what to fill in so clients ask you for a quote"
 seoTitle: "Event Supplier Profile That Gets Quotes | LABURO"
-description: "How to set up your LABURO supplier profile so clients find you and ask for a quote: category, one service per offer, provinces, starting price and questions."
+description: "How to set up your LABURO supplier profile so clients find you and ask for a quote: category, one service per offer, provinces, price and questions."
 slug: "event-supplier-profile-get-quote-requests"
 traduccionDe: "ficha-de-proveedor-de-eventos-que-te-pidan-precio"
 kicker: "Guide"

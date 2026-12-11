@@ -1,7 +1,7 @@
 ---
 title: "How to plan staff shifts and hours for a long event"
 seoTitle: "Shift Planning for Long Events: Staff Rotas | LABURO"
-description: "How to build the shift grid for a long or multi-day event: operational blocks, overlapping handovers, call times in writing and nobody booked twice at once."
+description: "How to build the shift grid for a long or multi-day event: operational blocks, overlapping handovers, call times in writing and no double bookings."
 slug: "shift-planning-for-long-events"
 traduccionDe: "turnos-y-horarios-del-staff-en-un-evento-largo"
 kicker: "Guide"

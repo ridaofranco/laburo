@@ -1,7 +1,7 @@
 ---
 title: "Hostess and reception at corporate events: what the job involves and the profile"
 seoTitle: "Corporate Event Hostess and Reception | LABURO"
-description: "What a hostess or receptionist does at a corporate event or conference, how it differs from promo and check-in staff, the profile asked for and how to prepare."
+description: "A hostess or receptionist does at a corporate event or conference, how it differs from promo and check-in staff, the profile asked for and how to prepare."
 slug: "corporate-event-hostess-and-reception"
 traduccionDe: "hostess-y-recepcion-en-eventos-corporativos"
 kicker: "Guide"

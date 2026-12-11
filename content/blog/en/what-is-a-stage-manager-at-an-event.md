@@ -1,7 +1,7 @@
 ---
 title: "What a stage manager does at an event and how you become one"
 seoTitle: "What Is a Stage Manager at an Event? | LABURO"
-description: "What a stage manager does before, during and after a show or conference, how the role differs from the producer, the skills required and how people get there."
+description: "A stage manager does before, during and after a show or conference, how the role differs from the producer, the skills required and how people get there."
 slug: "what-is-a-stage-manager-at-an-event"
 traduccionDe: "que-es-un-stage-manager-en-un-evento"
 kicker: "Guide"

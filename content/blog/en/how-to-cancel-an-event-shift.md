@@ -1,7 +1,7 @@
 ---
 title: "How to pull out of an event shift you already accepted"
 seoTitle: "How to Cancel an Event Shift You Accepted | LABURO"
-description: "If you accepted an event and can't make it: when to tell them, through which channel, how to suggest a replacement and how to decline a LABURO offer in time."
+description: "If you accepted an event and can't make it: when to tell them, through which channel, how to suggest a replacement and how to decline an offer."
 slug: "how-to-cancel-an-event-shift"
 traduccionDe: "como-bajarte-de-un-evento-que-ya-aceptaste"
 kicker: "Guide"

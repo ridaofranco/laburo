@@ -1,7 +1,7 @@
 ---
 title: "How many staff does a wedding need: the calculation role by role"
 seoTitle: "How Many Staff Does a Wedding Need? | LABURO"
-description: "Reception, waiters, bar, cloakroom, coordination and cleaning at a wedding: how to work out each role, plan reliefs and not double up on what the venue brings."
+description: "Reception, waiters, bar, cloakroom, coordination and cleaning at a wedding: how to work out each role, plan reliefs and avoid paying twice."
 slug: "how-many-staff-for-a-wedding"
 traduccionDe: "staff-para-un-casamiento"
 kicker: "Guide"

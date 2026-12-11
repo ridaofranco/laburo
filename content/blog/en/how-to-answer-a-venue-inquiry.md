@@ -1,7 +1,7 @@
 ---
 title: "How to answer an event venue inquiry so the booking moves forward"
 seoTitle: "How to Answer an Event Venue Inquiry | LABURO"
-description: "What to answer first when someone asks about your venue: the date, capacity for that layout and what is included. Plus what to ask back, the tour and deposit."
+description: "What to answer first when someone asks about your venue: the date, capacity for that layout and what is included, plus questions, tour and deposit."
 slug: "how-to-answer-a-venue-inquiry"
 traduccionDe: "como-contestar-una-consulta-de-salon"
 kicker: "Guide"

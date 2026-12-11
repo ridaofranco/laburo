@@ -1,7 +1,7 @@
 ---
 title: "Summer event jobs on the coast: how to get ready to land dates"
 seoTitle: "Summer Event Jobs on the Coast: How to Prepare | LABURO"
-description: "How to get ready for the summer event season: your profile, availability, paperwork, a food handler certificate for hospitality work, and where you will sleep."
+description: "How to get ready for the summer event season: your profile, availability, paperwork, a food handler card for hospitality and where you will sleep."
 slug: "summer-event-jobs-on-the-coast"
 traduccionDe: "trabajar-en-eventos-en-verano-en-la-costa"
 kicker: "Guide"

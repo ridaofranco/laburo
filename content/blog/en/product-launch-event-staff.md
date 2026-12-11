@@ -1,7 +1,7 @@
 ---
 title: "Staff for a product launch: roles, rehearsal and who talks to the press"
 seoTitle: "Product Launch Event Staff: Roles and Rehearsal | LABURO"
-description: "Press registration, hostesses, promo staff who know the product, runners and tech: how to staff a product launch, with a written brief and a full rehearsal."
+description: "Press registration, hostesses, promo staff who know the product, runners and tech: how to staff a product launch, with a brief and a rehearsal."
 slug: "product-launch-event-staff"
 traduccionDe: "staff-para-un-lanzamiento-de-producto"
 kicker: "Guide"

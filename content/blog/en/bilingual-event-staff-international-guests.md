@@ -1,7 +1,7 @@
 ---
 title: "Bilingual event staff for international guests: which roles and how to ask for it"
 seoTitle: "Bilingual Event Staff for International Guests | LABURO"
-description: "Which event staff roles need a second language when guests come from abroad, how to ask for the right level, how to test it first and how to build the team."
+description: "Which event staff roles need a second language when guests come from abroad, how to ask for the right level, how to test it and how to build the team."
 slug: "bilingual-event-staff-international-guests"
 traduccionDe: "staff-bilingue-para-un-evento-con-extranjeros"
 kicker: "Guide"

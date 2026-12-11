@@ -1,7 +1,7 @@
 ---
 title: "Working as a kids' party entertainer at events: what's expected and what the day looks like"
 seoTitle: "Kids' Party Entertainer Jobs at Events | LABURO"
-description: "What's expected of an entertainer at a children's event, how the day runs start to finish, which rules are not up for debate and what to put in your profile."
+description: "What's expected of an entertainer at a children's event, how the day runs, which rules are not up for debate and what to put in your profile."
 slug: "kids-party-entertainer-jobs"
 traduccionDe: "trabajar-de-animador-en-eventos-infantiles"
 kicker: "Guide"

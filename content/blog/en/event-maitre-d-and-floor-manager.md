@@ -1,7 +1,7 @@
 ---
 title: "Working as a maître d' or floor manager at events: what you coordinate and how to get there"
 seoTitle: "Event Maître d' and Floor Manager Work | LABURO"
-description: "What a maître d' does at a wedding or a gala dinner, how to get there from waiter, what's expected on the day and how to add the maître d' role to your profile."
+description: "A maître d' does at a wedding or a gala dinner, how to get there from waiter, what's expected on the day and how to add the maître d' role to your profile."
 slug: "event-maitre-d-and-floor-manager"
 traduccionDe: "trabajar-de-maitre-o-jefe-de-salon-en-eventos"
 kicker: "Guide"

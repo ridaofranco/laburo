@@ -1,7 +1,7 @@
 ---
 title: "What does an event runner do?"
 seoTitle: "What Does an Event Runner Do? | LABURO"
-description: "What an event runner does, what is expected of you, what a typical day looks like before, during and after the event, and which production roles it leads to."
+description: "An event runner does, what is expected of you, what a typical day looks like before, during and after the event, and which production roles it leads to."
 slug: "what-does-an-event-runner-do"
 traduccionDe: "que-hace-un-runner-en-un-evento"
 kicker: "Guide"

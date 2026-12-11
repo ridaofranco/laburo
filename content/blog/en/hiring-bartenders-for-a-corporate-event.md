@@ -1,7 +1,7 @@
 ---
 title: "How to hire bartenders for a corporate event: profile, numbers and what to agree beforehand"
 seoTitle: "Hiring Bartenders for a Corporate Event | LABURO"
-description: "Which bartender profile to ask for at a company event, how to work out bars and stations by service pace, what to ask beforehand and what each side provides."
+description: "Which bartender profile to ask for at a company event, how to work out bars and stations by service pace, what to ask and what each side provides."
 slug: "hiring-bartenders-for-a-corporate-event"
 traduccionDe: "como-contratar-bartenders-para-evento-corporativo"
 kicker: "Guide"

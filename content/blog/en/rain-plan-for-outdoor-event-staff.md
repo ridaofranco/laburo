@@ -1,7 +1,7 @@
 ---
 title: "Rain plan for the staff of an outdoor event"
 seoTitle: "Rain Plan for Outdoor Event Staff | LABURO"
-description: "What changes for the team if it rains at an outdoor event: who decides, shifts and pay, clothing, new tasks and how to inform staff before and during the day."
+description: "What changes for the team if it rains at an outdoor event: who decides, shifts and pay, clothing, new tasks and how to keep staff informed."
 slug: "rain-plan-for-outdoor-event-staff"
 traduccionDe: "plan-b-de-lluvia-para-el-staff-de-un-evento-al-aire-libre"
 kicker: "Guide"

@@ -1,7 +1,7 @@
 ---
 title: "Conference and convention staff: which positions you need and how to organise them"
 seoTitle: "Conference and Convention Staff: Roles and Plan | LABURO"
-description: "What staff a conference or convention needs: registration, rooms, plenary, interpreting, coffee breaks and runners. How to deploy the team by moment and room."
+description: "What staff a conference or convention needs: registration, rooms, plenary, interpreting, coffee breaks and runners, and how to deploy them by room."
 slug: "conference-and-convention-staff"
 traduccionDe: "staff-para-un-congreso-o-convencion"
 kicker: "Guide"

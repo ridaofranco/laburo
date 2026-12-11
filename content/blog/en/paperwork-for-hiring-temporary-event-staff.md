@@ -1,7 +1,7 @@
 ---
 title: "What paperwork to check when you hire temporary event staff"
 seoTitle: "Paperwork for Hiring Temporary Event Staff | LABURO"
-description: "The minimum file for every person who works your event: identity, right to work, accepted conditions, hours worked and personal data that is properly handled."
+description: "The minimum file for every person who works your event: identity, right to work, accepted conditions, hours worked and properly handled data."
 slug: "paperwork-for-hiring-temporary-event-staff"
 traduccionDe: "documentacion-para-contratar-personal-eventual"
 kicker: "Guide"

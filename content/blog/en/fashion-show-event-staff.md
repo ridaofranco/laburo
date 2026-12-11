@@ -1,7 +1,7 @@
 ---
 title: "Staff for a fashion show or fashion event: positions, numbers and hours"
 seoTitle: "Fashion Show Event Staff: Roles and Hours | LABURO"
-description: "How to staff a fashion show: backstage, registration, cloakroom, hostesses, runners and access control, how to size the team and how to cover long rehearsals."
+description: "How to staff a fashion show: backstage, registration, cloakroom, hostesses, runners and access control, team size and how to cover long rehearsals."
 slug: "fashion-show-event-staff"
 traduccionDe: "staff-para-un-desfile-o-evento-de-moda"
 kicker: "Guide"

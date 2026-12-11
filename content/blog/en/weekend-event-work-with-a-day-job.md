@@ -1,7 +1,7 @@
 ---
 title: "Working at events at weekends alongside another job: how to organise yourself"
 seoTitle: "Weekend Event Work with a Day Job | LABURO"
-description: "How to add weekend events without neglecting your main job: which dates to take, how to protect your rest and how to mark your availability on your profile."
+description: "How to add weekend events without neglecting your main job: which dates to take, how to protect your rest and how to mark your availability."
 slug: "weekend-event-work-with-a-day-job"
 traduccionDe: "trabajar-en-eventos-los-fines-de-semana-con-otro-trabajo"
 kicker: "Guide"

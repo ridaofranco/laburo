@@ -1,7 +1,7 @@
 ---
 title: "Working as a sound or lighting technician at events: what you do and how to get in"
 seoTitle: "Event Sound and Lighting Technician Jobs | LABURO"
-description: "What a sound or lighting technician does at an event, from load-in to load-out, how to get into the trade as an assistant and how to add your technical roles."
+description: "A sound or lighting technician does at an event, from load-in to load-out, how to get into the trade as an assistant and how to add your technical roles."
 slug: "event-sound-and-lighting-technician-jobs"
 traduccionDe: "trabajar-de-tecnico-de-sonido-o-luces-en-eventos"
 kicker: "Guide"

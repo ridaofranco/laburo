@@ -1,7 +1,7 @@
 ---
 title: "Event cloakroom: how to run it and how many staff you need"
 seoTitle: "How to Run an Event Cloakroom | LABURO"
-description: "How to organise an event cloakroom: tickets, rails, items you don't accept, the exit rush and how to work out how many counter points you need from real pace."
+description: "How to organise an event cloakroom: tickets, rails, items you don't accept, the exit rush and how many counter points you need from real pace."
 slug: "how-to-run-an-event-cloakroom"
 traduccionDe: "guardarropa-en-un-evento"
 kicker: "Guide"

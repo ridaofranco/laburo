@@ -1,7 +1,7 @@
 ---
 title: "Staffing an event in another province: hire locally or bring your people"
 seoTitle: "Staffing an Event in Another Province | LABURO"
-description: "How to staff an event in another province: a local team or people who travel, searching by province and city, clear expenses and coordinating from a distance."
+description: "How to staff an event in another province: a local team or people who travel, searching by province and city, clear expenses and remote coordination."
 slug: "staffing-an-event-in-another-province"
 traduccionDe: "staff-para-un-evento-en-otra-provincia"
 kicker: "Guide"

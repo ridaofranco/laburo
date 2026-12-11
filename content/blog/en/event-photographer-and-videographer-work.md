@@ -1,7 +1,7 @@
 ---
 title: "Working as an event photographer or videographer: what to agree and how to show your work"
 seoTitle: "Event Photographer and Videographer Work | LABURO"
-description: "How to work as a photographer or videographer at social and corporate events: what to agree beforehand, delivery and usage rights, and how to show your work."
+description: "How to work as a photographer or videographer at social and corporate events: what to agree beforehand, delivery, usage rights and your portfolio."
 slug: "event-photographer-and-videographer-work"
 traduccionDe: "trabajar-de-fotografo-o-filmmaker-en-eventos"
 kicker: "Guide"

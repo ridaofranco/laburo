@@ -1,7 +1,7 @@
 ---
 title: "Working as a dishwasher at events: what you do and what's expected"
-seoTitle: "Event Dishwasher Jobs: What You Do and What to Expect | LABURO"
-description: "What working as an event dishwasher is like: where the wash station goes, the rhythm of service, rented tableware, what to bring and how to set up your profile."
+seoTitle: "Event Dishwasher Jobs: What the Work Is Like | LABURO"
+description: "What working as an event dishwasher is like: where the wash station goes, the rhythm of service, rented tableware, what to bring and your profile."
 slug: "event-dishwasher-jobs"
 traduccionDe: "trabajar-de-bachero-en-eventos"
 kicker: "Guide"

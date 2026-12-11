@@ -1,7 +1,7 @@
 ---
 title: "Event furniture rental: how to get more bookings"
 seoTitle: "Event Furniture Rental: How to Get More Bookings | LABURO"
-description: "If you rent tables, chairs, lounge sets or tents for events: what to show, how to state your stock, delivery, setup, breakage and deposit terms, and your areas."
+description: "If you rent tables, chairs, lounge sets or tents for events: what to show, how to state stock, delivery, setup, breakage and deposit terms, and areas."
 slug: "event-furniture-rental-get-more-bookings"
 traduccionDe: "alquiler-de-mobiliario-para-eventos-como-conseguir-mas-pedidos"
 kicker: "Guide"

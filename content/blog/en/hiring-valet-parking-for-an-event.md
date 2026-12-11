@@ -1,7 +1,7 @@
 ---
 title: "Valet parking at an event: what to ask for and how many people you need"
 seoTitle: "Hiring Valet Parking for an Event: What to Ask | LABURO"
-description: "What valet parking does at an event, how many valets you need based on cars and arrival peak, how to log keys and which driving licence to ask for in Argentina."
+description: "What valet parking does at an event, how many valets you need based on cars and arrival peak, how to log keys and which driving licence to ask for."
 slug: "hiring-valet-parking-for-an-event"
 traduccionDe: "valet-parking-en-un-evento-que-pedir"
 kicker: "Guide"

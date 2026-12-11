@@ -1,7 +1,7 @@
 ---
 title: "Event suppliers: how to get ready for the end-of-year season"
 seoTitle: "Event Suppliers: Get Ready for Year-End Season | LABURO"
-description: "A guide for sound, catering, structure and photo suppliers before November and December: one diary, backup crew, written conditions and an up-to-date profile."
+description: "For sound, catering, structure and photo suppliers before November and December: one diary, backup crew, written conditions and an up-to-date profile."
 slug: "event-suppliers-end-of-year-season"
 traduccionDe: "proveedores-de-eventos-como-prepararte-para-fin-de-ano"
 kicker: "Guide"

@@ -1,7 +1,7 @@
 ---
 title: "Food trucks at an event: when they make sense, how many to book and what to ask"
 seoTitle: "Hiring Food Trucks for an Event | LABURO"
-description: "When food trucks suit an event, how many to book by guests and peak time, what paperwork to ask for, what they need from the venue and what to ask when quoting."
+description: "When food trucks suit an event, how many to book by guests and peak time, what paperwork to ask for and what they need from the venue."
 slug: "hiring-food-trucks-for-an-event"
 traduccionDe: "food-trucks-en-un-evento-como-contratarlos"
 kicker: "Guide"

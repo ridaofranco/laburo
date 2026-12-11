@@ -1,7 +1,7 @@
 ---
 title: "How to move from event staff to team coordinator"
 seoTitle: "From Event Staff to Team Coordinator | LABURO"
-description: "What an event staff coordinator does, the skills that set them apart, how to know you are ready and how to make the jump without mistakes on your first event."
+description: "An event staff coordinator does, the skills that set them apart, how to know you are ready and how to make the jump without mistakes on your first event."
 slug: "from-event-staff-to-team-coordinator"
 traduccionDe: "de-staff-a-coordinador-de-equipo-en-eventos"
 kicker: "Guide"

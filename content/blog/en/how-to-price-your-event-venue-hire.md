@@ -1,7 +1,7 @@
 ---
 title: "How much to charge for your event venue: a method for setting your rate"
 seoTitle: "How to Price Your Event Venue Hire | LABURO"
-description: "How to set your venue's rate: per event, per hour or per head, what's included, season, weekday pricing, overtime, deposit and the fixed costs behind it all."
+description: "How to set your venue's rate: per event, per hour or per head, what's included, season, weekday pricing, overtime, deposit and fixed costs."
 slug: "how-to-price-your-event-venue-hire"
 traduccionDe: "cuanto-cobrar-el-alquiler-de-tu-salon-de-eventos"
 kicker: "Guide"

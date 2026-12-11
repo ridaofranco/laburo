@@ -1,7 +1,7 @@
 ---
 title: "Working as a sommelier at events: what you do and what's expected"
 seoTitle: "Event Sommelier Work: What You Do | LABURO"
-description: "What a sommelier does at an event (pairing, service, tastings), what changes compared with a restaurant, what Argentine law says and how to set up your profile."
+description: "What a sommelier does at an event (pairing, service, tastings), what changes compared with a restaurant, what Argentine law says and your profile."
 slug: "event-sommelier-work"
 traduccionDe: "trabajar-de-sommelier-en-eventos"
 kicker: "Guide"
