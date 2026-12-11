@@ -78,7 +78,7 @@ Con el precio base armado, definí de antemano cómo cambia:
 - **Turno.** Si alquilás mediodía y noche, cada turno tiene su precio y su horario de salida.
 - **Horas extra.** Precio por hora o fracción, avisado antes, con una hora tope que no se pasa por el vecindario o la habilitación. Si tu salón está en CABA, lo que dice la habilitación está en [habilitación de un salón de eventos en CABA](/blog/habilitacion-de-salon-de-eventos-en-caba).
 
-Armá una grilla con todo esto y tenela a mano. Así cotizás en cinco minutos y siempre igual.
+Con todo esto en una grilla a mano, cada cotización te lleva pocos minutos y les das a todos las mismas condiciones.
 
 ## Seña y cancelación, por escrito
 

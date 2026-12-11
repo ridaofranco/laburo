@@ -83,8 +83,6 @@ Eso no se resuelve con memoria. Se resuelve teniendo todo en un solo lugar:
 
 Al final del evento tenés que poder decir, sin discutir, quién estuvo y en qué horario. En LABURO el staff ficha entrada y salida desde el celular el día del evento, y las horas quedan registradas. Si cargaste la dirección del predio, el sistema además guarda a qué distancia del lugar se fichó: no bloquea nada, te lo marca para que vos decidas.
 
-Así liquidás con datos y no de memoria.
-
 ## El checklist de la grilla
 
 - ¿Separé montaje, apertura, operación y desmontaje?

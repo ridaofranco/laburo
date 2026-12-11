@@ -67,8 +67,6 @@ Esto sí es estable, y sirve para cualquier rubro y cualquier evento:
 5. **Autonomía.** Que te puedan mandar solo y no haya que explicarte nada. Es lo que más rápido se nota y lo que más rápido se paga.
 6. **La franja horaria.** Desmontaje de madrugada, feriados, eventos fuera de tu ciudad. Los turnos que a nadie le gustan son, casi siempre, los que menos competencia tienen.
 
-Los seis puntos dependen de vos y se pueden mejorar con el tiempo.
-
 ## Cómo moverte hacia arriba sin inventar experiencia
 
 El camino que funciona es lateral y corto, no un salto:
