@@ -1,5 +1,5 @@
 ---
-title: "What does an event runner do, and why it's the best way in"
+title: "What does an event runner do?"
 seoTitle: "What Does an Event Runner Do? | LABURO"
 description: "What an event runner does, what is expected of you, what a typical day looks like before, during and after the event, and which production roles it leads to."
 slug: "what-does-an-event-runner-do"
@@ -13,7 +13,7 @@ faqs:
   - q: "What does a runner do at an event?"
     a: "A runner handles the event's errands: carrying materials back and forth, fetching whatever is missing, restocking the dressing room catering, escorting artists or speakers and giving the technical crew and the stage manager a hand. It's the person who sorts out the small things so everyone else can stay at their post. Depending on the event, a runner may work closer to production, the stage or the bar."
   - q: "Do you need experience to work as a runner?"
-    a: "Usually not: it's one of the positions where most people start in events. What you need is to move fast, be on time, keep your phone charged and understand an instruction the first time. If you've worked in customer service, hospitality or logistics, put it in your profile."
+    a: "Usually not; it's one of the positions where most people start in events. What you need is to move fast, be on time, keep your phone charged and understand an instruction the first time. If you've worked in customer service, hospitality or logistics, put it in your profile."
   - q: "What should a runner bring to an event?"
     a: "A charged phone and a power bank, comfortable shoes, the clothes you were asked to wear and something to take notes with. It helps to have the day's schedule and your supervisor's contact at hand. Everything else (radio, badge, storeroom keys) is given to you by production."
   - q: "Which roles can working as a runner lead to?"
@@ -22,7 +22,11 @@ faqs:
     a: "LABURO operates in Argentina and the app is only in Spanish. If you live in Argentina, write to us on WhatsApp and we'll tell you how to join and pick Runner among your positions (in the catalogue it sits under Bar and hospitality). Offers reach you with the pay and the hours before you decide."
 ---
 
-At almost every event there's someone with no fixed post who is nevertheless everywhere: fetching the box left in the storeroom, taking water up to the dressing room, running a cable to the stage, walking a speaker to the room. That person is the runner. It isn't the most visible job, but it's one of the ones that teaches you the most, which is why it's one of the best ways into the industry.
+## What does a runner do at an event?
+
+A runner handles the event's errands: fetching whatever is missing, moving materials between the storeroom and the rooms, restocking dressing rooms, escorting artists or speakers and giving the technical crew a hand. It usually needs no previous experience, only speed, punctuality and a charged phone, and it is one of the most common ways to start working at events in Argentina.
+
+Below is what the job involves, what producers expect, what a day looks like before, during and after the event, and which roles it can lead to.
 
 ## What a runner does
 
@@ -38,14 +42,14 @@ At some events the runner works right next to production; at others they're assi
 
 ## What is expected of a runner
 
-The job doesn't require technical knowledge, but it does require a way of working:
+The job doesn't require technical knowledge. What producers look for is this:
 
 - **Move fast without getting lost.** An errand that takes twice as long holds up whoever asked for it.
 - **Phone charged all day.** People will text and call you. Bring a power bank and a cable.
-- **Know the venue.** As soon as you arrive, walk around: entrances, storeroom, dressing rooms, stage, toilets, emergency exit, loading area. A runner who knows where everything is is worth double.
+- **Know the venue.** As soon as you arrive, walk around: entrances, storeroom, dressing rooms, stage, toilets, emergency exit, loading area. A runner who knows where everything is saves everyone time.
 - **Understand the first time and confirm.** Repeat the request in one sentence ("two waters to dressing room 3, on it") and say when it's done.
-- **Discretion backstage.** You'll see artists, speakers and clients up close. No photos, no asking for anything, no talking about what happens inside, either at the time or later on social media.
-- **Be able to say "I don't know, I'll ask".** A question is better than a wrong errand.
+- **Discretion backstage.** You'll see artists, speakers and clients up close. Don't take photos, ask them for anything or post about what happens inside, either at the time or later.
+- **Ask when you're not sure.** Saying "I don't know, I'll ask" saves you from running the wrong errand.
 
 ## A typical day, before, during and after
 
@@ -61,11 +65,11 @@ When the event opens, the pace changes: requests come in several at a time and t
 
 During teardown, the runner becomes part of logistics again: clearing dressing rooms, gathering materials, returning equipment and badges, loading what goes back to the storeroom. Before you leave, tell your supervisor you're done and pass on anything relevant (something that ran out, something that broke, a request left pending).
 
-## Why it's the best way in
+## Why it's a good way in
 
-The runner sees the whole event. In a single day they pass through production, the stage, the technical crew, catering and access control, and meet the people in each area. Almost no other entry-level role gives you that.
+In a single day a runner passes through production, the stage, the technical crew, catering and access control, and meets the people in each area, which few other entry-level roles allow.
 
-On top of that, a runner who responds well gets noticed quickly: they're the one production tells "come back next time". If you've never worked at an event, [how to get your first event job with no experience](/en/blog/event-jobs-with-no-experience) explains how to put together your first profile.
+A runner who works well also gets noticed quickly by production and is usually called again. If you've never worked at an event, [how to get your first event job with no experience](/en/blog/event-jobs-with-no-experience) explains how to put together your first profile.
 
 ## Where it leads
 
@@ -79,11 +83,6 @@ On top of that, a runner who responds well gets noticed quickly: they're the one
 In LABURO's catalogue of positions, Runner sits under Bar and hospitality. If you're also interested in the production side, mark Production assistant, Setup and teardown or Load-in and load-out too, which are under Production and logistics. That way you can be found for any of those roles while you build experience.
 
 In your experience, say specifically what you did: what kind of event, how big and which area you were in. And set your area and availability properly, because those are the filters used to find staff.
-
-## Sources
-
-- LABURO's catalogue of positions (the Bar and hospitality, and Production and logistics families).
-- LABURO's guides on setup, technical and production work, and on event work in Buenos Aires.
 
 ## Looking for event work in Argentina?
 

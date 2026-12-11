@@ -11,22 +11,26 @@ order: 44
 lang: en
 faqs:
   - q: "What should the staff rain plan for an outdoor event include?"
-    a: "Four things written down before the day: who decides whether to carry on, pause or cancel; what happens with shifts and pay in each case; what clothing the team must bring; and which tasks change or appear. If that's in the call and in the offer, rain is an operational problem and not an argument."
+    a: "Four things written down before the day: who decides whether to carry on, pause or cancel; what happens with shifts and pay in each case; what clothing the team must bring; and which tasks change or appear. If that's in the call and in the offer, rain becomes something to manage and nobody argues about pay on the day."
   - q: "What happens to the staff shift if the event is cancelled because of rain?"
-    a: "It depends on what you agreed, which is why it has to be written in the offer before the person accepts. Define what is paid if it's cancelled before the call time, if it's cancelled with the team already on site and if the event moves to another date. Whatever isn't in writing gets argued about in the rain."
+    a: "It depends on what you agreed, which is why it has to be written in the offer before the person accepts. Define what is paid if it's cancelled before the call time, if it's cancelled with the team already on site and if the event moves to another date. Anything left unwritten ends up being argued about on the day."
   - q: "Where can I check for storm alerts on the day of the event?"
-    a: "In Argentina, on the website of the National Meteorological Service (SMN), the agency responsible for issuing warnings about weather events. Its alerts have three levels (yellow, orange and red) depending on intensity and are issued up to 72 hours in advance. Check the alert for the event's area, not the nearest city. Elsewhere, use your country's official weather service."
+    a: "In Argentina, on the website of the National Meteorological Service (SMN), the agency responsible for issuing warnings about weather events. Its alerts have three levels (yellow, orange and red) depending on intensity and are issued up to 72 hours in advance. Check the alert for the event's own area, which may differ from the nearest city. Elsewhere, use your country's official weather service."
   - q: "What new tasks appear for staff when it rains?"
-    a: "Covering or moving equipment, boxes and check-in material, drying and signposting slippery floors, reorganising queues under cover and stepping up cleaning, because mud and water multiply it. A cloakroom for umbrellas and raincoats also appears if there's a covered area. It's best to assign in advance who does what."
+    a: "Covering or moving equipment, boxes and check-in material, drying and signposting slippery floors, reorganising queues under cover and stepping up cleaning, because mud and water add a lot of work. A cloakroom for umbrellas and raincoats also appears if there's a covered area. It's best to assign in advance who does what."
   - q: "How do I staff an outdoor event with LABURO?"
     a: "LABURO operates in Argentina and the platform is in Spanish. You load the roles, area and hours, making clear the event is outdoors and what happens if it rains, and post the search: people from the pool, which has more than 1,200 applicants, apply and you choose who to hire. Each person receives the offer with pay and hours and accepts it from their phone. Write to us on WhatsApp to find out how to get started."
 ---
 
-At an outdoor event rain isn't a surprise: it's one of the two things that can happen. What turns it into a problem is the team finding out on the spot what they have to do, what they'll be paid and where to take shelter. This guide is for people who hire: what changes for staff if it rains and what to decide beforehand so the day doesn't fall apart.
+## What should a rain plan for outdoor event staff include?
+
+Before the day, write down who decides whether to carry on, pause or cancel, what is paid in each case, what clothing the team must bring and which tasks change or appear, and put all of it in the call and in the offer each person accepts. Rain causes trouble mainly when the team only finds out on the day what to do, what they'll be paid and where to shelter.
+
+This guide is for people who hire staff for outdoor events in Argentina, and covers the decision points, pay, clothing, tasks and how to keep the team informed.
 
 ## Who decides, and when
 
-The first thing to put in writing isn't what clothes to bring, but who decides. At an outdoor event there are three possible decisions: **carry on**, **pause** or **cancel**. Each one needs a named person with a phone number.
+The first thing to put in writing is who decides. At an outdoor event there are three possible decisions: **carry on**, **pause** or **cancel**. Each one needs a named person with a phone number.
 
 Some decisions aren't yours. If there are marquees, stages or structures, whoever builds them defines the conditions they can be used in, and that should be in their quote (we cover it for suppliers in [event tent and structure rental](/en/blog/event-tent-and-structure-rental-get-quotes)). If there's a local authority or a site manager, their instruction rules.
 
@@ -36,14 +40,14 @@ Add two fixed decision points: **one the day before**, to confirm the call or mo
 
 ## What happens with shifts and pay
 
-It's the question that gets argued most and written down least. Before you call people in, define:
+This is what causes most arguments, and it is rarely written down. Before you call people in, define:
 
 - **If it's cancelled before the call time:** what is paid, if anything, and how much notice is given.
 - **If it's cancelled with the team already on site:** what part of the shift is paid.
 - **If it's paused:** whether waiting time counts as shift time and where people wait.
 - **If it moves to another date:** whether the person keeps their spot and what happens if they can't make that day.
 
-All of that has to be in the offer the person accepts, not in a voice note on the day. How to organise team payments in general is in [how to organise event staff payments](/en/blog/how-to-organise-event-staff-payments).
+All of that has to be in the offer the person accepts, and not in a voice note on the day. How to organise team payments in general is in [how to organise event staff payments](/en/blog/how-to-organise-event-staff-payments).
 
 If the event pauses and runs over, review the schedule: a shift that was meant to last six hours can end up lasting nine. Relief and overlaps are covered in [shift planning for long events](/en/blog/shift-planning-for-long-events).
 
@@ -52,7 +56,7 @@ If the event pauses and runs over, review the schedule: a shift that was meant t
 If the event is outdoors, the call has to say so plainly. Ask for:
 
 - **A raincoat or waterproof jacket**, or make clear the organisers provide it.
-- **Closed shoes** that don't slip. Wet canvas trainers for six hours are a problem.
+- **Closed shoes** that don't slip, since six hours in wet canvas trainers is miserable.
 - **A change of clothes** (at least socks and a T-shirt) in a bag.
 - **A bag for their phone.**
 
@@ -71,7 +75,7 @@ With rain, every position's work changes, and tasks appear that weren't in any b
 | Cleaning | Dry and signpost floors, mud at entrances and toilets: it's the position that grows most |
 | Cloakroom | Take umbrellas and raincoats if there's a covered area |
 
-Assign those tasks beforehand, by name: the plan B doesn't work if everyone waits for someone to say what to do. For cleaning, read [cleaning staff for an event](/en/blog/cleaning-staff-for-an-event).
+Assign those tasks beforehand, by name, so nobody stands waiting for instructions when it starts to rain. For cleaning, read [cleaning staff for an event](/en/blog/cleaning-staff-for-an-event).
 
 ## Where the team takes shelter
 
