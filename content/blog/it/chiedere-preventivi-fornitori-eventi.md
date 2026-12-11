@@ -11,56 +11,56 @@ order: 20
 lang: it
 faqs:
   - q: "Quali dati devo dare per chiedere un preventivo a un fornitore di eventi?"
-    a: "Come minimo: data, luogo (con indirizzo), numero di persone, orario dell'evento e orario disponibile per montaggio e smontaggio. Poi, ciò che è specifico del settore: quale attrezzatura o servizio ti serve e cosa vuoi che sia incluso. Più completa è la prima richiesta, meno email avanti e indietro prima di avere un prezzo."
+    a: "Come minimo: data, luogo (con indirizzo), numero di persone, orario dell'evento e orario disponibile per montaggio e smontaggio. Poi, ciò che è specifico del settore: quale attrezzatura o servizio ti serve e cosa vuoi che sia incluso. Se la prima richiesta è completa, il prezzo arriva con meno email avanti e indietro."
   - q: "Come confronto i preventivi di fornitori diversi?"
-    a: "Mandando esattamente la stessa richiesta a tutti e chiedendo il prezzo dettagliato per voce, non come pacchetto chiuso. Così confronti riga per riga e vedi cosa include ciascuno. E non mettere mai in ordine insieme prezzi in valute diverse (in Argentina, pesos e dollari): prima portali alla stessa valuta o confrontali separatamente."
+    a: "Mandando esattamente la stessa richiesta a tutti e chiedendo il prezzo dettagliato per voce invece di un pacchetto chiuso. Così confronti riga per riga e vedi cosa include ciascuno. Inoltre non mettere in ordine insieme prezzi in valute diverse (in Argentina, pesos e dollari): prima portali alla stessa valuta o confrontali separatamente."
   - q: "Cosa devo chiedere prima di scegliere un fornitore?"
     a: "Cosa entra esattamente nel prezzo e cosa si paga a parte, fino a quando vale quel prezzo e se si aggiorna se l'evento si sposta, e quale forma di pagamento e acconto chiede per prenotare. A seconda del settore aggiungi lo specifico: se l'audio arriva con il tecnico, se il catering ha bisogno di una cucina sul posto, se la struttura include il montaggio."
   - q: "Quanto tempo do a un fornitore per fare il preventivo?"
-    a: "Metti una data di chiusura concreta e dilla nella richiesta. Senza data, fare il preventivo diventa una cosa per domani e le risposte arrivano sparse. Su LABURO la richiesta di prezzo ha una data di chiusura (parte da una settimana e la puoi cambiare), e dopo quella data la schermata del fornitore si chiude da sola."
+    a: "Metti una data di chiusura concreta e scrivila nella richiesta, perché senza una data le risposte arrivano sparse nel tempo. Su LABURO la richiesta di prezzo ha una data di chiusura (parte da una settimana e la puoi cambiare), e dopo quella data la schermata del fornitore si chiude da sola."
   - q: "Come chiedo un prezzo ai fornitori su LABURO?"
     a: "Dal tuo account prepari una richiesta di prezzo: racconti cosa ti serve, aggiungi le domande del dettaglio e, se vuoi, le voci che si quotano separatamente. Incolli le email dei fornitori, a ognuno arriva un link per quotare, e i preventivi ti restano in una tabella per confrontare e scegliere. LABURO opera in Argentina."
 ---
 
-Chiedere un preventivo sembra la parte facile dell'organizzazione di un evento. Mandi un messaggio, aspetti e scegli il più economico. In pratica, metà delle risposte che arrivano non sono prezzi: sono domande. «Per quante persone?», «a che ora si può entrare a montare?», «il palco lo mettete voi?». E quando finalmente hai tre numeri, non si possono confrontare, perché ogni fornitore ha quotato una cosa diversa.
+## Come si chiede un preventivo a un fornitore di eventi?
 
-Questa guida serve a evitare entrambe le cose: che la richiesta generi altre domande e che i preventivi arrivino impossibili da confrontare.
+Per chiedere un preventivo a un fornitore di eventi si manda a tutti lo stesso testo con data, luogo con indirizzo, numero di persone, orario dell'evento, orario di montaggio e smontaggio e cosa vuoi che sia incluso. Conviene chiedere il prezzo dettagliato per voce, mettere una data di chiusura e confrontare i preventivi nella stessa valuta.
+
+Quando la richiesta è incompleta, molte risposte arrivano con domande al posto del prezzo («per quante persone?», «a che ora si può entrare a montare?», «il palco lo mettete voi?»). E se ogni fornitore ha quotato una cosa diversa, i numeri non si possono confrontare. Qui spieghiamo come evitare tutte e due le cose.
 
 ## I dati che deve avere qualsiasi richiesta
 
 Che sia audio, catering, strutture o trasporto, ci sono dati di cui ogni fornitore ha bisogno per darti un prezzo serio:
 
 - **Data**, e se è più di un giorno, tutti i giorni.
-- **Luogo**, con indirizzo. Una sala con montacarichi non è come un primo piano raggiungibile solo dalle scale.
-- **Numero di persone.** Per il catering definisce tutto; per audio o strutture definisce le dimensioni.
+- **Luogo**, con indirizzo, perché portare l'attrezzatura in una sala con montacarichi costa meno lavoro che salire a un primo piano solo per le scale.
+- **Numero di persone,** che per il catering definisce quasi tutto e per audio o strutture definisce le dimensioni.
 - **Orario dell'evento**, dall'inizio alla fine.
 - **Orario di montaggio e smontaggio.** Quando si può entrare a montare e fino a quando bisogna aver tolto tutto. Spesso è ciò che sposta di più il prezzo.
 - **Cosa vuoi che sia incluso.** Trasporto, tecnico, personale di servizio, stoviglie.
 
-Se ne manca uno, il fornitore ha due opzioni: chiederti (e perdi giorni) o supporre (e ti quota qualcosa che non è quello che ti serve). Sono entrambe peggio che scriverlo bene la prima volta.
+Se ne manca uno, il fornitore te lo chiede e passano giorni, oppure lo suppone e ti quota qualcosa di diverso da quello che ti serve.
 
 ## Chiedi la stessa cosa a tutti
 
-Sembra ovvio ed è ciò che si rompe più spesso. Al primo mandi il brief completo, al secondo un vocale, al terzo «come ne abbiamo parlato». Poi confronti tre prezzi che rispondono a tre richieste diverse.
+Capita spesso di mandare al primo fornitore il brief completo, al secondo un vocale e al terzo un «come ne abbiamo parlato», e poi di confrontare tre prezzi che rispondono a tre richieste diverse.
 
-La regola è semplice: **un testo, lo stesso, per tutti.** Se dopo averlo mandato ti accorgi che mancava un dato, lo aggiungi a tutti, non solo a chi te l'ha chiesto.
+Conviene scrivere un solo testo e mandarlo uguale a tutti. Se dopo averlo mandato ti accorgi che mancava un dato, lo aggiungi a tutti, anche a chi non te l'ha chiesto.
 
-E una richiesta, un lavoro. Se il cliente ti ha chiesto due cose diverse (per esempio, due attivazioni in luoghi diversi), conviene chiederle separatamente: i fornitori dell'una non sempre sono quelli dell'altra, e due lavori messi in uno stesso totale non si confrontano con niente.
+Conviene anche fare una richiesta per ogni lavoro. Se il cliente ti ha chiesto due cose diverse, per esempio due attivazioni in luoghi diversi, chiedile separatamente, perché i fornitori dell'una non sempre sono quelli dell'altra e un totale che somma due lavori è difficile da confrontare.
 
 ## Chiedi il prezzo dettagliato
 
-Un pacchetto chiuso non permette di spostare niente. Se il cliente taglia una cena o toglie uno schermo, con un pacchetto devi richiedere tutto da capo.
-
-Quando quello che chiedi ha delle parti (ogni pasto, ogni giorno, ogni servizio), chiedi un prezzo per riga. Questo ti dà due vantaggi:
+Con un pacchetto chiuso, se il cliente taglia una cena o toglie uno schermo devi richiedere tutto da capo. Quando quello che chiedi ha delle parti (ogni pasto, ogni giorno, ogni servizio), chiedi un prezzo per riga:
 
 1. Confronti riga per riga, e vedi chi è più economico **in cosa**.
-2. Il fornitore che fa solo una parte può quotare quella parte, invece di non rispondere.
+2. Il fornitore che fa solo una parte può quotare quella parte.
 
-Attenzione a una trappola: il totale più basso non è sempre il più economico. Se un preventivo non include una delle righe, il suo totale copre meno lavoro. Confronta sempre con un preventivo che copra tutto quello che hai chiesto.
+Il totale più basso non è sempre il più economico: se un preventivo non include una delle righe, il suo totale copre meno lavoro. Confrontalo con un preventivo che copra tutto quello che hai chiesto.
 
 ## Confronta nella stessa valuta
 
-In Argentina è normale che alcuni fornitori quotino in pesos e altri in dollari. Mettere in ordine quei numeri in una stessa lista dà risultati assurdi: 22.200 sembra più economico di 21.000.000 se non guardi il simbolo.
+In Argentina è normale che alcuni fornitori quotino in pesos e altri in dollari. Se metti in ordine quei numeri in una stessa lista senza guardare il simbolo, un prezzo in dollari sembra molto più basso di uno in pesos anche quando costa di più.
 
 Prima di confrontare, porta tutto alla stessa valuta con un tasso di cambio che definisci tu (e annota quale hai usato), oppure confronta ogni valuta separatamente. Lo stesso con l'IVA: controlla se il prezzo la include o no, e confrontali alle stesse condizioni.
 
@@ -80,17 +80,17 @@ E poi quelle di ogni settore. Alcuni esempi:
 | Catering | Prezzo a persona e cosa include, quanto personale di servizio, se prevede celiaci, vegani e allergie, se serve una cucina sul posto |
 | Strutture | Misure e materiali, se include montaggio e smontaggio, se consegna il calcolo strutturale firmato, come si comporta con vento e pioggia |
 
-La domanda sulla cucina per il catering merita attenzione: se il servizio deve cucinare sul posto e la sede non ha una cucina, l'evento si complica e il prezzo cambia.
+Per il catering conta molto la domanda sulla cucina: se il servizio deve cucinare sul posto e la sede non ha una cucina, l'organizzazione cambia e cambia anche il prezzo.
 
-Un dettaglio: chiedi, non escludere. Se scrivi «quotare solo se avete X», perderai preventivi che forse ti andavano bene lo stesso. Meglio chiederlo e decidere tu quando confronti.
+Conviene chiedere i requisiti invece di usarli per escludere. Se scrivi «quotare solo se avete X», rischi di perdere preventivi che ti potevano andare bene; se lo chiedi, decidi tu quando confronti.
 
 ## Metti una data di chiusura
 
-Senza data, fare il preventivo è una cosa per domani. Di' nella richiesta fino a quando ricevi preventivi, e che sia una data concreta, con l'ora. Così le risposte arrivano insieme e confronti tutto in una volta, invece di scegliere con quello che arriva man mano.
+Scrivi nella richiesta fino a quando ricevi preventivi, con una data concreta e l'ora. Così le risposte arrivano più o meno insieme e confronti tutto in una volta.
 
 ## Come si fa su LABURO
 
-Su LABURO la richiesta di prezzo è costruita proprio per risolvere questo:
+Su LABURO la richiesta di prezzo funziona così:
 
 - **Racconti cosa ti serve.** Puoi incollare l'email del cliente o il messaggio WhatsApp, e si prepara una bozza della richiesta da rivedere. Se il testo mescola due lavori o gli manca un dato che ti chiederanno, te lo segnala.
 - **Scegli cosa vuoi che ti dettaglino.** Ci sono domande suggerite per settore (audio, catering, strutture, illuminazione, sicurezza, trasporto e altri), che modifichi o cancelli. Si aggiungono sempre le tre di base: prezzo dettagliato, validità del prezzo e forma di pagamento.

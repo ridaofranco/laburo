@@ -11,22 +11,26 @@ order: 104
 lang: it
 faqs:
   - q: "Come proteggere lo staff di un evento all'aperto quando fa molto caldo?"
-    a: "Con tre cose da sistemare prima dell'evento: acqua disponibile tutto il giorno, un posto all'ombra per riposare e turni che facciano ruotare chi lavora al sole. Aiuta anche avvisare nella convocazione di portare cappello e crema solare e scegliere una divisa leggera e chiara. Il Ministero della Salute argentino consiglia di evitare il sole diretto tra le 10 e le 16."
+    a: "Prima dell'evento bisogna prevedere acqua disponibile tutto il giorno, un posto all'ombra per riposare e turni che facciano ruotare chi lavora al sole. Aiuta anche avvisare nella convocazione di portare cappello e crema solare e scegliere una divisa leggera e chiara. Il Ministero della Salute argentino consiglia di evitare il sole diretto tra le 10 e le 16."
   - q: "Quali sono i segnali del colpo di calore in una persona dello staff?"
     a: "Secondo il Ministero della Salute argentino, prima arriva l'esaurimento da calore: sudorazione eccessiva, sete intensa, crampi, stanchezza, mal di testa, nausea o capogiri. Il colpo di calore è più grave: pelle rossa, calda e secca, temperatura di 39 o 40 °C o più, respiro e polso accelerati, confusione o perdita di coscienza. Davanti a questi segnali bisogna agire subito."
   - q: "Cosa fare se qualcuno dello staff ha un colpo di calore durante l'evento?"
     a: "L'indicazione ufficiale è chiamare subito un servizio di emergenza o portare la persona senza ritardo al centro di salute più vicino. Nel frattempo, spostarla in un luogo fresco e ventilato, toglierle i vestiti, rinfrescarla bagnando il corpo con acqua e darle da bere solo se è cosciente. Non bisogna dare antipiretici né strofinare la pelle con alcol."
   - q: "Lo staff può bere alcol o energy drink per reggere il caldo?"
-    a: "Non è una buona idea. Il Ministero della Salute argentino consiglia di evitare l'alcol, perché disidrata, e le bevande con caffeina o molto zucchero nei giorni di caldo. In pratica la regola dell'evento è semplice: acqua potabile per tutta la squadra, a portata di mano e senza doverla chiedere."
+    a: "Meglio di no. Il Ministero della Salute argentino consiglia di evitare l'alcol, perché disidrata, e le bevande con caffeina o molto zucchero nei giorni di caldo. Nell'evento conviene che tutta la squadra abbia acqua potabile a portata di mano, senza doverla chiedere."
   - q: "Come avvisare lo staff in anticipo che il lavoro è al sole?"
     a: "Scrivilo nei dettagli dell'incarico prima che qualcuno accetti: gli orari di esposizione, cosa portare (cappello, crema solare, borraccia, vestiti chiari) e dove si riposa. Quando le persone sanno prima che lavoreranno all'aperto e in che orario, arrivano preparate e ci sono meno rinunce il giorno stesso."
 ---
 
-In un evento all'aperto d'estate, il caldo è un rischio di lavoro per lo staff, non un dettaglio. Chi lavora agli ingressi, ai bar, al parcheggio o al montaggio passa ore al sole, si muove molto e spesso non può lasciare la sua postazione. Questa guida è per chi mette insieme la squadra: cosa prevedere prima, come organizzare la giornata e cosa fare se qualcuno si sente male, seguendo le indicazioni ufficiali del Ministero della Salute argentino.
+## Come si protegge lo staff dal caldo in un evento all'aperto?
 
-## Perché il caldo è un tema di organizzazione
+Lo staff di un evento all'aperto si protegge dal caldo con acqua potabile disponibile in ogni postazione, un posto all'ombra per riposare, turni che alternino sole e ombra e una divisa leggera e chiara. Bisogna anche avvisare prima che il lavoro è al sole, nominare qualcuno che tenga d'occhio la squadra e sapere cosa fare se una persona ha un colpo di calore.
 
-Il Ministero della Salute include le persone esposte al caldo nel loro ambiente di lavoro tra i gruppi che devono prendere precauzioni quando c'è un'allerta caldo. In un evento, è quasi tutto lo staff in esterno. Il problema di rado è che qualcuno non si protegge: è che non ha dove bere, non ha ombra vicina o nessuno lo sostituisce.
+Chi lavora agli ingressi, ai bar, al parcheggio o al montaggio passa ore al sole, si muove molto e spesso non può lasciare la sua postazione. Questa nota è per chi mette insieme la squadra e segue le indicazioni ufficiali del Ministero della Salute argentino.
+
+## Perché il caldo si organizza prima
+
+Il Ministero della Salute include le persone esposte al caldo nel loro ambiente di lavoro tra i gruppi che devono prendere precauzioni quando c'è un'allerta caldo, e in un evento ci rientra quasi tutto lo staff in esterno. Di solito chi sta male non ha avuto dove bere, non aveva ombra vicina o non c'era nessuno a sostituirlo.
 
 Per questo il caldo si gestisce in fase di pianificazione, come la pioggia. Se hai già un [piano pioggia per lo staff](/it/blog/piano-pioggia-staff-evento-aperto), quello per il caldo gli somiglia molto: guardare le previsioni, prevedere le risorse e decidere chi avvisa chi.
 
@@ -36,15 +40,15 @@ Per questo il caldo si gestisce in fase di pianificazione, come la pioggia. Se h
 
 **Guarda gli orari.** L'indicazione ufficiale è evitare il sole diretto tra le 10 e le 16. Non sempre si può spostare l'evento, ma spesso si può spostare il montaggio: se lo scarico e l'allestimento possono iniziare prima o slittare al tardo pomeriggio, conviene farlo.
 
-**Ordina acqua e ombra come un fornitore in più.** Acqua potabile per tutta la squadra per l'intera giornata (boccioni, distributori o bottiglie), in ogni area e non solo alla base. E uno spazio di riposo all'ombra: una tenda, un gazebo o un posto coperto vicino alle postazioni.
+**Prevedi acqua e ombra come prevedi gli altri fornitori.** Acqua potabile per tutta la squadra per l'intera giornata (boccioni, distributori o bottiglie), in ogni area e non solo alla base. E uno spazio di riposo all'ombra: una tenda, un gazebo o un posto coperto vicino alle postazioni.
 
 **Scegli una divisa pensata per il sole.** Il Ministero della Salute consiglia abiti larghi, leggeri, di cotone e di colori chiari, e coprirsi la testa. Se il brand chiede la maglietta nera per tutto lo staff in esterno, vale la pena parlarne.
 
 ## Durante l'evento: turni, acqua e un responsabile
 
-**Fai ruotare chi sta al sole.** La postazione del parcheggio o della fila all'ingresso non può essere della stessa persona per otto ore in pieno sole. Organizza turni che alternino sole e ombra, con cambi perché ognuno possa bere e sedersi un po'. Serve qualche persona in più rispetto a una giornata mite; le idee per dimensionare i cambi sono in [turni dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
+**Fai ruotare chi sta al sole.** Nessuno dovrebbe restare per otto ore in pieno sole alla stessa postazione del parcheggio o della fila all'ingresso. Organizza turni che alternino sole e ombra, con cambi perché ognuno possa bere e sedersi un po'. Serve qualche persona in più rispetto a una giornata mite; le idee per dimensionare i cambi sono in [turni dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 
-**Porta l'acqua alla postazione.** L'indicazione ufficiale è bere spesso anche senza sete. Se lo staff deve lasciare il suo posto per andare a prenderla, non berrà. Un runner che fa il giro delle postazioni con l'acqua risolve buona parte del problema.
+**Porta l'acqua alla postazione.** L'indicazione ufficiale è bere spesso anche senza sete. Se lo staff deve lasciare il suo posto per andare a prenderla, beve molto meno, quindi conviene un runner che faccia il giro delle postazioni con l'acqua.
 
 **Niente alcol né energy drink.** Il Ministero della Salute consiglia di evitare l'alcol, che disidrata, e anche le bevande con caffeina o molto zucchero. In un evento con bar, chiariscilo nel briefing.
 
@@ -67,7 +71,7 @@ Il colpo di calore è una situazione molto grave:
 
 ## Se qualcuno si sente male
 
-Con l'esaurimento da calore, la persona lascia la postazione, va all'ombra, beve acqua e riposa; se non migliora, consulta un medico. Nessuno dovrebbe chiedere il permesso per farlo.
+Con l'esaurimento da calore, la persona lascia la postazione, va all'ombra, beve acqua e riposa, e se non migliora consulta un medico. Conviene dire nel briefing che può farlo senza chiedere il permesso.
 
 Davanti a un colpo di calore, le indicazioni ufficiali sono:
 

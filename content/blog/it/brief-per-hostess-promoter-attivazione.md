@@ -11,22 +11,26 @@ order: 10
 lang: it
 faqs:
   - q: "Cos'è il brief per i promoter di un'attivazione?"
-    a: "È il documento breve che i promoter ricevono prima dell'azione con tutto ciò che serve per lavorare senza fare domande: la marca e il suo messaggio chiave, l'obiettivo della giornata, gli orari, la divisa, il prodotto, cosa si può dire e cosa no, a chi fare riferimento e come si chiude la giornata. Se un promoter deve improvvisare uno di questi punti, il brief è incompleto."
+    a: "È il documento breve che i promoter ricevono prima dell'azione con tutto ciò che serve per lavorare senza fare domande: la marca e il suo messaggio chiave, l'obiettivo della giornata, gli orari, la divisa, il prodotto, cosa si può dire e cosa no, a chi fare riferimento e come si chiude la giornata. Se un promoter deve improvvisare uno di questi punti, al brief manca qualcosa."
   - q: "Cosa deve avere per forza un brief per promoter?"
-    a: "Marca e messaggio chiave in una o due frasi, obiettivo e metrica dell'azione, orario di convocazione, di apertura, delle pause e di uscita, divisa e chi la fornisce, prodotto e campioni con la loro quantità, ciò che si può e non si può dire, nome e telefono di chi coordina, cosa fare in caso di imprevisto e come si rendiconta alla fine. Il resto è facoltativo."
+    a: "Marca e messaggio chiave in una o due frasi, obiettivo e metrica dell'azione, orario di convocazione, di apertura, delle pause e di uscita, divisa e chi la fornisce, prodotto e campioni con la loro quantità, ciò che si può e non si può dire, nome e telefono di chi coordina, cosa fare in caso di imprevisto e come si rendiconta alla fine."
   - q: "Quando bisogna mandare il brief ai promoter?"
-    a: "Con il tempo necessario perché lo leggano prima del giorno, non sulla porta. La parte operativa (data, luogo, orario, compenso) conviene che sia nell'offerta che accettano, e quella di marca in un foglio a parte che si manda prima e si ripassa in una riunione prima dell'apertura. Spiegare la marca cinque minuti prima di aprire garantisce che ognuno racconti una versione diversa."
+    a: "Con il tempo necessario perché lo leggano prima del giorno dell'azione. La parte operativa (data, luogo, orario, compenso) conviene che sia nell'offerta che accettano, e quella di marca in un foglio a parte che si manda prima e si ripassa in una riunione prima dell'apertura. Se la marca si spiega cinque minuti prima di aprire, ogni promoter finisce per raccontarla a modo suo."
   - q: "Quali sono gli errori più comuni in un brief di attivazione?"
-    a: "Mandare la presentazione della campagna invece di un brief operativo, non fissare una metrica, dimenticare le pause, non dire chi fornisce la divisa, non lasciare un contatto per gli imprevisti e non spiegare come si chiude la giornata. Un altro errore frequente è non chiarire cosa non si può promettere: quello che il promoter dice a nome della marca può finire per vincolarla."
+    a: "Mandare la presentazione della campagna invece di un brief operativo, non fissare una metrica, dimenticare le pause, non dire chi fornisce la divisa, non lasciare un contatto per gli imprevisti e non spiegare come si chiude la giornata. Un altro errore frequente è non chiarire cosa non si può promettere, perché quello che il promoter dice a nome della marca può vincolarla."
   - q: "Come convoco promoter per un'attivazione su LABURO?"
-    a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento con l'organico per ruolo (per esempio, promoter, sampling o brand ambassador) e pubblichi la ricerca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona riceve l'offerta con importo, data, luogo e condizioni, e la accetta con un clic dal telefono."
+    a: "LABURO opera in Argentina: lì crei gratis l'account da casa di produzione, carichi l'evento con l'organico per ruolo (per esempio, promoter, sampling o brand ambassador) e pubblichi la ricerca: le persone del pool della tua zona si candidano e scegli tu chi ingaggiare. Ogni persona scelta riceve l'offerta con importo, data, luogo e condizioni, e la accetta con un clic dal telefono."
 ---
 
-In un'attivazione di marca, per quelle ore la marca è il promoter. Quello che dice e come risolve un imprevisto dipende da qualcosa che si prepara prima: il brief. Questa guida è per agenzie, marche e case di produzione che ingaggiano hostess e promoter: cosa deve contenere il brief, un modello da copiare e gli errori che si ripetono di più. I riferimenti normativi sono argentini, perché è lì che opera LABURO.
+## Cosa deve contenere il brief per i promoter di un'attivazione?
 
-## Il brief non è la presentazione della campagna
+Il brief per hostess e promoter deve dire chi è la marca e il suo messaggio chiave, l'obiettivo e la metrica dell'azione, gli orari con le pause, la divisa, il prodotto e i campioni, cosa si può dire e cosa no, a chi fare riferimento, cosa fare negli imprevisti e come si chiude la giornata. Sta in una o due pagine e si manda prima del giorno dell'azione.
 
-La presentazione della campagna serve al cliente e all'agenzia. Il promoter ha bisogno di altro: cosa fare, quando, con cosa, cosa dire e chi chiamare.
+In un'attivazione il pubblico si fa un'idea della marca da quello che dice il promoter e da come risolve un imprevisto. Questa nota è per agenzie, marche e case di produzione che ingaggiano hostess e promoter, e contiene un modello da copiare e gli errori più frequenti. I riferimenti normativi sono argentini, perché LABURO opera in Argentina.
+
+## Il brief e la presentazione della campagna
+
+La presentazione della campagna serve al cliente e all'agenzia, mentre al promoter servono indicazioni pratiche: cosa fare, quando, con cosa, cosa dire e chi chiamare.
 
 Un buon brief sta in una o due pagine e si legge sul telefono. Ha due parti:
 
@@ -37,15 +41,15 @@ Un buon brief sta in una o due pagine e si legge sul telefono. Ha due parti:
 
 ### Marca e messaggio chiave
 
-Chi è la marca e cosa deve restare alla gente, in una o due frasi: quella che il promoter ripeterà cento volte. Se il prodotto ha un nome difficile, scrivilo come si pronuncia.
+Chi è la marca e cosa deve restare alla gente, in una o due frasi, che il promoter ripeterà molte volte nella giornata. Se il prodotto ha un nome difficile, scrivilo come si pronuncia.
 
 ### Obiettivo e metrica dell'attivazione
 
-Perché esiste l'azione (far provare, registrare, vendere, far conoscere) e con cosa si misura: campioni distribuiti, registrazioni, vendite. Chi sa cosa si misura sa dove mettere l'impegno.
+Perché esiste l'azione (far provare, registrare, vendere, far conoscere) e con cosa si misura: campioni distribuiti, registrazioni, vendite. Se il promoter sa cosa si misura, sa anche su cosa concentrarsi.
 
 ### Orari e pause
 
-Orario di convocazione (prima dell'apertura), di apertura, di chiusura e di uscita. E le pause con l'orario e con chi copre ogni postazione nel frattempo. Se le pause non sono sulla carta, finiscono per toglierle alla stessa squadra e resta una postazione vuota nel momento peggiore. Come costruire la tabella dei turni è in [turni e orari dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
+Orario di convocazione (prima dell'apertura), di apertura, di chiusura e di uscita. E le pause con l'orario e con chi copre ogni postazione nel frattempo. Se le pause non sono scritte, la squadra se le prende quando può e una postazione resta vuota proprio nel momento di più movimento. Come costruire la tabella dei turni è in [turni e orari dello staff in un evento lungo](/it/blog/turni-dello-staff-evento-lungo).
 
 ### Divisa e chi la fornisce
 
@@ -57,17 +61,17 @@ Quale prodotto si mostra o si distribuisce, quante unità ci sono, come si rifor
 
 ### Cosa si può e cosa non si può dire
 
-Le frasi approvate, i dati del prodotto che si possono dare e soprattutto ciò che non si promette: prezzi, sconti, regali, tempi o benefici non confermati. Non è un dettaglio: in Argentina, secondo l'articolo 8 della Legge 24.240 di Difesa del Consumatore, le precisazioni fatte nella pubblicità e negli altri mezzi di diffusione vincolano chi fa l'offerta. E una riga per ciò a cui il promoter non sa rispondere: «chiedo e ti faccio sapere», e a chi si chiede.
+Le frasi approvate, i dati del prodotto che si possono dare e soprattutto ciò che non si promette, come prezzi, sconti, regali, tempi o benefici non confermati. In Argentina, secondo l'articolo 8 della Legge 24.240 di Difesa del Consumatore, le precisazioni fatte nella pubblicità e negli altri mezzi di diffusione vincolano chi fa l'offerta. E una riga per ciò a cui il promoter non sa rispondere: «chiedo e ti faccio sapere», e a chi si chiede.
 
 Se l'azione raccoglie dati (nome, email, telefono), il brief deve dire quale testo si legge o si mostra alla persona prima di inserirli. La Legge argentina 25.326 sulla Protezione dei Dati Personali esige un consenso libero, espresso e informato, e di informare prima su come verranno usati i dati e su chi ne è responsabile.
 
 ### A chi fare riferimento
 
-Nome e telefono di chi coordina sul posto, e un secondo contatto. Una sola persona dà le indicazioni: se il promoter riceve ordini dall'agenzia, dal cliente e dal locale, eseguirà l'ultimo.
+Nome e telefono di chi coordina sul posto, e un secondo contatto. Conviene che le indicazioni le dia una sola persona, perché se il promoter riceve ordini dall'agenzia, dal cliente e dal locale finisce per seguire l'ultimo che ha sentito.
 
 ### Cosa fare in caso di imprevisto
 
-Tre o quattro casi con la loro risposta: qualcuno che si sente male, un reclamo, un prodotto che manca. Quasi sempre è la stessa cosa: non risolvere da soli ciò che non compete, avvisare il coordinamento e, se qualcuno è a rischio, il personale di sicurezza o di emergenza del luogo.
+Alcuni casi con la loro risposta, come qualcuno che si sente male, un reclamo o un prodotto che manca. Di solito la risposta è avvisare il coordinamento senza risolvere da soli quello che non spetta al promoter e, se qualcuno è a rischio, chiamare il personale di sicurezza o di emergenza del luogo.
 
 ### Come si chiude la giornata
 
@@ -95,11 +99,11 @@ Cosa si conta (campioni avanzati, registrazioni, vendite), a chi si consegna, co
 
 ## Errori comuni
 
-- **Non fissare una metrica.** Senza un numero, ogni promoter decide da solo cosa vuol dire fare bene il lavoro.
-- **Dimenticare le pause.** Arrivano comunque, ma senza cambio.
-- **«Vestiti neri» come unica indicazione sulla divisa.**
-- **Non scrivere cosa non si promette.** La frase improvvisata del sabato è il reclamo del lunedì.
-- **Cambiare promoter a ogni data.** Nelle azioni su più date, la stessa persona impara il prodotto e il messaggio non cambia.
+- **Non fissare una metrica,** così ogni promoter decide da solo cosa vuol dire fare bene il lavoro.
+- **Dimenticare le pause,** che la squadra prende comunque ma senza nessuno che copra la postazione.
+- **Scrivere solo «vestiti neri»** come indicazione sulla divisa.
+- **Non scrivere cosa non si promette,** perché una promessa improvvisata durante l'azione può diventare un reclamo alla marca.
+- **Cambiare promoter a ogni data.** Nelle azioni su più date conviene tenere le stesse persone, che conoscono già il prodotto e il messaggio.
 
 Per scegliere a chi mandare il brief, leggi [cosa guardare prima di ingaggiare personale](/it/blog/cosa-controllare-prima-di-ingaggiare-staff) e, per l'altro lato, [come presentarsi a un casting per hostess e promoter](/it/blog/casting-per-hostess-e-promoter).
 
@@ -109,7 +113,7 @@ Su LABURO Promotor/a, Sampling / degustación, Azafata / Edecán (hostess) e Bra
 
 1. **Carichi l'evento** con data, luogo e organico per ruolo. Il pannello mostra quanti posti sono coperti e quanti mancano.
 2. **Pubblichi la ricerca** e si candidano le persone di un pool di oltre 1.200 schede.
-3. **Ogni persona riceve l'offerta** con importo, data, luogo e condizioni. Nel campo delle condizioni va la parte operativa del brief: orari, pause, compiti e divisa.
+3. **Scegli tra chi si è candidato, e ogni persona scelta riceve l'offerta** con importo, data, luogo e condizioni. Nel campo delle condizioni va la parte operativa del brief: orari, pause, compiti e divisa.
 4. **La persona la accetta con un clic** dal telefono, e prima del turno le arriva un promemoria.
 5. **Dopo,** segni come preferite le persone che hanno reso, con una nota privata, per la data successiva.
 
