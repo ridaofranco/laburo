@@ -27,7 +27,7 @@ Un casamiento o una fiesta de 15 lleva mozos, barra, recepción, guardarropa, co
 
 Lo que sigue sirve para wedding planners, organizadoras, salones que necesitan reforzar su equipo y familias que organizan la fiesta por su cuenta. Cuenta qué roles pedir, cuánta gente poner en cada momento, qué escribir en el brief y cómo confirmar, para evitar lo que más recuerdan los invitados, como la fila del guardarropa a la salida, la barra sin gente cuando arranca el baile o el plato principal que llega frío a la mitad de las mesas.
 
-## Primero: qué pone el salón
+## Qué pone el salón
 
 Antes de contar gente, preguntá qué viene incluido. Muchos salones y caterings traen sus propios mozos o su barra; otros entregan el espacio vacío. Si no lo aclarás, terminás duplicando roles o, peor, con un hueco que nadie cubre porque cada uno pensó que lo ponía el otro.
 
@@ -50,7 +50,7 @@ Si la gastronomía es lo más pesado, mirá [mozos y bartenders para eventos](/p
 
 ## La dotación sale de los momentos de la fiesta
 
-Un casamiento o una fiesta de 15 no tienen una carga pareja: tienen picos. Por eso conviene partirla en momentos y preguntarse, en cada uno, cuántos puntos hay que atender al mismo tiempo.
+En un casamiento o una fiesta de 15 el trabajo no se reparte parejo en la noche y hay momentos mucho más cargados que otros. Por eso conviene partirla en momentos y preguntarse, en cada uno, cuántos puntos hay que atender al mismo tiempo.
 
 1. **Montaje.** Horas antes. Montaje y, si corresponde, coordinación para recibir a los proveedores.
 2. **Llegada y recepción.** Recepción en la puerta, guardarropa con su pico de entrada, mozos con la recepción de bienvenida y barra abierta.
@@ -73,11 +73,11 @@ En los eventos sociales el error más común es que el staff llegue sin saber na
 - **El contacto del día**: quién coordina y a quién se deriva cualquier pedido de la familia.
 - **Las particularidades**: invitados que necesitan atención especial, restricciones de comida, menores, momentos que no se pueden interrumpir.
 
-Los cierres de las fiestas suelen ser de madrugada. Poné el horario de salida real, no el optimista, y preguntá cómo vuelve cada persona.
+Los cierres de las fiestas suelen ser de madrugada. Poné el horario de salida real, contando el desarme, y preguntá cómo vuelve cada persona.
 
-## Cómo confirmar sin perseguir a nadie
+## Cómo confirmar al staff
 
-En un evento social el faltazo duele más que en otros: la fecha no se mueve, la familia mira todo y no hay segunda oportunidad. Lo que funciona:
+En un evento social un faltazo se nota mucho, porque la fecha no se puede mover y la familia está pendiente de todo. Lo que más ayuda es esto:
 
 - Contá como confirmado solo a quien aceptó por escrito, con el pago y los horarios a la vista.
 - Dejá margen en barra y mozos, que son los puestos que no se pueden cubrir con improvisación.

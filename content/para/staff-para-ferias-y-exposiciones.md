@@ -12,9 +12,9 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Qué staff necesita el organizador de una feria o exposición?"
-    a: "El organizador cubre todo lo que no es de un stand: acreditación de visitantes y de expositores, orientadores en los pasillos, control de accesos, armado y desarme del predio, gastronomía, guardarropa y limpieza. Cada bloque tiene su momento crítico y se dimensiona por los puntos que hay que atender al mismo tiempo, no por el total de visitantes de la feria."
+    a: "El organizador cubre todo lo que no es de un stand: acreditación de visitantes y de expositores, orientadores en los pasillos, control de accesos, armado y desarme del predio, gastronomía, guardarropa y limpieza. Cada bloque tiene su momento crítico y se dimensiona por los puntos que hay que atender al mismo tiempo, más que por el total de visitantes de la feria."
   - q: "¿Esta página sirve si tengo un stand en una feria?"
-    a: "No: esta página es para quien organiza la feria completa. Si sos expositor y necesitás promotores o atención para tu stand, la guía es otra y está en la nota de staff para un stand en una feria o exposición, en el blog de LABURO."
+    a: "Esta página es para quien organiza la feria completa. Si sos expositor y necesitás promotores o atención para tu stand, la guía es otra y está en la nota de staff para un stand en una feria o exposición, en el blog de LABURO."
   - q: "¿Cómo se acredita a expositores y a visitantes?"
     a: "Son dos circuitos distintos. Los expositores se acreditan antes de abrir, muchas veces desde el armado, con listas cerradas por empresa y credenciales. Los visitantes entran en el horario de apertura, con o sin registro previo, y ahí lo que importa es el ritmo por puesto en el pico. Conviene separarlos en puestos y en equipos distintos."
   - q: "¿Cómo organizo los turnos en una feria de varios días?"
@@ -40,9 +40,9 @@ El expositor se ocupa de sus metros y el organizador de todo lo demás: que los 
 
 Todos esos oficios existen en LABURO. En el pool hay **más de 1.200 fichas**. Control de accesos es el oficio que más se repite (más de 300 personas), y hay más de 100 acreditadores, más de 100 recepcionistas, más de 80 operadores de escáner o ticketing y más de 140 personas con experiencia en catering. Una misma persona puede marcar varios oficios.
 
-## Acreditación: dos circuitos, no uno
+## Acreditación de expositores y de visitantes
 
-El error más común en una feria es atender a expositores y visitantes en la misma fila.
+En una feria conviene atender a expositores y visitantes en filas y puestos separados, porque si van en la misma fila se frenan entre ellos.
 
 **Expositores.** Se acreditan antes de abrir al público, muchas veces desde el primer día de armado. Lo que pide: listas cerradas por empresa, credenciales por tipo (expositor, montador, prensa) y alguien con criterio para resolver al que no figura. Es un puesto de pocas personas con mucha experiencia.
 
@@ -50,7 +50,7 @@ El error más común en una feria es atender a expositores y visitantes en la mi
 
 Qué hace un acreditador y cómo trabaja en el pico está en [qué hace un acreditador en un congreso](/blog/que-hace-un-acreditador-en-un-congreso), que aplica igual a una feria. Si la puerta es lo más pesado, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion).
 
-## Orientadores: el plano que camina
+## Orientadores
 
 En una feria grande el visitante se pierde. Los orientadores están en los cruces de pasillos, en la entrada de cada pabellón y cerca de los auditorios, y responden siempre lo mismo: dónde queda un expositor, a qué hora es una charla, dónde está el baño o la salida. Para que funcionen:
 
@@ -74,7 +74,7 @@ Dos servicios que se olvidan hasta que faltan: el guardarropa, sobre todo en inv
 
 ## Varios días y relevos
 
-Una feria suele durar varios días, más el armado y el desarme. Tres reglas:
+Una feria suele durar varios días, más el armado y el desarme, y conviene organizarla así:
 
 1. **Partí cada día en momentos** (apertura, operación, cierre) y calculá cada uno por separado. La cuenta completa está en [cuánta gente necesitás para tu evento](/blog/cuanta-gente-necesito-para-mi-evento).
 2. **Relevos con superposición** en acreditación, accesos y guardarropa: el que entra llega antes de que salga el otro.

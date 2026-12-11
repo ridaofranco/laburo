@@ -14,9 +14,9 @@ faqs:
   - q: "¿Qué staff necesita una carrera de calle?"
     a: "Casi siempre aparecen los mismos bloques: montaje temprano, entrega de kits, acreditación de corredores, guardarropa, largada, orientadores en el circuito, puestos de hidratación y llegada. A eso se suman coordinación, limpieza y el equipo de salud que defina la organización. Cada bloque tiene su pico en un momento distinto, así que se dimensiona por separado."
   - q: "¿Cuánta gente pongo en la entrega de kits?"
-    a: "Medís cuántas entregas por minuto hace un puesto con tu armado real y lo comparás con cuántos corredores esperás en la franja más cargada. Corredores por minuto en el pico divididos por entregas por minuto de un puesto dan los puestos abiertos a la vez. A eso sumás reposición y relevos. El ritmo se mide, no se adivina."
+    a: "Medís cuántas entregas por minuto hace un puesto con tu armado real y lo comparás con cuántos corredores esperás en la franja más cargada. Corredores por minuto en el pico divididos por entregas por minuto de un puesto dan los puestos abiertos a la vez. A eso sumás reposición y relevos."
   - q: "¿Cuántos orientadores necesito en el circuito?"
-    a: "En el recorrido no se calcula por ritmo sino por puntos: contás en el plano los cruces, curvas, desvíos y retornos donde alguien se puede equivocar de camino, ponés al menos una persona en cada uno y sumás gente móvil para cubrir ausencias o problemas. Cada orientador tiene que saber a quién avisar y cómo."
+    a: "En el recorrido la cuenta se hace por puntos: contás en el plano los cruces, curvas, desvíos y retornos donde alguien se puede equivocar de camino, ponés al menos una persona en cada uno y sumás gente móvil para cubrir ausencias o problemas. Cada orientador tiene que saber a quién avisar y cómo."
   - q: "¿Puedo armar la carrera solo con voluntarios?"
     a: "Muchas carreras combinan personal pago y voluntarios. Qué figura corresponde a cada tarea y qué obligaciones tenés con cada grupo es una consulta para tu asesor legal o laboral. Lo operativo vale siempre: los puestos críticos (acreditación, llegada, coordinación) con gente de experiencia y horario confirmado por escrito."
   - q: "¿Cómo armo el staff de un evento deportivo en LABURO?"
@@ -27,7 +27,7 @@ Una carrera de calle o un torneo necesita staff para la entrega de kits, la larg
 
 Cada uno de esos lugares se carga en un momento distinto: la carpa de kits el día anterior, la largada a primera hora y la llegada cuando entra el grueso de los corredores, así que el equipo se arma por bloques. Lo que sigue sirve para quien organiza carreras, maratones, torneos o cualquier evento deportivo con público y participantes, y cuenta qué bloques armar, cómo dimensionar cada uno y cómo confirmar a la gente.
 
-## Los bloques del equipo, en orden de reloj
+## Los bloques del equipo, en orden horario
 
 | Bloque | Cuándo pesa | Roles que encajan |
 |---|---|---|
@@ -83,7 +83,7 @@ El guardarropa de una carrera tiene su pico al final, cuando llegan corredores c
 
 ## Confirmar a la gente y cubrir faltazos
 
-En una carrera el faltazo duele más porque la hora de largada no se mueve. Lo que funciona:
+En una carrera un faltazo se nota mucho, porque la hora de largada no se puede mover. Lo que más ayuda es esto:
 
 - **Oferta escrita con todo adentro**: rol, bloque, punto exacto, horario de convocatoria y pago. Y una aceptación explícita.
 - **Convocatoria antes de la hora real**, para ver los huecos a tiempo.

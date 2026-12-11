@@ -12,7 +12,7 @@ lang: es
 audiencia: contrata
 faqs:
   - q: "¿Qué staff necesita un boliche o una fiesta nocturna?"
-    a: "Casi siempre aparecen seis puestos: barra (bartenders y ayudantes), caja, puerta y control de accesos, guardarropa, runners que reponen hielo, vasos y bebida, y limpieza durante la noche y al cierre. Según el formato se suman hosts para listas o sectores VIP, fotografía y producción. La cantidad sale de cuántos puntos tenés abiertos al mismo tiempo y de los picos de la noche, no del número de entradas."
+    a: "Casi siempre aparecen seis puestos: barra (bartenders y ayudantes), caja, puerta y control de accesos, guardarropa, runners que reponen hielo, vasos y bebida, y limpieza durante la noche y al cierre. Según el formato se suman hosts para listas o sectores VIP, fotografía y producción. La cantidad sale de cuántos puntos tenés abiertos al mismo tiempo y de los picos de la noche, y el número de entradas vendidas ayuda poco para esa cuenta."
   - q: "¿El personal de control de accesos es lo mismo que el de admisión y permanencia?"
     a: "No. El control de accesos valida entradas, listas y pulseras, y ordena la fila. El control de admisión y permanencia es una actividad regulada por la Ley 26.370: lo hace personal habilitado, con carnet y credencial, y el artículo 28 fija una dotación mínima según el público presente. Qué pide la ley está explicado en la nota sobre la Ley 26.370 del blog de LABURO. En LABURO buscás el primer perfil; si tu lugar necesita el segundo, pedí que acrediten la habilitación."
   - q: "¿Conviene tener staff fijo o contratar refuerzos para las fechas fuertes?"
@@ -42,20 +42,20 @@ Si la fiesta tiene listas, sectores VIP o mesas, sumá hosts que reciban y ubiqu
 
 En la barra el detalle está en [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos). El guardarropa tiene su propia cuenta de puestos y su pico de salida, explicados en [guardarropa en un evento](/blog/guardarropa-en-un-evento). Lo que hace un runner está en [qué hace un runner en un evento](/blog/que-hace-un-runner-en-un-evento).
 
-## Puerta: control de accesos no es admisión y permanencia
+## Control de accesos y admisión y permanencia
 
-Acá conviene separar dos cosas que en la noche se mezclan.
+En la puerta de la noche se suelen mezclar dos tareas que conviene separar.
 
 - **Control de accesos**: valida entradas, controla listas, pone pulseras, orienta y ordena la fila. En LABURO lo buscás publicando una búsqueda de control de accesos, operador de escáner o pulseras y credenciales.
 - **Control de admisión y permanencia**: es una actividad regulada por la **Ley 26.370**. La hace personal habilitado, con carnet profesional y credencial visible, y el **artículo 28** fija una dotación mínima según el público presente al mismo tiempo. Requisitos, categorías y esa dotación están explicados en [Ley 26.370: qué le pide al personal de admisión y permanencia](/blog/ley-26370-admision-y-permanencia-personal-de-puerta).
 
-Si tu lugar entra en lo que pide esa ley, el equipo de admisión y permanencia se arma aparte, con personal habilitado que lo acredite. El staff de accesos trabaja al lado, no en su lugar. Esto no es asesoramiento legal: qué te corresponde en tu jurisdicción lo confirmás con la autoridad local o con tu asesor.
+Si tu lugar entra en lo que pide esa ley, el equipo de admisión y permanencia se arma aparte, con personal habilitado que lo acredite. El staff de accesos trabaja junto a ese equipo, con sus propias tareas. Esto no es asesoramiento legal: qué te corresponde en tu jurisdicción lo confirmás con la autoridad local o con tu asesor.
 
 Para el perfil de accesos completo, mirá [personal de control de accesos y acreditación](/para/personal-de-control-de-accesos-y-acreditacion).
 
-## Cuánta gente: contá puntos y picos
+## Cuánta gente pedir
 
-La cantidad de entradas vendidas es el dato menos útil. Lo que importa:
+Para esta cuenta sirve poco la cantidad de entradas vendidas. Lo que conviene mirar es esto:
 
 1. **Cuántos puntos abiertos tenés al mismo tiempo**: cada barra, cada caja, cada puerta, el guardarropa.
 2. **El pico de cada uno**: la puerta se llena en la primera mitad, la barra en el medio, el guardarropa a la salida.
@@ -65,7 +65,7 @@ Para ver la mecánica: si una barra tiene tres posiciones de despacho, son tres 
 
 ## Staff fijo y refuerzos para las fechas fuertes
 
-Un boliche que abre todas las semanas no puede depender de convocar desde cero cada viernes. Lo que funciona es un esquema de dos capas:
+A un boliche que abre todas las semanas le conviene trabajar con dos grupos de gente, para no tener que convocar desde cero cada viernes:
 
 - **Un equipo fijo chico** que conoce el lugar: quién encarga la barra, quién maneja la caja, quién está en la puerta, quién abre el guardarropa. Son los que les explican el lugar a los nuevos.
 - **Una lista de refuerzos de confianza** para las noches que se llenan: fin de semana largo, fiesta temática, fecha con artista invitado, fin de año. Los refuerzos rinden mejor si ya hicieron una noche tranquila antes de la fuerte.
