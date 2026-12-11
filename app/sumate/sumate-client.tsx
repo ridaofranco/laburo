@@ -36,8 +36,8 @@ export function RegistroListo({ modo }: { modo: Modo }) {
         {modo === "rapido" ? (
           <p className="text-[16px] text-[#988e90] mt-5 max-w-[460px] mx-auto leading-[1.6]">
             Tus datos los sacamos del CV. Cuando tengas un rato, entrá a tu perfil
-            y revisalos: cuanto más completo esté, más fácil es que te encontremos
-            para un trabajo.
+            y revisalos: cuanto más completo esté, mejor te conoce la productora
+            cuando mira tu postulación.
           </p>
         ) : null}
         <Link href="/acceso-staff" className="mt-8 inline-block label-tech text-[12px] text-[#e5e2e1] hover:opacity-70 border-b border-[#4c4546] pb-1 uppercase tracking-widest">

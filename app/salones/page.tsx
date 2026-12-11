@@ -131,15 +131,15 @@ export default async function SalonesPage({ searchParams }: Props) {
               Salones para eventos // por SOMOS DER
             </span>
             <span className="block font-[family-name:var(--font-syne)] font-extrabold uppercase tracking-tighter leading-[0.9] text-[clamp(34px,5.5vw,64px)] mt-5">
-              ¿Dónde
+              Salones por
               <br />
-              entran todos?
+              capacidad.
             </span>
           </h1>
           <p className="text-[17px] md:text-[19px] leading-[1.7] text-[#8a8a8a] max-w-[620px] mt-8">
-            Decinos cuántos son y dónde es, y te mostramos los salones donde tu
-            fiesta entra. Después consultás la fecha directo, sin crear ninguna
-            cuenta.
+            Poné cuántas personas van y en qué zona es, y te mostramos los
+            salones donde entra esa cantidad. Después le consultás la fecha
+            directo al salón, sin crear una cuenta.
           </p>
         </section>
 

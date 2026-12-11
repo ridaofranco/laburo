@@ -109,7 +109,7 @@ function TresEstados({
         <Chip texto={textoNo} activo={valor === false} onClick={() => onChange(valor === false ? null : false)} />
       </div>
       <p className={ayuda}>
-        Si no lo elegís, no se muestra nada. Mejor eso que decir algo que no es.
+        Si no lo elegís, en tu ficha no aparece este dato.
       </p>
     </div>
   );
@@ -504,8 +504,8 @@ export function RegistroSalonClient() {
                   maxLength={300}
                 />
                 <p className={ayuda}>
-                  Se muestra en tu ficha. La mitad de la decisión es a qué
-                  distancia queda de donde vive la gente que va a ir.
+                  Se muestra en tu ficha, y a quien busca le sirve para saber a
+                  qué distancia queda de sus invitados.
                 </p>
               </div>
             </div>

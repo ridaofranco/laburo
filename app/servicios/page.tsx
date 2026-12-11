@@ -165,15 +165,15 @@ export default async function ServiciosPage({ searchParams }: Props) {
               Proveedores para eventos // por SOMOS DER
             </span>
             <span className="block font-[family-name:var(--font-syne)] font-extrabold uppercase tracking-tighter leading-[0.9] text-[clamp(34px,5.5vw,64px)] mt-5">
-              Todo lo que
+              Por rubro
               <br />
-              necesita tu fiesta.
+              y por zona.
             </span>
           </h1>
           <p className="text-[17px] md:text-[19px] leading-[1.7] text-[#8a8a8a] max-w-[620px] mt-8">
             Proveedores para eventos de catering, sonido, fotos, seguridad y
-            ambientación. Buscá lo que te falta, entrá al perfil y pedile el
-            presupuesto directo. No hace falta crear ninguna cuenta.
+            ambientación. Buscá el rubro que te falta, entrá al perfil del
+            proveedor y pedile el presupuesto directo, sin crear una cuenta.
           </p>
         </section>
 

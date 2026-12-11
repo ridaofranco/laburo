@@ -76,8 +76,9 @@ export default async function LicitacionesPage() {
               Licitaciones abiertas
             </h1>
             <p className="text-[17px] leading-[1.7] text-[#8a8a8a] mt-4 max-w-[560px]">
-              Productoras pidiendo presupuesto ahora mismo. Entrá, mirá qué
-              necesitan y mandá el tuyo. No hace falta tener cuenta.
+              Acá aparecen los pedidos de presupuesto que publican las
+              productoras para sus eventos. Podés ver qué necesita cada una y
+              mandar tu presupuesto sin crear una cuenta.
             </p>
           </div>
         </div>

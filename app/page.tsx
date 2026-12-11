@@ -177,7 +177,7 @@ const QUE_HAY: { titulo: string; texto: string; enlaces: { label: string; href: 
   {
     titulo: "Trabajo en eventos",
     texto:
-      "Cargás tu perfil una vez y te postulás a las búsquedas abiertas. Quien busca trabajo nunca paga.",
+      "Cargás tu perfil una vez y te postulás a las búsquedas abiertas. Cargar el perfil y postularte es gratis.",
     enlaces: [
       { label: "Trabajo en eventos", href: "/para/trabajo-en-eventos" },
       { label: "Bolsa de trabajo en eventos", href: "/empleos" },
@@ -561,8 +561,8 @@ export default async function LandingPage() {
                 * lugar), que es lo que promete el titulo. */}
               <p className="text-[17px] md:text-[19px] leading-[1.7] text-[#8a8a8a] max-w-[620px] mt-8">
                 LABURO nace adentro de SOMOS DER, productora de eventos. Es el
-                mismo sistema con el que armamos nuestras propias operaciones:
-                la gente, los servicios y el lugar.
+                mismo sistema que usamos para conseguir el personal, los
+                proveedores y el lugar de nuestros propios eventos.
               </p>
             </Reveal>
             {/* La cifra mas larga ("+150.000") dimensiona a todas.
@@ -621,11 +621,11 @@ export default async function LandingPage() {
         <section id="caminos" className="border-t border-[#1a1a1a]">
           <div className={`${WRAP} py-24 md:py-36`}>
             <Reveal>
-              <Eyebrow>03 // Cuatro caminos</Eyebrow>
+              <Eyebrow>03 // Para quién es</Eyebrow>
               <h2 className="font-[family-name:var(--font-syne)] font-bold uppercase tracking-tighter text-[clamp(40px,8vw,96px)] leading-none mt-4">
-                ¿De qué lado
+                Quién usa
                 <br />
-                del evento estás?
+                LABURO.
               </h2>
             </Reveal>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#1a1a1a] border border-[#1a1a1a] mt-16 md:mt-24">
@@ -637,8 +637,8 @@ export default async function LandingPage() {
                   Necesitás staff
                 </h3>
                 <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#8a8a8a]">
-                  Productora, agencia, marca o empresa: da igual. Creá tu cuenta
-                  y entrá a probarlo. Cargás tu evento con los roles que te
+                  Sirve igual para productoras, agencias, marcas y empresas, y
+                  podés crear tu cuenta para probarlo. Cargás tu evento con los roles que te
                   faltan y publicás la búsqueda. La gente del pool que hace ese
                   trabajo se postula, vos elegís a quién llamar y cada persona
                   acepta la oferta desde el teléfono.
@@ -713,9 +713,10 @@ export default async function LandingPage() {
                   Prestás un servicio
                 </h3>
                 <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#8a8a8a]">
-                  Sonido, catering, seguridad, estructuras, lo que sea. Publicá
-                  lo que hacés y dónde trabajás, y el que arma el evento te
-                  encuentra cuando lo está armando.
+                  Si hacés sonido, catering, seguridad, estructuras u otro
+                  servicio para eventos, publicá lo que hacés y en qué zonas
+                  trabajás. Quien está armando un evento te encuentra en el
+                  directorio y te pide el presupuesto directo.
                 </p>
                 <Link
                   href="/registrar-proveedor"
@@ -739,9 +740,10 @@ export default async function LandingPage() {
                   Tenés un espacio
                 </h3>
                 <p className="text-[16px] md:text-[17px] leading-[1.7] text-[#8a8a8a]">
-                  Un salón, un quincho, un galpón, una terraza. Publicalo con
-                  cuánta gente entra y dónde queda, y te encuentran los que están
-                  buscando dónde hacer su fiesta.
+                  Si tenés un salón, un quincho, un galpón o una terraza que se
+                  alquila para eventos, publicalo con cuánta gente entra y dónde
+                  queda. Te encuentra quien busca lugar para su fiesta y te
+                  consulta la fecha directo.
                 </p>
                 <Link
                   href="/registrar-salon"

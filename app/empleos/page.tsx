@@ -111,9 +111,9 @@ export default async function EmpleosPage() {
               Bolsa de trabajo en eventos // por SOMOS DER
             </span>
             <span className="block font-[family-name:var(--font-syne)] font-extrabold uppercase tracking-tighter leading-[0.9] text-[clamp(34px,5.5vw,64px)] mt-5">
-              Laburo en eventos,
+              Empleos
               <br />
-              para todos.
+              en eventos.
             </span>
           </h1>
           <p className="text-[17px] md:text-[19px] leading-[1.7] text-[#8a8a8a] max-w-[640px] mt-8">
@@ -212,7 +212,7 @@ export default async function EmpleosPage() {
                 Trabajo en eventos por ciudad
               </h2>
               <p className="text-[15px] leading-[1.7] text-[#8a8a8a] mt-4">
-                Qué puestos hay en cada ciudad y cómo te llegan las ofertas.
+                Qué puestos hay en cada ciudad y cómo te postulás.
               </p>
               <ul className="mt-5 flex flex-col gap-3">
                 {POR_CIUDAD.map((x) => (
@@ -231,7 +231,7 @@ export default async function EmpleosPage() {
               <p className="text-[15px] leading-[1.7] text-[#8a8a8a] mt-4">
                 Creás tu cuenta gratis, cargás el evento y publicás qué puestos te faltan, con el
                 pago y los horarios. La búsqueda aparece acá y se postula gente con perfil cargado.
-                Elegís vos y contratás directo.
+                Elegís entre quienes se postularon y contratás directo.
               </p>
               <ul className="mt-5 flex flex-col gap-3">
                 {PARA_EMPRESAS.map((x) => (
