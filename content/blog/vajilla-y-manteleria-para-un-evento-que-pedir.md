@@ -22,11 +22,13 @@ faqs:
     a: "En /servicios podés filtrar por el rubro Vajilla y mantelería, ver la ficha de cada proveedor y pedirle precio con el formulario de su ficha. Si además necesitás mozos, bachas o personal de cocina, creás tu cuenta gratis en /registrar-productora y cargás el evento con los roles."
 ---
 
-La vajilla y la mantelería se notan poco cuando están bien y mucho cuando fallan. Si a mitad del cóctel no quedan copas limpias, si los manteles no llegan al piso en mesas que se ven desde todos lados o si el postre sale sin cucharitas, el invitado lo ve aunque no sepa por qué. Esta nota es para productoras, empresas y organizadores que tienen que alquilar vajilla, cristalería y mantelería para un evento: qué datos pasar, qué preguntar y en qué fijarse para comparar presupuestos.
+## ¿Qué hay que pedirle al proveedor de vajilla y mantelería?
 
-## Empezá por el menú, no por la lista de piezas
+Hay que mandarle el menú paso por paso con las bebidas, la cantidad de invitados y el tipo de servicio, las mesas con sus medidas y cómo querés vestirlas, y los horarios de entrega y retiro. Con eso el proveedor calcula las piezas, y conviene que el presupuesto diga cuánta reposición incluye, cómo se devuelve todo y cómo se cobran las roturas. Esta nota es para productoras, empresas y organizadores.
 
-El error más común es pedir «vajilla para 150 personas». Así el proveedor tiene que adivinar, y cada uno adivina distinto. Lo que define qué hace falta es el menú y la forma de servicio.
+## Primero el menú
+
+El error más común es pedir «vajilla para 150 personas». Así cada proveedor calcula a su manera. Lo que define qué hace falta es el menú y la forma de servicio.
 
 En una cena servida a la mesa, cada invitado tiene su plato de entrada, su plato principal, su postre, sus cubiertos para cada paso y sus copas de agua y de vino. En un cóctel no hay platos grandes, pero se usan platitos, servilletas y muchas copas, porque la gente circula y deja la copa en cualquier lado. En un buffet, además de lo que usa el invitado, hacen falta fuentes, bowls, pinzas y cucharones para cada preparación.
 
@@ -47,17 +49,17 @@ Más detalle sobre cómo armar un pedido que se pueda comparar está en [cómo p
 
 ## La reposición y el lavado
 
-Acá es donde más se equivocan las cuentas. Si en el lugar no hay dónde lavar, cada copa que se usa queda afuera hasta el final del evento, y en un cóctel de varias horas eso significa que hace falta bastante más de una copa por invitado. Si hay una bacha y alguien que lave, se puede rotar.
+Es donde más se equivocan las cuentas. Si en el lugar no hay dónde lavar, cada copa que se usa queda afuera hasta el final del evento, y en un cóctel de varias horas eso significa que hace falta bastante más de una copa por invitado. Si hay una bacha y alguien que lave, se puede rotar.
 
 Preguntale al proveedor qué cantidad te recomienda con el menú y los horarios que le pasaste, y pedile que el presupuesto diga cuánta reposición incluye. Si vas a lavar en el lugar, confirmá con el salón o la cocina que hay espacio, agua caliente y dónde dejar los canastos con lo sucio.
 
-También preguntá cómo se devuelve todo. Algunos proveedores reciben la vajilla con restos y cobran el lavado, otros lo incluyen en el precio y otros piden que vuelva enjuagada y en sus cajones. Lo mismo con los manteles: si se manchan con vino o con velas, ¿se cobra aparte? Que quede escrito.
+También preguntá cómo se devuelve todo. Algunos proveedores reciben la vajilla con restos y cobran el lavado, otros lo incluyen en el precio y otros piden que vuelva enjuagada y en sus cajones. Lo mismo con los manteles: si se manchan con vino o con velas, ¿se cobra aparte? Conviene que quede escrito.
 
 ## Roturas y faltantes
 
 En un evento siempre se rompe o se pierde algo. Lo que conviene saber antes de cerrar es cómo se cobra: cuánto vale la reposición de cada pieza, si piden una seña o una garantía y cómo se hace el conteo al retirar.
 
-Lo más sano es que el conteo se haga con alguien de tu equipo presente, tanto en la entrega como en el retiro. Si el proveedor deja las cajas a las ocho de la mañana y nadie cuenta, después es su número contra tu memoria.
+Conviene que el conteo se haga con alguien de tu equipo presente, tanto en la entrega como en el retiro. Si el proveedor deja las cajas a las ocho de la mañana y nadie cuenta, después no hay cómo comparar.
 
 ## Entrega, retiro y quién arma
 
@@ -67,11 +69,11 @@ Preguntá también si el proveedor solo entrega o si su gente viste las mesas. S
 
 ## Qué mirar al comparar presupuestos
 
-Dos presupuestos con precios muy distintos casi nunca incluyen lo mismo. Antes de elegir, fijate si los dos cotizan la misma cantidad de piezas, si incluyen flete de ida y vuelta, si el lavado está adentro o aparte y cuánto cobran por pieza rota. Pedí también una foto o una muestra de los modelos de plato y de copa, sobre todo si el evento tiene una estética cuidada, porque no es lo mismo una copa de cristal fino que una de uso intensivo.
+Dos presupuestos con precios muy distintos casi nunca incluyen lo mismo. Antes de elegir, fijate si los dos cotizan la misma cantidad de piezas, si incluyen flete de ida y vuelta, si el lavado está adentro o aparte y cuánto cobran por pieza rota. Pedí también una foto o una muestra de los modelos de plato y de copa, sobre todo si el evento tiene una estética cuidada, porque una copa de cristal fino y una de uso intensivo se ven muy distintas en la mesa.
 
 Si hay algo del pedido que es importante para vos, como manteles de un color determinado o una copa de un modelo puntual, decilo desde el principio para que todos coticen lo mismo.
 
-## Encontrar proveedores y armar el equipo con LABURO
+## Cómo se hace en LABURO
 
 En [servicios](/servicios) podés filtrar por el rubro Vajilla y mantelería, ver la ficha de cada proveedor y pedirle precio con el formulario de su ficha. Si además necesitás mozos para vestir las mesas y servir, o gente para la bacha y la cocina, [registrate gratis](/registrar-productora) como productora o empresa, cargá el evento con los roles, la zona y los horarios y publicá la búsqueda: se postula la gente del pool, que tiene más de 1.200 fichas, y vos elegís a quién contratar. Cada persona recibe la oferta con el pago y los horarios y la acepta desde el teléfono. Qué perfiles pedir para la parte gastronómica está en [mozos y bartenders para eventos](/para/mozos-y-bartenders-para-eventos).
 
