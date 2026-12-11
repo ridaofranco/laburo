@@ -25,7 +25,7 @@ faqs:
 
 Una agencia de promotoras conviene cuando nadie de tu equipo puede seleccionar y coordinar a la gente, o cuando la acción necesita capacitación y supervisión en el lugar. Una plataforma como LABURO conviene cuando ya tenés quien coordine: publicás gratis una búsqueda por puesto, la gente del pool se postula y elegís vos a quién convocar.
 
-Abajo está qué incluye cada opción, la comparación punto por punto y cómo se combinan las dos en un mismo evento.
+Abajo está qué incluye cada opción, la comparación punto por punto y cómo se combinan las dos en un mismo evento. Si la agencia sos vos y buscás una herramienta para ordenar las búsquedas y las confirmaciones de tu gente, eso está en [software para agencias de promotoras](/para/software-para-agencias-de-promotoras).
 
 ## Qué incluye cada opción
 

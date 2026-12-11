@@ -96,7 +96,7 @@ Crear la cuenta en LABURO es gratis. Así se arma una activación:
 
 Las ofertas, las aceptaciones y los fichajes quedan guardados en la cuenta. Si preferís que lo coordine el equipo de [SOMOS DER](https://www.somosder.ar), dejás tu consulta o escribís por WhatsApp al 11 7154-0675. SOMOS DER tiene más de 100 eventos operados y más de 150.000 asistentes en 6 países.
 
-¿Dudás entre una agencia de promotoras o convocar vos? Está la comparación en [agencia de promotoras o plataforma](/para/agencia-de-promotoras-o-plataforma).
+¿Dudás entre una agencia de promotoras o convocar vos? Está la comparación en [agencia de promotoras o plataforma](/para/agencia-de-promotoras-o-plataforma). Y si la agencia sos vos, en [software para agencias de promotoras](/para/software-para-agencias-de-promotoras) está cómo se usa LABURO del lado de la agencia.
 
 ## El resto de la activación
 
