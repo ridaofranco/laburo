@@ -1,6 +1,19 @@
 import path from "node:path";
 import type { NextConfig } from "next";
 
+/**
+ * MUDANZA DE LA BASE (12/12/2026). Supabase en la nube cortó el proyecto por pasarse de la cuota del plan
+ * gratis y la base se mudó al servidor de SOMOS DER (base.somosder.ar), con las mismas claves. Si la
+ * variable de Vercel todavía trae la dirección vieja, acá se cambia por la nueva antes de compilar: Next
+ * escribe NEXT_PUBLIC_SUPABASE_URL adentro del código del navegador, del servidor y del middleware.
+ */
+if (process.env.NEXT_PUBLIC_SUPABASE_URL) {
+  process.env.NEXT_PUBLIC_SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL.replace(
+    "https://luillpzfqzbpoqkgvjuw.supabase.co",
+    "https://base.somosder.ar",
+  );
+}
+
 const nextConfig: NextConfig = {
   // BLOG EN 5 IDIOMAS (06/11): con ~1.650 páginas estáticas y una imagen og
   // por nota en cada idioma, el armado en Vercel se satura y hasta /robots.txt
