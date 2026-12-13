@@ -24,7 +24,7 @@ faqs:
 
 ## ¿Qué staff necesita un festival al aire libre?
 
-Un festival al aire libre casi siempre necesita control de accesos y acreditación, barras, limpieza, runners y equipo de montaje y desmontaje, y la lista exacta sale del plano del predio. Como son muchas horas a la intemperie, además hay que armar turnos con relevos y prever agua, sombra y un plan por si llueve. Abajo va cada puesto y cómo cuidar al equipo durante la jornada.
+Un festival al aire libre casi siempre necesita control de accesos y acreditación, barras, limpieza, runners y equipo de montaje y desmontaje, y la lista exacta sale del plano del predio. Como son muchas horas a la intemperie, además hay que armar turnos con relevos y prever agua, sombra y un plan por si llueve. Abajo va cada puesto y cómo cuidar al equipo durante la jornada. Si el evento es de noche y en un lugar cerrado la lista cambia bastante, y lo contamos en [staff para boliches y fiestas nocturnas](/para/staff-para-boliches-y-fiestas-nocturnas).
 
 ## Los puestos que casi nunca faltan
 
